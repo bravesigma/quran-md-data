@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "verse_key": "2:23",
+  "surah_number": 2,
+  "ayah_number": 23,
+  "surah_name_en": "Surah 2",
+  "surah_name_ar": "",
+  "page": 4,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ وَٱدْعُوا۟ شُهَدَآءَكُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَـٰدِقِينَ",
+  "translations": {
+    "sahih_international": "And if you are in doubt about what We have sent down [i.e., the Qur’ān] upon Our Servant [i.e., Prophet Muḥammad (ﷺ)], then produce a sūrah the like thereof and call upon your witnesses [i.e., supporters] other than Allāh, if you should be truthful.",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Tabari, Ibn Kathir, Qurtubi, Razi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Al-Mizan, Majma' al-Bayan, Qummi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "Pending Isnad audit.",
+    "internal_quranic_consistency": "Pending cross-reference.",
+    "logical_historical_audit": "Pending Matn audit.",
+    "anti_bias_note": ""
+  }
+}

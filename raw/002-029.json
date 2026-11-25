@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "verse_key": "2:29",
+  "surah_number": 2,
+  "ayah_number": 29,
+  "surah_name_en": "Surah 2",
+  "surah_name_ar": "",
+  "page": 5,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ فَسَوَّىٰهُنَّ سَبْعَ سَمَـٰوَٰتٍ ۚ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+  "translations": {
+    "sahih_international": "It is He who created for you all of that which is on the earth. Then He directed Himself<sup foot_note=195944>1</sup> to the heaven, [His being above all creation], and made them seven heavens, and He is Knowing of all things.",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Tabari, Ibn Kathir, Qurtubi, Razi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Al-Mizan, Majma' al-Bayan, Qummi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "Pending Isnad audit.",
+    "internal_quranic_consistency": "Pending cross-reference.",
+    "logical_historical_audit": "Pending Matn audit.",
+    "anti_bias_note": ""
+  }
+}

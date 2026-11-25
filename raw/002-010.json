@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "verse_key": "2:10",
+  "surah_number": 2,
+  "ayah_number": 10,
+  "surah_name_en": "Surah 2",
+  "surah_name_ar": "",
+  "page": 3,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "فِى قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ ٱللَّهُ مَرَضًا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْذِبُونَ",
+  "translations": {
+    "sahih_international": "In their hearts is disease, so Allāh has increased their disease;<sup foot_note=195941>1</sup> and for them is a painful punishment because they [habitually] used to lie.",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Tabari, Ibn Kathir, Qurtubi, Razi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Al-Mizan, Majma' al-Bayan, Qummi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "Pending Isnad audit.",
+    "internal_quranic_consistency": "Pending cross-reference.",
+    "logical_historical_audit": "Pending Matn audit.",
+    "anti_bias_note": ""
+  }
+}

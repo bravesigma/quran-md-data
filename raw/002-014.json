@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "verse_key": "2:14",
+  "surah_number": 2,
+  "ayah_number": 14,
+  "surah_name_en": "Surah 2",
+  "surah_name_ar": "",
+  "page": 3,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا وَإِذَا خَلَوْا۟ إِلَىٰ شَيَـٰطِينِهِمْ قَالُوٓا۟ إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِءُونَ",
+  "translations": {
+    "sahih_international": "And when they meet those who believe, they say, \"We believe\"; but when they are alone with their evil ones, they say, \"Indeed, we are with you; we were only mockers.\"",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Tabari, Ibn Kathir, Qurtubi, Razi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Al-Mizan, Majma' al-Bayan, Qummi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "Pending Isnad audit.",
+    "internal_quranic_consistency": "Pending cross-reference.",
+    "logical_historical_audit": "Pending Matn audit.",
+    "anti_bias_note": ""
+  }
+}

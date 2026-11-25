@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "verse_key": "2:35",
+  "surah_number": 2,
+  "ayah_number": 35,
+  "surah_name_en": "Surah 2",
+  "surah_name_ar": "",
+  "page": 6,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "وَقُلْنَا يَـٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَـٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّـٰلِمِينَ",
+  "translations": {
+    "sahih_international": "And We said, \"O Adam, dwell, you and your wife, in Paradise and eat therefrom in [ease and] abundance from wherever you will. But do not approach this tree, lest you be among the wrongdoers.\"",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Tabari, Ibn Kathir, Qurtubi, Razi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "Pending canonical enrichment (Al-Mizan, Majma' al-Bayan, Qummi).",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "Pending Isnad audit.",
+    "internal_quranic_consistency": "Pending cross-reference.",
+    "logical_historical_audit": "Pending Matn audit.",
+    "anti_bias_note": ""
+  }
+}
