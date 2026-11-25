@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "verse_key": "6:74",
+  "surah_number": 6,
+  "ayah_number": 74,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 136,
+  "revelation_type": "Meccan",
+  "revelation_order": 55,
+  "arabic_text": "وَإِذْ قَالَ إِبْرَاهِيمُ لِأَبِيهِ آزَرَ أَتَتَّخِذُ أَصْنَامًا آلِهَةً ۖ إِنِّي أَرَاكَ وَقَوْمَكَ فِي ضَلَالٍ مُّبِينٍ",
+  "translations": {
+    "sahih_international": "And [mention, O Muhammad], when Abraham said to his father Azar, 'Do you take idols as deities? Indeed, I see you and your people to be in manifest error.'",
+    "qarai": "And when Abraham said to Azar, his father, 'Do you take idols for gods? Indeed, I see you and your people in manifest error.'"
+  },
+  "roots": [
+    {
+      "word_ar": "أَبِيهِ",
+      "transliteration": "abihi",
+      "root": "أ-ب-و",
+      "meaning": "father, paternal uncle, guardian, or ancestor",
+      "internal_quranic_crossrefs": [
+        "2:133 (Jacob's sons refer to Ishmael, their paternal uncle, as 'ab')",
+        "14:41 (Ibrahim uses 'walidayya' for his biological parents)"
+      ]
+    },
+    {
+      "word_ar": "آزَرَ",
+      "transliteration": "Azara",
+      "root": "Non-Arabic proper noun",
+      "meaning": "Name or title of Ibrahim's father/uncle",
+      "internal_quranic_crossrefs": [
+        "9:114 (Ibrahim disassociates from his 'ab' after enmity to Allah becomes clear)"
+      ]
+    }
+  ],
+  "themes": ["Prophet Ibrahim", "Idolatry", "Lineage", "Monotheism"],
+  "disputed": true,
+  "dispute_types": ["linguistic", "theological", "historical"],
+  "asbab_al_nuzul": {
+    "summary": "Revealed in Mecca as part of a broader narrative establishing Prophet Ibrahim's rejection of idolatry and celestial worship (6:74-83) to refute Meccan polytheism.",
+    "sources": ["Tafsir al-Tabari", "Majma' al-Bayan"]
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "Majority of Sunni exegetes (Tabari, Ibn Kathir, Qurtubi) take 'ab' literally to mean Azar was Ibrahim's biological father. Some narrations suggest Azar was a second name/title for Terah (Tarikh) or the name of an idol he served.",
+    "tafsir_sources": ["Tafsir al-Tabari (6:74)", "Tafsir Ibn Kathir (6:74)", "Tafsir al-Qurtubi (6:74)"],
+    "hadiths": [
+      {
+        "book": "Sahih al-Bukhari",
+        "reference": "Hadith #3350",
+        "summary": "Ibrahim meets his father Azar on the Day of Judgment with dust and darkness on his face; Ibrahim pleads for him, and Azar is transformed into a hyena-like creature and cast into the Fire.",
+        "sunni_grading": "Sahih",
+        "chain_notes": "Narrated via Abu Hurayrah; accepted as Sahih in Sunni Rijal."
+      }
+    ]
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "Shia exegetes (Tabataba'i in Al-Mizan, Tabrisi in Majma' al-Bayan) hold that Azar was Ibrahim's paternal uncle (or guardian), not his biological father, citing internal Quranic usage of 'ab' (2:133) and the theological principle that all direct ancestors of Prophets were monotheists.",
+    "tafsir_sources": ["Al-Mizan fi Tafsir al-Quran (6:74)", "Majma' al-Bayan (6:74)"],
+    "hadiths": [
+      {
+        "book": "Al-Kafi / Bihar al-Anwar",
+        "reference": "Al-Kafi (Kitab al-Hujjah) / Tafsir al-Qummi (6:74)",
+        "summary": "Narrations from Imam al-Sadiq affirming that the direct biological ancestors of Prophet Muhammad and Prophet Ibrahim were pure monotheists, and Azar was Ibrahim's uncle.",
+        "shia_grading": "Muwaththaq / Hasan (corroborated by multiple chains)",
+        "chain_notes": "Aligned with the Quranic distinction between 'ab' (2:133) and 'walidayya' (14:41)."
+      }
+    ]
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "Bukhari #3350 is Sahih by Sunni Rijal standards, but Shia Rijal rejects sole-narrator (ahad) reports from Abu Hurayrah when they conflict with established theological principles and internal Quranic linguistics.",
+    "internal_quranic_consistency": "In 9:114, Ibrahim stops praying for his 'ab' once it is clear he is an enemy of Allah. Yet in 14:41, late in life, Ibrahim prays: 'Our Lord, forgive me and my parents (walidayya)...' Since 'walidayya' strictly means biological parents while 'ab' can mean uncle (proven in 2:133), the uncle interpretation resolves the apparent tension between 9:114 and 14:41.",
+    "logical_historical_audit": "Historical and Biblical records name Ibrahim's biological father as Terah (Tarikh), not Azar. Taking 'ab' as 'uncle' (or guardian) aligns with both external history and internal Quranic vocabulary without forcing a contradiction.",
+    "anti_bias_note": "Mainstream Western/Biblical framing often claims the Quran 'mistakenly' called Terah 'Azar.' That assumption ignores Arabic root semantics (أ-ب-و) and the Quran's own explicit use of 'ab' for uncle in 2:133."
+  }
+}
