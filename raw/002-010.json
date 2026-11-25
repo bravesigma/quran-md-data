@@ -22,8 +22,10 @@
     "sources": []
   },
   "sunni_perspectives": {
-    "tafsir_summary": "Pending canonical enrichment (Tabari, Ibn Kathir, Qurtubi, Razi).",
-    "tafsir_sources": [],
+    "tafsir_summary": "The Meaning of `Disease' in this Ayah As-Suddi narrated from Abu Malik and (also) from Abu Salih, from Ibn `Abbas, and (also) Murrah Al-Hamdani from Ibn Mas`ud and other Companions that this Ayah, فِى قُلُوبِهِمْ مَّرَضٌ (In their hearts is a disease) means, `doubt', and, فَزَادَهُمُ اللَّهُ مَرَضًا (And Allah has increased their disease) also means `doubt'. Mujahid, `Ikrimah, Al-Hasan Al-Basri, Abu Al-`Aliyah, Ar-Rabi` bin Anas and Qatadah also said similarly. `Abdur-Rahman bin Zayd bin Aslam commented on, فِى قُلُوبِهِمْ مَّرَضٌ (In their hearts is a disease), \"A disease in the religion, not a physical disease. They are the hypocrites and the disease is the doubt that they brought to Islam. فَزَادَهُمُ اللَّهُ مَرَضًا (And Allah has increased their disease) meaning, increased them in shameful behavior.\" He also recited, فَأَمَّا الَّذِينَ ءامَنُواْ فَزَادَتْهُمْ إِيمَـناً وَهُمْ يَسْتَبْشِرُونَوَأَمَّا الَّذِينَ فِى قُلُوبِهِم مَّرَضٌ فَزَادَتْهُمْ رِجْسًا إِلَى رِجْسِهِمْ (As for those who believe, it has increased their faith, and they rejoice. But as for those in whose hearts is a disease, it will add disgrace to their disgrace.) (9:124-125) and commented, \"Evil to their evil ",
+    "tafsir_sources": [
+      "Tafsir Ibn Kathir"
+    ],
     "hadiths": []
   },
   "shia_perspectives": {
