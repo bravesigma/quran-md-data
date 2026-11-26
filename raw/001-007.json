@@ -13,7 +13,58 @@
     "sahih_international": "The path of those upon whom You have bestowed favor, not of those who have earned [Your] anger or of those who are astray.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "صِرَٰطَ",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "1:7:1"
+    },
+    {
+      "word_ar": "أَنْعَمْ تَ",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنْعَمَ",
+      "ref": "1:7:3"
+    },
+    {
+      "word_ar": "غَيْرِ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "1:7:5"
+    },
+    {
+      "word_ar": "ٱلْ مَغْضُوبِ",
+      "transliteration": "",
+      "root": "غضب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَغْضُوب",
+      "ref": "1:7:6"
+    },
+    {
+      "word_ar": "ٱل ضَّا^لِّينَ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَا^لّ",
+      "ref": "1:7:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +89,25 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "1:7:1",
+    "1:7:2",
+    "1:7:3",
+    "1:7:4",
+    "1:7:5",
+    "1:7:6",
+    "1:7:7",
+    "1:7:8",
+    "1:7:9"
+  ]
 }

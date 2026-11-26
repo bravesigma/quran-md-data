@@ -13,7 +13,48 @@
     "sahih_international": "They said, \"Exalted are You; we have no knowledge except what You have taught us. Indeed, it is You who is the Knowing,<sup foot_note=195948>1</sup> the Wise.\"<sup foot_note=195947>2</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:32:1"
+    },
+    {
+      "word_ar": "سُبْحَٰنَ كَ",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُبْحَٰن",
+      "ref": "2:32:2"
+    },
+    {
+      "word_ar": "عِلْمَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِلْم",
+      "ref": "2:32:4"
+    },
+    {
+      "word_ar": "ٱلْ حَكِيمُ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكِيم",
+      "ref": "2:32:12"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -36,5 +77,28 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:32:1",
+    "2:32:2",
+    "2:32:3",
+    "2:32:4",
+    "2:32:5",
+    "2:32:6",
+    "2:32:7",
+    "2:32:8",
+    "2:32:9",
+    "2:32:10",
+    "2:32:11",
+    "2:32:12"
+  ]
 }

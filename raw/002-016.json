@@ -13,7 +13,68 @@
     "sahih_international": "Those are the ones who have purchased error [in exchange] for guidance, so their transaction has brought no profit, nor were they guided.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱشْتَرَ وُا@",
+      "transliteration": "",
+      "root": "شري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱشْتَرَىٰ",
+      "ref": "2:16:3"
+    },
+    {
+      "word_ar": "ٱل ضَّلَٰلَةَ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَلَٰلَة",
+      "ref": "2:16:4"
+    },
+    {
+      "word_ar": "بِ ٱلْ هُدَىٰ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هُدًى",
+      "ref": "2:16:5"
+    },
+    {
+      "word_ar": "رَبِحَت",
+      "transliteration": "",
+      "root": "ربح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبِحَت",
+      "ref": "2:16:7"
+    },
+    {
+      "word_ar": "تِّجَٰرَتُ هُمْ",
+      "transliteration": "",
+      "root": "تجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تِجَٰرَة",
+      "ref": "2:16:8"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "2:16:10"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -36,5 +97,27 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:16:1",
+    "2:16:2",
+    "2:16:3",
+    "2:16:4",
+    "2:16:5",
+    "2:16:6",
+    "2:16:7",
+    "2:16:8",
+    "2:16:9",
+    "2:16:10",
+    "2:16:11"
+  ]
 }

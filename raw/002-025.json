@@ -13,7 +13,188 @@
     "sahih_international": "And give good tidings to those who believe and do righteous deeds that they will have gardens [in Paradise] beneath which rivers flow. Whenever they are provided with a provision of fruit therefrom, they will say, \"This is what we were provided with before.\" And it is given to them in likeness. And they will have therein purified spouses, and they will abide therein eternally.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ بَشِّرِ",
+      "transliteration": "",
+      "root": "بشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُشِّرَ",
+      "ref": "2:25:1"
+    },
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "2:25:3"
+    },
+    {
+      "word_ar": "وَ عَمِلُ وا@",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "2:25:4"
+    },
+    {
+      "word_ar": "ٱل صَّٰلِحَٰتِ",
+      "transliteration": "",
+      "root": "صلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَّٰلِحَٰت",
+      "ref": "2:25:5"
+    },
+    {
+      "word_ar": "جَنَّٰتٌ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "2:25:8"
+    },
+    {
+      "word_ar": "تَجْرِى",
+      "transliteration": "",
+      "root": "جري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَرَيْ",
+      "ref": "2:25:9"
+    },
+    {
+      "word_ar": "تَحْتِ هَا",
+      "transliteration": "",
+      "root": "تحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْت",
+      "ref": "2:25:11"
+    },
+    {
+      "word_ar": "ٱلْ أَنْهَٰرُ",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَر",
+      "ref": "2:25:12"
+    },
+    {
+      "word_ar": "كُلَّمَا",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلَّمَا",
+      "ref": "2:25:13"
+    },
+    {
+      "word_ar": "رُزِقُ وا@",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَزَقَ",
+      "ref": "2:25:14"
+    },
+    {
+      "word_ar": "ثَمَرَةٌ",
+      "transliteration": "",
+      "root": "ثمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَمَرَة",
+      "ref": "2:25:17"
+    },
+    {
+      "word_ar": "قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:25:19"
+    },
+    {
+      "word_ar": "قَبْلُ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "2:25:24"
+    },
+    {
+      "word_ar": "وَ أُتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "2:25:25"
+    },
+    {
+      "word_ar": "مُتَشَٰبِهًا",
+      "transliteration": "",
+      "root": "شبه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُتَشَٰبِه",
+      "ref": "2:25:27"
+    },
+    {
+      "word_ar": "أَزْوَٰجٍ",
+      "transliteration": "",
+      "root": "زوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَوْج",
+      "ref": "2:25:30"
+    },
+    {
+      "word_ar": "مُّطَهَّرَةٍ",
+      "transliteration": "",
+      "root": "طهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّطَهَّرَة",
+      "ref": "2:25:31"
+    },
+    {
+      "word_ar": "خَٰلِدُونَ",
+      "transliteration": "",
+      "root": "خلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰلِد",
+      "ref": "2:25:34"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +219,50 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:25:1",
+    "2:25:2",
+    "2:25:3",
+    "2:25:4",
+    "2:25:5",
+    "2:25:6",
+    "2:25:7",
+    "2:25:8",
+    "2:25:9",
+    "2:25:10",
+    "2:25:11",
+    "2:25:12",
+    "2:25:13",
+    "2:25:14",
+    "2:25:15",
+    "2:25:16",
+    "2:25:17",
+    "2:25:18",
+    "2:25:19",
+    "2:25:20",
+    "2:25:21",
+    "2:25:22",
+    "2:25:23",
+    "2:25:24",
+    "2:25:25",
+    "2:25:26",
+    "2:25:27",
+    "2:25:28",
+    "2:25:29",
+    "2:25:30",
+    "2:25:31",
+    "2:25:32",
+    "2:25:33",
+    "2:25:34"
+  ]
 }

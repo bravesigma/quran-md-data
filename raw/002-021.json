@@ -13,7 +13,68 @@
     "sahih_international": "O mankind, worship your Lord, who created you and those before you, that you may become righteous -",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱل نَّاسُ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "2:21:2"
+    },
+    {
+      "word_ar": "ٱعْبُدُ وا@",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "2:21:3"
+    },
+    {
+      "word_ar": "رَبَّ كُمُ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "2:21:4"
+    },
+    {
+      "word_ar": "خَلَقَ كُمْ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "2:21:6"
+    },
+    {
+      "word_ar": "قَبْلِ كُمْ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "2:21:9"
+    },
+    {
+      "word_ar": "تَتَّقُ ونَ",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "2:21:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +99,27 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:21:1",
+    "2:21:2",
+    "2:21:3",
+    "2:21:4",
+    "2:21:5",
+    "2:21:6",
+    "2:21:7",
+    "2:21:8",
+    "2:21:9",
+    "2:21:10",
+    "2:21:11"
+  ]
 }

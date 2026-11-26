@@ -13,7 +13,58 @@
     "sahih_international": "Then Adam received from his Lord [some] words,<sup foot_note=195951>1</sup> and He accepted his repentance. Indeed, it is He who is the Accepting of Repentance,<sup foot_note=195950>2</sup> the Merciful.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "فَ تَلَقَّىٰ^",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَلَقَّىٰ^",
+      "ref": "2:37:1"
+    },
+    {
+      "word_ar": "رَّبِّ هِ.",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "2:37:4"
+    },
+    {
+      "word_ar": "كَلِمَٰتٌ",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلِمَٰت",
+      "ref": "2:37:5"
+    },
+    {
+      "word_ar": "فَ تَابَ",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَابَ",
+      "ref": "2:37:6"
+    },
+    {
+      "word_ar": "ٱل رَّحِيمُ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِيم",
+      "ref": "2:37:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +89,27 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:37:1",
+    "2:37:2",
+    "2:37:3",
+    "2:37:4",
+    "2:37:5",
+    "2:37:6",
+    "2:37:7",
+    "2:37:8",
+    "2:37:9",
+    "2:37:10",
+    "2:37:11"
+  ]
 }

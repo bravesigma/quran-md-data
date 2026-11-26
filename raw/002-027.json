@@ -13,7 +13,118 @@
     "sahih_international": "Who break the covenant of Allāh after contracting it and sever that which Allāh has ordered to be joined and cause corruption on earth. It is those who are the losers.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَنقُضُ ونَ",
+      "transliteration": "",
+      "root": "نقض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَقَضَتْ",
+      "ref": "2:27:2"
+    },
+    {
+      "word_ar": "عَهْدَ",
+      "transliteration": "",
+      "root": "عهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَهْد",
+      "ref": "2:27:3"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "2:27:4"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "2:27:6"
+    },
+    {
+      "word_ar": "مِيثَٰقِ هِ.",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "2:27:7"
+    },
+    {
+      "word_ar": "وَ يَقْطَعُ ونَ",
+      "transliteration": "",
+      "root": "قطع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُطِعَ",
+      "ref": "2:27:8"
+    },
+    {
+      "word_ar": "أَمَرَ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "2:27:10"
+    },
+    {
+      "word_ar": "يُوصَلَ",
+      "transliteration": "",
+      "root": "وصل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَصِلُ",
+      "ref": "2:27:14"
+    },
+    {
+      "word_ar": "وَ يُفْسِدُ ونَ",
+      "transliteration": "",
+      "root": "فسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفْسَدُ",
+      "ref": "2:27:15"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "2:27:17"
+    },
+    {
+      "word_ar": "ٱلْ خَٰسِرُونَ",
+      "transliteration": "",
+      "root": "خسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰسِرِين",
+      "ref": "2:27:20"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -36,5 +147,36 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:27:1",
+    "2:27:2",
+    "2:27:3",
+    "2:27:4",
+    "2:27:5",
+    "2:27:6",
+    "2:27:7",
+    "2:27:8",
+    "2:27:9",
+    "2:27:10",
+    "2:27:11",
+    "2:27:12",
+    "2:27:13",
+    "2:27:14",
+    "2:27:15",
+    "2:27:16",
+    "2:27:17",
+    "2:27:18",
+    "2:27:19",
+    "2:27:20"
+  ]
 }

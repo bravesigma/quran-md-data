@@ -13,7 +13,48 @@
     "sahih_international": "Indeed, those who disbelieve<sup foot_note=195939>1</sup> - it is all the same for them whether you warn them or do not warn them - they will not believe.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "2:6:3"
+    },
+    {
+      "word_ar": "سَوَا^اٍ",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوَا^ا",
+      "ref": "2:6:4"
+    },
+    {
+      "word_ar": "اَ أَنذَرْ تَ هُمْ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنذَرَ",
+      "ref": "2:6:6"
+    },
+    {
+      "word_ar": "يُؤْمِنُ ونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "2:6:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +79,27 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:6:1",
+    "2:6:2",
+    "2:6:3",
+    "2:6:4",
+    "2:6:5",
+    "2:6:6",
+    "2:6:7",
+    "2:6:8",
+    "2:6:9",
+    "2:6:10",
+    "2:6:11"
+  ]
 }

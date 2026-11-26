@@ -13,7 +13,98 @@
     "sahih_international": "And He taught Adam the names - all of them. Then He showed them to the angels and said, \"Inform Me of the names of these, if you are truthful.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ عَلَّمَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلَّمَ",
+      "ref": "2:31:1"
+    },
+    {
+      "word_ar": "ٱلْ أَسْمَا^اَ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْم",
+      "ref": "2:31:3"
+    },
+    {
+      "word_ar": "كُلَّ هَا",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "2:31:4"
+    },
+    {
+      "word_ar": "عَرَضَ هُمْ",
+      "transliteration": "",
+      "root": "عرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَرَضَ",
+      "ref": "2:31:6"
+    },
+    {
+      "word_ar": "ٱلْ مَلَٰ^ةِكَةِ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَك",
+      "ref": "2:31:8"
+    },
+    {
+      "word_ar": "فَ قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:31:9"
+    },
+    {
+      "word_ar": "أَن[بِ_#ُ و نِى",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَن[بَأَ",
+      "ref": "2:31:10"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "2:31:14"
+    },
+    {
+      "word_ar": "صَٰدِقِينَ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَادِق",
+      "ref": "2:31:15"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +129,31 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:31:1",
+    "2:31:2",
+    "2:31:3",
+    "2:31:4",
+    "2:31:5",
+    "2:31:6",
+    "2:31:7",
+    "2:31:8",
+    "2:31:9",
+    "2:31:10",
+    "2:31:11",
+    "2:31:12",
+    "2:31:13",
+    "2:31:14",
+    "2:31:15"
+  ]
 }

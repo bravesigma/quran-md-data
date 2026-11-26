@@ -13,7 +13,28 @@
     "sahih_international": "Unquestionably, it is they who are the corrupters, but they perceive [it] not.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱلْ مُفْسِدُونَ",
+      "transliteration": "",
+      "root": "فسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُفْسِد",
+      "ref": "2:12:4"
+    },
+    {
+      "word_ar": "يَشْعُرُ ونَ",
+      "transliteration": "",
+      "root": "شعر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَشْعُرُ",
+      "ref": "2:12:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -36,5 +57,23 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:12:1",
+    "2:12:2",
+    "2:12:3",
+    "2:12:4",
+    "2:12:5",
+    "2:12:6",
+    "2:12:7"
+  ]
 }

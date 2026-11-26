@@ -13,7 +13,68 @@
     "sahih_international": "And when they meet those who believe, they say, \"We believe\"; but when they are alone with their evil ones, they say, \"Indeed, we are with you; we were only mockers.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "لَقُ وا@",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَقُ",
+      "ref": "2:14:2"
+    },
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "2:14:4"
+    },
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:14:5"
+    },
+    {
+      "word_ar": "خَلَ وْا@",
+      "transliteration": "",
+      "root": "خلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَا",
+      "ref": "2:14:8"
+    },
+    {
+      "word_ar": "شَيَٰطِينِ هِمْ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "2:14:10"
+    },
+    {
+      "word_ar": "مُسْتَهْزِاُونَ",
+      "transliteration": "",
+      "root": "هزا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْتَهْزِاُون",
+      "ref": "2:14:16"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +99,32 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:14:1",
+    "2:14:2",
+    "2:14:3",
+    "2:14:4",
+    "2:14:5",
+    "2:14:6",
+    "2:14:7",
+    "2:14:8",
+    "2:14:9",
+    "2:14:10",
+    "2:14:11",
+    "2:14:12",
+    "2:14:13",
+    "2:14:14",
+    "2:14:15",
+    "2:14:16"
+  ]
 }

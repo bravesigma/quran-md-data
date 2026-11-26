@@ -13,7 +13,128 @@
     "sahih_international": "And if you are in doubt about what We have sent down [i.e., the Qur’ān] upon Our Servant [i.e., Prophet Muḥammad (ﷺ)], then produce a sūrah the like thereof and call upon your witnesses [i.e., supporters] other than Allāh, if you should be truthful.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "2:23:2"
+    },
+    {
+      "word_ar": "رَيْبٌ",
+      "transliteration": "",
+      "root": "ريب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَيْب",
+      "ref": "2:23:4"
+    },
+    {
+      "word_ar": "نَزَّلْ نَا",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "2:23:6"
+    },
+    {
+      "word_ar": "عَبْدِ نَا",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبْد",
+      "ref": "2:23:8"
+    },
+    {
+      "word_ar": "فَ أْتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "2:23:9"
+    },
+    {
+      "word_ar": "بِ سُورَةٌ",
+      "transliteration": "",
+      "root": "سور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُورَة",
+      "ref": "2:23:10"
+    },
+    {
+      "word_ar": "مِّثْلِ هِ.",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "2:23:12"
+    },
+    {
+      "word_ar": "وَ ٱدْعُ وا@",
+      "transliteration": "",
+      "root": "دعو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَعَا",
+      "ref": "2:23:13"
+    },
+    {
+      "word_ar": "شُهَدَا^اَ كُم",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِيد",
+      "ref": "2:23:14"
+    },
+    {
+      "word_ar": "دُونِ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "2:23:16"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "2:23:17"
+    },
+    {
+      "word_ar": "صَٰدِقِينَ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَادِق",
+      "ref": "2:23:20"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +159,36 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:23:1",
+    "2:23:2",
+    "2:23:3",
+    "2:23:4",
+    "2:23:5",
+    "2:23:6",
+    "2:23:7",
+    "2:23:8",
+    "2:23:9",
+    "2:23:10",
+    "2:23:11",
+    "2:23:12",
+    "2:23:13",
+    "2:23:14",
+    "2:23:15",
+    "2:23:16",
+    "2:23:17",
+    "2:23:18",
+    "2:23:19",
+    "2:23:20"
+  ]
 }

@@ -13,7 +13,78 @@
     "sahih_international": "And [mention] when We said to the angels, \"Prostrate before Adam\"; so they prostrated, except for Iblees.<sup foot_note=195949>1</sup> He refused and was arrogant and became of the disbelievers.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قُلْ نَا",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:34:2"
+    },
+    {
+      "word_ar": "لِ لْ مَلَٰ^ةِكَةِ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَك",
+      "ref": "2:34:3"
+    },
+    {
+      "word_ar": "ٱسْجُدُ وا@",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَجَدَ",
+      "ref": "2:34:4"
+    },
+    {
+      "word_ar": "أَبَىٰ",
+      "transliteration": "",
+      "root": "ابي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبَى",
+      "ref": "2:34:9"
+    },
+    {
+      "word_ar": "وَ ٱسْتَكْبَرَ",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكْبَرَ",
+      "ref": "2:34:10"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "2:34:11"
+    },
+    {
+      "word_ar": "ٱلْ كَٰفِرِينَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰفِرُون",
+      "ref": "2:34:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +109,29 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:34:1",
+    "2:34:2",
+    "2:34:3",
+    "2:34:4",
+    "2:34:5",
+    "2:34:6",
+    "2:34:7",
+    "2:34:8",
+    "2:34:9",
+    "2:34:10",
+    "2:34:11",
+    "2:34:12",
+    "2:34:13"
+  ]
 }

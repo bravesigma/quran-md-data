@@ -13,7 +13,108 @@
     "sahih_international": "Their example is that of one who kindled a fire, but when it illuminated what was around him, Allāh took away their light and left them in darkness [so] they could not see.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "مَثَلُ هُمْ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَثَل",
+      "ref": "2:17:1"
+    },
+    {
+      "word_ar": "ٱسْتَوْقَدَ",
+      "transliteration": "",
+      "root": "وقد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَوْقَدَ",
+      "ref": "2:17:4"
+    },
+    {
+      "word_ar": "نَارًا",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "2:17:5"
+    },
+    {
+      "word_ar": "أَضَا^اَتْ",
+      "transliteration": "",
+      "root": "ضوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَا^اَ",
+      "ref": "2:17:7"
+    },
+    {
+      "word_ar": "حَوْلَ هُ,",
+      "transliteration": "",
+      "root": "حول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَوْل",
+      "ref": "2:17:9"
+    },
+    {
+      "word_ar": "ذَهَبَ",
+      "transliteration": "",
+      "root": "ذهب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَهَبَ",
+      "ref": "2:17:10"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "2:17:11"
+    },
+    {
+      "word_ar": "وَ تَرَكَ هُمْ",
+      "transliteration": "",
+      "root": "ترك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَرَكَ",
+      "ref": "2:17:13"
+    },
+    {
+      "word_ar": "ظُلُمَٰتٌ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظُلُمَٰت",
+      "ref": "2:17:15"
+    },
+    {
+      "word_ar": "يُبْصِرُ ونَ",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبْصَرَ",
+      "ref": "2:17:17"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +139,33 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:17:1",
+    "2:17:2",
+    "2:17:3",
+    "2:17:4",
+    "2:17:5",
+    "2:17:6",
+    "2:17:7",
+    "2:17:8",
+    "2:17:9",
+    "2:17:10",
+    "2:17:11",
+    "2:17:12",
+    "2:17:13",
+    "2:17:14",
+    "2:17:15",
+    "2:17:16",
+    "2:17:17"
+  ]
 }

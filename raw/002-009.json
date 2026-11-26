@@ -13,7 +13,58 @@
     "sahih_international": "They [think to] deceive Allāh and those who believe, but they deceive not except themselves and perceive [it] not.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يُخَٰدِعُ ونَ",
+      "transliteration": "",
+      "root": "خدع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُخَٰدِعُ",
+      "ref": "2:9:1"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "2:9:2"
+    },
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "2:9:4"
+    },
+    {
+      "word_ar": "أَنفُسَ هُمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "2:9:8"
+    },
+    {
+      "word_ar": "يَشْعُرُ ونَ",
+      "transliteration": "",
+      "root": "شعر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَشْعُرُ",
+      "ref": "2:9:10"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -36,5 +87,26 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:9:1",
+    "2:9:2",
+    "2:9:3",
+    "2:9:4",
+    "2:9:5",
+    "2:9:6",
+    "2:9:7",
+    "2:9:8",
+    "2:9:9",
+    "2:9:10"
+  ]
 }

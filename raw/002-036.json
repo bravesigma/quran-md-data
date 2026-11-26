@@ -13,7 +13,128 @@
     "sahih_international": "But Satan caused them to slip out of it and removed them from that [condition] in which they had been. And We said, \"Go down, [all of you], as enemies to one another, and you will have upon the earth a place of settlement and provision for a time.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "فَ أَزَلَّ هُمَا",
+      "transliteration": "",
+      "root": "زلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَزَلَّ",
+      "ref": "2:36:1"
+    },
+    {
+      "word_ar": "ٱل شَّيْطَٰنُ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "2:36:2"
+    },
+    {
+      "word_ar": "فَ أَخْرَجَ هُمَا",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "2:36:4"
+    },
+    {
+      "word_ar": "كَانَ ا",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "2:36:6"
+    },
+    {
+      "word_ar": "وَ قُلْ نَا",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:36:8"
+    },
+    {
+      "word_ar": "ٱهْبِطُ وا@",
+      "transliteration": "",
+      "root": "هبط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَهْبِطُ",
+      "ref": "2:36:9"
+    },
+    {
+      "word_ar": "بَعْضُ كُمْ",
+      "transliteration": "",
+      "root": "بعض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْض",
+      "ref": "2:36:10"
+    },
+    {
+      "word_ar": "عَدُوٍّ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدُوّ",
+      "ref": "2:36:12"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "2:36:15"
+    },
+    {
+      "word_ar": "مُسْتَقَرٍّ",
+      "transliteration": "",
+      "root": "قرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْتَقَرّ",
+      "ref": "2:36:16"
+    },
+    {
+      "word_ar": "وَ مَتَٰعٍ",
+      "transliteration": "",
+      "root": "متع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَتَٰع",
+      "ref": "2:36:17"
+    },
+    {
+      "word_ar": "حِينٌ",
+      "transliteration": "",
+      "root": "حين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِين",
+      "ref": "2:36:19"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -36,5 +157,35 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:36:1",
+    "2:36:2",
+    "2:36:3",
+    "2:36:4",
+    "2:36:5",
+    "2:36:6",
+    "2:36:7",
+    "2:36:8",
+    "2:36:9",
+    "2:36:10",
+    "2:36:11",
+    "2:36:12",
+    "2:36:13",
+    "2:36:14",
+    "2:36:15",
+    "2:36:16",
+    "2:36:17",
+    "2:36:18",
+    "2:36:19"
+  ]
 }

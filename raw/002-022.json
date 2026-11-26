@@ -13,7 +13,138 @@
     "sahih_international": "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allāh equals while you know [that there is nothing similar to Him].",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "جَعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "2:22:2"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضَ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "2:22:4"
+    },
+    {
+      "word_ar": "فِرَٰشًا",
+      "transliteration": "",
+      "root": "فرش",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فِرَٰش",
+      "ref": "2:22:5"
+    },
+    {
+      "word_ar": "وَ ٱل سَّمَا^اَ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "2:22:6"
+    },
+    {
+      "word_ar": "بِنَا^اً",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بِنَا^ا",
+      "ref": "2:22:7"
+    },
+    {
+      "word_ar": "وَ أَنزَلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "2:22:8"
+    },
+    {
+      "word_ar": "مَا^اً",
+      "transliteration": "",
+      "root": "موه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَا^ا",
+      "ref": "2:22:11"
+    },
+    {
+      "word_ar": "فَ أَخْرَجَ",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "2:22:12"
+    },
+    {
+      "word_ar": "ٱل ثَّمَرَٰتِ",
+      "transliteration": "",
+      "root": "ثمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَمَرَٰت",
+      "ref": "2:22:15"
+    },
+    {
+      "word_ar": "رِزْقًا",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِزْق",
+      "ref": "2:22:16"
+    },
+    {
+      "word_ar": "لِ لَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "2:22:20"
+    },
+    {
+      "word_ar": "أَندَادًا",
+      "transliteration": "",
+      "root": "ندد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَندَاد",
+      "ref": "2:22:21"
+    },
+    {
+      "word_ar": "تَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "2:22:23"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -36,5 +167,39 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:22:1",
+    "2:22:2",
+    "2:22:3",
+    "2:22:4",
+    "2:22:5",
+    "2:22:6",
+    "2:22:7",
+    "2:22:8",
+    "2:22:9",
+    "2:22:10",
+    "2:22:11",
+    "2:22:12",
+    "2:22:13",
+    "2:22:14",
+    "2:22:15",
+    "2:22:16",
+    "2:22:17",
+    "2:22:18",
+    "2:22:19",
+    "2:22:20",
+    "2:22:21",
+    "2:22:22",
+    "2:22:23"
+  ]
 }

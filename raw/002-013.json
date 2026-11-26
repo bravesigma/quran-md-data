@@ -13,7 +13,58 @@
     "sahih_international": "And when it is said to them, \"Believe as the people have believed,\" they say, \"Should we believe as the foolish have believed?\" Unquestionably, it is they who are the foolish, but they know [it] not.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قِيلَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:13:2"
+    },
+    {
+      "word_ar": "اَامِنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "2:13:4"
+    },
+    {
+      "word_ar": "ٱل نَّاسُ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "2:13:7"
+    },
+    {
+      "word_ar": "ٱل سُّفَهَا^اُ",
+      "transliteration": "",
+      "root": "سفه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَفِيه",
+      "ref": "2:13:12"
+    },
+    {
+      "word_ar": "يَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "2:13:19"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -38,5 +89,35 @@
     "internal_quranic_consistency": "Pending cross-reference.",
     "logical_historical_audit": "Pending Matn audit.",
     "anti_bias_note": ""
-  }
+  },
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "words": [
+    "2:13:1",
+    "2:13:2",
+    "2:13:3",
+    "2:13:4",
+    "2:13:5",
+    "2:13:6",
+    "2:13:7",
+    "2:13:8",
+    "2:13:9",
+    "2:13:10",
+    "2:13:11",
+    "2:13:12",
+    "2:13:13",
+    "2:13:14",
+    "2:13:15",
+    "2:13:16",
+    "2:13:17",
+    "2:13:18",
+    "2:13:19"
+  ]
 }
