@@ -135,12 +135,13 @@ def main():
             lemma_idx[lemma_ar].append(wref)
 
     DATA_DIR.mkdir(exist_ok=True)
-    with (DATA_DIR / "words.jsonl").open("w", encoding="utf-8") as f:
+    import gzip
+    with gzip.open(DATA_DIR / "words.jsonl.gz", "wt", encoding="utf-8", mtime=0) as f:
         for r in recs:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     (DATA_DIR / "roots.json").write_text(json.dumps(roots_idx, ensure_ascii=False, indent=0), encoding="utf-8")
     (DATA_DIR / "lemma_index.json").write_text(json.dumps(lemma_idx, ensure_ascii=False), encoding="utf-8")
-    print(f"words.jsonl: {len(recs)} records; roots: {len(roots_idx)} distinct; lemmas: {len(lemma_idx)} distinct")
+    print(f"words.jsonl.gz: {len(recs)} records; roots: {len(roots_idx)} distinct; lemmas: {len(lemma_idx)} distinct")
 
     # structural validation against Tanzil UTHMANI word counts (QAC v0.4 base text)
     tanzil_counts = tanzil_ayah_word_counts(UTHMANI_FILE)

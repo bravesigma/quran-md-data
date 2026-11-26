@@ -27,8 +27,8 @@ DPO (training/dpo.jsonl):
   Minimal pairs: rejected answer template matches chosen length/structure
   once negatives exist; until then dpo.jsonl is written empty with a gate.
 """
+import gzip
 import json
-import random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -165,7 +165,7 @@ def main():
     (TRAIN_DIR / "eval").mkdir(exist_ok=True)
     units = load_jsonl(DATA_DIR / "commentary_units.jsonl")
     edges = load_jsonl(DATA_DIR / "xref_edges.jsonl")
-    words = load_jsonl(DATA_DIR / "words.jsonl")
+    words = [json.loads(l) for l in gzip.open(DATA_DIR / "words.jsonl.gz", "rt", encoding="utf-8")]
 
     sft_train, sft_eval = [], []
     for jf in sorted(RAW_DIR.glob("*.json")):

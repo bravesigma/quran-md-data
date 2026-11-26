@@ -13,6 +13,7 @@ Exegetical edges (deterministic): from commentary_units.ayah_citations
 
 Output: data/xref_edges.jsonl
 """
+import gzip
 import json
 import math
 from collections import defaultdict
@@ -27,7 +28,7 @@ N_DOCS = 6236
 
 
 def main():
-    words = [json.loads(l) for l in (DATA_DIR / "words.jsonl").open(encoding="utf-8")]
+    words = [json.loads(l) for l in gzip.open(DATA_DIR / "words.jsonl.gz", "rt", encoding="utf-8")]
     units = [json.loads(l) for l in (DATA_DIR / "commentary_units.jsonl").open(encoding="utf-8")]
 
     # document frequency per root / lemma
