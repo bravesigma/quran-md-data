@@ -165,7 +165,9 @@ def main():
     (TRAIN_DIR / "eval").mkdir(exist_ok=True)
     units = load_jsonl(DATA_DIR / "commentary_units.jsonl")
     edges = load_jsonl(DATA_DIR / "xref_edges.jsonl")
-    words = [json.loads(l) for l in gzip.open(DATA_DIR / "words.jsonl.gz", "rt", encoding="utf-8")]
+    words = []
+    for wf in sorted(DATA_DIR.glob("words_[0-9]*.jsonl")):
+        words.extend(json.loads(l) for l in wf.open(encoding="utf-8"))
 
     sft_train, sft_eval = [], []
     for jf in sorted(RAW_DIR.glob("*.json")):

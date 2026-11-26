@@ -53,10 +53,8 @@ def fold_root(r: str) -> str:
 
 def load_words():
     words = {}
-    import gzip
-    wf = DATA_DIR / "words.jsonl.gz"
-    if wf.exists():
-        for line in gzip.open(wf, "rt", encoding="utf-8"):
+    for wf in sorted(DATA_DIR.glob("words_[0-9]*.jsonl")):
+        for line in wf.open(encoding="utf-8"):
             r = json.loads(line)
             words[r["ref"]] = r
     return words
@@ -90,7 +88,7 @@ def check_verse_files(words):
         # G3b: words refs must resolve
         for ref in data.get("words", []):
             if ref not in words:
-                errors.append(f"G3 {f.name}: word ref {ref} not in words.jsonl.gz")
+                errors.append(f"G3 {f.name}: word ref {ref} not in data/words_* shards")
 
 
 def load_stored_source(source_id: str, sha: str):
@@ -207,7 +205,7 @@ def check_schema_files():
 
 def main():
     words = load_words()
-    print(f"verify: {len(words)} word records loaded (from words.jsonl.gz)")
+    print(f"verify: {len(words)} word records loaded (from data/words_[0-9]*.jsonl shards)")
     check_verse_files(words)
     check_verbatim_quotes()
     check_xref_edges()

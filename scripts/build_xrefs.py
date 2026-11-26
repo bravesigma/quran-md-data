@@ -28,7 +28,9 @@ N_DOCS = 6236
 
 
 def main():
-    words = [json.loads(l) for l in gzip.open(DATA_DIR / "words.jsonl.gz", "rt", encoding="utf-8")]
+    words = []
+    for wf in sorted(DATA_DIR.glob("words_[0-9]*.jsonl")):
+        words.extend(json.loads(l) for l in wf.open(encoding="utf-8"))
     units = [json.loads(l) for l in (DATA_DIR / "commentary_units.jsonl").open(encoding="utf-8")]
 
     # document frequency per root / lemma

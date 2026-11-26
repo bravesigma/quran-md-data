@@ -135,13 +135,26 @@ def main():
             lemma_idx[lemma_ar].append(wref)
 
     DATA_DIR.mkdir(exist_ok=True)
-    import gzip
-    with gzip.open(DATA_DIR / "words.jsonl.gz", "wt", encoding="utf-8", mtime=0) as f:
-        for r in recs:
-            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    MAX = 6_500_000
+    shards, cur, size = [], [], 0
+    for r in recs:
+        n = len(json.dumps(r, ensure_ascii=False).encode()) + 1
+        if size + n > MAX and cur:
+            shards.append(cur); cur, size = [], 0
+        cur.append(r); size += n
+    if cur:
+        shards.append(cur)
+    from hashlib import sha256 as _sha
+    manifest = {"format": "jsonl", "encoding": "utf-8", "records": len(recs), "parts": []}
+    for i, shard in enumerate(shards):
+        name = f"words_{i:02d}.jsonl"
+        pth = DATA_DIR / name
+        pth.write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in shard) + "\n", encoding="utf-8")
+        manifest["parts"].append({"file": name, "records": len(shard), "sha256": _sha(pth.read_bytes()).hexdigest()})
+    (DATA_DIR / "words_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     (DATA_DIR / "roots.json").write_text(json.dumps(roots_idx, ensure_ascii=False, indent=0), encoding="utf-8")
     (DATA_DIR / "lemma_index.json").write_text(json.dumps(lemma_idx, ensure_ascii=False), encoding="utf-8")
-    print(f"words.jsonl.gz: {len(recs)} records; roots: {len(roots_idx)} distinct; lemmas: {len(lemma_idx)} distinct")
+    print(f"words shards: {len(recs)} records; roots: {len(roots_idx)} distinct; lemmas: {len(lemma_idx)} distinct")
 
     # structural validation against Tanzil UTHMANI word counts (QAC v0.4 base text)
     tanzil_counts = tanzil_ayah_word_counts(UTHMANI_FILE)

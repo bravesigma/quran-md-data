@@ -1,0 +1,22 @@
+{
+  "format": "jsonl",
+  "encoding": "utf-8",
+  "records": 77429,
+  "parts": [
+    {
+      "file": "words_00.jsonl",
+      "records": 27792,
+      "sha256": "1ca61a0c2fea03b2e982205adf67c2374c589bdc4cad194b35554a6c774db2dd"
+    },
+    {
+      "file": "words_01.jsonl",
+      "records": 27802,
+      "sha256": "9e59013d8ffb4e56fc173632c4f094071c00588678aa38a00cac16e07f37451e"
+    },
+    {
+      "file": "words_02.jsonl",
+      "records": 21835,
+      "sha256": "b8188ac1e37430c0d0cc7899f025b11f760d8ee048959aa75cf91dcef45fc496"
+    }
+  ]
+}
