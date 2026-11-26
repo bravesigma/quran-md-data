@@ -1,0 +1,137 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:46",
+  "surah_number": 19,
+  "ayah_number": 46,
+  "surah_name_en": "Surah 19",
+  "surah_name_ar": "",
+  "page": 0,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "قَالَ أَرَاغِبٌ أَنتَ عَنْ ءَالِهَتِى يَـٰٓإِبْرَٰهِيمُ ۖ لَئِن لَّمْ تَنتَهِ لَأَرْجُمَنَّكَ ۖ وَٱهْجُرْنِى مَلِيًّا",
+  "translations": {
+    "sahih_international": "[His father] said, \"Have you no desire for my gods, O Abraham? If you do not desist, I will surely stone you, so avoid me a prolonged time.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "19:46:1"
+    },
+    {
+      "word_ar": "أَ رَاغِبٍ",
+      "transliteration": "",
+      "root": "رغب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاغِب",
+      "ref": "19:46:2"
+    },
+    {
+      "word_ar": "اَالِهَتِ ى",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِلَٰه",
+      "ref": "19:46:5"
+    },
+    {
+      "word_ar": "تَنتَهِ",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنتَهَىٰ",
+      "ref": "19:46:9"
+    },
+    {
+      "word_ar": "لَ أَرْجُمَ نَّ كَ",
+      "transliteration": "",
+      "root": "رجم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَجَمْ",
+      "ref": "19:46:10"
+    },
+    {
+      "word_ar": "وَ ٱهْجُرْ نِى",
+      "transliteration": "",
+      "root": "هجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱهْجُرْ",
+      "ref": "19:46:11"
+    },
+    {
+      "word_ar": "مَلِيًّا",
+      "transliteration": "",
+      "root": "ملو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلِيّ",
+      "ref": "19:46:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:46:1",
+    "19:46:2",
+    "19:46:3",
+    "19:46:4",
+    "19:46:5",
+    "19:46:6",
+    "19:46:7",
+    "19:46:8",
+    "19:46:9",
+    "19:46:10",
+    "19:46:11",
+    "19:46:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

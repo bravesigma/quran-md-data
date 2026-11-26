@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:43": {
+    "id": 2293
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: قال إبراهيم لأبيه: يا أبت إني قد آتاني الله من العلم ما لم يؤتك فاتبعني: يقول: فاقبل مني نصيحتي <span class=\"arabic qpc-hafs green\">( أَهْدِكَ صِرَاطًا سَوِيًّا )</span> يقول: أبصرك هدى الطريق المستوي الذي لا تضلّ فيه إن لزمته، وهو دين الله الذي لا اعوجاج فيه.</p>"
+ }
+}

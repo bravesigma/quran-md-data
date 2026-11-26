@@ -211,5 +211,38 @@
   ],
   "data_flags": [
     "unverified_recall"
+  ],
+  "positions": [
+    {
+      "id": "pos_6_74_sunni_name_azara",
+      "tradition": "sunni",
+      "claim": "The Quranic name Azar is Ibrahim's kinsman's name as the Quran gives it; classical Sunni exegetes record that the Biblical name of Ibrahim's father is Terah and that Azar is the Quranic name (or a derogatory nickname per some).",
+      "claim_type": "empirical_historical",
+      "consensus_level": "majority",
+      "verification": "verified",
+      "citations": [
+        {
+          "quote_ar": "وليس بين الناس اختلاف في أن اسم والد إبراهيم تارح . والذي في القرآن يدل على أن اسمه آزر . وقيل : آزر عندهم ذم في لغتهم",
+          "work": "tafsir_qurtubi",
+          "commentary_unit_id": "cu_tafsir_qurtubi_6_74",
+          "source_id": "raw/sources/tafsir_qurtubi/text/006-074.txt",
+          "note": "Al-Juwayni cited within Qurtubi on 6:74"
+        }
+      ]
+    },
+    {
+      "id": "pos_6_74_imami_ab_uncle",
+      "tradition": "imami",
+      "claim": "Imami tafsir (Al-Mizan, Majma' al-Bayan, Tafsir al-Qummi) holds 'ab' in 6:74 may denote uncle/guardian, citing internal usage; direct ancestors of prophets are taken as monotheists. PENDING INGESTION: Al-Mizan Arabic is license-blocked (exclude_until_resolved), Majma'/Qummi not yet transcribed — this position is NOT yet sourced from stored text and is marked unverified_recall from the legacy enrichment.",
+      "claim_type": "empirical_historical",
+      "consensus_level": "majority",
+      "verification": "unverified_recall",
+      "citations": [],
+      "blocked_sources": [
+        "tafsir_al_mizan (license)",
+        "tafsir_majma_al_bayan (no clean digital source)",
+        "tafsir_al_qummi (no clean digital source)"
+      ]
+    }
   ]
 }

@@ -1,0 +1,140 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:42",
+  "surah_number": 19,
+  "ayah_number": 42,
+  "surah_name_en": "Surah 19",
+  "surah_name_ar": "",
+  "page": 0,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "إِذْ قَالَ لِأَبِيهِ يَـٰٓأَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِى عَنكَ شَيْـًٔا",
+  "translations": {
+    "sahih_international": "[Mention] when he said to his father, \"O my father, why do you worship that which does not hear and does not see and will not benefit you at all?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "19:42:2"
+    },
+    {
+      "word_ar": "لِ أَبِي هِ",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبٍ",
+      "ref": "19:42:3"
+    },
+    {
+      "word_ar": "تَعْبُدُ",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "19:42:6"
+    },
+    {
+      "word_ar": "يَسْمَعُ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِعَ",
+      "ref": "19:42:9"
+    },
+    {
+      "word_ar": "يُبْصِرُ",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبْصَرَ",
+      "ref": "19:42:11"
+    },
+    {
+      "word_ar": "يُغْنِى",
+      "transliteration": "",
+      "root": "غني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَغْنَتْ",
+      "ref": "19:42:13"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "19:42:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:42:1",
+    "19:42:2",
+    "19:42:3",
+    "19:42:4",
+    "19:42:5",
+    "19:42:6",
+    "19:42:7",
+    "19:42:8",
+    "19:42:9",
+    "19:42:10",
+    "19:42:11",
+    "19:42:12",
+    "19:42:13",
+    "19:42:14",
+    "19:42:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

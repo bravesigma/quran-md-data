@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:44": {
+    "id": 2294
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( يا أبت لا تعبد الشيطان )</span> أي : لا تطعه في عبادتك هذه الأصنام ، فإنه هو الداعي إلى ذلك ، والراضي به ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( ألم أعهد إليكم يا بني آدم أن لا تعبدوا الشيطان )</span> <span class=\"reference brown\">[ يس : 60 ]</span> وقال : <span class=\"arabic qpc-hafs\">( إن يدعون من دونه إلا إناثا وإن يدعون إلا شيطانا مريدا )</span> <span class=\"reference brown\">[ النساء : 117 ]</span></p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إن الشيطان كان للرحمن عصيا )</span> أي : مخالفا مستكبرا عن طاعة ربه ، فطرده وأبعده ، فلا تتبعه تصر مثله .</p>"
+ }
+}

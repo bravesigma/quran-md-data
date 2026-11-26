@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:48": {
+    "id": 2298
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( وَأَعْتَزِلُكُمْ وَمَا تَدْعُونَ مِنْ دُونِ اللَّهِ )</span> يقول: وأجتنبكم وما تدعون من دون الله من الأوثان والأصنام <span class=\"arabic qpc-hafs green\">(وأدْعُو رَبّي)</span> يقول: وأدعو ربي، بإخلاص العبادة له، وإفراده بالربوبية <span class=\"arabic qpc-hafs green\">( عَسَى أَلا أَكُونَ بِدُعَاءِ رَبِّي شَقِيًّا )</span> يقول: عسى أن لا أشقى بدعاء ربي، ولكن يجيب دعائي، ويعطيني ما أسأله.</p>"
+ }
+}

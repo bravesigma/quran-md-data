@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "14:41": {
+    "id": 1791
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ربنا اغفر لي ولوالدي )</span> وقرأ بعضهم : <span class=\"red\">\" ولوالدي \"</span> على الإفراد وكان هذا قبل أن يتبرأ من أبيه لما تبين له عداوته لله - عز وجل - <span class=\"arabic qpc-hafs\">( وللمؤمنين )</span> أي : كلهم <span class=\"arabic qpc-hafs\">( يوم يقوم الحساب )</span> أي : يوم تحاسب عبادك فتجزيهم بأعمالهم ، إن خيرا فخير ، وإن شرا فشر ، <span class=\"reference brown\">[ والله أعلم ]</span> .</p>"
+ }
+}

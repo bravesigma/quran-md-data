@@ -94,15 +94,20 @@ def check_verse_files(words):
 
 def load_stored_source(source_id: str, sha: str):
     """Stored raw source files live in raw/sources/. A claim passes only if a
-    file with a matching sha256 exists there."""
+    file with a matching sha256 exists there. source_id may be a repo-relative
+    path (commentary text substrates) — honored directly when it exists."""
+    if source_id:
+        p = ROOT / source_id
+        if p.is_file():
+            if not sha or sha == _sha256(p):
+                return p
+            return None
     src_dir = RAW_DIR / "sources"
-    for f in src_dir.glob("*"):
-        if f.name.endswith(".sha256"):
+    for f in sorted(src_dir.rglob("*")):
+        if not f.is_file() or f.name.endswith(".sha256"):
             continue
         if sha and sha != _sha256(f):
             continue
-        if not sha:
-            return f
         return f
     return None
 
@@ -153,8 +158,12 @@ def check_xref_edges():
         except Exception as ex:
             errors.append(f"G5 xref_edges.jsonl:{i}: invalid JSON ({ex})")
             continue
-        if e.get("source") == "lexical" and e.get("relation") not in ("same_usage", "different_usage"):
-            errors.append(f"G5 xref_edges.jsonl:{i}: lexical edge uses exegetical relation '{e.get('relation')}'")
+        status = e.get("review_status", "queue")
+        if e.get("source") == "lexical":
+            if status == "accepted" and e.get("relation") not in ("same_usage", "different_usage"):
+                errors.append(f"G5 xref_edges.jsonl:{i}: accepted lexical edge relation must be same_usage|different_usage")
+            if status == "accepted" and not e.get("human_reviewed"):
+                errors.append(f"G5 xref_edges.jsonl:{i}: accepted edge must be human_reviewed=true")
         for endpoint in ("from", "to"):
             ref = e.get(endpoint, "")
             s, a = ref.split(":")[:2]

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:46": {
+    "id": 2296
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عن جواب أبي إبراهيم لولده إبراهيم فيما دعاه إليه أنه قال : <span class=\"arabic qpc-hafs\">( أراغب أنت عن آلهتي يا إبراهيم )</span> يعني : إن كنت لا تريد عبادتها ولا ترضاها ، فانته عن سبها وشتمها وعيبها ، فإنك إن لم تنته عن ذلك اقتصصت منك وشتمتك وسببتك ،<span class=\"blue\"> وهو قوله :</span> <span class=\"arabic qpc-hafs\">( لأرجمنك )</span> ، قاله ابن عباس ، والسدي ، وابن جريج ، والضحاك ، وغيرهم .</p><p>وقوله : <span class=\"arabic qpc-hafs\">( واهجرني مليا )</span> : قال مجاهد ، وعكرمة ، وسعيد بن جبير ،<span class=\"blue\"> ومحمد بن إسحاق :</span> يعني دهرا .</p><p>وقال الحسن البصري : زمانا طويلا .<span class=\"blue\"> وقال السدي :</span> <span class=\"arabic qpc-hafs\">( واهجرني مليا )</span> قال : أبدا .</p><p lang=\"ar\" class=\"ar \">وقال علي بن أبي طلحة ، والعوفي ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( واهجرني مليا )</span> قال : سويا سالما ، قبل أن تصيبك مني عقوبة . وكذا قال الضحاك ، وقتادة وعطية الجدلي و أبو مالك ، وغيرهم ، واختاره ابن جرير .</p>"
+ }
+}

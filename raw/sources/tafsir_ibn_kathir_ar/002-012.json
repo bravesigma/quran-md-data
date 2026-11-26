@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "2:12": {
+    "id": 19
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول الله : <span class=\"arabic qpc-hafs\">( ألا إنهم هم المفسدون ولكن لا يشعرون )</span> يقول : ألا إن هذا الذي يعتمدونه ويزعمون أنه إصلاح هو عين الفساد ، ولكن من جهلهم لا يشعرون بكونه فسادا .</p>"
+ }
+}

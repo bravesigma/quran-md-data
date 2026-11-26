@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:41": {
+    "id": 2291
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه: <span class=\"arabic qpc-hafs green\">(واذْكُرْ)</span> يا محمد في كتاب الله <span class=\"arabic qpc-hafs green\">(إِبراهيمِ)</span> خليل الرحمن، فاقصص على هؤلاء المشركين قصصه وقصص أبيه، <span class=\"arabic qpc-hafs green\">( إِنَّهُ كَانَ صِدِّيقًا )</span> يقول: كان من أهل الصدق في حديثه وأخباره ومواعيده لا يكذب، والصدّيق هو الفعيل من الصدق.</p><p lang=\"ar\" class=\"ar \">وقد بيَّنا ذلك فيما مضى بما أغنى عن إعادته في هذا الموضع <span class=\"arabic qpc-hafs green\">(نَبِيًّا)</span> يقول: كان الله قد نبأه وأوحى إليه.</p>"
+ }
+}

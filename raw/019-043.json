@@ -1,0 +1,148 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:43",
+  "surah_number": 19,
+  "ayah_number": 43,
+  "surah_name_en": "Surah 19",
+  "surah_name_ar": "",
+  "page": 0,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "يَـٰٓأَبَتِ إِنِّى قَدْ جَآءَنِى مِنَ ٱلْعِلْمِ مَا لَمْ يَأْتِكَ فَٱتَّبِعْنِىٓ أَهْدِكَ صِرَٰطًا سَوِيًّا",
+  "translations": {
+    "sahih_international": "O my father, indeed there has come to me of knowledge that which has not come to you, so follow me; I will guide you to an even path.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَٰ^ أَبَتِ",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبٍ",
+      "ref": "19:43:1"
+    },
+    {
+      "word_ar": "جَا^اَ نِى",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "19:43:4"
+    },
+    {
+      "word_ar": "ٱلْ عِلْمِ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِلْم",
+      "ref": "19:43:6"
+    },
+    {
+      "word_ar": "يَأْتِ كَ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "19:43:9"
+    },
+    {
+      "word_ar": "فَ ٱتَّبِعْ نِى^",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "19:43:10"
+    },
+    {
+      "word_ar": "أَهْدِ كَ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "19:43:11"
+    },
+    {
+      "word_ar": "صِرَٰطًا",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "19:43:12"
+    },
+    {
+      "word_ar": "سَوِيًّا",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوِيّ",
+      "ref": "19:43:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:43:1",
+    "19:43:2",
+    "19:43:3",
+    "19:43:4",
+    "19:43:5",
+    "19:43:6",
+    "19:43:7",
+    "19:43:8",
+    "19:43:9",
+    "19:43:10",
+    "19:43:11",
+    "19:43:12",
+    "19:43:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

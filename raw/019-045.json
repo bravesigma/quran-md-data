@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:45",
+  "surah_number": 19,
+  "ayah_number": 45,
+  "surah_name_en": "Surah 19",
+  "surah_name_ar": "",
+  "page": 0,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "يَـٰٓأَبَتِ إِنِّىٓ أَخَافُ أَن يَمَسَّكَ عَذَابٌ مِّنَ ٱلرَّحْمَـٰنِ فَتَكُونَ لِلشَّيْطَـٰنِ وَلِيًّا",
+  "translations": {
+    "sahih_international": "O my father, indeed I fear that there will touch you a punishment from the Most Merciful so you would be to Satan a companion [in Hellfire].\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَٰ^ أَبَتِ",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبٍ",
+      "ref": "19:45:1"
+    },
+    {
+      "word_ar": "أَخَافُ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "19:45:3"
+    },
+    {
+      "word_ar": "يَمَسَّ كَ",
+      "transliteration": "",
+      "root": "مسس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَسَّ",
+      "ref": "19:45:5"
+    },
+    {
+      "word_ar": "عَذَابٍ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "19:45:6"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنِ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "19:45:8"
+    },
+    {
+      "word_ar": "فَ تَكُونَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:45:9"
+    },
+    {
+      "word_ar": "لِ ل شَّيْطَٰنِ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "19:45:10"
+    },
+    {
+      "word_ar": "وَلِيًّا",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "19:45:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:45:1",
+    "19:45:2",
+    "19:45:3",
+    "19:45:4",
+    "19:45:5",
+    "19:45:6",
+    "19:45:7",
+    "19:45:8",
+    "19:45:9",
+    "19:45:10",
+    "19:45:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

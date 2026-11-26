@@ -1,0 +1,202 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "2:133",
+  "surah_number": 2,
+  "ayah_number": 133,
+  "surah_name_en": "Surah 2",
+  "surah_name_ar": "",
+  "page": 0,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "أَمْ كُنتُمْ شُهَدَآءَ إِذْ حَضَرَ يَعْقُوبَ ٱلْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِنۢ بَعْدِى قَالُوا۟ نَعْبُدُ إِلَـٰهَكَ وَإِلَـٰهَ ءَابَآئِكَ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ إِلَـٰهًا وَٰحِدًا وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+  "translations": {
+    "sahih_international": "Or were you witnesses when death approached Jacob, when he said to his sons, \"What will you worship after me?\" They said, \"We will worship your God and the God of your fathers, Abraham and Ishmael and Isaac - one God.<sup foot_note=195974>1</sup> And we are Muslims [in submission] to Him.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "2:133:2"
+    },
+    {
+      "word_ar": "شُهَدَا^اَ",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِيد",
+      "ref": "2:133:3"
+    },
+    {
+      "word_ar": "حَضَرَ",
+      "transliteration": "",
+      "root": "حضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَضَرَ",
+      "ref": "2:133:5"
+    },
+    {
+      "word_ar": "ٱلْ مَوْتُ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَوْت",
+      "ref": "2:133:7"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:133:9"
+    },
+    {
+      "word_ar": "لِ بَنِي هِ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُنَىّ",
+      "ref": "2:133:10"
+    },
+    {
+      "word_ar": "تَعْبُدُ ونَ",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "2:133:12"
+    },
+    {
+      "word_ar": "بَعْدِ ى",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "2:133:14"
+    },
+    {
+      "word_ar": "إِلَٰهَ كَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِلَٰه",
+      "ref": "2:133:17"
+    },
+    {
+      "word_ar": "اَابَا^ةِ كَ",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^بَاا",
+      "ref": "2:133:19"
+    },
+    {
+      "word_ar": "وَٰحِدًا",
+      "transliteration": "",
+      "root": "وحد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰحِد",
+      "ref": "2:133:24"
+    },
+    {
+      "word_ar": "مُسْلِمُونَ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْلِم",
+      "ref": "2:133:27"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "2:133:1",
+    "2:133:2",
+    "2:133:3",
+    "2:133:4",
+    "2:133:5",
+    "2:133:6",
+    "2:133:7",
+    "2:133:8",
+    "2:133:9",
+    "2:133:10",
+    "2:133:11",
+    "2:133:12",
+    "2:133:13",
+    "2:133:14",
+    "2:133:15",
+    "2:133:16",
+    "2:133:17",
+    "2:133:18",
+    "2:133:19",
+    "2:133:20",
+    "2:133:21",
+    "2:133:22",
+    "2:133:23",
+    "2:133:24",
+    "2:133:25",
+    "2:133:26",
+    "2:133:27"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:44": {
+    "id": 2294
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "يا أبت لا تعبد الشيطان أي لا تطعه فيما يأمرك به من الكفر ، ومن أطاع شيئا في معصية فقد عبده .إن الشيطان كان للرحمن عصيا ( كان ) صلة زائدة ، وقيل : بمعنى صار . وقيل بمعنى الحال أي هو للرحمن . وعصيا وعاص بمعنى واحد قاله الكسائي ."
+ }
+}

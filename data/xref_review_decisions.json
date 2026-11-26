@@ -1,0 +1,200 @@
+{
+  "note": "LLM classifier decisions for 6:74 acceptance-set edges. Each decision was made ONLY from (a) the stored verse texts in raw/*.json (Tanzil/quran.com uthmani text) and (b) corpus evidence in data/words.jsonl. No claim comes from memory. All edges stay review_status='queue' with human_reviewed=false until human review.",
+  "classifier": "llm:glm-4.7@2026-11-26",
+  "input_supplied": [
+    "raw/006-074.json arabic_text",
+    "raw/002-133.json arabic_text",
+    "raw/009-114.json arabic_text",
+    "raw/014-041.json arabic_text",
+    "raw/019-041..048 arabic_text",
+    "raw/060-004.json arabic_text",
+    "data/words.jsonl lemma/root evidence"
+  ],
+  "decisions": [
+    {
+      "match": {
+        "from": "6:74",
+        "to": "9:114",
+        "source": "lexical",
+        "evidence_kind": "shared_lemma"
+      },
+      "relation": "same_usage",
+      "rationale": "Both verses use lemma أَبٍ in the identical construction لِأَبِيهِ referring to Ibrahim's kinsman Azar; 9:114 continues the same narrative (prayer exception after enmity appears)."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "60:4",
+        "source": "lexical",
+        "evidence_kind": "shared_lemma"
+      },
+      "relation": "same_usage",
+      "rationale": "60:4 uses lemma أَبٍ in لِأَبِي هِ with the same referent-construction (Ibrahim + his kinsman Azar) and the same disavowal theme."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:42",
+        "source": "lexical",
+        "evidence_kind": "shared_lemma"
+      },
+      "relation": "same_usage",
+      "rationale": "19:42 uses lemma أَبٍ (لَأَبِيهِ) for the same exchange with Azar."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:43",
+        "source": "lexical",
+        "evidence_kind": "shared_lemma"
+      },
+      "relation": "same_usage",
+      "rationale": "Same lemma أَبٍ, same dialogue frame (19:43 يَا أَبَتِ)."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:44",
+        "source": "lexical",
+        "evidence_kind": "shared_lemma"
+      },
+      "relation": "same_usage",
+      "rationale": "Same lemma أَبٍ, same dialogue frame (19:44 يَا أَبَتِ)."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:45",
+        "source": "lexical",
+        "evidence_kind": "shared_lemma"
+      },
+      "relation": "same_usage",
+      "rationale": "Same lemma أَبٍ (يَا أَبَتِ), same dialogue frame."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:46",
+        "source": "lexical",
+        "evidence_kind": "shared_lemma"
+      },
+      "relation": "same_usage",
+      "rationale": "Same lemma أَبٍ (أَرَاغِبٌ أَنتَ عَنْ آلِهَتِي يَا إِبْرَاهِيمُ), same dialogue frame."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "2:133",
+        "source": "lexical",
+        "evidence_kind": "shared_root"
+      },
+      "relation": "same_usage",
+      "rationale": "Root ابو used as a kinship term in both (أَبِيهِ singular in 6:74; آبَائِكَ plural in 2:133, where the addressees' 'fathers' include Ibrahim, Ismail and Ishaq). Whether the 6:74 use is biological or uncle/guardian is a DISPUTE stored in positions[], not adjudicated here; the lexical usage (kinship term in a lineage enumeration) is the same."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "9:114",
+        "source": "exegetical",
+        "relation_hint": "qualifies"
+      },
+      "relation": "qualifies",
+      "rationale": "9:114 states the qualification of the prayer-for-parents motif established in the Azar narrative: the exception after the kinsman becomes an enemy of Allah."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:41",
+        "source": "exegetical",
+        "relation_hint": "parallel_narrative"
+      },
+      "relation": "parallel_narrative",
+      "rationale": "19:41 opens the same Ibrahim narrative (وَاذْكُرْ فِي الْكِتَابِ إِبْرَاهِيمَ) as 6:74's scene; shared lemma أَبٍ and dialogue continuation through 19:42-46."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:42",
+        "source": "exegetical",
+        "relation_hint": "parallel_narrative"
+      },
+      "relation": "parallel_narrative",
+      "rationale": "Direct parallel of the father-exchange dialogue (مَا هَٰذِهِ التَّصَاوِيرُ / أَتَتَّخِذُ أَصْنَامًا)."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:47",
+        "source": "exegetical",
+        "relation_hint": "parallel_narrative"
+      },
+      "relation": "parallel_narrative",
+      "rationale": "Continuation of the same narrative scene (Ibrahim's reply: سَلَامٌ عَلَيْكَ)."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "19:48",
+        "source": "exegetical",
+        "relation_hint": "parallel_narrative"
+      },
+      "relation": "parallel_narrative",
+      "rationale": "Conclusion of the same scene: Ibrahim withdraws from his father/kindred and the idols (أَتَرَكُكُمْ وَمَا تَدْعُونَ مِن دُونِ اللَّهِ), shared lemma أَبٍ in أَبِي in 19:48."
+    },
+    {
+      "match": {
+        "from": "6:74",
+        "to": "60:4",
+        "source": "exegetical",
+        "relation_hint": "parallel_narrative"
+      },
+      "relation": "parallel_narrative",
+      "rationale": "60:4 retells the same disavowal event (أَبَانَا مِنكُمْ...) with the same lemma أَبٍ in لِأَبِي هِ."
+    },
+    {
+      "match": {
+        "from": "14:41",
+        "to": "6:74",
+        "source": "exegetical",
+        "relation_hint": "contrast"
+      },
+      "relation": "contrast",
+      "rationale": "USAGE SPLIT: 14:41 asks forgiveness for وَٰلِدَيَّ (lemma وَٰلِدَيَّ, root ولد) — the verse where Ibrahim uses the strict biological-parent term — while 6:74/9:114/60:4 use أَبٍ (root ابو) for Azar. The corpus records NO أب link between 14:41 and the Azar verses; the parent-word field differs by lemma and root. The contrast edge records this structural divergence; its interpretation (which term means biological father where) is a dispute stored in positions[].",
+      "create": true,
+      "evidence": {
+        "kind": "llm_review",
+        "basis": "corpus lemma/root divergence: 14:41 وَٰلِدَيَّ (root ولد) vs 6:74/9:114/60:4 أَبٍ (root ابو), from data/words.jsonl"
+      }
+    },
+    {
+      "match": {
+        "from": "14:41",
+        "to": "9:114",
+        "source": "exegetical",
+        "relation_hint": "contrast"
+      },
+      "relation": "contrast",
+      "rationale": "Same usage split: 14:41 وَٰلِدَيَّ (biological-parent term) vs 9:114 أَبِيهِ (root ابو) — the apparent tension between praying for parents (14:41) and stopping prayer for Azar (9:114) is carried by the two distinct lemma/root families.",
+      "create": true,
+      "evidence": {
+        "kind": "llm_review",
+        "basis": "corpus lemma/root divergence: 14:41 وَٰلِدَيَّ (root ولد) vs 6:74/9:114/60:4 أَبٍ (root ابو), from data/words.jsonl"
+      }
+    },
+    {
+      "match": {
+        "from": "14:41",
+        "to": "60:4",
+        "source": "exegetical",
+        "relation_hint": "contrast"
+      },
+      "relation": "contrast",
+      "rationale": "Same usage split: وَٰلِدَيَّ in 14:41 vs أَبٍ in 60:4 within Ibrahim's own speech.",
+      "create": true,
+      "evidence": {
+        "kind": "llm_review",
+        "basis": "corpus lemma/root divergence: 14:41 وَٰلِدَيَّ (root ولد) vs 6:74/9:114/60:4 أَبٍ (root ابو), from data/words.jsonl"
+      }
+    }
+  ]
+}

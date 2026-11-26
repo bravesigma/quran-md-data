@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:45": {
+    "id": 2295
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( يا أبت إني أخاف أن يمسك عذاب من الرحمن )</span> أي : على شركك وعصيانك لما آمرك به ، <span class=\"arabic qpc-hafs\">( فتكون للشيطان وليا )</span> يعني : فلا يكون لك مولى ولا ناصرا ولا مغيثا إلا إبليس ، وليس إليه ولا إلى غيره من الأمر شيء ، بل اتباعك له موجب لإحاطة العذاب بك ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( تالله لقد أرسلنا إلى أمم من قبلك فزين لهم الشيطان أعمالهم فهو وليهم اليوم ولهم عذاب أليم )</span> <span class=\"reference brown\">[ النحل : 63 ]</span> .</p>"
+ }
+}

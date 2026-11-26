@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:48": {
+    "id": 2298
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وأعتزلكم وما تدعون من دون الله وأدعو ربي )</span> أي : أجتنبكم وأتبرأ منكم ومن آلهتكم التي تعبدونها من دون الله ، <span class=\"arabic qpc-hafs\">( وأدعو ربي )</span> أي : وأعبد ربي وحده لا شريك له ، <span class=\"arabic qpc-hafs\">( عسى ألا أكون بدعاء ربي شقيا )</span> و <span class=\"red\">\" عسى \"</span> هذه موجبة لا محالة ، فإنه عليه السلام ، سيد الأنبياء بعد محمد صلى الله عليه سلم .</p>"
+ }
+}

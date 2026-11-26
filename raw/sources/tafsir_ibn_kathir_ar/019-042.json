@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:42": {
+    "id": 2292
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">كيف نهاه عن عبادة الأصنام فقال : <span class=\"arabic qpc-hafs\">( يا أبت لم تعبد ما لا يسمع ولا يبصر ولا يغني عنك شيئا )</span> أي : لا ينفعك ولا يدفع عنك ضررا .</p>"
+ }
+}

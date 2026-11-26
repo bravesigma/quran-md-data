@@ -1,0 +1,357 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "60:4",
+  "surah_number": 60,
+  "ayah_number": 4,
+  "surah_name_en": "Surah 60",
+  "surah_name_ar": "",
+  "page": 0,
+  "revelation_type": "Meccan",
+  "revelation_order": 60,
+  "arabic_text": "قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌ فِىٓ إِبْرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذْ قَالُوا۟ لِقَوْمِهِمْ إِنَّا بُرَءَٰٓؤُا۟ مِنكُمْ وَمِمَّا تَعْبُدُونَ مِن دُونِ ٱللَّهِ كَفَرْنَا بِكُمْ وَبَدَا بَيْنَنَا وَبَيْنَكُمُ ٱلْعَدَٰوَةُ وَٱلْبَغْضَآءُ أَبَدًا حَتَّىٰ تُؤْمِنُوا۟ بِٱللَّهِ وَحْدَهُۥٓ إِلَّا قَوْلَ إِبْرَٰهِيمَ لِأَبِيهِ لَأَسْتَغْفِرَنَّ لَكَ وَمَآ أَمْلِكُ لَكَ مِنَ ٱللَّهِ مِن شَىْءٍ ۖ رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+  "translations": {
+    "sahih_international": "There has already been for you an excellent pattern<sup foot_note=197543>1</sup> in Abraham and those with him, when they said to their people, \"Indeed, we are disassociated from you and from whatever you worship other than Allāh. We have denied you, and there has appeared between us and you animosity and hatred forever until you believe in Allāh alone\" - except for the saying of Abraham to his father, \"I will surely ask forgiveness for you, but I have not [power to do] for you anything against Allāh. Our Lord, upon You we have relied, and to You we have returned, and to You is the destination.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَتْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "60:4:2"
+    },
+    {
+      "word_ar": "أُسْوَةٍ",
+      "transliteration": "",
+      "root": "اسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُسْوَة",
+      "ref": "60:4:4"
+    },
+    {
+      "word_ar": "حَسَنَةٍ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسَنَة",
+      "ref": "60:4:5"
+    },
+    {
+      "word_ar": "قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "60:4:11"
+    },
+    {
+      "word_ar": "لِ قَوْمِ هِمْ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "60:4:12"
+    },
+    {
+      "word_ar": "بُرَاَٰ^ؤُا@",
+      "transliteration": "",
+      "root": "برا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَرِى^ا",
+      "ref": "60:4:14"
+    },
+    {
+      "word_ar": "تَعْبُدُ ونَ",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "60:4:17"
+    },
+    {
+      "word_ar": "دُونِ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "60:4:19"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "60:4:20"
+    },
+    {
+      "word_ar": "كَفَرْ نَا",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "60:4:21"
+    },
+    {
+      "word_ar": "وَ بَدَا",
+      "transliteration": "",
+      "root": "بدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَدَا",
+      "ref": "60:4:23"
+    },
+    {
+      "word_ar": "بَيْنَ نَا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "60:4:24"
+    },
+    {
+      "word_ar": "ٱلْ عَدَٰوَةُ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَٰوَة",
+      "ref": "60:4:26"
+    },
+    {
+      "word_ar": "وَ ٱلْ بَغْضَا^اُ",
+      "transliteration": "",
+      "root": "بغض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَغْضَا^ا",
+      "ref": "60:4:27"
+    },
+    {
+      "word_ar": "أَبَدًا",
+      "transliteration": "",
+      "root": "ابد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبَدًا",
+      "ref": "60:4:28"
+    },
+    {
+      "word_ar": "تُؤْمِنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "60:4:30"
+    },
+    {
+      "word_ar": "وَحْدَ هُ,^",
+      "transliteration": "",
+      "root": "وحد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَحْد",
+      "ref": "60:4:32"
+    },
+    {
+      "word_ar": "لِ أَبِي هِ",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبٍ",
+      "ref": "60:4:36"
+    },
+    {
+      "word_ar": "لَ أَسْتَغْفِرَ نَّ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَغْفَرَ",
+      "ref": "60:4:37"
+    },
+    {
+      "word_ar": "أَمْلِكُ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَكَتْ",
+      "ref": "60:4:40"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "60:4:45"
+    },
+    {
+      "word_ar": "رَّبَّ نَا",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "60:4:46"
+    },
+    {
+      "word_ar": "تَوَكَّلْ نَا",
+      "transliteration": "",
+      "root": "وكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَكَّلْ",
+      "ref": "60:4:48"
+    },
+    {
+      "word_ar": "أَنَبْ نَا",
+      "transliteration": "",
+      "root": "نوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنَابَ",
+      "ref": "60:4:50"
+    },
+    {
+      "word_ar": "ٱلْ مَصِيرُ",
+      "transliteration": "",
+      "root": "صير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَصِير",
+      "ref": "60:4:52"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "60:4:1",
+    "60:4:2",
+    "60:4:3",
+    "60:4:4",
+    "60:4:5",
+    "60:4:6",
+    "60:4:7",
+    "60:4:8",
+    "60:4:9",
+    "60:4:10",
+    "60:4:11",
+    "60:4:12",
+    "60:4:13",
+    "60:4:14",
+    "60:4:15",
+    "60:4:16",
+    "60:4:17",
+    "60:4:18",
+    "60:4:19",
+    "60:4:20",
+    "60:4:21",
+    "60:4:22",
+    "60:4:23",
+    "60:4:24",
+    "60:4:25",
+    "60:4:26",
+    "60:4:27",
+    "60:4:28",
+    "60:4:29",
+    "60:4:30",
+    "60:4:31",
+    "60:4:32",
+    "60:4:33",
+    "60:4:34",
+    "60:4:35",
+    "60:4:36",
+    "60:4:37",
+    "60:4:38",
+    "60:4:39",
+    "60:4:40",
+    "60:4:41",
+    "60:4:42",
+    "60:4:43",
+    "60:4:44",
+    "60:4:45",
+    "60:4:46",
+    "60:4:47",
+    "60:4:48",
+    "60:4:49",
+    "60:4:50",
+    "60:4:51",
+    "60:4:52"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}
