@@ -1,71 +1,71 @@
-{"from": "2:4", "to": "4:162", "phrase_from": "يؤمنون بما انزل اليك وما انزل من قبلك", "phrase_folded": "يؤمنون بما انزل اليك وما انزل من قبلك", "gram": 6, "spans_matched": 1}
-{"from": "2:4", "to": "4:60", "phrase_from": "بما انزل اليك وما انزل من قبلك", "phrase_folded": "بما انزل اليك وما انزل من قبلك", "gram": 6, "spans_matched": 1}
-{"from": "2:5", "to": "31:5", "phrase_from": "اولئك علي هدي من ربهم ۖ واولئك هم المفلحون", "phrase_folded": "اولئك علي هدي من ربهم ۖ واولئك هم المفلحون", "gram": 6, "spans_matched": 1}
-{"from": "2:6", "to": "36:10", "phrase_from": "عليهم اانذرتهم ام لم تنذرهم لا يؤمنون", "phrase_folded": "عليهم اانذرتهم ام لم تنذرهم لا يؤمنون", "gram": 6, "spans_matched": 1}
-{"from": "2:8", "to": "29:10", "phrase_from": "ومن الناس من يقول امنا بالله", "phrase_folded": "ومن الناس من يقول امنا بالله", "gram": 6, "spans_matched": 1}
-{"from": "2:14", "to": "2:76", "phrase_from": "واذا لقوا الذين امنوا قالوا امنا واذا", "phrase_folded": "واذا لقوا الذين امنوا قالوا امنا واذا", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "2:148", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "16:77", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "22:17", "phrase_from": "ۚ ان الله علي كل شيء", "phrase_folded": "ۚ ان الله علي كل شيء", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "24:45", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "29:20", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "35:1", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "2:106", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "2:109", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "2:259", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "3:165", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:20", "to": "65:12", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "spans_matched": 1}
-{"from": "2:22", "to": "14:32", "phrase_from": "وانزل من السماء ماء فاخرج به من الثمرات رزقا لكم ۖ", "phrase_folded": "وانزل من السماء ماء فاخرج به من الثمرات رزقا لكم ۖ", "gram": 6, "spans_matched": 1}
-{"from": "2:23", "to": "10:38", "phrase_from": "من دون الله ان كنتم صادقين", "phrase_folded": "من دون الله ان كنتم صادقين", "gram": 6, "spans_matched": 1}
-{"from": "2:23", "to": "11:13", "phrase_from": "من دون الله ان كنتم صادقين", "phrase_folded": "من دون الله ان كنتم صادقين", "gram": 6, "spans_matched": 1}
-{"from": "2:25", "to": "3:198", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "spans_matched": 1}
-{"from": "2:25", "to": "5:119", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "spans_matched": 1}
-{"from": "2:25", "to": "9:89", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "spans_matched": 1}
-{"from": "2:25", "to": "85:11", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "spans_matched": 1}
-{"from": "2:25", "to": "47:12", "phrase_from": "جنات تجري من تحتها الانهار ۖ", "phrase_folded": "جنات تجري من تحتها الانهار ۖ", "gram": 6, "spans_matched": 1}
-{"from": "2:25", "to": "48:17", "phrase_from": "جنات تجري من تحتها الانهار ۖ", "phrase_folded": "جنات تجري من تحتها الانهار ۖ", "gram": 6, "spans_matched": 1}
-{"from": "2:27", "to": "13:25", "phrase_from": "ينقضون عهد الله من بعد ميثاقه ويقطعون ما امر الله به ان يوصل ويفسدون في الارض", "phrase_folded": "ينقضون عهد الله من بعد ميثاقه ويقطعون ما امر الله به ان يوصل ويفسدون في الارض", "gram": 6, "spans_matched": 1}
-{"from": "2:27", "to": "13:21", "phrase_from": "ما امر الله به ان يوصل", "phrase_folded": "ما امر الله به ان يوصل", "gram": 6, "spans_matched": 1}
-{"from": "2:33", "to": "12:96", "phrase_from": "قال الم اقل لكم اني اعلم", "phrase_folded": "قال الم اقل لكم اني اعلم", "gram": 6, "spans_matched": 1}
-{"from": "2:34", "to": "17:61", "phrase_from": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "phrase_folded": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "gram": 6, "spans_matched": 1}
-{"from": "2:34", "to": "18:50", "phrase_from": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "phrase_folded": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "gram": 6, "spans_matched": 1}
-{"from": "2:34", "to": "20:116", "phrase_from": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس ابي", "phrase_folded": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس ابي", "gram": 6, "spans_matched": 1}
-{"from": "2:34", "to": "7:11", "phrase_from": "قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "phrase_folded": "قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "gram": 6, "spans_matched": 1}
-{"from": "2:35", "to": "7:19", "phrase_from": "حيث شئتما ولا تقربا هذه الشجره فتكونا من الظالمين", "phrase_folded": "حيث شئتما ولا تقربا هذه الشجره فتكونا من الظالمين", "gram": 6, "spans_matched": 1}
-{"from": "2:36", "to": "7:24", "phrase_from": "اهبطوا بعضكم لبعض عدو ۖ ولكم في الارض مستقر ومتاع الي حين", "phrase_folded": "اهبطوا بعضكم لبعض عدو ۖ ولكم في الارض مستقر ومتاع الي حين", "gram": 6, "spans_matched": 1}
-{"from": "2:126", "to": "14:35", "phrase_from": "واذ قال ابراهيم رب اجعل هذا", "phrase_folded": "واذ قال ابراهيم رب اجعل هذا", "gram": 6, "spans_matched": 1}
-{"from": "2:130", "to": "29:27", "phrase_from": "في الدنيا ۖ وانه في الاخره لمن الصالحين", "phrase_folded": "في الدنيا ۖ وانه في الاخره لمن الصالحين", "gram": 6, "spans_matched": 1}
-{"from": "2:130", "to": "16:122", "phrase_from": "ۖ وانه في الاخره لمن الصالحين", "phrase_folded": "ۖ وانه في الاخره لمن الصالحين", "gram": 6, "spans_matched": 1}
-{"from": "2:135", "to": "16:123", "phrase_from": "مله ابراهيم حنيفا ۖ وما كان من المشركين", "phrase_folded": "مله ابراهيم حنيفا ۖ وما كان من المشركين", "gram": 6, "spans_matched": 1}
-{"from": "2:136", "to": "5:59", "phrase_from": "امنا بالله وما انزل الينا وما انزل", "phrase_folded": "امنا بالله وما انزل الينا وما انزل", "gram": 6, "spans_matched": 1}
-{"from": "2:136", "to": "4:163", "phrase_from": "الي ابراهيم واسماعيل واسحاق ويعقوب والاسباط", "phrase_folded": "الي ابراهيم واسماعيل واسحاق ويعقوب والاسباط", "gram": 6, "spans_matched": 1}
-{"from": "2:136", "to": "3:84", "phrase_from": "من ربهم لا نفرق بين احد منهم ونحن له مسلمون", "phrase_folded": "من ربهم لا نفرق بين احد منهم ونحن له مسلمون", "gram": 6, "spans_matched": 2}
-{"from": "2:137", "to": "3:20", "phrase_from": "فقد اهتدوا ۖ وان تولوا فانما", "phrase_folded": "فقد اهتدوا ۖ وان تولوا فانما", "gram": 6, "spans_matched": 1}
-{"from": "2:140", "to": "2:74", "phrase_from": "الله ۗ وما الله بغافل عما تعملون", "phrase_folded": "الله ۗ وما الله بغافل عما تعملون", "gram": 6, "spans_matched": 1}
-{"from": "2:140", "to": "2:85", "phrase_from": "ۗ وما الله بغافل عما تعملون", "phrase_folded": "ۗ وما الله بغافل عما تعملون", "gram": 6, "spans_matched": 1}
-{"from": "2:140", "to": "2:149", "phrase_from": "ۗ وما الله بغافل عما تعملون", "phrase_folded": "ۗ وما الله بغافل عما تعملون", "gram": 6, "spans_matched": 1}
-{"from": "2:140", "to": "3:99", "phrase_from": "ۗ وما الله بغافل عما تعملون", "phrase_folded": "ۗ وما الله بغافل عما تعملون", "gram": 6, "spans_matched": 1}
-{"from": "6:83", "to": "12:76", "phrase_from": "ۚ نرفع درجات من نشاء ۗ", "phrase_folded": "ۚ نرفع درجات من نشاء ۗ", "gram": 6, "spans_matched": 1}
-{"from": "6:88", "to": "39:23", "phrase_from": "ذلك هدي الله يهدي به من يشاء", "phrase_folded": "ذلك هدي الله يهدي به من يشاء", "gram": 6, "spans_matched": 1}
-{"from": "6:88", "to": "10:107", "phrase_from": "به من يشاء من عباده ۚ", "phrase_folded": "به من يشاء من عباده ۚ", "gram": 6, "spans_matched": 1}
-{"from": "6:90", "to": "42:23", "phrase_from": "ۗ قل لا اسالكم عليه اجرا", "phrase_folded": "ۗ قل لا اسالكم عليه اجرا", "gram": 6, "spans_matched": 1}
-{"from": "6:90", "to": "11:51", "phrase_from": "لا اسالكم عليه اجرا ۖ ان", "phrase_folded": "لا اسالكم عليه اجرا ۖ ان", "gram": 6, "spans_matched": 1}
-{"from": "19:8", "to": "3:40", "phrase_from": "قال رب اني يكون لي غلام", "phrase_folded": "قال رب اني يكون لي غلام", "gram": 6, "spans_matched": 1}
-{"from": "19:35", "to": "3:47", "phrase_from": "ۚ اذا قضي امرا فانما يقول له كن فيكون", "phrase_folded": "ۚ اذا قضي امرا فانما يقول له كن فيكون", "gram": 6, "spans_matched": 1}
-{"from": "19:35", "to": "2:117", "phrase_from": "قضي امرا فانما يقول له كن فيكون", "phrase_folded": "قضي امرا فانما يقول له كن فيكون", "gram": 6, "spans_matched": 1}
-{"from": "19:35", "to": "40:68", "phrase_from": "قضي امرا فانما يقول له كن فيكون", "phrase_folded": "قضي امرا فانما يقول له كن فيكون", "gram": 6, "spans_matched": 1}
-{"from": "19:36", "to": "43:64", "phrase_from": "ربي وربكم فاعبدوه ۚ هذا صراط مستقيم", "phrase_folded": "ربي وربكم فاعبدوه ۚ هذا صراط مستقيم", "gram": 6, "spans_matched": 1}
-{"from": "19:37", "to": "43:65", "phrase_from": "فاختلف الاحزاب من بينهم ۖ فويل للذين", "phrase_folded": "فاختلف الاحزاب من بينهم ۖ فويل للذين", "gram": 6, "spans_matched": 1}
-{"from": "19:58", "to": "4:69", "phrase_from": "الذين انعم الله عليهم من النبيين", "phrase_folded": "الذين انعم الله عليهم من النبيين", "gram": 6, "spans_matched": 1}
-{"from": "19:73", "to": "46:7", "phrase_from": "واذا تتلي عليهم اياتنا بينات قال الذين كفروا", "phrase_folded": "واذا تتلي عليهم اياتنا بينات قال الذين كفروا", "gram": 6, "spans_matched": 1}
-{"from": "19:74", "to": "50:36", "phrase_from": "وكم اهلكنا قبلهم من قرن هم", "phrase_folded": "وكم اهلكنا قبلهم من قرن هم", "gram": 6, "spans_matched": 1}
-{"from": "19:76", "to": "18:46", "phrase_from": "والباقيات الصالحات خير عند ربك ثوابا وخير", "phrase_folded": "والباقيات الصالحات خير عند ربك ثوابا وخير", "gram": 6, "spans_matched": 1}
-{"from": "60:1", "to": "3:118", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "spans_matched": 1}
-{"from": "60:1", "to": "4:144", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "spans_matched": 1}
-{"from": "60:1", "to": "5:51", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "spans_matched": 1}
-{"from": "60:1", "to": "5:57", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "spans_matched": 1}
-{"from": "60:1", "to": "9:23", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "spans_matched": 1}
-{"from": "60:6", "to": "33:21", "phrase_from": "اسوه حسنه لمن كان يرجو الله واليوم الاخر", "phrase_folded": "اسوه حسنه لمن كان يرجو الله واليوم الاخر", "gram": 6, "spans_matched": 1}
-{"from": "60:6", "to": "57:24", "phrase_from": "ومن يتول فان الله هو الغني الحميد", "phrase_folded": "ومن يتول فان الله هو الغني الحميد", "gram": 6, "spans_matched": 1}
-{"from": "60:11", "to": "5:88", "phrase_from": "ۚ واتقوا الله الذي انتم به مؤمنون", "phrase_folded": "ۚ واتقوا الله الذي انتم به مؤمنون", "gram": 6, "spans_matched": 1}
-{"from": "60:12", "to": "73:20", "phrase_from": "الله ۖ ان الله غفور رحيم", "phrase_folded": "الله ۖ ان الله غفور رحيم", "gram": 6, "spans_matched": 1}
+{"from": "2:4", "to": "4:162", "phrase_from": "يؤمنون بما انزل اليك وما انزل من قبلك", "phrase_folded": "يؤمنون بما انزل اليك وما انزل من قبلك", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:4", "to": "4:60", "phrase_from": "بما انزل اليك وما انزل من قبلك", "phrase_folded": "بما انزل اليك وما انزل من قبلك", "gram": 6, "phrase_df": 3, "idf_weight": 7.639, "spans_matched": 1}
+{"from": "2:5", "to": "31:5", "phrase_from": "اولئك علي هدي من ربهم ۖ واولئك هم المفلحون", "phrase_folded": "اولئك علي هدي من ربهم ۖ واولئك هم المفلحون", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:6", "to": "36:10", "phrase_from": "عليهم اانذرتهم ام لم تنذرهم لا يؤمنون", "phrase_folded": "عليهم اانذرتهم ام لم تنذرهم لا يؤمنون", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:8", "to": "29:10", "phrase_from": "ومن الناس من يقول امنا بالله", "phrase_folded": "ومن الناس من يقول امنا بالله", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:14", "to": "2:76", "phrase_from": "واذا لقوا الذين امنوا قالوا امنا واذا", "phrase_folded": "واذا لقوا الذين امنوا قالوا امنا واذا", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:20", "to": "2:148", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "2:20", "to": "16:77", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "2:20", "to": "22:17", "phrase_from": "ۚ ان الله علي كل شيء", "phrase_folded": "ۚ ان الله علي كل شيء", "gram": 6, "phrase_df": 7, "idf_weight": 6.792, "spans_matched": 1}
+{"from": "2:20", "to": "24:45", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "2:20", "to": "29:20", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "2:20", "to": "35:1", "phrase_from": "ۚ ان الله علي كل شيء قدير", "phrase_folded": "ۚ ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "2:20", "to": "2:106", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 13, "idf_weight": 6.173, "spans_matched": 1}
+{"from": "2:20", "to": "2:109", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 13, "idf_weight": 6.173, "spans_matched": 1}
+{"from": "2:20", "to": "2:259", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 13, "idf_weight": 6.173, "spans_matched": 1}
+{"from": "2:20", "to": "3:165", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 13, "idf_weight": 6.173, "spans_matched": 1}
+{"from": "2:20", "to": "65:12", "phrase_from": "ان الله علي كل شيء قدير", "phrase_folded": "ان الله علي كل شيء قدير", "gram": 6, "phrase_df": 13, "idf_weight": 6.173, "spans_matched": 1}
+{"from": "2:22", "to": "14:32", "phrase_from": "وانزل من السماء ماء فاخرج به من الثمرات رزقا لكم ۖ", "phrase_folded": "وانزل من السماء ماء فاخرج به من الثمرات رزقا لكم ۖ", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:23", "to": "10:38", "phrase_from": "من دون الله ان كنتم صادقين", "phrase_folded": "من دون الله ان كنتم صادقين", "gram": 6, "phrase_df": 3, "idf_weight": 7.639, "spans_matched": 1}
+{"from": "2:23", "to": "11:13", "phrase_from": "من دون الله ان كنتم صادقين", "phrase_folded": "من دون الله ان كنتم صادقين", "gram": 6, "phrase_df": 3, "idf_weight": 7.639, "spans_matched": 1}
+{"from": "2:25", "to": "3:198", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "phrase_df": 8, "idf_weight": 6.659, "spans_matched": 1}
+{"from": "2:25", "to": "5:119", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "phrase_df": 8, "idf_weight": 6.659, "spans_matched": 1}
+{"from": "2:25", "to": "9:89", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "phrase_df": 8, "idf_weight": 6.659, "spans_matched": 1}
+{"from": "2:25", "to": "85:11", "phrase_from": "لهم جنات تجري من تحتها الانهار", "phrase_folded": "لهم جنات تجري من تحتها الانهار", "gram": 6, "phrase_df": 8, "idf_weight": 6.659, "spans_matched": 1}
+{"from": "2:25", "to": "47:12", "phrase_from": "جنات تجري من تحتها الانهار ۖ", "phrase_folded": "جنات تجري من تحتها الانهار ۖ", "gram": 6, "phrase_df": 3, "idf_weight": 7.639, "spans_matched": 1}
+{"from": "2:25", "to": "48:17", "phrase_from": "جنات تجري من تحتها الانهار ۖ", "phrase_folded": "جنات تجري من تحتها الانهار ۖ", "gram": 6, "phrase_df": 3, "idf_weight": 7.639, "spans_matched": 1}
+{"from": "2:27", "to": "13:25", "phrase_from": "ينقضون عهد الله من بعد ميثاقه ويقطعون ما امر الله به ان يوصل ويفسدون في الارض", "phrase_folded": "ينقضون عهد الله من بعد ميثاقه ويقطعون ما امر الله به ان يوصل ويفسدون في الارض", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:27", "to": "13:21", "phrase_from": "ما امر الله به ان يوصل", "phrase_folded": "ما امر الله به ان يوصل", "gram": 6, "phrase_df": 3, "idf_weight": 7.639, "spans_matched": 1}
+{"from": "2:33", "to": "12:96", "phrase_from": "قال الم اقل لكم اني اعلم", "phrase_folded": "قال الم اقل لكم اني اعلم", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:34", "to": "17:61", "phrase_from": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "phrase_folded": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "gram": 6, "phrase_df": 4, "idf_weight": 7.352, "spans_matched": 1}
+{"from": "2:34", "to": "18:50", "phrase_from": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "phrase_folded": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "gram": 6, "phrase_df": 4, "idf_weight": 7.352, "spans_matched": 1}
+{"from": "2:34", "to": "20:116", "phrase_from": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس ابي", "phrase_folded": "واذ قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس ابي", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:34", "to": "7:11", "phrase_from": "قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "phrase_folded": "قلنا للملائكه اسجدوا لادم فسجدوا الا ابليس", "gram": 6, "phrase_df": 5, "idf_weight": 7.129, "spans_matched": 1}
+{"from": "2:35", "to": "7:19", "phrase_from": "حيث شئتما ولا تقربا هذه الشجره فتكونا من الظالمين", "phrase_folded": "حيث شئتما ولا تقربا هذه الشجره فتكونا من الظالمين", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:36", "to": "7:24", "phrase_from": "اهبطوا بعضكم لبعض عدو ۖ ولكم في الارض مستقر ومتاع الي حين", "phrase_folded": "اهبطوا بعضكم لبعض عدو ۖ ولكم في الارض مستقر ومتاع الي حين", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:126", "to": "14:35", "phrase_from": "واذ قال ابراهيم رب اجعل هذا", "phrase_folded": "واذ قال ابراهيم رب اجعل هذا", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:130", "to": "29:27", "phrase_from": "في الدنيا ۖ وانه في الاخره لمن الصالحين", "phrase_folded": "في الدنيا ۖ وانه في الاخره لمن الصالحين", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:130", "to": "16:122", "phrase_from": "ۖ وانه في الاخره لمن الصالحين", "phrase_folded": "ۖ وانه في الاخره لمن الصالحين", "gram": 6, "phrase_df": 3, "idf_weight": 7.639, "spans_matched": 1}
+{"from": "2:135", "to": "16:123", "phrase_from": "مله ابراهيم حنيفا ۖ وما كان من المشركين", "phrase_folded": "مله ابراهيم حنيفا ۖ وما كان من المشركين", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:136", "to": "5:59", "phrase_from": "امنا بالله وما انزل الينا وما انزل", "phrase_folded": "امنا بالله وما انزل الينا وما انزل", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:136", "to": "4:163", "phrase_from": "الي ابراهيم واسماعيل واسحاق ويعقوب والاسباط", "phrase_folded": "الي ابراهيم واسماعيل واسحاق ويعقوب والاسباط", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:136", "to": "3:84", "phrase_from": "من ربهم لا نفرق بين احد منهم ونحن له مسلمون", "phrase_folded": "من ربهم لا نفرق بين احد منهم ونحن له مسلمون", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 2}
+{"from": "2:137", "to": "3:20", "phrase_from": "فقد اهتدوا ۖ وان تولوا فانما", "phrase_folded": "فقد اهتدوا ۖ وان تولوا فانما", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:140", "to": "2:74", "phrase_from": "الله ۗ وما الله بغافل عما تعملون", "phrase_folded": "الله ۗ وما الله بغافل عما تعملون", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "2:140", "to": "2:85", "phrase_from": "ۗ وما الله بغافل عما تعملون", "phrase_folded": "ۗ وما الله بغافل عما تعملون", "gram": 6, "phrase_df": 5, "idf_weight": 7.129, "spans_matched": 1}
+{"from": "2:140", "to": "2:149", "phrase_from": "ۗ وما الله بغافل عما تعملون", "phrase_folded": "ۗ وما الله بغافل عما تعملون", "gram": 6, "phrase_df": 5, "idf_weight": 7.129, "spans_matched": 1}
+{"from": "2:140", "to": "3:99", "phrase_from": "ۗ وما الله بغافل عما تعملون", "phrase_folded": "ۗ وما الله بغافل عما تعملون", "gram": 6, "phrase_df": 5, "idf_weight": 7.129, "spans_matched": 1}
+{"from": "6:83", "to": "12:76", "phrase_from": "ۚ نرفع درجات من نشاء ۗ", "phrase_folded": "ۚ نرفع درجات من نشاء ۗ", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "6:88", "to": "39:23", "phrase_from": "ذلك هدي الله يهدي به من يشاء", "phrase_folded": "ذلك هدي الله يهدي به من يشاء", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "6:88", "to": "10:107", "phrase_from": "به من يشاء من عباده ۚ", "phrase_folded": "به من يشاء من عباده ۚ", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "6:90", "to": "42:23", "phrase_from": "ۗ قل لا اسالكم عليه اجرا", "phrase_folded": "ۗ قل لا اسالكم عليه اجرا", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "6:90", "to": "11:51", "phrase_from": "لا اسالكم عليه اجرا ۖ ان", "phrase_folded": "لا اسالكم عليه اجرا ۖ ان", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:8", "to": "3:40", "phrase_from": "قال رب اني يكون لي غلام", "phrase_folded": "قال رب اني يكون لي غلام", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:35", "to": "3:47", "phrase_from": "ۚ اذا قضي امرا فانما يقول له كن فيكون", "phrase_folded": "ۚ اذا قضي امرا فانما يقول له كن فيكون", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:35", "to": "2:117", "phrase_from": "قضي امرا فانما يقول له كن فيكون", "phrase_folded": "قضي امرا فانما يقول له كن فيكون", "gram": 6, "phrase_df": 4, "idf_weight": 7.352, "spans_matched": 1}
+{"from": "19:35", "to": "40:68", "phrase_from": "قضي امرا فانما يقول له كن فيكون", "phrase_folded": "قضي امرا فانما يقول له كن فيكون", "gram": 6, "phrase_df": 4, "idf_weight": 7.352, "spans_matched": 1}
+{"from": "19:36", "to": "43:64", "phrase_from": "ربي وربكم فاعبدوه ۚ هذا صراط مستقيم", "phrase_folded": "ربي وربكم فاعبدوه ۚ هذا صراط مستقيم", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:37", "to": "43:65", "phrase_from": "فاختلف الاحزاب من بينهم ۖ فويل للذين", "phrase_folded": "فاختلف الاحزاب من بينهم ۖ فويل للذين", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:58", "to": "4:69", "phrase_from": "الذين انعم الله عليهم من النبيين", "phrase_folded": "الذين انعم الله عليهم من النبيين", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:73", "to": "46:7", "phrase_from": "واذا تتلي عليهم اياتنا بينات قال الذين كفروا", "phrase_folded": "واذا تتلي عليهم اياتنا بينات قال الذين كفروا", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:74", "to": "50:36", "phrase_from": "وكم اهلكنا قبلهم من قرن هم", "phrase_folded": "وكم اهلكنا قبلهم من قرن هم", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "19:76", "to": "18:46", "phrase_from": "والباقيات الصالحات خير عند ربك ثوابا وخير", "phrase_folded": "والباقيات الصالحات خير عند ربك ثوابا وخير", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "60:1", "to": "3:118", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "60:1", "to": "4:144", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "60:1", "to": "5:51", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "60:1", "to": "5:57", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "60:1", "to": "9:23", "phrase_from": "يا ايها الذين امنوا لا تتخذوا", "phrase_folded": "يا ايها الذين امنوا لا تتخذوا", "gram": 6, "phrase_df": 6, "idf_weight": 6.946, "spans_matched": 1}
+{"from": "60:6", "to": "33:21", "phrase_from": "اسوه حسنه لمن كان يرجو الله واليوم الاخر", "phrase_folded": "اسوه حسنه لمن كان يرجو الله واليوم الاخر", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "60:6", "to": "57:24", "phrase_from": "ومن يتول فان الله هو الغني الحميد", "phrase_folded": "ومن يتول فان الله هو الغني الحميد", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "60:11", "to": "5:88", "phrase_from": "ۚ واتقوا الله الذي انتم به مؤمنون", "phrase_folded": "ۚ واتقوا الله الذي انتم به مؤمنون", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}
+{"from": "60:12", "to": "73:20", "phrase_from": "الله ۖ ان الله غفور رحيم", "phrase_folded": "الله ۖ ان الله غفور رحيم", "gram": 6, "phrase_df": 2, "idf_weight": 8.045, "spans_matched": 1}

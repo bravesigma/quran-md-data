@@ -9,6 +9,7 @@ relation + records the rationale, and keeps review_status='queue' with
 human_reviewed=false. Human review flips edges to accepted.
 """
 import json
+import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -17,6 +18,28 @@ DATA_DIR = ROOT / "data"
 def main():
     dec = json.loads((DATA_DIR / "xref_review_decisions.json").read_text(encoding="utf-8"))
     edges = [json.loads(l) for l in (DATA_DIR / "xref_edges.jsonl").open(encoding="utf-8")]
+    # corpus IDF for lexical edges the classifier CREATES (same formula as
+    # build_xrefs shared_lemma edges): rarest shared lemma of the verse pair
+    df_lemma = {}
+    verse_lemmas = {}
+    for wf in sorted(DATA_DIR.glob("words_[0-9]*.jsonl")):
+        for line in wf.open(encoding="utf-8"):
+            w = json.loads(line)
+            s, a, _ = w["ref"].split(":")
+            v = f"{s}:{a}"
+            lem = w.get("lemma")
+            if lem:
+                df_lemma.setdefault(lem, set()).add(v)
+                verse_lemmas.setdefault(v, set()).add(lem)
+
+    def lexical_idf(v_from, v_to):
+        shared = verse_lemmas.get(v_from, set()) & verse_lemmas.get(v_to, set())
+        if not shared:
+            return None, None, None
+        lem = min(shared, key=lambda l: len(df_lemma[l]))
+        w = round(math.log(6236 / max(len(df_lemma[lem]), 1)) + 2.0, 3)
+        return w, "shared_lemma", lem
+
     applied = 0
     for d in dec["decisions"]:
         m = d["match"]
@@ -34,6 +57,11 @@ def main():
                 "classifier_rationale": d["rationale"],
                 "classified_by": dec["classifier"],
             })
+            if m["source"] == "lexical":
+                w, kind_name, shared = lexical_idf(m["from"], m["to"])
+                if w is not None:
+                    edges[-1]["evidence"]["idf_weight"] = w
+                    edges[-1]["evidence"][kind_name] = shared
             applied += 1
             continue
         matched = False
@@ -65,6 +93,11 @@ def main():
                 "classifier_rationale": d["rationale"],
                 "classified_by": dec["classifier"],
             })
+            if m["source"] == "lexical":
+                w, kind_name, shared = lexical_idf(m["from"], m["to"])
+                if w is not None:
+                    edges[-1]["evidence"]["idf_weight"] = w
+                    edges[-1]["evidence"][kind_name] = shared
             applied += 1
     with (DATA_DIR / "xref_edges.jsonl").open("w", encoding="utf-8") as f:
         for e in edges:

@@ -129,6 +129,8 @@ def main():
                     "kind": "parallel_phrase",
                     "phrase_folded": r["phrase_folded"],
                     "gram": r["gram"],
+                    "phrase_df": r["phrase_df"],
+                    "idf_weight": r["idf_weight"],
                 },
                 "confidence": 0.9,
                 "human_reviewed": False,

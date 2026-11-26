@@ -13,6 +13,7 @@ build_xrefs.py consumes this to emit lexical edges with evidence
 kind=parallel_phrase (relation stays null -> review queue).
 """
 import json
+import math
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -53,8 +54,10 @@ def main():
 
     # 6-gram index over the whole corpus
     grams = defaultdict(list)
+    folded_texts = {}
     for ref, text in ayat.items():
         ws = words_of(text)
+        folded_texts[ref] = " ".join(ws)
         for i in range(len(ws) - NGRAM + 1):
             grams[" ".join(ws[i:i + NGRAM])].append(ref)
 
@@ -81,11 +84,16 @@ def main():
             spans.append((start, prev))
             s0, s1 = max(spans, key=lambda ab: ab[1] - ab[0])
             phrase = " ".join(ws[s0:s1 + NGRAM])
+            # document frequency of the folded phrase over the whole corpus
+            # (IDF semantics identical to build_xrefs: rarity over 6,236 verses)
+            phrase_df = sum(1 for t in folded_texts.values() if phrase in t)
             out.append({
                 "from": v, "to": other,
                 "phrase_from": ayat[v] and phrase,
                 "phrase_folded": phrase,
                 "gram": NGRAM,
+                "phrase_df": phrase_df,
+                "idf_weight": round(math.log(6236 / max(phrase_df, 1)), 3),
                 "spans_matched": len(spans),
             })
     with (DATA_DIR / "parallel_phrases.jsonl").open("w", encoding="utf-8") as f:
