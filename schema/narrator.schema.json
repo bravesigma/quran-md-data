@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quran.md Narrator Schema v2",
+  "description": "Never auto-merge ambiguous identities; unresolved is a valid state.",
+  "type": "object",
+  "required": [
+    "id",
+    "names",
+    "death_range",
+    "candidate_identities",
+    "evaluations"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "names": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "kunya": {
+      "type": "string"
+    },
+    "nisba": {
+      "type": "string"
+    },
+    "death_range": {
+      "type": "object",
+      "properties": {
+        "ah_start": {
+          "type": "integer"
+        },
+        "ah_end": {
+          "type": "integer"
+        },
+        "certainty": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "range",
+            "disputed"
+          ]
+        }
+      }
+    },
+    "candidate_identities": {
+      "type": "array",
+      "description": "Distinct possible identities when ambiguous; resolution status recorded, never silently merged",
+      "items": {
+        "type": "object",
+        "required": [
+          "identity_label",
+          "status"
+        ],
+        "properties": {
+          "identity_label": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "resolved_same",
+              "resolved_different",
+              "unresolved"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "description": "work+page citations supporting the (non-)merge"
+          }
+        }
+      }
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evaluator",
+          "verdict",
+          "source"
+        ],
+        "properties": {
+          "evaluator": {
+            "type": "string",
+            "description": "e.g. najashi, tusi_rijal, taqrib, mizan_al_iftidal, mujam_khoei (facts-only)"
+          },
+          "verdict": {
+            "type": "string"
+          },
+          "reasoning": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

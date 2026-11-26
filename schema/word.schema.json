@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quran.md Word (morphology) Schema v2",
+  "description": "Word-level morphology from the Quranic Arabic Corpus, joined by s:a:w. Deterministic ingest only — no LLM.",
+  "type": "object",
+  "required": [
+    "ref",
+    "form",
+    "lemma",
+    "root",
+    "pos",
+    "source_id",
+    "source_sha256"
+  ],
+  "properties": {
+    "ref": {
+      "type": "string",
+      "pattern": "^[0-9]+:[0-9]+:[0-9]+$"
+    },
+    "form": {
+      "type": "string",
+      "description": "Surface form as segmented by the corpus"
+    },
+    "lemma": {
+      "type": "string"
+    },
+    "root": {
+      "type": "string",
+      "description": "Arabic triliteral/quadriliteral root; empty string if corpus marks non-derived (e.g. proper nouns)"
+    },
+    "pos": {
+      "type": "string",
+      "enum": [
+        "NOUN",
+        "VERB",
+        "PARTICLE",
+        "PN",
+        "PRON",
+        "ADV",
+        "ADJ",
+        "INTG",
+        "T",
+        "COND",
+        "LOC",
+        "VOC",
+        "SUR",
+        "DEM",
+        "REL",
+        "INL",
+        "SUB",
+        "ACC",
+        "ANS",
+        "A",
+        "FUT_PART",
+        "IMPV",
+        "PREP"
+      ]
+    },
+    "source_id": {
+      "type": "string",
+      "const": "morphology_quranic_arabic_corpus"
+    },
+    "source_sha256": {
+      "type": "string"
+    },
+    "crosscheck_camel_disagree": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

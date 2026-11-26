@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quran.md Sources Manifest Schema v2",
+  "description": "Validates sources/manifest.json produced by the Phase 0 license audit.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_on",
+    "status",
+    "policy",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "generated_on": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "policy": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "traditions",
+          "license",
+          "redistribution",
+          "access",
+          "format",
+          "provenance_plan",
+          "proposed_state"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "quran_text",
+              "morphology",
+              "tafsir",
+              "hadith",
+              "rijal"
+            ]
+          },
+          "traditions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "license": {
+            "type": "object"
+          },
+          "redistribution": {
+            "type": "object"
+          },
+          "access": {
+            "type": "object"
+          },
+          "format": {
+            "type": "string"
+          },
+          "provenance_plan": {
+            "type": "object"
+          },
+          "planned_use": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "proposed_state": {
+            "type": "string",
+            "enum": [
+              "use",
+              "use_with_notice",
+              "exclude_until_resolved",
+              "exclude_entirely"
+            ]
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

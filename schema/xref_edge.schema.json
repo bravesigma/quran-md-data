@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quran.md Cross-Reference Edge Schema v2",
+  "type": "object",
+  "required": [
+    "from",
+    "to",
+    "source",
+    "relation",
+    "evidence",
+    "confidence",
+    "human_reviewed"
+  ],
+  "properties": {
+    "from": {
+      "type": "string",
+      "pattern": "^[0-9]+:[0-9]+$"
+    },
+    "to": {
+      "type": "string",
+      "pattern": "^[0-9]+:[0-9]+$"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "lexical",
+        "exegetical"
+      ]
+    },
+    "relation": {
+      "type": "string",
+      "enum": [
+        "elaborates",
+        "qualifies",
+        "parallel_narrative",
+        "contrast",
+        "same_usage",
+        "different_usage"
+      ],
+      "description": "Closed set. CONSTRAINT: lexical edges may only use same_usage|different_usage (checked by verify.py)."
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "shared_root",
+            "shared_lemma",
+            "parallel_phrase",
+            "tafsir_citation",
+            "hadith_link",
+            "llm_review"
+          ]
+        },
+        "shared_root": {
+          "type": "string"
+        },
+        "shared_lemma": {
+          "type": "string"
+        },
+        "idf_weight": {
+          "type": "number",
+          "description": "IDF of the shared root over the 6236-verse corpus; common roots suppressed"
+        },
+        "phrase_from": {
+          "type": "string"
+        },
+        "phrase_to": {
+          "type": "string"
+        },
+        "commentary_unit_id": {
+          "type": "string"
+        },
+        "hadith_id": {
+          "type": "string"
+        }
+      }
+    },
+    "citing_mufassir": {
+      "type": "string",
+      "description": "exegetical edges only: who cites whom, e.g. 'tabari_id15'"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "human_reviewed": {
+      "type": "boolean",
+      "default": false
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "queue",
+        "accepted",
+        "rejected"
+      ],
+      "default": "queue",
+      "description": "LLM-classified edges go to review queue, never straight to main data"
+    }
+  }
+}

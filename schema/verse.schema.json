@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "quran.md Canonical Verse Schema",
-  "description": "Single source of truth for a Quranic verse, compiling into Markdown (.md), MCP/App SQLite, and LLM Training JSONL.",
+  "description": "v2.0.0 — backward-compatible extension of v1: adds words[], commentary_unit_ids[], xref_edges[], provenance, data_flags, consensus_level on claims. All v1 required keys remain required.",
   "type": "object",
   "required": [
     "schema_version",
@@ -21,105 +21,375 @@
     "isnad_matn_audit"
   ],
   "properties": {
-    "schema_version": { "type": "string", "example": "1.0.0" },
-    "verse_key": { "type": "string", "pattern": "^[0-9]+:[0-9]+$" },
-    "surah_number": { "type": "integer", "minimum": 1, "maximum": 114 },
-    "ayah_number": { "type": "integer", "minimum": 1 },
-    "surah_name_en": { "type": "string" },
-    "surah_name_ar": { "type": "string" },
-    "page": { "type": "integer", "minimum": 1, "maximum": 604 },
-    "revelation_type": { "type": "string", "enum": ["Meccan", "Medinan"] },
-    "revelation_order": { "type": "integer", "minimum": 1, "maximum": 114 },
-    "arabic_text": { "type": "string" },
+    "schema_version": {
+      "type": "string",
+      "example": "2.0.0"
+    },
+    "verse_key": {
+      "type": "string",
+      "pattern": "^[0-9]+:[0-9]+$"
+    },
+    "surah_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 114
+    },
+    "ayah_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "surah_name_en": {
+      "type": "string"
+    },
+    "surah_name_ar": {
+      "type": "string"
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 604
+    },
+    "revelation_type": {
+      "type": "string",
+      "enum": [
+        "Meccan",
+        "Medinan"
+      ]
+    },
+    "revelation_order": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 114
+    },
+    "arabic_text": {
+      "type": "string"
+    },
     "translations": {
       "type": "object",
       "properties": {
-        "sahih_international": { "type": "string" },
-        "qarai": { "type": "string" }
+        "sahih_international": {
+          "type": "string"
+        },
+        "qarai": {
+          "type": "string"
+        }
       }
     },
     "roots": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["word_ar", "transliteration", "root", "meaning", "internal_quranic_crossrefs"],
+        "required": [
+          "word_ar",
+          "transliteration",
+          "root",
+          "meaning",
+          "internal_quranic_crossrefs"
+        ],
         "properties": {
-          "word_ar": { "type": "string" },
-          "transliteration": { "type": "string" },
-          "root": { "type": "string" },
-          "meaning": { "type": "string" },
+          "word_ar": {
+            "type": "string"
+          },
+          "transliteration": {
+            "type": "string"
+          },
+          "root": {
+            "type": "string"
+          },
+          "meaning": {
+            "type": "string"
+          },
           "internal_quranic_crossrefs": {
             "type": "array",
-            "items": { "type": "string" }
+            "items": {
+              "type": "string"
+            }
           }
         }
       }
     },
-    "themes": { "type": "array", "items": { "type": "string" } },
-    "disputed": { "type": "boolean" },
+    "themes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "disputed": {
+      "type": "boolean"
+    },
     "dispute_types": {
       "type": "array",
-      "items": { "type": "string", "enum": ["linguistic", "theological", "historical", "juristic", "isnad"] }
+      "items": {
+        "type": "string",
+        "enum": [
+          "linguistic",
+          "theological",
+          "historical",
+          "juristic",
+          "isnad"
+        ]
+      }
     },
     "asbab_al_nuzul": {
       "type": "object",
       "properties": {
-        "summary": { "type": "string" },
-        "sources": { "type": "array", "items": { "type": "string" } }
+        "summary": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
     "sunni_perspectives": {
       "type": "object",
-      "required": ["tafsir_summary", "tafsir_sources", "hadiths"],
+      "required": [
+        "tafsir_summary",
+        "tafsir_sources",
+        "hadiths"
+      ],
       "properties": {
-        "tafsir_summary": { "type": "string" },
-        "tafsir_sources": { "type": "array", "items": { "type": "string" } },
+        "tafsir_summary": {
+          "type": "string"
+        },
+        "tafsir_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "hadiths": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["book", "reference", "summary", "sunni_grading", "chain_notes"],
+            "required": [
+              "book",
+              "reference",
+              "summary",
+              "sunni_grading",
+              "chain_notes"
+            ],
             "properties": {
-              "book": { "type": "string" },
-              "reference": { "type": "string" },
-              "summary": { "type": "string" },
-              "sunni_grading": { "type": "string" },
-              "chain_notes": { "type": "string" }
+              "book": {
+                "type": "string"
+              },
+              "reference": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "sunni_grading": {
+                "type": "string"
+              },
+              "chain_notes": {
+                "type": "string"
+              },
+              "consensus_level": {
+                "type": "string",
+                "enum": [
+                  "agreed",
+                  "majority",
+                  "disputed",
+                  "single_source"
+                ]
+              },
+              "verification": {
+                "type": "string",
+                "enum": [
+                  "verified",
+                  "unverified_recall",
+                  "rejected"
+                ]
+              }
             }
           }
+        },
+        "consensus_level": {
+          "type": "string",
+          "enum": [
+            "agreed",
+            "majority",
+            "disputed",
+            "single_source"
+          ],
+          "description": "Phase 5+: agreement state of this position across the tradition's sources."
         }
       }
     },
     "shia_perspectives": {
       "type": "object",
-      "required": ["tafsir_summary", "tafsir_sources", "hadiths"],
+      "required": [
+        "tafsir_summary",
+        "tafsir_sources",
+        "hadiths"
+      ],
       "properties": {
-        "tafsir_summary": { "type": "string" },
-        "tafsir_sources": { "type": "array", "items": { "type": "string" } },
+        "tafsir_summary": {
+          "type": "string"
+        },
+        "tafsir_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "hadiths": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["book", "reference", "summary", "shia_grading", "chain_notes"],
+            "required": [
+              "book",
+              "reference",
+              "summary",
+              "shia_grading",
+              "chain_notes"
+            ],
             "properties": {
-              "book": { "type": "string" },
-              "reference": { "type": "string" },
-              "summary": { "type": "string" },
-              "shia_grading": { "type": "string" },
-              "chain_notes": { "type": "string" }
+              "book": {
+                "type": "string"
+              },
+              "reference": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "shia_grading": {
+                "type": "string"
+              },
+              "chain_notes": {
+                "type": "string"
+              },
+              "consensus_level": {
+                "type": "string",
+                "enum": [
+                  "agreed",
+                  "majority",
+                  "disputed",
+                  "single_source"
+                ]
+              },
+              "verification": {
+                "type": "string",
+                "enum": [
+                  "verified",
+                  "unverified_recall",
+                  "rejected"
+                ]
+              }
             }
           }
+        },
+        "consensus_level": {
+          "type": "string",
+          "enum": [
+            "agreed",
+            "majority",
+            "disputed",
+            "single_source"
+          ],
+          "description": "Phase 5+: agreement state of this position across the tradition's sources."
         }
       }
     },
     "isnad_matn_audit": {
       "type": "object",
-      "required": ["chain_comparison", "internal_quranic_consistency", "logical_historical_audit", "anti_bias_note"],
+      "required": [
+        "chain_comparison",
+        "internal_quranic_consistency",
+        "logical_historical_audit",
+        "anti_bias_note"
+      ],
       "properties": {
-        "chain_comparison": { "type": "string" },
-        "internal_quranic_consistency": { "type": "string" },
-        "logical_historical_audit": { "type": "string" },
-        "anti_bias_note": { "type": "string" }
+        "chain_comparison": {
+          "type": "string"
+        },
+        "internal_quranic_consistency": {
+          "type": "string"
+        },
+        "logical_historical_audit": {
+          "type": "string"
+        },
+        "anti_bias_note": {
+          "type": "string"
+        }
+      }
+    },
+    "words": {
+      "type": "array",
+      "description": "Word-level morphology records from the Quranic Arabic Corpus (Phase 2). Refs into words.jsonl.",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]+:[0-9]+:[0-9]+$"
+      }
+    },
+    "commentary_unit_ids": {
+      "type": "array",
+      "description": "IDs of commentary_unit records covering this verse (Phase 3/4).",
+      "items": {
+        "type": "string"
+      }
+    },
+    "xref_edges": {
+      "type": "array",
+      "description": "IDs of xref_edge records where from==this verse (Phase 3).",
+      "items": {
+        "type": "string"
+      }
+    },
+    "data_flags": {
+      "type": "array",
+      "description": "Data-quality flags: unverified_recall | restricted_translation | license_unknown | attribution_debate | needs_review",
+      "items": {
+        "type": "string",
+        "enum": [
+          "unverified_recall",
+          "restricted_translation",
+          "license_unknown",
+          "attribution_debate",
+          "needs_review"
+        ]
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Per-field provenance: field -> {source_id, source_sha256, retrieval_url, retrieval_date, generated_by?}",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "source_id"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "source_sha256": {
+            "type": "string"
+          },
+          "retrieval_url": {
+            "type": "string"
+          },
+          "retrieval_date": {
+            "type": "string"
+          },
+          "generated_by": {
+            "type": "string"
+          },
+          "verification": {
+            "type": "string",
+            "enum": [
+              "corpus_verified",
+              "page_fetched",
+              "legal_analysis",
+              "unverified_recall",
+              "not_verified"
+            ]
+          }
+        }
       }
     }
   }
