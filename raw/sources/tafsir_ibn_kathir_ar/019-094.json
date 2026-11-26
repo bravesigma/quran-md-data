@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:94": {
+    "id": 2344
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ولهذا قال : <span class=\"arabic qpc-hafs\">( عبدا لقد أحصاهم وعدهم عدا )</span> أي : قد علم عددهم منذ خلقهم إلى يوم القيامة ، ذكرهم وأنثاهم وصغيرهم وكبيرهم .</p>"
+ }
+}

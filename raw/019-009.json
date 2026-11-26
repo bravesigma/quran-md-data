@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:9",
+  "surah_number": 19,
+  "ayah_number": 9,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 305,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًٔا",
+  "translations": {
+    "sahih_international": "[An angel] said, \"Thus [it will be]; your Lord says, 'It is easy for Me, for I created you before, while you were nothing.'\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "19:9:1"
+    },
+    {
+      "word_ar": "رَبُّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "19:9:4"
+    },
+    {
+      "word_ar": "هَيِّنٍ",
+      "transliteration": "",
+      "root": "هون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَيِّن",
+      "ref": "19:9:7"
+    },
+    {
+      "word_ar": "خَلَقْ تُ كَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "19:9:9"
+    },
+    {
+      "word_ar": "قَبْلُ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "19:9:11"
+    },
+    {
+      "word_ar": "تَكُ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:9:13"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "19:9:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:9:1",
+    "19:9:2",
+    "19:9:3",
+    "19:9:4",
+    "19:9:5",
+    "19:9:6",
+    "19:9:7",
+    "19:9:8",
+    "19:9:9",
+    "19:9:10",
+    "19:9:11",
+    "19:9:12",
+    "19:9:13",
+    "19:9:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

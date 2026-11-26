@@ -1,0 +1,172 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "2:128",
+  "surah_number": 2,
+  "ayah_number": 128,
+  "surah_name_en": "Al-Baqarah",
+  "surah_name_ar": "البقرة",
+  "page": 20,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+  "translations": {
+    "sahih_international": "Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites [of worship] and accept our repentance. Indeed, You are the Accepting of Repentance, the Merciful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "رَبَّ نَا",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "2:128:1"
+    },
+    {
+      "word_ar": "وَ ٱجْعَلْ نَا",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "2:128:2"
+    },
+    {
+      "word_ar": "مُسْلِمَيْنِ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْلِم",
+      "ref": "2:128:3"
+    },
+    {
+      "word_ar": "ذُرِّيَّتِ نَا^",
+      "transliteration": "",
+      "root": "ذرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُرِّيَّة",
+      "ref": "2:128:6"
+    },
+    {
+      "word_ar": "أُمَّةً",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُمَّة",
+      "ref": "2:128:7"
+    },
+    {
+      "word_ar": "وَ أَرِ نَا",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَيْ",
+      "ref": "2:128:10"
+    },
+    {
+      "word_ar": "مَنَاسِكَ نَا",
+      "transliteration": "",
+      "root": "نسك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَنسَك",
+      "ref": "2:128:11"
+    },
+    {
+      "word_ar": "وَ تُبْ",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَابَ",
+      "ref": "2:128:12"
+    },
+    {
+      "word_ar": "ٱل رَّحِيمُ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِيم",
+      "ref": "2:128:17"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "2:128:1",
+    "2:128:2",
+    "2:128:3",
+    "2:128:4",
+    "2:128:5",
+    "2:128:6",
+    "2:128:7",
+    "2:128:8",
+    "2:128:9",
+    "2:128:10",
+    "2:128:11",
+    "2:128:12",
+    "2:128:13",
+    "2:128:14",
+    "2:128:15",
+    "2:128:16",
+    "2:128:17"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:17",
+  "surah_number": 19,
+  "ayah_number": 17,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 306,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "فَٱتَّخَذَتْ مِن دُونِهِمْ حِجَابًا فَأَرْسَلْنَآ إِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا",
+  "translations": {
+    "sahih_international": "And she took, in seclusion from them, a screen. Then We sent to her Our Angel [i.e., Gabriel], and he represented himself to her as a well-proportioned man.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ ٱتَّخَذَتْ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "19:17:1"
+    },
+    {
+      "word_ar": "دُونِ هِمْ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "19:17:3"
+    },
+    {
+      "word_ar": "حِجَابًا",
+      "transliteration": "",
+      "root": "حجب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِجَاب",
+      "ref": "19:17:4"
+    },
+    {
+      "word_ar": "فَ أَرْسَلْ نَا^",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْسَلَ",
+      "ref": "19:17:5"
+    },
+    {
+      "word_ar": "رُوحَ نَا",
+      "transliteration": "",
+      "root": "روح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رُوح",
+      "ref": "19:17:7"
+    },
+    {
+      "word_ar": "فَ تَمَثَّلَ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَمَثَّلَ",
+      "ref": "19:17:8"
+    },
+    {
+      "word_ar": "بَشَرًا",
+      "transliteration": "",
+      "root": "بشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَشَر",
+      "ref": "19:17:10"
+    },
+    {
+      "word_ar": "سَوِيًّا",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوِيّ",
+      "ref": "19:17:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:17:1",
+    "19:17:2",
+    "19:17:3",
+    "19:17:4",
+    "19:17:5",
+    "19:17:6",
+    "19:17:7",
+    "19:17:8",
+    "19:17:9",
+    "19:17:10",
+    "19:17:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

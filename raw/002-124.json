@@ -1,0 +1,204 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "2:124",
+  "surah_number": 2,
+  "ayah_number": 124,
+  "surah_name_en": "Al-Baqarah",
+  "surah_name_ar": "البقرة",
+  "page": 19,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "۞ وَإِذِ ٱبْتَلَىٰٓ إِبْرَٰهِـۧمَ رَبُّهُۥ بِكَلِمَـٰتٍ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّى جَاعِلُكَ لِلنَّاسِ إِمَامًا ۖ قَالَ وَمِن ذُرِّيَّتِى ۖ قَالَ لَا يَنَالُ عَهْدِى ٱلظَّـٰلِمِينَ",
+  "translations": {
+    "sahih_international": "And [mention, O Muḥammad], when Abraham was tried by his Lord with words [i.e., commands] and he fulfilled them. [Allāh] said, \"Indeed, I will make you a leader for the people.\" [Abraham] said, \"And of my descendants?\" [Allāh] said, \"My covenant does not include the wrongdoers.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱبْتَلَىٰ^",
+      "transliteration": "",
+      "root": "بلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْتَلَىٰ^",
+      "ref": "2:124:2"
+    },
+    {
+      "word_ar": "رَبُّ هُ,",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "2:124:4"
+    },
+    {
+      "word_ar": "بِ كَلِمَٰتٌ",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلِمَٰت",
+      "ref": "2:124:5"
+    },
+    {
+      "word_ar": "فَ أَتَمَّ هُنَّ",
+      "transliteration": "",
+      "root": "تمم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَمَّ",
+      "ref": "2:124:6"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:124:7"
+    },
+    {
+      "word_ar": "جَاعِلُ كَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَاعِل",
+      "ref": "2:124:9"
+    },
+    {
+      "word_ar": "لِ ل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "2:124:10"
+    },
+    {
+      "word_ar": "إِمَامًا",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِمَام",
+      "ref": "2:124:11"
+    },
+    {
+      "word_ar": "ذُرِّيَّتِ ى",
+      "transliteration": "",
+      "root": "ذرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُرِّيَّة",
+      "ref": "2:124:14"
+    },
+    {
+      "word_ar": "يَنَالُ",
+      "transliteration": "",
+      "root": "نيل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَنَالُ",
+      "ref": "2:124:17"
+    },
+    {
+      "word_ar": "عَهْدِ ى",
+      "transliteration": "",
+      "root": "عهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَهْد",
+      "ref": "2:124:18"
+    },
+    {
+      "word_ar": "ٱل ظَّٰلِمِينَ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "2:124:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "2:124:1",
+    "2:124:2",
+    "2:124:3",
+    "2:124:4",
+    "2:124:5",
+    "2:124:6",
+    "2:124:7",
+    "2:124:8",
+    "2:124:9",
+    "2:124:10",
+    "2:124:11",
+    "2:124:12",
+    "2:124:13",
+    "2:124:14",
+    "2:124:15",
+    "2:124:16",
+    "2:124:17",
+    "2:124:18",
+    "2:124:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

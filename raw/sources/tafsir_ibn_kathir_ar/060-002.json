@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "60:2": {
+    "id": 5152
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">إن يثقفوكم يكونوا لكم أعداء ويبسطوا إليكم أيديهم وألسنتهم بالسوء ) أي : لو قدروا عليكم لما اتقوا فيكم من أذى ينالونكم به بالمقال والفعال . <span class=\"arabic qpc-hafs\">( وودوا لو تكفرون )</span> أي : ويحرصون على ألا تنالوا خيرا ، فهم عداوتهم لكم كامنة وظاهرة ، فكيف توالون مثل هؤلاء ؟ وهذا تهييج على عداوتهم أيضا .</p>"
+ }
+}

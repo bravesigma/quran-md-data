@@ -1,0 +1,160 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "6:76",
+  "surah_number": 6,
+  "ayah_number": 76,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 137,
+  "revelation_type": "Meccan",
+  "revelation_order": 6,
+  "arabic_text": "فَلَمَّا جَنَّ عَلَيْهِ ٱلَّيْلُ رَءَا كَوْكَبًا ۖ قَالَ هَـٰذَا رَبِّى ۖ فَلَمَّآ أَفَلَ قَالَ لَآ أُحِبُّ ٱلْـَٔافِلِينَ",
+  "translations": {
+    "sahih_international": "So when the night covered him [with darkness], he saw a star. He said, \"This is my lord.\"<sup foot_note=196246>1</sup> But when it set, he said, \"I like not those that set [i.e., disappear].\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "جَنَّ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّ",
+      "ref": "6:76:2"
+    },
+    {
+      "word_ar": "ٱلَّ يْلُ",
+      "transliteration": "",
+      "root": "ليل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَيْل",
+      "ref": "6:76:4"
+    },
+    {
+      "word_ar": "رَاَا",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "6:76:5"
+    },
+    {
+      "word_ar": "كَوْكَبًا",
+      "transliteration": "",
+      "root": "كوكب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَوْكَب",
+      "ref": "6:76:6"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "6:76:7"
+    },
+    {
+      "word_ar": "رَبِّ ى",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "6:76:9"
+    },
+    {
+      "word_ar": "أَفَلَ",
+      "transliteration": "",
+      "root": "افل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفَلَ",
+      "ref": "6:76:11"
+    },
+    {
+      "word_ar": "أُحِبُّ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "6:76:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "6:76:1",
+    "6:76:2",
+    "6:76:3",
+    "6:76:4",
+    "6:76:5",
+    "6:76:6",
+    "6:76:7",
+    "6:76:8",
+    "6:76:9",
+    "6:76:10",
+    "6:76:11",
+    "6:76:12",
+    "6:76:13",
+    "6:76:14",
+    "6:76:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

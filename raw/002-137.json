@@ -1,0 +1,174 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "2:137",
+  "surah_number": 2,
+  "ayah_number": 137,
+  "surah_name_en": "Al-Baqarah",
+  "surah_name_ar": "البقرة",
+  "page": 21,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "فَإِنْ ءَامَنُوا۟ بِمِثْلِ مَآ ءَامَنتُم بِهِۦ فَقَدِ ٱهْتَدَوا۟ ۖ وَّإِن تَوَلَّوْا۟ فَإِنَّمَا هُمْ فِى شِقَاقٍ ۖ فَسَيَكْفِيكَهُمُ ٱللَّهُ ۚ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "translations": {
+    "sahih_international": "So if they believe in the same as you believe in, then they have been [rightly] guided; but if they turn away, they are only in dissension, and Allāh will be sufficient for you against them. And He is the Hearing, the Knowing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "2:137:2"
+    },
+    {
+      "word_ar": "بِ مِثْلِ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "2:137:3"
+    },
+    {
+      "word_ar": "ٱهْتَدَ وا@",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱهْتَدَىٰ",
+      "ref": "2:137:8"
+    },
+    {
+      "word_ar": "تَوَلَّ وْا@",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَلَّىٰ",
+      "ref": "2:137:10"
+    },
+    {
+      "word_ar": "شِقَاقٌ",
+      "transliteration": "",
+      "root": "شقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شِقَاق",
+      "ref": "2:137:14"
+    },
+    {
+      "word_ar": "فَ سَ يَكْفِي كَ هُمُ",
+      "transliteration": "",
+      "root": "كفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَىٰ",
+      "ref": "2:137:15"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "2:137:16"
+    },
+    {
+      "word_ar": "ٱل سَّمِيعُ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِيع",
+      "ref": "2:137:18"
+    },
+    {
+      "word_ar": "ٱلْ عَلِيمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "2:137:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "2:137:1",
+    "2:137:2",
+    "2:137:3",
+    "2:137:4",
+    "2:137:5",
+    "2:137:6",
+    "2:137:7",
+    "2:137:8",
+    "2:137:9",
+    "2:137:10",
+    "2:137:11",
+    "2:137:12",
+    "2:137:13",
+    "2:137:14",
+    "2:137:15",
+    "2:137:16",
+    "2:137:17",
+    "2:137:18",
+    "2:137:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

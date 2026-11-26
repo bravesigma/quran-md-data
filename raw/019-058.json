@@ -1,0 +1,224 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:58",
+  "surah_number": 19,
+  "ayah_number": 58,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 309,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ مِن ذُرِّيَّةِ ءَادَمَ وَمِمَّنْ حَمَلْنَا مَعَ نُوحٍ وَمِن ذُرِّيَّةِ إِبْرَٰهِيمَ وَإِسْرَٰٓءِيلَ وَمِمَّنْ هَدَيْنَا وَٱجْتَبَيْنَآ ۚ إِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَـٰتُ ٱلرَّحْمَـٰنِ خَرُّوا۟ سُجَّدًا وَبُكِيًّا ۩",
+  "translations": {
+    "sahih_international": "Those were the ones upon whom Allāh bestowed favor from among the prophets of the descendants of Adam and of those We carried [in the ship] with Noah, and of the descendants of Abraham and Israel [i.e., Jacob], and of those whom We guided and chose. When the verses of the Most Merciful were recited to them, they fell in prostration and weeping.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَنْعَمَ",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنْعَمَ",
+      "ref": "19:58:3"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "19:58:4"
+    },
+    {
+      "word_ar": "ٱل نَّبِيِّ.نَ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "19:58:7"
+    },
+    {
+      "word_ar": "ذُرِّيَّةِ",
+      "transliteration": "",
+      "root": "ذرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُرِّيَّة",
+      "ref": "19:58:9"
+    },
+    {
+      "word_ar": "حَمَلْ نَا",
+      "transliteration": "",
+      "root": "حمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَمَلَ",
+      "ref": "19:58:12"
+    },
+    {
+      "word_ar": "هَدَيْ نَا",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "19:58:20"
+    },
+    {
+      "word_ar": "وَ ٱجْتَبَيْ نَا^",
+      "transliteration": "",
+      "root": "جبي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱجْتَبَىٰ",
+      "ref": "19:58:21"
+    },
+    {
+      "word_ar": "تُتْلَىٰ",
+      "transliteration": "",
+      "root": "تلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَلَىٰ",
+      "ref": "19:58:23"
+    },
+    {
+      "word_ar": "اَايَٰتُ",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "19:58:25"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنِ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "19:58:26"
+    },
+    {
+      "word_ar": "خَرُّ وا@",
+      "transliteration": "",
+      "root": "خرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَرَّ",
+      "ref": "19:58:27"
+    },
+    {
+      "word_ar": "سُجَّدًا",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَاجِد",
+      "ref": "19:58:28"
+    },
+    {
+      "word_ar": "وَ بُكِيًّا",
+      "transliteration": "",
+      "root": "بكي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُكِيّ",
+      "ref": "19:58:29"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:58:1",
+    "19:58:2",
+    "19:58:3",
+    "19:58:4",
+    "19:58:5",
+    "19:58:6",
+    "19:58:7",
+    "19:58:8",
+    "19:58:9",
+    "19:58:10",
+    "19:58:11",
+    "19:58:12",
+    "19:58:13",
+    "19:58:14",
+    "19:58:15",
+    "19:58:16",
+    "19:58:17",
+    "19:58:18",
+    "19:58:19",
+    "19:58:20",
+    "19:58:21",
+    "19:58:22",
+    "19:58:23",
+    "19:58:24",
+    "19:58:25",
+    "19:58:26",
+    "19:58:27",
+    "19:58:28",
+    "19:58:29"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

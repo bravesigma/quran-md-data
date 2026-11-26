@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:35": {
+    "id": 2285
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ولما ذكر تعالى أنه خلقه عبدا نبيا ،<span class=\"blue\"> نزه نفسه المقدسة فقال :</span> <span class=\"arabic qpc-hafs\">( ما كان لله أن يتخذ من ولد سبحانه )</span> أي : عما يقول هؤلاء الجاهلون الظالمون المعتدون علوا كبيرا ، <span class=\"arabic qpc-hafs\">( إذا قضى أمرا فإنما يقول له كن فيكون )</span> أي : إذا أراد شيئا فإنما يأمر به ، فيصير كما يشاء ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( إن مثل عيسى عند الله كمثل آدم خلقه من تراب ثم قال له كن فيكون الحق من ربك فلا تكن من الممترين )</span> <span class=\"reference brown\">[ آل عمران : 59 ، 60 ]</span></p>"
+ }
+}

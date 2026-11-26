@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:54",
+  "surah_number": 19,
+  "ayah_number": 54,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 309,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ إِسْمَـٰعِيلَ ۚ إِنَّهُۥ كَانَ صَادِقَ ٱلْوَعْدِ وَكَانَ رَسُولًا نَّبِيًّا",
+  "translations": {
+    "sahih_international": "And mention in the Book, Ishmael. Indeed, he was true to his promise, and he was a messenger and a prophet.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ ٱذْكُرْ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَرَ",
+      "ref": "19:54:1"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "19:54:3"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:54:6"
+    },
+    {
+      "word_ar": "صَادِقَ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَادِق",
+      "ref": "19:54:7"
+    },
+    {
+      "word_ar": "ٱلْ وَعْدِ",
+      "transliteration": "",
+      "root": "وعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَعْد",
+      "ref": "19:54:8"
+    },
+    {
+      "word_ar": "رَسُولًا",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "19:54:10"
+    },
+    {
+      "word_ar": "نَّبِيًّا",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "19:54:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:54:1",
+    "19:54:2",
+    "19:54:3",
+    "19:54:4",
+    "19:54:5",
+    "19:54:6",
+    "19:54:7",
+    "19:54:8",
+    "19:54:9",
+    "19:54:10",
+    "19:54:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "60:7",
+  "surah_number": 60,
+  "ayah_number": 7,
+  "surah_name_en": "Al-Mumtahanah",
+  "surah_name_ar": "الممتحنة",
+  "page": 550,
+  "revelation_type": "Meccan",
+  "revelation_order": 60,
+  "arabic_text": "۞ عَسَى ٱللَّهُ أَن يَجْعَلَ بَيْنَكُمْ وَبَيْنَ ٱلَّذِينَ عَادَيْتُم مِّنْهُم مَّوَدَّةً ۚ وَٱللَّهُ قَدِيرٌ ۚ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+  "translations": {
+    "sahih_international": "Perhaps Allāh will put, between you and those to whom you have been enemies among them, affection. And Allāh is competent,<sup foot_note=197544>1</sup> and Allāh is Forgiving and Merciful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "عَسَى",
+      "transliteration": "",
+      "root": "عسي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَسَى",
+      "ref": "60:7:1"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "60:7:2"
+    },
+    {
+      "word_ar": "يَجْعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "60:7:4"
+    },
+    {
+      "word_ar": "بَيْنَ كُمْ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "60:7:5"
+    },
+    {
+      "word_ar": "عَادَيْ تُم",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَادَيْ",
+      "ref": "60:7:8"
+    },
+    {
+      "word_ar": "مَّوَدَّةً",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوَدَّة",
+      "ref": "60:7:10"
+    },
+    {
+      "word_ar": "قَدِيرٍ",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدِير",
+      "ref": "60:7:12"
+    },
+    {
+      "word_ar": "غَفُورٍ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفُور",
+      "ref": "60:7:14"
+    },
+    {
+      "word_ar": "رَّحِيمٍ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِيم",
+      "ref": "60:7:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "60:7:1",
+    "60:7:2",
+    "60:7:3",
+    "60:7:4",
+    "60:7:5",
+    "60:7:6",
+    "60:7:7",
+    "60:7:8",
+    "60:7:9",
+    "60:7:10",
+    "60:7:11",
+    "60:7:12",
+    "60:7:13",
+    "60:7:14",
+    "60:7:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

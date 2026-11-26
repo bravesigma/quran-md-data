@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:84",
+  "surah_number": 19,
+  "ayah_number": 84,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 311,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "فَلَا تَعْجَلْ عَلَيْهِمْ ۖ إِنَّمَا نَعُدُّ لَهُمْ عَدًّا",
+  "translations": {
+    "sahih_international": "So be not impatient over them. We only count out [i.e., allow] to them a [limited] number.<sup foot_note=196738>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَعْجَلْ",
+      "transliteration": "",
+      "root": "عجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَجِلَ",
+      "ref": "19:84:2"
+    },
+    {
+      "word_ar": "نَعُدُّ",
+      "transliteration": "",
+      "root": "عدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَّ",
+      "ref": "19:84:5"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:84:1",
+    "19:84:2",
+    "19:84:3",
+    "19:84:4",
+    "19:84:5",
+    "19:84:6",
+    "19:84:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:67": {
+    "id": 2317
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يستدل ، تعالى ، بالبداءة على الإعادة ، يعني أنه تعالى قد خلق الإنسان ولم يك شيئا ، أفلا يعيده وقد صار شيئا ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( وهو الذي يبدأ الخلق ثم يعيده وهو أهون عليه )</span> <span class=\"reference brown\">[ الروم : 27 ]</span> ،<span class=\"blue\"> وفي الصحيح :</span> <span class=\"red\">\" يقول الله تعالى : كذبني ابن آدم ولم يكن له أن يكذبني ، وآذاني ابن آدم ولم يكن له أن يؤذيني ،<span class=\"blue\"> أما تكذيبه إياي فقوله :</span> لن يعيدني كما بدأني ، وليس أول الخلق بأهون علي من آخره ،<span class=\"blue\"> وأما أذاه إياي فقوله :</span> إن لي ولدا ، وأنا الأحد الصمد ، الذي لم يلد ولم يولد ولم يكن له كفوا أحد \"</span> .</p>"
+ }
+}

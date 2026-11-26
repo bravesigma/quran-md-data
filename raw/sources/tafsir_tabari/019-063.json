@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:63": {
+    "id": 2313
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: هذه الجنة التي وصفت لكم أيها الناس صفتها، هي الجنة التي نورثها،<span class=\"blue\"> يقول:</span> نورث مساكن أهل النار فيها<span class=\"arabic qpc-hafs green\">( مِنْ عِبَادِنَا مَنْ كَانَ تَقِيًّا )</span> يقول: من كان ذا اتقاء عذاب الله بأداء فرائضه، واجتناب معاصيه.</p>"
+ }
+}

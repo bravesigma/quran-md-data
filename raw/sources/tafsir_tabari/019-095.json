@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:95": {
+    "id": 2345
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( وَكُلُّهُمْ آتِيهِ يَوْمَ الْقِيَامَةِ فَرْدًا )</span> يقول: وجميع خلقه سوف يرد عليه يوم تقوم الساعة وحيدا لا ناصر له من الله، ولا دافع عنه، فيقضي الله فيه ما هو قاض، ويصنع به ما هو صانع.</p>"
+ }
+}

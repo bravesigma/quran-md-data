@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:7",
+  "surah_number": 19,
+  "ayah_number": 7,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 305,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّا",
+  "translations": {
+    "sahih_international": "[He was told],<sup foot_note=196721>1</sup> \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نُبَشِّرُ كَ",
+      "transliteration": "",
+      "root": "بشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُشِّرَ",
+      "ref": "19:7:3"
+    },
+    {
+      "word_ar": "بِ غُلَٰمٌ",
+      "transliteration": "",
+      "root": "غلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غُلَٰم",
+      "ref": "19:7:4"
+    },
+    {
+      "word_ar": "ٱسْمُ هُ,",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْم",
+      "ref": "19:7:5"
+    },
+    {
+      "word_ar": "نَجْعَل",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "19:7:8"
+    },
+    {
+      "word_ar": "قَبْلُ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "19:7:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:7:1",
+    "19:7:2",
+    "19:7:3",
+    "19:7:4",
+    "19:7:5",
+    "19:7:6",
+    "19:7:7",
+    "19:7:8",
+    "19:7:9",
+    "19:7:10",
+    "19:7:11",
+    "19:7:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

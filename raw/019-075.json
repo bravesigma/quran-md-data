@@ -1,0 +1,220 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:75",
+  "surah_number": 19,
+  "ayah_number": 75,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 310,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "قُلْ مَن كَانَ فِى ٱلضَّلَـٰلَةِ فَلْيَمْدُدْ لَهُ ٱلرَّحْمَـٰنُ مَدًّا ۚ حَتَّىٰٓ إِذَا رَأَوْا۟ مَا يُوعَدُونَ إِمَّا ٱلْعَذَابَ وَإِمَّا ٱلسَّاعَةَ فَسَيَعْلَمُونَ مَنْ هُوَ شَرٌّ مَّكَانًا وَأَضْعَفُ جُندًا",
+  "translations": {
+    "sahih_international": "Say, \"Whoever is in error - let the Most Merciful extend for him an extension [in wealth and time] until, when they see that which they were promised - either punishment [in this world] or the Hour [of resurrection] - they will come to know who is worst in position and weaker in soldiers.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "19:75:1"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:75:3"
+    },
+    {
+      "word_ar": "ٱل ضَّلَٰلَةِ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَلَٰلَة",
+      "ref": "19:75:5"
+    },
+    {
+      "word_ar": "فَ لْ يَمْدُدْ",
+      "transliteration": "",
+      "root": "مدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَدَّ",
+      "ref": "19:75:6"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنُ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "19:75:8"
+    },
+    {
+      "word_ar": "رَأَ وْا@",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "19:75:12"
+    },
+    {
+      "word_ar": "يُوعَدُ ونَ",
+      "transliteration": "",
+      "root": "وعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَعَدَ",
+      "ref": "19:75:14"
+    },
+    {
+      "word_ar": "ٱلْ عَذَابَ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "19:75:16"
+    },
+    {
+      "word_ar": "ٱل سَّاعَةَ",
+      "transliteration": "",
+      "root": "سوع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَاعَة",
+      "ref": "19:75:18"
+    },
+    {
+      "word_ar": "فَ سَ يَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "19:75:19"
+    },
+    {
+      "word_ar": "شَرٍّ",
+      "transliteration": "",
+      "root": "شرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرّ",
+      "ref": "19:75:22"
+    },
+    {
+      "word_ar": "وَ أَضْعَفُ",
+      "transliteration": "",
+      "root": "ضعف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضْعَف",
+      "ref": "19:75:24"
+    },
+    {
+      "word_ar": "جُندًا",
+      "transliteration": "",
+      "root": "جند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُند",
+      "ref": "19:75:25"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:75:1",
+    "19:75:2",
+    "19:75:3",
+    "19:75:4",
+    "19:75:5",
+    "19:75:6",
+    "19:75:7",
+    "19:75:8",
+    "19:75:9",
+    "19:75:10",
+    "19:75:11",
+    "19:75:12",
+    "19:75:13",
+    "19:75:14",
+    "19:75:15",
+    "19:75:16",
+    "19:75:17",
+    "19:75:18",
+    "19:75:19",
+    "19:75:20",
+    "19:75:21",
+    "19:75:22",
+    "19:75:23",
+    "19:75:24",
+    "19:75:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

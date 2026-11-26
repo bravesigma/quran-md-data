@@ -3,9 +3,9 @@
   "verse_key": "9:114",
   "surah_number": 9,
   "ayah_number": 114,
-  "surah_name_en": "Surah 9",
-  "surah_name_ar": "",
-  "page": 0,
+  "surah_name_en": "At-Tawbah",
+  "surah_name_ar": "التوبة",
+  "page": 205,
   "revelation_type": "Meccan",
   "revelation_order": 9,
   "arabic_text": "وَمَا كَانَ ٱسْتِغْفَارُ إِبْرَٰهِيمَ لِأَبِيهِ إِلَّا عَن مَّوْعِدَةٍ وَعَدَهَآ إِيَّاهُ فَلَمَّا تَبَيَّنَ لَهُۥٓ أَنَّهُۥ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ ۚ إِنَّ إِبْرَٰهِيمَ لَأَوَّٰهٌ حَلِيمٌ",
@@ -172,6 +172,16 @@
       "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
       "retrieval_date": "2026-11-26",
       "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
     }
   }
 }

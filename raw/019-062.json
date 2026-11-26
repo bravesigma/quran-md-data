@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:62",
+  "surah_number": 19,
+  "ayah_number": 62,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 309,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "لَّا يَسْمَعُونَ فِيهَا لَغْوًا إِلَّا سَلَـٰمًا ۖ وَلَهُمْ رِزْقُهُمْ فِيهَا بُكْرَةً وَعَشِيًّا",
+  "translations": {
+    "sahih_international": "They will not hear therein any ill speech - only [greetings of] peace - and they will have their provision therein, morning and afternoon.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَسْمَعُ ونَ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِعَ",
+      "ref": "19:62:2"
+    },
+    {
+      "word_ar": "لَغْوًا",
+      "transliteration": "",
+      "root": "لغو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَغْو",
+      "ref": "19:62:4"
+    },
+    {
+      "word_ar": "سَلَٰمًا",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَٰم",
+      "ref": "19:62:6"
+    },
+    {
+      "word_ar": "رِزْقُ هُمْ",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِزْق",
+      "ref": "19:62:8"
+    },
+    {
+      "word_ar": "بُكْرَةً",
+      "transliteration": "",
+      "root": "بكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُكْرَة",
+      "ref": "19:62:10"
+    },
+    {
+      "word_ar": "وَ عَشِيًّا",
+      "transliteration": "",
+      "root": "عشو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَشِىّ",
+      "ref": "19:62:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:62:1",
+    "19:62:2",
+    "19:62:3",
+    "19:62:4",
+    "19:62:5",
+    "19:62:6",
+    "19:62:7",
+    "19:62:8",
+    "19:62:9",
+    "19:62:10",
+    "19:62:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

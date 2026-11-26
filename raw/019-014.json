@@ -1,0 +1,121 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:14",
+  "surah_number": 19,
+  "ayah_number": 14,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 306,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "وَبَرًّۢا بِوَٰلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا",
+  "translations": {
+    "sahih_international": "And dutiful to his parents, and he was not a disobedient tyrant.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ بَرًّ[ا",
+      "transliteration": "",
+      "root": "برر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَرّ",
+      "ref": "19:14:1"
+    },
+    {
+      "word_ar": "بِ وَٰلِدَيْ هِ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰلِدَي",
+      "ref": "19:14:2"
+    },
+    {
+      "word_ar": "يَكُن",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:14:4"
+    },
+    {
+      "word_ar": "جَبَّارًا",
+      "transliteration": "",
+      "root": "جبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَبَّار",
+      "ref": "19:14:5"
+    },
+    {
+      "word_ar": "عَصِيًّا",
+      "transliteration": "",
+      "root": "عصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَصِيّ",
+      "ref": "19:14:6"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:14:1",
+    "19:14:2",
+    "19:14:3",
+    "19:14:4",
+    "19:14:5",
+    "19:14:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

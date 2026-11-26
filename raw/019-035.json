@@ -1,0 +1,161 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:35",
+  "surah_number": 19,
+  "ayah_number": 35,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 307,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "مَا كَانَ لِلَّهِ أَن يَتَّخِذَ مِن وَلَدٍ ۖ سُبْحَـٰنَهُۥٓ ۚ إِذَا قَضَىٰٓ أَمْرًا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+  "translations": {
+    "sahih_international": "It is not [befitting] for Allāh to take a son; exalted is He!<sup foot_note=196724>1</sup> When He decrees an affair, He only says to it, \"Be,\" and it is.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:35:2"
+    },
+    {
+      "word_ar": "لِ لَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "19:35:3"
+    },
+    {
+      "word_ar": "يَتَّخِذَ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "19:35:5"
+    },
+    {
+      "word_ar": "وَلَدٌ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلَد",
+      "ref": "19:35:7"
+    },
+    {
+      "word_ar": "سُبْحَٰنَ هُ,^",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُبْحَٰن",
+      "ref": "19:35:8"
+    },
+    {
+      "word_ar": "قَضَىٰ^",
+      "transliteration": "",
+      "root": "قضي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَضَىٰ^",
+      "ref": "19:35:10"
+    },
+    {
+      "word_ar": "أَمْرًا",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "19:35:11"
+    },
+    {
+      "word_ar": "يَقُولُ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "19:35:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:35:1",
+    "19:35:2",
+    "19:35:3",
+    "19:35:4",
+    "19:35:5",
+    "19:35:6",
+    "19:35:7",
+    "19:35:8",
+    "19:35:9",
+    "19:35:10",
+    "19:35:11",
+    "19:35:12",
+    "19:35:13",
+    "19:35:14",
+    "19:35:15",
+    "19:35:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

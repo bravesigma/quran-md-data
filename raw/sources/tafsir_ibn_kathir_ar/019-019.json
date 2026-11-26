@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:19": {
+    "id": 2269
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقال : <span class=\"red\">\" إنما أنا رسول ربك ليهب لك غلاما زكيا \"</span> .</p><p lang=\"ar\" class=\"ar \">هكذا قرأ أبو عمرو بن العلاء أحد مشهوري القراء .<span class=\"blue\"> وقرأ الآخرون :</span> <span class=\"arabic qpc-hafs\">( لأهب لك غلاما زكيا )</span> وكلا القراءتين له وجه حسن ، ومعنى صحيح ، وكل تستلزم الأخرى .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:89": {
+    "id": 2339
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( لقد جئتم )</span> أي : في قولكم هذا ، <span class=\"arabic qpc-hafs\">( شيئا إدا )</span> قال ابن عباس ، ومجاهد ، وقتادة ،<span class=\"blue\"> ومالك :</span> أي : عظيما .</p><p>ويقال : <span class=\"arabic qpc-hafs\">( إدا )</span> بكسر الهمزة وفتحها ، ومع مدها أيضا ، ثلاث لغات ، أشهرها الأولى .</p>"
+ }
+}

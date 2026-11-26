@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:71",
+  "surah_number": 19,
+  "ayah_number": 71,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 310,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "وَإِن مِّنكُمْ إِلَّا وَارِدُهَا ۚ كَانَ عَلَىٰ رَبِّكَ حَتْمًا مَّقْضِيًّا",
+  "translations": {
+    "sahih_international": "And there is none of you except he will come to it.<sup foot_note=196734>1</sup> This is upon your Lord an inevitability decreed.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَارِدُ هَا",
+      "transliteration": "",
+      "root": "ورد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَارِد",
+      "ref": "19:71:4"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:71:5"
+    },
+    {
+      "word_ar": "رَبِّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "19:71:7"
+    },
+    {
+      "word_ar": "حَتْمًا",
+      "transliteration": "",
+      "root": "حتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَتْم",
+      "ref": "19:71:8"
+    },
+    {
+      "word_ar": "مَّقْضِيًّا",
+      "transliteration": "",
+      "root": "قضي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّقْضِيّ",
+      "ref": "19:71:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:71:1",
+    "19:71:2",
+    "19:71:3",
+    "19:71:4",
+    "19:71:5",
+    "19:71:6",
+    "19:71:7",
+    "19:71:8",
+    "19:71:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

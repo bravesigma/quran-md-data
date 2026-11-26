@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:94": {
+    "id": 2344
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: لقد أحصى الرحمن خلقه كلهم، وعدَّهم عدّا، فلا يخفى عليه مبلغ جميعهم، وعرف عددهم، فلا يعزب عنه منهم أحد.</p>"
+ }
+}

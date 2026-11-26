@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:2": {
+    "id": 2252
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( ذكر رحمة ربك )</span> أي : هذا ذكر رحمة الله بعبده زكريا .</p><p>وقرأ يحيى بن يعمر <span class=\"red\">\" ذكر رحمة ربك عبده زكريا \"</span> .</p><p lang=\"ar\" class=\"ar \">و ) زكريا ) : يمد ويقصر قراءتان مشهورتان . وكان نبيا عظيما من أنبياء بني إسرائيل .<span class=\"blue\"> وفي صحيح البخاري :</span> أنه كان نجارا ،<span class=\"blue\"> أي :</span> كان يأكل من عمل يديه في النجارة .</p>"
+ }
+}

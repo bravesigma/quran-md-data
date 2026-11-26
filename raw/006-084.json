@@ -1,0 +1,156 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "6:84",
+  "surah_number": 6,
+  "ayah_number": 84,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 138,
+  "revelation_type": "Meccan",
+  "revelation_order": 6,
+  "arabic_text": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "translations": {
+    "sahih_international": "And We gave to him [i.e., Abraham] Isaac and Jacob - all [of them] We guided. And Noah, We guided before; and among his descendants, David and Solomon and Job and Joseph and Moses and Aaron. Thus do We reward the doers of good.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ وَهَبْ نَا",
+      "transliteration": "",
+      "root": "وهب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَهَبَ",
+      "ref": "6:84:1"
+    },
+    {
+      "word_ar": "كُلًّا",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "6:84:5"
+    },
+    {
+      "word_ar": "هَدَيْ نَا",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "6:84:6"
+    },
+    {
+      "word_ar": "قَبْلُ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "6:84:10"
+    },
+    {
+      "word_ar": "ذُرِّيَّتِ هِ.",
+      "transliteration": "",
+      "root": "ذرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُرِّيَّة",
+      "ref": "6:84:12"
+    },
+    {
+      "word_ar": "نَجْزِى",
+      "transliteration": "",
+      "root": "جزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَزَىٰ",
+      "ref": "6:84:20"
+    },
+    {
+      "word_ar": "ٱلْ مُحْسِنِينَ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُحْسِن",
+      "ref": "6:84:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "6:84:1",
+    "6:84:2",
+    "6:84:3",
+    "6:84:4",
+    "6:84:5",
+    "6:84:6",
+    "6:84:7",
+    "6:84:8",
+    "6:84:9",
+    "6:84:10",
+    "6:84:11",
+    "6:84:12",
+    "6:84:13",
+    "6:84:14",
+    "6:84:15",
+    "6:84:16",
+    "6:84:17",
+    "6:84:18",
+    "6:84:19",
+    "6:84:20",
+    "6:84:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

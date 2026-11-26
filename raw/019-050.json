@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:50",
+  "surah_number": 19,
+  "ayah_number": 50,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 308,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "وَوَهَبْنَا لَهُم مِّن رَّحْمَتِنَا وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ عَلِيًّا",
+  "translations": {
+    "sahih_international": "And We gave them of Our mercy, and We made for them a mention [i.e., reputation] of high honor.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ وَهَبْ نَا",
+      "transliteration": "",
+      "root": "وهب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَهَبَ",
+      "ref": "19:50:1"
+    },
+    {
+      "word_ar": "رَّحْمَتِ نَا",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَحْمَة",
+      "ref": "19:50:4"
+    },
+    {
+      "word_ar": "وَ جَعَلْ نَا",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "19:50:5"
+    },
+    {
+      "word_ar": "لِسَانَ",
+      "transliteration": "",
+      "root": "لسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لِسَان",
+      "ref": "19:50:7"
+    },
+    {
+      "word_ar": "صِدْقٌ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِدْق",
+      "ref": "19:50:8"
+    },
+    {
+      "word_ar": "عَلِيًّا",
+      "transliteration": "",
+      "root": "علو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيّ",
+      "ref": "19:50:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:50:1",
+    "19:50:2",
+    "19:50:3",
+    "19:50:4",
+    "19:50:5",
+    "19:50:6",
+    "19:50:7",
+    "19:50:8",
+    "19:50:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

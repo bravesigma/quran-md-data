@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "60:5": {
+    "id": 5155
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ربنا لا تجعلنا فتنة للذين كفروا )</span> قال مجاهد : معناه : لا تعذبنا بأيديهم ، ولا بعذاب من عندك ،<span class=\"blue\"> فيقولوا :</span> لو كان هؤلاء على حق ما أصابهم هذا . وكذا قال الضحاك .</p><p lang=\"ar\" class=\"ar \">وقال قتادة لا تظهرهم علينا فيفتتنوا بذلك ، يرون أنهم إنما ظهروا علينا لحق هم عليه . واختاره ابن جرير .</p><p>وقال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> لا تسلطهم علينا فيفتنونا .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( واغفر لنا ربنا إنك أنت العزيز الحكيم )</span> أي : واستر ذنوبنا عن غيرك ، واعف عنها فيما بيننا وبينك ، <span class=\"arabic qpc-hafs\">( إنك أنت العزيز الحكيم )</span> أي : الذي لا يضام من لاذ بجناحك ) الحكيم ) في أقوالك وأفعالك وشرعك وقدرك .</p>"
+ }
+}

@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "2:125",
+  "surah_number": 2,
+  "ayah_number": 125,
+  "surah_name_en": "Al-Baqarah",
+  "surah_name_ar": "البقرة",
+  "page": 19,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِـۧمَ مُصَلًّى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَـٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+  "translations": {
+    "sahih_international": "And [mention] when We made the House [i.e., the Kaʿbah] a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], \"Purify My House for those who perform ṭawāf<sup foot_note=195969>1</sup> and those who are staying [there] for worship and those who bow and prostrate [in prayer].\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "جَعَلْ نَا",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "2:125:2"
+    },
+    {
+      "word_ar": "ٱلْ بَيْتَ",
+      "transliteration": "",
+      "root": "بيت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْت",
+      "ref": "2:125:3"
+    },
+    {
+      "word_ar": "مَثَابَةً",
+      "transliteration": "",
+      "root": "ثوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَثَابَة",
+      "ref": "2:125:4"
+    },
+    {
+      "word_ar": "لِّ ل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "2:125:5"
+    },
+    {
+      "word_ar": "وَ أَمْنًا",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْن",
+      "ref": "2:125:6"
+    },
+    {
+      "word_ar": "وَ ٱتَّخِذُ وا@",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "2:125:7"
+    },
+    {
+      "word_ar": "مَّقَامِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَقَام",
+      "ref": "2:125:9"
+    },
+    {
+      "word_ar": "مُصَلًّى",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُصَلًّى",
+      "ref": "2:125:11"
+    },
+    {
+      "word_ar": "وَ عَهِدْ نَا^",
+      "transliteration": "",
+      "root": "عهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَهِدَ",
+      "ref": "2:125:12"
+    },
+    {
+      "word_ar": "طَهِّرَ ا",
+      "transliteration": "",
+      "root": "طهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَهَّرَ",
+      "ref": "2:125:17"
+    },
+    {
+      "word_ar": "لِ ل طَّا^ةِفِينَ",
+      "transliteration": "",
+      "root": "طوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَا^ةِف",
+      "ref": "2:125:19"
+    },
+    {
+      "word_ar": "وَ ٱلْ عَٰكِفِينَ",
+      "transliteration": "",
+      "root": "عكف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَاكِف",
+      "ref": "2:125:20"
+    },
+    {
+      "word_ar": "وَ ٱل رُّكَّعِ",
+      "transliteration": "",
+      "root": "ركع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاكِع",
+      "ref": "2:125:21"
+    },
+    {
+      "word_ar": "ٱل سُّجُودِ",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُّجُود",
+      "ref": "2:125:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "2:125:1",
+    "2:125:2",
+    "2:125:3",
+    "2:125:4",
+    "2:125:5",
+    "2:125:6",
+    "2:125:7",
+    "2:125:8",
+    "2:125:9",
+    "2:125:10",
+    "2:125:11",
+    "2:125:12",
+    "2:125:13",
+    "2:125:14",
+    "2:125:15",
+    "2:125:16",
+    "2:125:17",
+    "2:125:18",
+    "2:125:19",
+    "2:125:20",
+    "2:125:21",
+    "2:125:22"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

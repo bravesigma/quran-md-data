@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "2:141": {
+    "id": 148
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : تلك أمة قد خلت لها ما كسبت ولكم ما كسبتم ولا تسألون عما كانوا يعملونكررها لأنها تضمنت معنى التهديد والتخويف ، أي إذا كان أولئك الأنبياء على إمامتهم وفضلهم يجازون بكسبهم فأنتم أحرى ، فوجب التأكيد ، فلذلك كررها ."
+ }
+}

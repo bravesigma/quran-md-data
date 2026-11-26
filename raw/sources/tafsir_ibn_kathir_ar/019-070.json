@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:70": {
+    "id": 2320
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ثم لنحن أعلم بالذين هم أولى بها صليا )</span> <span class=\"red\">\" ثم \"</span> هاهنا لعطف الخبر على الخبر ، والمراد أنه تعالى أعلم بمن يستحق من العباد أن يصلى بنار جهنم ويخلد فيها ، وبمن يستحق تضعيف العذاب ،<span class=\"blue\"> كما قال في الآية المتقدمة :</span> <span class=\"arabic qpc-hafs\">( قال لكل ضعف ولكن لا تعلمون )</span></p>"
+ }
+}

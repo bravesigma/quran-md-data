@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:66": {
+    "id": 2316
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عن الإنسان أنه يتعجب ويستبعد إعادته بعد موته ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( وإن تعجب فعجب قولهم أئذا كنا ترابا أئنا لفي خلق جديد )</span> <span class=\"reference brown\">[ الرعد : 5 ]</span> ،<span class=\"blue\"> وقال :</span> <span class=\"arabic qpc-hafs\">( أولم ير الإنسان أنا خلقناه من نطفة فإذا هو خصيم مبين وضرب لنا مثلا ونسي خلقه قال من يحيي العظام وهي رميم قل يحييها الذي أنشأها أول مرة وهو بكل خلق عليم )</span> <span class=\"reference brown\">[ يس : 77 - 79 ]</span> ،<span class=\"blue\"> وقال هاهنا :</span> <span class=\"arabic qpc-hafs\">( ويقول الإنسان أئذا ما مت لسوف أخرج حيا)</span></p>"
+ }
+}

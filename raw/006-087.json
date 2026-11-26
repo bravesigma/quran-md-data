@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "6:87",
+  "surah_number": 6,
+  "ayah_number": 87,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 138,
+  "revelation_type": "Meccan",
+  "revelation_order": 6,
+  "arabic_text": "وَمِنْ ءَابَآئِهِمْ وَذُرِّيَّـٰتِهِمْ وَإِخْوَٰنِهِمْ ۖ وَٱجْتَبَيْنَـٰهُمْ وَهَدَيْنَـٰهُمْ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+  "translations": {
+    "sahih_international": "And [some] among their fathers and their descendants and their brothers - and We chose them and We guided them to a straight path.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَابَا^ةِ هِمْ",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^بَاا",
+      "ref": "6:87:2"
+    },
+    {
+      "word_ar": "وَ ذُرِّيَّٰتِ هِمْ",
+      "transliteration": "",
+      "root": "ذرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُرِّيَّٰت",
+      "ref": "6:87:3"
+    },
+    {
+      "word_ar": "وَ إِخْوَٰنِ هِمْ",
+      "transliteration": "",
+      "root": "اخو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخ",
+      "ref": "6:87:4"
+    },
+    {
+      "word_ar": "وَ ٱجْتَبَيْ نَٰ هُمْ",
+      "transliteration": "",
+      "root": "جبي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱجْتَبَىٰ",
+      "ref": "6:87:5"
+    },
+    {
+      "word_ar": "وَ هَدَيْ نَٰ هُمْ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "6:87:6"
+    },
+    {
+      "word_ar": "صِرَٰطٌ",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "6:87:8"
+    },
+    {
+      "word_ar": "مُّسْتَقِيمٌ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسْتَقِيم",
+      "ref": "6:87:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "6:87:1",
+    "6:87:2",
+    "6:87:3",
+    "6:87:4",
+    "6:87:5",
+    "6:87:6",
+    "6:87:7",
+    "6:87:8",
+    "6:87:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

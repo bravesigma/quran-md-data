@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "60:1",
+  "surah_number": 60,
+  "ayah_number": 1,
+  "surah_name_en": "Al-Mumtahanah",
+  "surah_name_ar": "الممتحنة",
+  "page": 549,
+  "revelation_type": "Meccan",
+  "revelation_order": 60,
+  "arabic_text": " يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَّخِذُوا۟ عَدُوِّى وَعَدُوَّكُمْ أَوْلِيَآءَ تُلْقُونَ إِلَيْهِم بِٱلْمَوَدَّةِ وَقَدْ كَفَرُوا۟ بِمَا جَآءَكُم مِّنَ ٱلْحَقِّ يُخْرِجُونَ ٱلرَّسُولَ وَإِيَّاكُمْ ۙ أَن تُؤْمِنُوا۟ بِٱللَّهِ رَبِّكُمْ إِن كُنتُمْ خَرَجْتُمْ جِهَـٰدًا فِى سَبِيلِى وَٱبْتِغَآءَ مَرْضَاتِى ۚ تُسِرُّونَ إِلَيْهِم بِٱلْمَوَدَّةِ وَأَنَا۠ أَعْلَمُ بِمَآ أَخْفَيْتُمْ وَمَآ أَعْلَنتُمْ ۚ وَمَن يَفْعَلْهُ مِنكُمْ فَقَدْ ضَلَّ سَوَآءَ ٱلسَّبِيلِ",
+  "translations": {
+    "sahih_international": "O you who have believed, do not take My enemies and your enemies as allies,<sup foot_note=197542>1</sup> extending to them affection while they have disbelieved in what came to you of the truth, having driven out the Prophet and yourselves [only] because you believe in Allāh, your Lord. If you have come out for jihād [i.e., fighting or striving] in My cause and seeking means to My approval, [take them not as friends]. You confide to them affection [i.e., instruction], but I am most knowing of what you have concealed and what you have declared. And whoever does it among you has certainly strayed from the soundness of the way.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "60:1:3"
+    },
+    {
+      "word_ar": "تَتَّخِذُ وا@",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "60:1:5"
+    },
+    {
+      "word_ar": "عَدُوِّ ى",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدُوّ",
+      "ref": "60:1:6"
+    },
+    {
+      "word_ar": "أَوْلِيَا^اَ",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "60:1:8"
+    },
+    {
+      "word_ar": "تُلْقُ ونَ",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْقَىٰ^",
+      "ref": "60:1:9"
+    },
+    {
+      "word_ar": "بِ ٱلْ مَوَدَّةِ",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوَدَّة",
+      "ref": "60:1:11"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "60:1:13"
+    },
+    {
+      "word_ar": "جَا^اَ كُم",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "60:1:15"
+    },
+    {
+      "word_ar": "ٱلْ حَقِّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "60:1:17"
+    },
+    {
+      "word_ar": "يُخْرِجُ ونَ",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "60:1:18"
+    },
+    {
+      "word_ar": "ٱل رَّسُولَ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "60:1:19"
+    },
+    {
+      "word_ar": "بِ ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "60:1:23"
+    },
+    {
+      "word_ar": "رَبِّ كُمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "60:1:24"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "60:1:26"
+    },
+    {
+      "word_ar": "جِهَٰدًا",
+      "transliteration": "",
+      "root": "جهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جِهَاد",
+      "ref": "60:1:28"
+    },
+    {
+      "word_ar": "سَبِيلِ ى",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "60:1:30"
+    },
+    {
+      "word_ar": "وَ ٱبْتِغَا^اَ",
+      "transliteration": "",
+      "root": "بغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْتِغَا^ا",
+      "ref": "60:1:31"
+    },
+    {
+      "word_ar": "مَرْضَاتِ ى",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَرْضَات",
+      "ref": "60:1:32"
+    },
+    {
+      "word_ar": "تُسِرُّ ونَ",
+      "transliteration": "",
+      "root": "سرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسَرَّ",
+      "ref": "60:1:33"
+    },
+    {
+      "word_ar": "أَعْلَمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْلَم",
+      "ref": "60:1:37"
+    },
+    {
+      "word_ar": "أَخْفَيْ تُمْ",
+      "transliteration": "",
+      "root": "خفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُخْفِىَ",
+      "ref": "60:1:39"
+    },
+    {
+      "word_ar": "أَعْلَن تُمْ",
+      "transliteration": "",
+      "root": "علن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْلَن",
+      "ref": "60:1:41"
+    },
+    {
+      "word_ar": "يَفْعَلْ هُ",
+      "transliteration": "",
+      "root": "فعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَعَلَ",
+      "ref": "60:1:43"
+    },
+    {
+      "word_ar": "ضَلَّ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَلَّ",
+      "ref": "60:1:46"
+    },
+    {
+      "word_ar": "سَوَا^اَ",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوَا^ا",
+      "ref": "60:1:47"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "60:1:1",
+    "60:1:2",
+    "60:1:3",
+    "60:1:4",
+    "60:1:5",
+    "60:1:6",
+    "60:1:7",
+    "60:1:8",
+    "60:1:9",
+    "60:1:10",
+    "60:1:11",
+    "60:1:12",
+    "60:1:13",
+    "60:1:14",
+    "60:1:15",
+    "60:1:16",
+    "60:1:17",
+    "60:1:18",
+    "60:1:19",
+    "60:1:20",
+    "60:1:21",
+    "60:1:22",
+    "60:1:23",
+    "60:1:24",
+    "60:1:25",
+    "60:1:26",
+    "60:1:27",
+    "60:1:28",
+    "60:1:29",
+    "60:1:30",
+    "60:1:31",
+    "60:1:32",
+    "60:1:33",
+    "60:1:34",
+    "60:1:35",
+    "60:1:36",
+    "60:1:37",
+    "60:1:38",
+    "60:1:39",
+    "60:1:40",
+    "60:1:41",
+    "60:1:42",
+    "60:1:43",
+    "60:1:44",
+    "60:1:45",
+    "60:1:46",
+    "60:1:47",
+    "60:1:48"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

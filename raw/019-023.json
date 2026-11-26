@@ -1,0 +1,168 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:23",
+  "surah_number": 19,
+  "ayah_number": 23,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 306,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "فَأَجَآءَهَا ٱلْمَخَاضُ إِلَىٰ جِذْعِ ٱلنَّخْلَةِ قَالَتْ يَـٰلَيْتَنِى مِتُّ قَبْلَ هَـٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا",
+  "translations": {
+    "sahih_international": "And the pains of childbirth drove her to the trunk of a palm tree. She said, \"Oh, I wish I had died before this and was in oblivion, forgotten.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ أَجَا^اَ هَا",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "19:23:1"
+    },
+    {
+      "word_ar": "ٱلْ مَخَاضُ",
+      "transliteration": "",
+      "root": "مخض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَخَاض",
+      "ref": "19:23:2"
+    },
+    {
+      "word_ar": "جِذْعِ",
+      "transliteration": "",
+      "root": "جذع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جِذْع",
+      "ref": "19:23:4"
+    },
+    {
+      "word_ar": "ٱل نَّخْلَةِ",
+      "transliteration": "",
+      "root": "نخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّخْلَة",
+      "ref": "19:23:5"
+    },
+    {
+      "word_ar": "قَالَتْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "19:23:6"
+    },
+    {
+      "word_ar": "مِ تُّ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّاتَ",
+      "ref": "19:23:8"
+    },
+    {
+      "word_ar": "قَبْلَ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "19:23:9"
+    },
+    {
+      "word_ar": "وَ كُن تُ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:23:11"
+    },
+    {
+      "word_ar": "نَسْيًا",
+      "transliteration": "",
+      "root": "نسي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَسْي",
+      "ref": "19:23:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:23:1",
+    "19:23:2",
+    "19:23:3",
+    "19:23:4",
+    "19:23:5",
+    "19:23:6",
+    "19:23:7",
+    "19:23:8",
+    "19:23:9",
+    "19:23:10",
+    "19:23:11",
+    "19:23:12",
+    "19:23:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

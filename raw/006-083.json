@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "6:83",
+  "surah_number": 6,
+  "ayah_number": 83,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 138,
+  "revelation_type": "Meccan",
+  "revelation_order": 6,
+  "arabic_text": "وَتِلْكَ حُجَّتُنَآ ءَاتَيْنَـٰهَآ إِبْرَٰهِيمَ عَلَىٰ قَوْمِهِۦ ۚ نَرْفَعُ دَرَجَـٰتٍ مَّن نَّشَآءُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌ",
+  "translations": {
+    "sahih_international": "And that was Our [conclusive] argument which We gave Abraham against his people. We raise by degrees whom We will. Indeed, your Lord is Wise and Knowing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "حُجَّتُ نَا^",
+      "transliteration": "",
+      "root": "حجج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حُجَّة",
+      "ref": "6:83:2"
+    },
+    {
+      "word_ar": "اَاتَيْ نَٰ هَا^",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "6:83:3"
+    },
+    {
+      "word_ar": "قَوْمِ هِ.",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "6:83:6"
+    },
+    {
+      "word_ar": "نَرْفَعُ",
+      "transliteration": "",
+      "root": "رفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَفَعَ",
+      "ref": "6:83:7"
+    },
+    {
+      "word_ar": "دَرَجَٰتٌ",
+      "transliteration": "",
+      "root": "درج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَرَجَة",
+      "ref": "6:83:8"
+    },
+    {
+      "word_ar": "نَّشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "6:83:10"
+    },
+    {
+      "word_ar": "رَبَّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "6:83:12"
+    },
+    {
+      "word_ar": "حَكِيمٍ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكِيم",
+      "ref": "6:83:13"
+    },
+    {
+      "word_ar": "عَلِيمٍ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "6:83:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "6:83:1",
+    "6:83:2",
+    "6:83:3",
+    "6:83:4",
+    "6:83:5",
+    "6:83:6",
+    "6:83:7",
+    "6:83:8",
+    "6:83:9",
+    "6:83:10",
+    "6:83:11",
+    "6:83:12",
+    "6:83:13",
+    "6:83:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

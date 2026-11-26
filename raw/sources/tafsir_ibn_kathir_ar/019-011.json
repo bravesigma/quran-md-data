@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:11": {
+    "id": 2261
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ولهذا قال في هذه الآية الكريمة : <span class=\"arabic qpc-hafs\">( فخرج على قومه من المحراب )</span> أي : الذي بشر فيه بالولد ، <span class=\"arabic qpc-hafs\">( فأوحى إليهم )</span> أي : أشار إشارة خفية سريعة : <span class=\"arabic qpc-hafs\">( أن سبحوا بكرة وعشيا )</span> أي : موافقة له فيما أمر به في هذه الأيام الثلاثة زيادة على أعماله ، وشكرا لله على ما أولاه .</p><p>قال مجاهد : <span class=\"arabic qpc-hafs\">( فأوحى إليهم )</span> أي : أشار . وبه قال وهب ، وقتادة .</p><p>وقال مجاهد في رواية عنه : <span class=\"arabic qpc-hafs\">( فأوحى إليهم )</span> أي : كتب لهم في الأرض ، كذا قال السدي .</p>"
+ }
+}

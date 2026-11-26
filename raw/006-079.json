@@ -1,0 +1,137 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "6:79",
+  "surah_number": 6,
+  "ayah_number": 79,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 137,
+  "revelation_type": "Meccan",
+  "revelation_order": 6,
+  "arabic_text": "إِنِّى وَجَّهْتُ وَجْهِىَ لِلَّذِى فَطَرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ حَنِيفًا ۖ وَمَآ أَنَا۠ مِنَ ٱلْمُشْرِكِينَ",
+  "translations": {
+    "sahih_international": "Indeed, I have turned my face [i.e., self] toward He who created the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allāh.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَجَّهْ تُ",
+      "transliteration": "",
+      "root": "وجه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَّهْ",
+      "ref": "6:79:2"
+    },
+    {
+      "word_ar": "فَطَرَ",
+      "transliteration": "",
+      "root": "فطر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَطَرَ",
+      "ref": "6:79:5"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "6:79:6"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَرْضَ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "6:79:7"
+    },
+    {
+      "word_ar": "حَنِيفًا",
+      "transliteration": "",
+      "root": "حنف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَنِيف",
+      "ref": "6:79:8"
+    },
+    {
+      "word_ar": "ٱلْ مُشْرِكِينَ",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُشْرِك",
+      "ref": "6:79:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "6:79:1",
+    "6:79:2",
+    "6:79:3",
+    "6:79:4",
+    "6:79:5",
+    "6:79:6",
+    "6:79:7",
+    "6:79:8",
+    "6:79:9",
+    "6:79:10",
+    "6:79:11",
+    "6:79:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

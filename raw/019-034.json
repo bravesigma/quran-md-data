@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:34",
+  "surah_number": 19,
+  "ayah_number": 34,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 307,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "ذَٰلِكَ عِيسَى ٱبْنُ مَرْيَمَ ۚ قَوْلَ ٱلْحَقِّ ٱلَّذِى فِيهِ يَمْتَرُونَ",
+  "translations": {
+    "sahih_international": "That is Jesus, the son of Mary - the word of truth about which they are in dispute.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱبْنُ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْن",
+      "ref": "19:34:3"
+    },
+    {
+      "word_ar": "قَوْلَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "19:34:5"
+    },
+    {
+      "word_ar": "ٱلْ حَقِّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "19:34:6"
+    },
+    {
+      "word_ar": "يَمْتَرُ ونَ",
+      "transliteration": "",
+      "root": "مري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَمْتَرُ",
+      "ref": "19:34:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:34:1",
+    "19:34:2",
+    "19:34:3",
+    "19:34:4",
+    "19:34:5",
+    "19:34:6",
+    "19:34:7",
+    "19:34:8",
+    "19:34:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

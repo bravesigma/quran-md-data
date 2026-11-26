@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:3": {
+    "id": 2253
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إذ نادى ربه نداء خفيا )</span> : قال بعض المفسرين : إنما أخفى دعاءه ، لئلا ينسب في طلب الولد إلى الرعونة لكبره . حكاه الماوردي .</p><p lang=\"ar\" class=\"ar \">وقال آخرون : إنما أخفاه لأنه أحب إلى الله . كما قال قتادة في هذه الآية <span class=\"arabic qpc-hafs\">( إذ نادى ربه نداء خفيا )</span> : إن الله يعلم القلب التقي ، ويسمع الصوت الخفي .</p><p lang=\"ar\" class=\"ar \">وقال بعض السلف : قام من الليل ، عليه السلام ، وقد نام أصحابه ،<span class=\"blue\"> فجعل يهتف بربه يقول خفية :</span> يا رب ، يا رب ،<span class=\"blue\"> يا رب فقال الله :</span> لبيك ، لبيك ، لبيك .</p>"
+ }
+}

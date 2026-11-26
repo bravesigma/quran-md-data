@@ -1,0 +1,161 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "6:90",
+  "surah_number": 6,
+  "ayah_number": 90,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 138,
+  "revelation_type": "Meccan",
+  "revelation_order": 6,
+  "arabic_text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ هَدَى ٱللَّهُ ۖ فَبِهُدَىٰهُمُ ٱقْتَدِهْ ۗ قُل لَّآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا ۖ إِنْ هُوَ إِلَّا ذِكْرَىٰ لِلْعَـٰلَمِينَ",
+  "translations": {
+    "sahih_international": "Those are the ones whom Allāh has guided, so from their guidance take an example. Say, \"I ask of you for it [i.e., this message] no payment. It is not but a reminder for the worlds.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "هَدَى",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "6:90:3"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "6:90:4"
+    },
+    {
+      "word_ar": "ٱقْتَدِهْ",
+      "transliteration": "",
+      "root": "قدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱقْتَدِهْ",
+      "ref": "6:90:6"
+    },
+    {
+      "word_ar": "قُل",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "6:90:7"
+    },
+    {
+      "word_ar": "أَسْ_#َلُ كُمْ",
+      "transliteration": "",
+      "root": "سال",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَأَلَ",
+      "ref": "6:90:9"
+    },
+    {
+      "word_ar": "أَجْرًا",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "6:90:11"
+    },
+    {
+      "word_ar": "ذِكْرَىٰ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذِكْرَىٰ",
+      "ref": "6:90:15"
+    },
+    {
+      "word_ar": "لِ لْ عَٰلَمِينَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَٰلَمِين",
+      "ref": "6:90:16"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "6:90:1",
+    "6:90:2",
+    "6:90:3",
+    "6:90:4",
+    "6:90:5",
+    "6:90:6",
+    "6:90:7",
+    "6:90:8",
+    "6:90:9",
+    "6:90:10",
+    "6:90:11",
+    "6:90:12",
+    "6:90:13",
+    "6:90:14",
+    "6:90:15",
+    "6:90:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

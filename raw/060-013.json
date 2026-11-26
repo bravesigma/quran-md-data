@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "60:13",
+  "surah_number": 60,
+  "ayah_number": 13,
+  "surah_name_en": "Al-Mumtahanah",
+  "surah_name_ar": "الممتحنة",
+  "page": 551,
+  "revelation_type": "Meccan",
+  "revelation_order": 60,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَوَلَّوْا۟ قَوْمًا غَضِبَ ٱللَّهُ عَلَيْهِمْ قَدْ يَئِسُوا۟ مِنَ ٱلْـَٔاخِرَةِ كَمَا يَئِسَ ٱلْكُفَّارُ مِنْ أَصْحَـٰبِ ٱلْقُبُورِ",
+  "translations": {
+    "sahih_international": "O you who have believed, do not make allies of a people with whom Allāh has become angry. They have despaired of [reward in] the Hereafter just as the disbelievers have despaired of [meeting] the companions [i.e., inhabitants] of the graves.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "60:13:3"
+    },
+    {
+      "word_ar": "تَتَوَلَّ وْا@",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَلَّىٰ",
+      "ref": "60:13:5"
+    },
+    {
+      "word_ar": "قَوْمًا",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "60:13:6"
+    },
+    {
+      "word_ar": "غَضِبَ",
+      "transliteration": "",
+      "root": "غضب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَضِبَ",
+      "ref": "60:13:7"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "60:13:8"
+    },
+    {
+      "word_ar": "يَةِسُ وا@",
+      "transliteration": "",
+      "root": "ياس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَةِسَ",
+      "ref": "60:13:11"
+    },
+    {
+      "word_ar": "ٱلْ اَاخِرَةِ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خِر",
+      "ref": "60:13:13"
+    },
+    {
+      "word_ar": "ٱلْ كُفَّارُ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَافِر",
+      "ref": "60:13:16"
+    },
+    {
+      "word_ar": "أَصْحَٰبِ",
+      "transliteration": "",
+      "root": "صحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْحَٰب",
+      "ref": "60:13:18"
+    },
+    {
+      "word_ar": "ٱلْ قُبُورِ",
+      "transliteration": "",
+      "root": "قبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْر",
+      "ref": "60:13:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "60:13:1",
+    "60:13:2",
+    "60:13:3",
+    "60:13:4",
+    "60:13:5",
+    "60:13:6",
+    "60:13:7",
+    "60:13:8",
+    "60:13:9",
+    "60:13:10",
+    "60:13:11",
+    "60:13:12",
+    "60:13:13",
+    "60:13:14",
+    "60:13:15",
+    "60:13:16",
+    "60:13:17",
+    "60:13:18",
+    "60:13:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

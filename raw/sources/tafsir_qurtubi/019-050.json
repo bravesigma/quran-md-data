@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:50": {
+    "id": 2300
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وقوله :  وجعلنا لهم لسان صدق عليا أي أثنينا عليهم ثناء حسنا ؛ لأن جميع الملل تحسن الثناء عليهم . واللسان يذكر ويؤنث ؛ وقد تقدم ."
+ }
+}

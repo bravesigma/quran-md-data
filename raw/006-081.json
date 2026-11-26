@@ -1,0 +1,197 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "6:81",
+  "surah_number": 6,
+  "ayah_number": 81,
+  "surah_name_en": "Al-An'am",
+  "surah_name_ar": "الأنعام",
+  "page": 137,
+  "revelation_type": "Meccan",
+  "revelation_order": 6,
+  "arabic_text": "وَكَيْفَ أَخَافُ مَآ أَشْرَكْتُمْ وَلَا تَخَافُونَ أَنَّكُمْ أَشْرَكْتُم بِٱللَّهِ مَا لَمْ يُنَزِّلْ بِهِۦ عَلَيْكُمْ سُلْطَـٰنًا ۚ فَأَىُّ ٱلْفَرِيقَيْنِ أَحَقُّ بِٱلْأَمْنِ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+  "translations": {
+    "sahih_international": "And how should I fear what you associate while you do not fear that you have associated with Allāh that for which He has not sent down to you any authority? So which of the two parties has more right to security, if you should know?\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ كَيْفَ",
+      "transliteration": "",
+      "root": "كيف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَيْف",
+      "ref": "6:81:1"
+    },
+    {
+      "word_ar": "أَخَافُ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "6:81:2"
+    },
+    {
+      "word_ar": "أَشْرَكْ تُمْ",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْرَكَ",
+      "ref": "6:81:4"
+    },
+    {
+      "word_ar": "بِ ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "6:81:9"
+    },
+    {
+      "word_ar": "يُنَزِّلْ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "6:81:12"
+    },
+    {
+      "word_ar": "سُلْطَٰنًا",
+      "transliteration": "",
+      "root": "سلط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُلْطَٰن",
+      "ref": "6:81:15"
+    },
+    {
+      "word_ar": "ٱلْ فَرِيقَيْنِ",
+      "transliteration": "",
+      "root": "فرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَرِيق",
+      "ref": "6:81:17"
+    },
+    {
+      "word_ar": "أَحَقُّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحَقّ",
+      "ref": "6:81:18"
+    },
+    {
+      "word_ar": "بِ ٱلْ أَمْنِ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْن",
+      "ref": "6:81:19"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "6:81:21"
+    },
+    {
+      "word_ar": "تَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "6:81:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "6:81:1",
+    "6:81:2",
+    "6:81:3",
+    "6:81:4",
+    "6:81:5",
+    "6:81:6",
+    "6:81:7",
+    "6:81:8",
+    "6:81:9",
+    "6:81:10",
+    "6:81:11",
+    "6:81:12",
+    "6:81:13",
+    "6:81:14",
+    "6:81:15",
+    "6:81:16",
+    "6:81:17",
+    "6:81:18",
+    "6:81:19",
+    "6:81:20",
+    "6:81:21",
+    "6:81:22"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:20": {
+    "id": 2270
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قالت أنى يكون لي غلام ولم يمسسني بشر ولم أك بغيا )</span> أي : فتعجبت مريم من هذا وقالت : كيف يكون لي غلام ؟<span class=\"blue\"> أي :</span> على أي صفة يوجد هذا الغلام مني ، ولست بذات زوج ،<span class=\"blue\"> ولا يتصور مني الفجور ; ولهذا قالت :</span> <span class=\"arabic qpc-hafs\">( ولم يمسسني بشر ولم أك بغيا )</span> والبغي : هي الزانية; ولهذا جاء في الحديث : نهي عن مهر البغي .</p>"
+ }
+}

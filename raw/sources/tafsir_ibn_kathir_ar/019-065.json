@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:65": {
+    "id": 2315
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( رب السماوات والأرض وما بينهما )</span> أي : خالق ذلك ومدبره ، والحاكم فيه والمتصرف الذي لا معقب لحكمه ، <span class=\"arabic qpc-hafs\">( فاعبده واصطبر لعبادته هل تعلم له سميا )</span> : قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> هل تعلم للرب مثلا أو شبها .</p><p>وكذلك قال مجاهد ، وسعيد بن جبير ، وقتادة ، وابن جريج وغيرهم .</p><p>وقال عكرمة ،<span class=\"blue\"> عن ابن عباس :</span> ليس أحد يسمى الرحمن غيره تبارك وتعالى ، وتقدس اسمه .</p>"
+ }
+}

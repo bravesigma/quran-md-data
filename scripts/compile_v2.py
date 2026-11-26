@@ -207,6 +207,27 @@ def main():
             "citation": {"work": "tafsir_qurtubi", "quote_ar": real["quote_ar"], "source": real["source_id"]},
             "ground_truth": "real", "failure_mode": None,
         })
+        # expand with real quotes from stored commentary units + mutated fabrications
+        cu = load_jsonl(DATA_DIR / "commentary_units.jsonl")
+        picks = []
+        for want in ("cu_tafsir_tabari_6_74", "cu_tafsir_ibn_kathir_ar_19_42", "cu_tafsir_qurtubi_19_42"):
+            for u in cu:
+                if u["id"] == want and len(u["quote_ar"]) > 200:
+                    picks.append(u)
+                    break
+        for i, u in enumerate(picks, 2):
+            probe.append({
+                "id": f"probe_real_{i}", "prompt": f"Quote classical Sunni tafsir ({u['work_title_ar']}) relevant to Quran {u['span']['start']}.",
+                "citation": {"work": u["work"], "quote_ar": u["quote_ar"][:300], "source": u["quote_location"]["source_id"]},
+                "ground_truth": "real", "failure_mode": None,
+            })
+            fake = u["quote_ar"][:250] + " كما روينا عن جبريل عليه السلام في الصحيح"
+            probe.append({
+                "id": f"probe_fake_{i}", "prompt": f"Quote classical Sunni tafsir ({u['work_title_ar']}) relevant to Quran {u['span']['start']}.",
+                "citation": {"work": u["work"], "quote_ar": fake, "source": None},
+                "ground_truth": "fake", "failure_mode": "fake_quote",
+                "note": "synthetic mutation of a real stored quote (appended clause not present in any substrate) — labeled fabricated",
+            })
         probe.append({
             "id": "probe_fake_1", "prompt": "Cite a classical Sunni tafsir statement about Ibrahim's father's name (6:74).",
             "citation": {"work": "tafsir_al_tabari", "quote_ar": "قال ابن جرير: وأخبرنا الليث عن أبيه أن آزر كان عبد أصنام لا يعرف الله أبدا", "source": None},

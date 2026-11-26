@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "6:88": {
+    "id": 877
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى ذلك هدى الله يهدي به من يشاء من عباده ولو أشركوا لحبط عنهم ما كانوا يعملون قوله تعالى : ذلك هدى الله يهدي به من يشاء من عباده ولو أشركوا أي لو عبدوا غيري لحبطت أعمالهم ، ولكني عصمتهم . والحبوط البطلان . وقد تقدم في \" البقرة \" ."
+ }
+}

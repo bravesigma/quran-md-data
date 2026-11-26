@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:25": {
+    "id": 2275
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وهزي إليك بجذع النخلة )</span> أي : وخذي إليك بجذع النخلة .<span class=\"blue\"> قيل :</span> كانت يابسة ، قاله ابن عباس .<span class=\"blue\"> وقيل :</span> مثمرة .<span class=\"blue\"> قال مجاهد :</span> كانت عجوة . وقال الثوري ،<span class=\"blue\"> عن أبي داود نفيع الأعمى :</span> كانت صرفانة</p><p lang=\"ar\" class=\"ar \">والظاهر أنها كانت شجرة ، ولكن لم تكن في إبان ثمرها ، قاله وهب بن منبه ; ولهذا امتن عليها بذلك ، أن جعل عندها طعاما وشرابا ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( تساقط عليك رطبا جنيا)</span></p>"
+ }
+}

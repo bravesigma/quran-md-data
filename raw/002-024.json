@@ -3,8 +3,8 @@
   "verse_key": "2:24",
   "surah_number": 2,
   "ayah_number": 24,
-  "surah_name_en": "Surah 2",
-  "surah_name_ar": "",
+  "surah_name_en": "Al-Baqarah",
+  "surah_name_ar": "البقرة",
   "page": 4,
   "revelation_type": "Meccan",
   "revelation_order": 2,
@@ -125,6 +125,11 @@
       "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
       "retrieval_date": "2026-11-26",
       "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
     }
   },
   "words": [

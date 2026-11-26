@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:50": {
+    "id": 2300
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ووهبنا لهم من رحمتنا وجعلنا لهم لسان صدق عليا )</span> : قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> يعني الثناء الحسن . وكذا قال السدي ، ومالك بن أنس .</p><p lang=\"ar\" class=\"ar \">وقال ابن جرير : إنما قال : <span class=\"arabic qpc-hafs\">( عليا )</span> ; لأن جميع الملل والأديان يثنون عليهم ويمدحونهم ، صلوات الله وسلامه عليهم أجمعين .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "60:5": {
+    "id": 5155
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ربنا لا تجعلنا فتنة للذين كفروا أي لا تظهر عدونا علينا فيظنوا أنهم على حق فيفتتنوا بذلك . وقيل : لا تسلطهم علينا فيفتنونا ويعذبونا .واغفر لنا ربنا إنك أنت العزيز الحكيم"
+ }
+}

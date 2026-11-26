@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:80": {
+    "id": 2330
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ونرثه ما يقول )</span> أي : من مال وولد ، نسلبه منه ،<span class=\"blue\"> عكس ما قال :</span> إنه يؤتى في الدار الآخرة مالا وولدا ، زيادة على الذي له في الدنيا; بل في الآخرة يسلب من الذي كان له في الدنيا ،<span class=\"blue\"> ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( ويأتينا فردا )</span> أي : من المال والولد .</p><p>قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( ونرثه ما يقول )</span> ،<span class=\"blue\"> قال :</span> نرثه</p><p>وقال مجاهد : <span class=\"arabic qpc-hafs\">( ونرثه ما يقول )</span> : ماله وولده ، وذلك الذي قال العاص بن وائل .</p><p lang=\"ar\" class=\"ar \">وقال عبد الرزاق ، عن معمر ،<span class=\"blue\"> عن قتادة :</span> <span class=\"arabic qpc-hafs\">( ونرثه ما يقول )</span> قال : ما عنده ،<span class=\"blue\"> وهو قوله :</span> <span class=\"arabic qpc-hafs\">( لأوتين مالا وولدا )</span> وفي حرف ابن مسعود : <span class=\"red\">\" ونرثه ما عنده \"</span> .</p><p>وقال قتادة : <span class=\"arabic qpc-hafs\">( ويأتينا فردا )</span> : لا مال له ، ولا ولد .</p><p lang=\"ar\" class=\"ar \">وقال عبد الرحمن بن زيد بن أسلم : <span class=\"arabic qpc-hafs\">( ونرثه ما يقول )</span> قال : ما جمع من الدنيا ، وما عمل فيها ،<span class=\"blue\"> قال :</span> <span class=\"arabic qpc-hafs\">( ويأتينا فردا )</span> قال : فردا من ذلك ، لا يتبعه قليل ولا كثير .</p>"
+ }
+}

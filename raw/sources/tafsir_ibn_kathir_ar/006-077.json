@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "6:77": {
+    "id": 866
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فلما رأى القمر بازغا )</span> أي : طالعا <span class=\"arabic qpc-hafs\">( قال هذا ربي فلما أفل قال لئن لم يهدني ربي لأكونن من القوم الضالين)</span></p>"
+ }
+}

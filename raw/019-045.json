@@ -3,9 +3,9 @@
   "verse_key": "19:45",
   "surah_number": 19,
   "ayah_number": 45,
-  "surah_name_en": "Surah 19",
-  "surah_name_ar": "",
-  "page": 0,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 308,
   "revelation_type": "Meccan",
   "revelation_order": 19,
   "arabic_text": "يَـٰٓأَبَتِ إِنِّىٓ أَخَافُ أَن يَمَسَّكَ عَذَابٌ مِّنَ ٱلرَّحْمَـٰنِ فَتَكُونَ لِلشَّيْطَـٰنِ وَلِيًّا",
@@ -141,6 +141,16 @@
       "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
       "retrieval_date": "2026-11-26",
       "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
     }
   }
 }

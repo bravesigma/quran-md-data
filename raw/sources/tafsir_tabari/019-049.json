@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:49": {
+    "id": 2299
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: فلما اعتزل إبراهيم قومه وعبادة ما كانوا يعبدون من دون الله من الأوثان آنسنا وحشته من فراقهم، وأبدلناه منهم بمن هو خير منهم وأكرم على الله منهم، فوهبنا له ابنه إسحاق، وابن ابنه يعقوب بن إسحاق <span class=\"arabic qpc-hafs green\">( وَكُلا جَعَلْنَا نَبِيًّا )</span> فوحد، ولم يقل أنبياء، لتوحيد لفظ كلّ.</p>"
+ }
+}

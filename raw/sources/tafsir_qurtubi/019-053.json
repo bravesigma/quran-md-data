@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:53": {
+    "id": 2303
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ووهبنا له من رحمتنا أخاه هارون نبيا وذلك حين سأل فقال : واجعل لي وزيرا من أهلي هارون أخي"
+ }
+}

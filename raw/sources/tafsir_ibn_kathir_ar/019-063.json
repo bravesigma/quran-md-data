@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:63": {
+    "id": 2313
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله تعالى <span class=\"arabic qpc-hafs\">( تلك الجنة التي نورث من عبادنا من كان تقيا )</span> أي : هذه الجنة التي وصفنا بهذه الصفات العظيمة هي التي نورثها عبادنا المتقين ، وهم المطيعون لله - عز وجل - في السراء والضراء ، والكاظمون الغيظ والعافون عن الناس ،<span class=\"blue\"> وكما قال تعالى في أول سورة المؤمنين :</span> <span class=\"arabic qpc-hafs\">(قد أفلح المؤمنون الذين هم في صلاتهم خاشعون )</span> إلى أن قال : <span class=\"arabic qpc-hafs\">( أولئك هم الوارثون الذين يرثون الفردوس هم فيها خالدون )</span> <span class=\"reference brown\">[ المؤمنون : 1 - 11 ]</span></p>"
+ }
+}

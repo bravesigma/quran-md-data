@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "2:127",
+  "surah_number": 2,
+  "ayah_number": 127,
+  "surah_name_en": "Al-Baqarah",
+  "surah_name_ar": "البقرة",
+  "page": 20,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَـٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "translations": {
+    "sahih_international": "And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed, You are the Hearing,<sup foot_note=195971>1</sup> the Knowing.<sup foot_note=195970>2</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَرْفَعُ",
+      "transliteration": "",
+      "root": "رفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَفَعَ",
+      "ref": "2:127:2"
+    },
+    {
+      "word_ar": "ٱلْ قَوَاعِدَ",
+      "transliteration": "",
+      "root": "قعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوَاعِد",
+      "ref": "2:127:4"
+    },
+    {
+      "word_ar": "ٱلْ بَيْتِ",
+      "transliteration": "",
+      "root": "بيت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْت",
+      "ref": "2:127:6"
+    },
+    {
+      "word_ar": "رَبَّ نَا",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "2:127:8"
+    },
+    {
+      "word_ar": "تَقَبَّلْ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَقَبَّلَ",
+      "ref": "2:127:9"
+    },
+    {
+      "word_ar": "ٱل سَّمِيعُ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِيع",
+      "ref": "2:127:13"
+    },
+    {
+      "word_ar": "ٱلْ عَلِيمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "2:127:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "2:127:1",
+    "2:127:2",
+    "2:127:3",
+    "2:127:4",
+    "2:127:5",
+    "2:127:6",
+    "2:127:7",
+    "2:127:8",
+    "2:127:9",
+    "2:127:10",
+    "2:127:11",
+    "2:127:12",
+    "2:127:13",
+    "2:127:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

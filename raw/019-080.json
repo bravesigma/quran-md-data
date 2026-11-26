@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:80",
+  "surah_number": 19,
+  "ayah_number": 80,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 311,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "وَنَرِثُهُۥ مَا يَقُولُ وَيَأْتِينَا فَرْدًا",
+  "translations": {
+    "sahih_international": "And We will inherit him [in] what he mentions,<sup foot_note=196737>1</sup> and he will come to Us alone.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ نَرِثُ هُ,",
+      "transliteration": "",
+      "root": "ورث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَرِثَ",
+      "ref": "19:80:1"
+    },
+    {
+      "word_ar": "يَقُولُ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "19:80:3"
+    },
+    {
+      "word_ar": "وَ يَأْتِي نَا",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "19:80:4"
+    },
+    {
+      "word_ar": "فَرْدًا",
+      "transliteration": "",
+      "root": "فرد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَرْد",
+      "ref": "19:80:5"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:80:1",
+    "19:80:2",
+    "19:80:3",
+    "19:80:4",
+    "19:80:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

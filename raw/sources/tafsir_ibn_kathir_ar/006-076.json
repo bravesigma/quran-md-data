@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "6:76": {
+    "id": 865
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فلما جن عليه الليل )</span> أي : تغشاه وستره <span class=\"arabic qpc-hafs\">( رأى كوكبا )</span> أي : نجما <span class=\"arabic qpc-hafs\">( قال هذا ربي فلما أفل )</span> أي : غاب .<span class=\"blue\"> قال محمد بن إسحاق بن يسار :</span> <span class=\"red\">\" الأفول \"</span> الذهاب .<span class=\"blue\"> وقال ابن جرير :</span> يقال : أفل النجم يأفل ويأفل أفولا وأفلا إذا غاب ، ومنه قول ذي الرمة .</p><p>مصابيح ليست باللواتي تقودها نجوم ، ولا بالآفلات الدوالك</p><p>ويقال : أين أفلت عنا؟<span class=\"blue\"> بمعنى :</span> أين غبت عنا؟</p><p>قال : <span class=\"arabic qpc-hafs\">( قال لا أحب الآفلين )</span> قال قتادة : علم أن ربه دائم لا يزول</p>"
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "60:8",
+  "surah_number": 60,
+  "ayah_number": 8,
+  "surah_name_en": "Al-Mumtahanah",
+  "surah_name_ar": "الممتحنة",
+  "page": 550,
+  "revelation_type": "Meccan",
+  "revelation_order": 60,
+  "arabic_text": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَـٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَـٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+  "translations": {
+    "sahih_international": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَنْهَىٰ كُمُ",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَىٰ",
+      "ref": "60:8:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "60:8:3"
+    },
+    {
+      "word_ar": "يُقَٰتِلُ و كُمْ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "60:8:7"
+    },
+    {
+      "word_ar": "ٱل دِّينِ",
+      "transliteration": "",
+      "root": "دين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دِين",
+      "ref": "60:8:9"
+    },
+    {
+      "word_ar": "يُخْرِجُ و كُم",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "60:8:11"
+    },
+    {
+      "word_ar": "دِيَٰرِ كُمْ",
+      "transliteration": "",
+      "root": "دور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَار",
+      "ref": "60:8:13"
+    },
+    {
+      "word_ar": "تَبَرُّ و هُمْ",
+      "transliteration": "",
+      "root": "برر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَبَرُّ",
+      "ref": "60:8:15"
+    },
+    {
+      "word_ar": "وَ تُقْسِطُ و^ا@",
+      "transliteration": "",
+      "root": "قسط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تُقْسِطُ",
+      "ref": "60:8:16"
+    },
+    {
+      "word_ar": "يُحِبُّ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "60:8:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "60:8:1",
+    "60:8:2",
+    "60:8:3",
+    "60:8:4",
+    "60:8:5",
+    "60:8:6",
+    "60:8:7",
+    "60:8:8",
+    "60:8:9",
+    "60:8:10",
+    "60:8:11",
+    "60:8:12",
+    "60:8:13",
+    "60:8:14",
+    "60:8:15",
+    "60:8:16",
+    "60:8:17",
+    "60:8:18",
+    "60:8:19",
+    "60:8:20",
+    "60:8:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

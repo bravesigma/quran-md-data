@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:88": {
+    "id": 2338
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">لما قرر تعالى في هذه السورة الشريفة عبودية عيسى ، عليه السلام ، وذكر خلقه من مريم بلا أب ، شرع في مقام الإنكار على من زعم أن له ولدا - تعالى وتقدس وتنزه عن ذلك علوا كبيرا -<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( وقالوا اتخذ الرحمن ولدا)</span></p>"
+ }
+}

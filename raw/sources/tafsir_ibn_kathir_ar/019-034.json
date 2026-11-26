@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:34": {
+    "id": 2284
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى لرسوله محمد صلى الله عليه وسلم : عليه ذلك الذي قصصنا عليك من خبر عيسى ، <span class=\"red\">\" قول الحق الذي فيه يمترون \"</span> أي : يختلف المبطلون والمحقون ممن آمن به وكفر به; ولهذا قرأ الأكثرون : <span class=\"red\">\" قول الحق \"</span> برفع قول . وقرأ عاصم ،<span class=\"blue\"> وعبد الله بن عامر :</span> <span class=\"arabic qpc-hafs\">( قول الحق )</span> .</p><p lang=\"ar\" class=\"ar \">وعن ابن مسعود أنه قرأ : <span class=\"red\">\" ذلك عيسى ابن مريم قال الحق \"</span> . والرفع أظهر إعرابا ،<span class=\"blue\"> ويشهد له قوله تعالى :</span> <span class=\"arabic qpc-hafs\">( الحق من ربك فلا تكن من الممترين )</span> <span class=\"reference brown\">[ آل عمران : 59 ، 60 ]</span> .</p>"
+ }
+}

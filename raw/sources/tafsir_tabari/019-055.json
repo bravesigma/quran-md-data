@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:55": {
+    "id": 2305
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( وَكَانَ يَأْمُرُ أَهْلَهُ )</span> بـ إقامة <span class=\"arabic qpc-hafs green\">(الصَّلاةِ و)</span> إيتاء <span class=\"arabic qpc-hafs green\">( وَالزَّكَاةِ وَكَانَ عِنْدَ رَبِّهِ مَرْضِيًّا )</span> عمله، محمودا فيما كلفه ربه، غير مقصر في طاعته.</p>"
+ }
+}

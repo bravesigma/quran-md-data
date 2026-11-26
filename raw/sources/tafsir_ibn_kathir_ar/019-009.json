@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:9": {
+    "id": 2259
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ورواه الإمام أحمد عن سريج بن النعمان ، وأبو داود ، عن زياد بن أيوب ، كلاهما عن هشيم ، به .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قال )</span> أي الملك مجيبا لزكريا عما استعجب منه : <span class=\"arabic qpc-hafs\">( كذلك قال ربك هو علي هين )</span> أي : إيجاد الولد منك ومن زوجتك هذه لا من غيرها ) هين ) أي : يسير سهل على الله .</p><p lang=\"ar\" class=\"ar \">ثم ذكر له ما هو أعجب مما سأل عنه ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( وقد خلقتك من قبل ولم تك شيئا )</span> كما قال تعالى : <span class=\"arabic qpc-hafs\">( هل أتى على الإنسان حين من الدهر لم يكن شيئا مذكورا )</span> الإنسان : 1</p>"
+ }
+}

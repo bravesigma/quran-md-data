@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:78": {
+    "id": 2328
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( أطلع الغيب )</span> : إنكار على هذا القائل ، <span class=\"arabic qpc-hafs\">( لأوتين مالا وولدا )</span> يعني : يوم القيامة ،<span class=\"blue\"> أي :</span> أعلم ما له في الآخرة حتى تألى وحلف على ذلك ، <span class=\"arabic qpc-hafs\">( أم اتخذ عند الرحمن عهدا )</span> : أم له عند الله عهد سيؤتيه ذلك ؟<span class=\"blue\"> وقد تقدم عند البخاري :</span> أنه الموثق .</p><p lang=\"ar\" class=\"ar \">وقال الضحاك ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( أطلع الغيب أم اتخذ عند الرحمن عهدا )</span> قال : لا إله إلا الله ، فيرجو بها .<span class=\"blue\"> وقال محمد بن كعب القرظي :</span> <span class=\"arabic qpc-hafs\">( أم اتخذ عند الرحمن عهدا )</span> قال : شهادة أن لا إله إلا الله ،<span class=\"blue\"> ثم قرأ :</span> <span class=\"arabic qpc-hafs\">( أم اتخذ عند الرحمن عهدا )</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "6:78": {
+    "id": 867
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"red\">\"فلما رأى الشمس بازغة قال هذا ربي\"</span> أي هذا المنير الطالع ربي <span class=\"red\">\"هذا أكبر\"</span> أي جرما من النجم ومن القمر وأكثر إضاءة <span class=\"red\">\"فلما أفلت\"</span> أي غابت <span class=\"red\">\"قال يا قوم إنى بريء مما تشركون\"</span>.</p>"
+ }
+}

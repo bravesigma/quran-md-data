@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "6:78": {
+    "id": 867
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله :  فَلَمَّا رَأَى الشَّمْسَ بَازِغَةً قَالَ هَذَا رَبِّي هَذَا أَكْبَرُ فَلَمَّا أَفَلَتْ قَالَ يَا قَوْمِ إِنِّي بَرِيءٌ مِمَّا تُشْرِكُونَ <span class=\"arabic qpc-hafs green\">(78)</span></p><p lang=\"ar\" class=\"ar \">قال أبو جعفر: يعني تعالى ذكره بقوله <span class=\"arabic qpc-hafs green\">(66)</span> <span class=\"red\">\" فلما رأى الشمس بازغة \"</span>، فلما رأى إبراهيم الشمس طالعةً,<span class=\"blue\"> قال:</span> هذا الطالعُ ربّي =<span class=\"red\">\" هذا أكبر \"</span>،<span class=\"blue\"> يعني:</span> هذا أكبر من الكوكب والقمر = فحذف ذلك لدلالة الكلام عليه = <span class=\"red\">\" فلما أفلت \"</span>،<span class=\"blue\"> يقول:</span> فلما غابت, <span class=\"arabic qpc-hafs green\">(67)</span> قال إبراهيم لقومه =<span class=\"red\">\" يا قوم إنّي بريء مما تشركون \"</span>،<span class=\"blue\"> أي:</span> من عبادة الآلهة والأصنام ودعائه إلهًا مع الله تعالى ذكره. <span class=\"arabic qpc-hafs green\">(68)</span></p><p>----------------------</p><p>الهوامش :</p><p><span class=\"arabic qpc-hafs green\">(66)</span> <span class=\"red\">\"بقوله\"</span> ، ساقطة من المخطوطة والمطبوعة ، وهي حق سياقة الكلام.</p><p><span class=\"arabic qpc-hafs green\">(67)</span> انظر تفسير<span class=\"red\">\"أفل\"</span> و<span class=\"red\">\"بزغ\"</span> فيما سلف قريبًا.</p><p><span class=\"arabic qpc-hafs green\">(68)</span> انظر تفسير<span class=\"red\">\"برئ\"</span> فيما سلف ص: 293.</p>"
+ }
+}

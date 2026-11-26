@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:95": {
+    "id": 2345
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وكلهم آتيه يوم القيامة فردا )</span> أي : لا ناصر له ولا مجير إلا الله وحده لا شريك له ، فيحكم في خلقه بما يشاء ، وهو العادل الذي لا يظلم مثقال ذرة ، ولا يظلم أحدا .</p>"
+ }
+}

@@ -116,6 +116,25 @@ def main():
                 "review_status": "queue",
             })
 
+    # --- parallel-phrase (mutashabihat) edges ---
+    pp_file = DATA_DIR / "parallel_phrases.jsonl"
+    if pp_file.exists():
+        for r in [json.loads(l) for l in pp_file.open(encoding="utf-8")]:
+            edges.append({
+                "from": r["from"],
+                "to": r["to"],
+                "source": "lexical",
+                "relation": None,
+                "evidence": {
+                    "kind": "parallel_phrase",
+                    "phrase_folded": r["phrase_folded"],
+                    "gram": r["gram"],
+                },
+                "confidence": 0.9,
+                "human_reviewed": False,
+                "review_status": "queue",
+            })
+
     # --- exegetical edges ---
     for u in units:
         v_from = u["span"]["start"]

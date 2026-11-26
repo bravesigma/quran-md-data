@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:87",
+  "surah_number": 19,
+  "ayah_number": 87,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 311,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "لَّا يَمْلِكُونَ ٱلشَّفَـٰعَةَ إِلَّا مَنِ ٱتَّخَذَ عِندَ ٱلرَّحْمَـٰنِ عَهْدًا",
+  "translations": {
+    "sahih_international": "None will have [power of] intercession except he who had taken from the Most Merciful a covenant.<sup foot_note=196739>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَمْلِكُ ونَ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَكَتْ",
+      "ref": "19:87:2"
+    },
+    {
+      "word_ar": "ٱل شَّفَٰعَةَ",
+      "transliteration": "",
+      "root": "شفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَفَٰعَة",
+      "ref": "19:87:3"
+    },
+    {
+      "word_ar": "ٱتَّخَذَ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "19:87:6"
+    },
+    {
+      "word_ar": "عِندَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "19:87:7"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنِ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "19:87:8"
+    },
+    {
+      "word_ar": "عَهْدًا",
+      "transliteration": "",
+      "root": "عهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَهْد",
+      "ref": "19:87:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:87:1",
+    "19:87:2",
+    "19:87:3",
+    "19:87:4",
+    "19:87:5",
+    "19:87:6",
+    "19:87:7",
+    "19:87:8",
+    "19:87:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

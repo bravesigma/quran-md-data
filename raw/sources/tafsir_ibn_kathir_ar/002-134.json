@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "2:134": {
+    "id": 141
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله تعالى : <span class=\"arabic qpc-hafs\">( تلك أمة قد خلت )</span> أي : مضت <span class=\"arabic qpc-hafs\">( لها ما كسبت ولكم ما كسبتم )</span> أي : إن السلف الماضين من آبائكم من الأنبياء والصالحين لا ينفعكم انتسابكم إليهم إذا لم تفعلوا خيرا يعود نفعه عليكم ،<span class=\"blue\"> فإن لهم أعمالهم التي عملوها ولكم أعمالكم :</span> <span class=\"arabic qpc-hafs\">( ولا تسألون عما كانوا يعملون )</span></p><p lang=\"ar\" class=\"ar \">وقال أبو العالية ، والربيع ،<span class=\"blue\"> وقتادة :</span> <span class=\"arabic qpc-hafs\">( تلك أمة قد خلت )</span> يعني : إبراهيم ، وإسماعيل ، وإسحاق ، ويعقوب ، والأسباط [ ولهذا جاء ،<span class=\"blue\"> في الأثر :</span> من أبطأ به عمله لم يسرع به نسبه</p>"
+ }
+}

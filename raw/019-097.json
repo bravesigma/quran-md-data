@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:97",
+  "surah_number": 19,
+  "ayah_number": 97,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 312,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "فَإِنَّمَا يَسَّرْنَـٰهُ بِلِسَانِكَ لِتُبَشِّرَ بِهِ ٱلْمُتَّقِينَ وَتُنذِرَ بِهِۦ قَوْمًا لُّدًّا",
+  "translations": {
+    "sahih_international": "So, [O Muḥammad], We have only made it [i.e., the Qur’ān] easy in your tongue [i.e., the Arabic language] that you may give good tidings thereby to the righteous and warn thereby a hostile people.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَسَّرْ نَٰ هُ",
+      "transliteration": "",
+      "root": "يسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَسَّرَ",
+      "ref": "19:97:2"
+    },
+    {
+      "word_ar": "بِ لِسَانِ كَ",
+      "transliteration": "",
+      "root": "لسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لِسَان",
+      "ref": "19:97:3"
+    },
+    {
+      "word_ar": "لِ تُبَشِّرَ",
+      "transliteration": "",
+      "root": "بشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُشِّرَ",
+      "ref": "19:97:4"
+    },
+    {
+      "word_ar": "ٱلْ مُتَّقِينَ",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُتَّقِين",
+      "ref": "19:97:6"
+    },
+    {
+      "word_ar": "وَ تُنذِرَ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنذَرَ",
+      "ref": "19:97:7"
+    },
+    {
+      "word_ar": "قَوْمًا",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "19:97:9"
+    },
+    {
+      "word_ar": "لُّدًّا",
+      "transliteration": "",
+      "root": "لدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لُّدّ",
+      "ref": "19:97:10"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:97:1",
+    "19:97:2",
+    "19:97:3",
+    "19:97:4",
+    "19:97:5",
+    "19:97:6",
+    "19:97:7",
+    "19:97:8",
+    "19:97:9",
+    "19:97:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

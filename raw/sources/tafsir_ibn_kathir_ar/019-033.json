@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:33": {
+    "id": 2283
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( والسلام علي يوم ولدت ويوم أموت ويوم أبعث حيا )</span> : إثبات منه لعبوديته لله عز وجل ، وأنه مخلوق من خلق الله يحيا ويموت ويبعث كسائر الخلائق ، ولكن له السلامة في هذه الأحوال التي هي أشق ما يكون على العباد ، صلوات الله وسلامه عليه</p>"
+ }
+}

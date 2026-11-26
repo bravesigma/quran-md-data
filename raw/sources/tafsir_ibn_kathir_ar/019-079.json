@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:79": {
+    "id": 2329
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( كلا )</span> : هي حرف ردع لما قبلها وتأكيد لما بعدها ، <span class=\"arabic qpc-hafs\">( سنكتب ما يقول )</span> أي : من طلبه ذلك وحكمه لنفسه بما تمناه ، وكفره بالله العظيم <span class=\"arabic qpc-hafs\">( ونمد له من العذاب مدا )</span> أي : في الدار الآخرة ، على قوله ذلك ، وكفره بالله في الدنيا .</p>"
+ }
+}

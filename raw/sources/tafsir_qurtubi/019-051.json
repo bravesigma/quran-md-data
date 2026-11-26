@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:51": {
+    "id": 2301
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : واذكر في الكتاب موسى أي واقرأ عليهم من القرآن قصة موسى . إنه كان مخلصا في عبادته غير مراء . وقرأ أهل الكوفة بفتح اللام ؛ أي أخلصناه فجعلناه مختارا ."
+ }
+}

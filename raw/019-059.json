@@ -1,0 +1,156 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:59",
+  "surah_number": 19,
+  "ayah_number": 59,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 309,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "۞ فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ أَضَاعُوا۟ ٱلصَّلَوٰةَ وَٱتَّبَعُوا۟ ٱلشَّهَوَٰتِ ۖ فَسَوْفَ يَلْقَوْنَ غَيًّا",
+  "translations": {
+    "sahih_international": "But there came after them successors [i.e., later generations] who neglected prayer and pursued desires; so they are going to meet evil<sup foot_note=196730>1</sup> -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ خَلَفَ",
+      "transliteration": "",
+      "root": "خلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَفَ",
+      "ref": "19:59:1"
+    },
+    {
+      "word_ar": "بَعْدِ هِمْ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "19:59:3"
+    },
+    {
+      "word_ar": "أَضَاعُ وا@",
+      "transliteration": "",
+      "root": "ضيع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَاعُ",
+      "ref": "19:59:5"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةَ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "19:59:6"
+    },
+    {
+      "word_ar": "وَ ٱتَّبَعُ وا@",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "19:59:7"
+    },
+    {
+      "word_ar": "ٱل شَّهَوَٰتِ",
+      "transliteration": "",
+      "root": "شهو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَّهَوَٰت",
+      "ref": "19:59:8"
+    },
+    {
+      "word_ar": "يَلْقَ وْنَ",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَقُ",
+      "ref": "19:59:10"
+    },
+    {
+      "word_ar": "غَيًّا",
+      "transliteration": "",
+      "root": "غوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيّ",
+      "ref": "19:59:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:59:1",
+    "19:59:2",
+    "19:59:3",
+    "19:59:4",
+    "19:59:5",
+    "19:59:6",
+    "19:59:7",
+    "19:59:8",
+    "19:59:9",
+    "19:59:10",
+    "19:59:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

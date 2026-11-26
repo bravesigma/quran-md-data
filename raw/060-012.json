@@ -1,0 +1,313 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "60:12",
+  "surah_number": 60,
+  "ayah_number": 12,
+  "surah_name_en": "Al-Mumtahanah",
+  "surah_name_ar": "الممتحنة",
+  "page": 551,
+  "revelation_type": "Meccan",
+  "revelation_order": 60,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلنَّبِىُّ إِذَا جَآءَكَ ٱلْمُؤْمِنَـٰتُ يُبَايِعْنَكَ عَلَىٰٓ أَن لَّا يُشْرِكْنَ بِٱللَّهِ شَيْـًٔا وَلَا يَسْرِقْنَ وَلَا يَزْنِينَ وَلَا يَقْتُلْنَ أَوْلَـٰدَهُنَّ وَلَا يَأْتِينَ بِبُهْتَـٰنٍ يَفْتَرِينَهُۥ بَيْنَ أَيْدِيهِنَّ وَأَرْجُلِهِنَّ وَلَا يَعْصِينَكَ فِى مَعْرُوفٍ ۙ فَبَايِعْهُنَّ وَٱسْتَغْفِرْ لَهُنَّ ٱللَّهَ ۖ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+  "translations": {
+    "sahih_international": "O Prophet, when the believing women come to you pledging to you that they will not associate anything with Allāh, nor will they steal, nor will they commit unlawful sexual intercourse, nor will they kill their children, nor will they bring forth a slander they have invented between their arms and legs,<sup foot_note=197549>1</sup> nor will they disobey you in what is right - then accept their pledge and ask forgiveness for them of Allāh. Indeed, Allāh is Forgiving and Merciful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱل نَّبِىُّ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "60:12:2"
+    },
+    {
+      "word_ar": "جَا^اَ كَ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "60:12:4"
+    },
+    {
+      "word_ar": "ٱلْ مُؤْمِنَٰتُ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّؤْمِنَٰت",
+      "ref": "60:12:5"
+    },
+    {
+      "word_ar": "يُبَايِعْ نَ كَ",
+      "transliteration": "",
+      "root": "بيع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَايَعْ",
+      "ref": "60:12:6"
+    },
+    {
+      "word_ar": "يُشْرِكْ نَ",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْرَكَ",
+      "ref": "60:12:10"
+    },
+    {
+      "word_ar": "بِ ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "60:12:11"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "60:12:12"
+    },
+    {
+      "word_ar": "يَسْرِقْ نَ",
+      "transliteration": "",
+      "root": "سرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَرَقَ",
+      "ref": "60:12:14"
+    },
+    {
+      "word_ar": "يَزْنِي نَ",
+      "transliteration": "",
+      "root": "زني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَزْنُ",
+      "ref": "60:12:16"
+    },
+    {
+      "word_ar": "يَقْتُلْ نَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "60:12:18"
+    },
+    {
+      "word_ar": "أَوْلَٰدَ هُنَّ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلَد",
+      "ref": "60:12:19"
+    },
+    {
+      "word_ar": "يَأْتِي نَ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "60:12:21"
+    },
+    {
+      "word_ar": "بِ بُهْتَٰنٌ",
+      "transliteration": "",
+      "root": "بهت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُهْتَٰن",
+      "ref": "60:12:22"
+    },
+    {
+      "word_ar": "يَفْتَرِي نَ هُ,",
+      "transliteration": "",
+      "root": "فري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَفْتَرِي",
+      "ref": "60:12:23"
+    },
+    {
+      "word_ar": "بَيْنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "60:12:24"
+    },
+    {
+      "word_ar": "أَيْدِي هِنَّ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "60:12:25"
+    },
+    {
+      "word_ar": "وَ أَرْجُلِ هِنَّ",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجْل",
+      "ref": "60:12:26"
+    },
+    {
+      "word_ar": "يَعْصِي نَ كَ",
+      "transliteration": "",
+      "root": "عصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَصَا",
+      "ref": "60:12:28"
+    },
+    {
+      "word_ar": "مَعْرُوفٌ",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّعْرُوف",
+      "ref": "60:12:30"
+    },
+    {
+      "word_ar": "وَ ٱسْتَغْفِرْ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَغْفَرَ",
+      "ref": "60:12:32"
+    },
+    {
+      "word_ar": "رَّحِيمٍ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِيم",
+      "ref": "60:12:38"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "60:12:1",
+    "60:12:2",
+    "60:12:3",
+    "60:12:4",
+    "60:12:5",
+    "60:12:6",
+    "60:12:7",
+    "60:12:8",
+    "60:12:9",
+    "60:12:10",
+    "60:12:11",
+    "60:12:12",
+    "60:12:13",
+    "60:12:14",
+    "60:12:15",
+    "60:12:16",
+    "60:12:17",
+    "60:12:18",
+    "60:12:19",
+    "60:12:20",
+    "60:12:21",
+    "60:12:22",
+    "60:12:23",
+    "60:12:24",
+    "60:12:25",
+    "60:12:26",
+    "60:12:27",
+    "60:12:28",
+    "60:12:29",
+    "60:12:30",
+    "60:12:31",
+    "60:12:32",
+    "60:12:33",
+    "60:12:34",
+    "60:12:35",
+    "60:12:36",
+    "60:12:37",
+    "60:12:38"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

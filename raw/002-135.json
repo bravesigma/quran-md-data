@@ -1,0 +1,160 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "2:135",
+  "surah_number": 2,
+  "ayah_number": 135,
+  "surah_name_en": "Al-Baqarah",
+  "surah_name_ar": "البقرة",
+  "page": 21,
+  "revelation_type": "Meccan",
+  "revelation_order": 2,
+  "arabic_text": "وَقَالُوا۟ كُونُوا۟ هُودًا أَوْ نَصَـٰرَىٰ تَهْتَدُوا۟ ۗ قُلْ بَلْ مِلَّةَ إِبْرَٰهِـۧمَ حَنِيفًا ۖ وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ",
+  "translations": {
+    "sahih_international": "They say, \"Be Jews or Christians [so] you will be guided.\" Say, \"Rather, [we follow] the religion of Abraham, inclining toward truth, and he was not of the polytheists.\"<sup foot_note=195975>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "2:135:1"
+    },
+    {
+      "word_ar": "كُونُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "2:135:2"
+    },
+    {
+      "word_ar": "هُودًا",
+      "transliteration": "",
+      "root": "هود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هُود2",
+      "ref": "2:135:3"
+    },
+    {
+      "word_ar": "نَصَٰرَىٰ",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصْرَانِيّ",
+      "ref": "2:135:5"
+    },
+    {
+      "word_ar": "تَهْتَدُ وا@",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱهْتَدَىٰ",
+      "ref": "2:135:6"
+    },
+    {
+      "word_ar": "مِلَّةَ",
+      "transliteration": "",
+      "root": "ملل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِلَّة",
+      "ref": "2:135:9"
+    },
+    {
+      "word_ar": "حَنِيفًا",
+      "transliteration": "",
+      "root": "حنف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَنِيف",
+      "ref": "2:135:11"
+    },
+    {
+      "word_ar": "ٱلْ مُشْرِكِينَ",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُشْرِك",
+      "ref": "2:135:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "2:135:1",
+    "2:135:2",
+    "2:135:3",
+    "2:135:4",
+    "2:135:5",
+    "2:135:6",
+    "2:135:7",
+    "2:135:8",
+    "2:135:9",
+    "2:135:10",
+    "2:135:11",
+    "2:135:12",
+    "2:135:13",
+    "2:135:14",
+    "2:135:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

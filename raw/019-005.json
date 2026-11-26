@@ -1,0 +1,158 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:5",
+  "surah_number": 19,
+  "ayah_number": 5,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 305,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "وَإِنِّى خِفْتُ ٱلْمَوَٰلِىَ مِن وَرَآءِى وَكَانَتِ ٱمْرَأَتِى عَاقِرًا فَهَبْ لِى مِن لَّدُنكَ وَلِيًّا",
+  "translations": {
+    "sahih_international": "And indeed, I fear the successors<sup foot_note=196719>1</sup> after me, and my wife has been barren, so give me from Yourself an heir",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "خِفْ تُ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "19:5:2"
+    },
+    {
+      "word_ar": "ٱلْ مَوَٰلِىَ",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَوَٰلِى",
+      "ref": "19:5:3"
+    },
+    {
+      "word_ar": "وَرَا^اِ ى",
+      "transliteration": "",
+      "root": "وري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَرَا^ا",
+      "ref": "19:5:5"
+    },
+    {
+      "word_ar": "وَ كَانَتِ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "19:5:6"
+    },
+    {
+      "word_ar": "ٱمْرَأَتِ ى",
+      "transliteration": "",
+      "root": "مرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱمْرَأَت",
+      "ref": "19:5:7"
+    },
+    {
+      "word_ar": "عَاقِرًا",
+      "transliteration": "",
+      "root": "عقر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَاقِر",
+      "ref": "19:5:8"
+    },
+    {
+      "word_ar": "فَ هَبْ",
+      "transliteration": "",
+      "root": "وهب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَهَبَ",
+      "ref": "19:5:9"
+    },
+    {
+      "word_ar": "لَّدُن كَ",
+      "transliteration": "",
+      "root": "لدن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّدُن",
+      "ref": "19:5:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:5:1",
+    "19:5:2",
+    "19:5:3",
+    "19:5:4",
+    "19:5:5",
+    "19:5:6",
+    "19:5:7",
+    "19:5:8",
+    "19:5:9",
+    "19:5:10",
+    "19:5:11",
+    "19:5:12",
+    "19:5:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}

@@ -3,9 +3,9 @@
   "verse_key": "14:41",
   "surah_number": 14,
   "ayah_number": 41,
-  "surah_name_en": "Surah 14",
-  "surah_name_ar": "",
-  "page": 0,
+  "surah_name_en": "Ibrahim",
+  "surah_name_ar": "ابراهيم",
+  "page": 260,
   "revelation_type": "Meccan",
   "revelation_order": 14,
   "arabic_text": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
@@ -128,6 +128,16 @@
       "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
       "retrieval_date": "2026-11-26",
       "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
     }
   }
 }

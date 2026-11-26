@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:83": {
+    "id": 2333
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ألم تر أنا أرسلنا الشياطين على الكافرين تؤزهم أزا )</span> قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> تغويهم إغواء .</p><p>وقال العوفي عنه : تحرضهم على محمد وأصحابه .</p><p>وقال مجاهد : تشليهم إشلاء .</p><p>وقال قتادة : تزعجهم إزعاجا إلى معاصي الله .</p><p>وقال سفيان الثوري : تغريهم إغراء وتستعجلهم استعجالا .</p><p>وقال السدي : تطغيهم طغيانا .</p><p lang=\"ar\" class=\"ar \">وقال عبد الرحمن بن زيد : هذا كقوله تعالى : <span class=\"arabic qpc-hafs\">( ومن يعش عن ذكر الرحمن نقيض له شيطانا فهو له قرين )</span> <span class=\"reference brown\">[ الزخرف : 36 ]</span> .</p>"
+ }
+}

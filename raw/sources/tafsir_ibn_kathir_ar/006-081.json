@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "6:81": {
+    "id": 870
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وكيف أخاف ما أشركتم )</span> أي : كيف أخاف من هذه الأصنام التي تعبدون من دون الله <span class=\"arabic qpc-hafs\">( ولا تخافون أنكم أشركتم بالله ما لم ينزل به عليكم سلطانا )</span> ؟<span class=\"blue\"> قال ابن عباس وغير واحد من السلف :</span> أي حجة وهذا كما قال تعالى : <span class=\"arabic qpc-hafs\">( أم لهم شركاء شرعوا لهم من الدين ما لم يأذن به الله )</span> <span class=\"reference brown\">[ الشورى : 21 ]</span> وقال <span class=\"arabic qpc-hafs\">( إن هي إلا أسماء سميتموها أنتم وآباؤكم ما أنزل الله بها من سلطان )</span> <span class=\"reference brown\">[ النجم : 23 ]</span> .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فأي الفريقين أحق بالأمن إن كنتم تعلمون )</span> أي : فأي الطائفتين أصوب؟ الذي عبد من بيده الضر والنفع ، أو الذي عبد من لا يضر ولا ينفع بلا دليل ، أيهما أحق بالأمن من عذاب الله يوم القيامة؟</p>"
+ }
+}

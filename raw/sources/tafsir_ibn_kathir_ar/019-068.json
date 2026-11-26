@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "19:68": {
+    "id": 2318
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فوربك لنحشرنهم والشياطين )</span> أقسم الرب ، تبارك وتعالى ، بنفسه الكريمة ، أنه لا بد أن يحشرهم جميعا وشياطينهم الذين كانوا يعبدون من دون الله ، <span class=\"arabic qpc-hafs\">( ثم لنحضرنهم حول جهنم جثيا )</span> .</p><p>قال العوفي ،<span class=\"blue\"> عن ابن عباس :</span> يعني : قعودا كقوله : <span class=\"arabic qpc-hafs\">( وترى كل أمة جاثية )</span> <span class=\"reference brown\">[ الجاثية : 28 ]</span> .</p><p lang=\"ar\" class=\"ar \">وقال السدي في قوله : <span class=\"arabic qpc-hafs\">( ثم لنحضرنهم حول جهنم جثيا )</span> : يعني : قياما ، وروي عن مرة ، عن ابن مسعود مثله .</p>"
+ }
+}

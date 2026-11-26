@@ -1,0 +1,178 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "19:76",
+  "surah_number": 19,
+  "ayah_number": 76,
+  "surah_name_en": "Maryam",
+  "surah_name_ar": "مريم",
+  "page": 310,
+  "revelation_type": "Meccan",
+  "revelation_order": 19,
+  "arabic_text": "وَيَزِيدُ ٱللَّهُ ٱلَّذِينَ ٱهْتَدَوْا۟ هُدًى ۗ وَٱلْبَـٰقِيَـٰتُ ٱلصَّـٰلِحَـٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ مَّرَدًّا",
+  "translations": {
+    "sahih_international": "And Allāh increases those who were guided, in guidance, and the enduring good deeds are better to your Lord<sup foot_note=196736>1</sup> for reward and better for recourse.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ يَزِيدُ",
+      "transliteration": "",
+      "root": "زيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَادَ",
+      "ref": "19:76:1"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "19:76:2"
+    },
+    {
+      "word_ar": "ٱهْتَدَ وْا@",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱهْتَدَىٰ",
+      "ref": "19:76:4"
+    },
+    {
+      "word_ar": "وَ ٱلْ بَٰقِيَٰتُ",
+      "transliteration": "",
+      "root": "بقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَٰقِيَٰت",
+      "ref": "19:76:6"
+    },
+    {
+      "word_ar": "ٱل صَّٰلِحَٰتُ",
+      "transliteration": "",
+      "root": "صلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَّٰلِحَٰت",
+      "ref": "19:76:7"
+    },
+    {
+      "word_ar": "خَيْرٍ",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "19:76:8"
+    },
+    {
+      "word_ar": "عِندَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "19:76:9"
+    },
+    {
+      "word_ar": "رَبِّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "19:76:10"
+    },
+    {
+      "word_ar": "ثَوَابًا",
+      "transliteration": "",
+      "root": "ثوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَوَاب",
+      "ref": "19:76:11"
+    },
+    {
+      "word_ar": "مَّرَدًّا",
+      "transliteration": "",
+      "root": "ردد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَرَدّ",
+      "ref": "19:76:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "19:76:1",
+    "19:76:2",
+    "19:76:3",
+    "19:76:4",
+    "19:76:5",
+    "19:76:6",
+    "19:76:7",
+    "19:76:8",
+    "19:76:9",
+    "19:76:10",
+    "19:76:11",
+    "19:76:12",
+    "19:76:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    },
+    "surah_names": {
+      "source_id": "api.quran.com/api/v4/chapters",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    },
+    "page": {
+      "source_id": "api.quran.com/verses/by_chapter",
+      "retrieval_date": "2026-11-26",
+      "verification": "page_fetched"
+    }
+  }
+}
