@@ -22,7 +22,8 @@
       "internal_quranic_crossrefs": [
         "2:133 (Jacob's sons refer to Ishmael, their paternal uncle, as 'ab')",
         "14:41 (Ibrahim uses 'walidayya' for his biological parents)"
-      ]
+      ],
+      "verification": "unverified_recall"
     },
     {
       "word_ar": "آزَرَ",
@@ -31,7 +32,8 @@
       "meaning": "Name or title of Ibrahim's father/uncle",
       "internal_quranic_crossrefs": [
         "9:114 (Ibrahim disassociates from his 'ab' after enmity to Allah becomes clear)"
-      ]
+      ],
+      "verification": "unverified_recall"
     },
     {
       "word_ar": "قَالَ",
@@ -206,5 +208,8 @@
     "6:74:12",
     "6:74:13",
     "6:74:14"
+  ],
+  "data_flags": [
+    "unverified_recall"
   ]
 }
