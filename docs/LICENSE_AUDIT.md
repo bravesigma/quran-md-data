@@ -1,0 +1,216 @@
+# LICENSE AUDIT — Phase 0 Source & License Review
+
+**Project:** quran.md (canonical Sunni + Twelver Imami Quranic knowledge base)
+**Phase:** 0 — Source and license audit (blocks all ingestion)
+**Audit date:** 2026-11-26 (Asia/Tehran)
+**Status:** PROPOSED — **STOP for user review**. No bulk ingestion performed. Nothing in `/raw` touched. All research done by direct page fetches; any item that could not be verified is marked `unknown` and excluded from the published dataset under project policy.
+
+---
+
+## 0. Repo access — RESOLVED (2026-11-26, later same day)
+
+Initial GitHub checks returned "Page not found" because the project lives on **Hugging Face**, not GitHub:
+- `https://huggingface.co/datasets/bravesigma/quran-md-data` (HTTP 200, public)
+- `https://huggingface.co/datasets/bravesigma/quran-md-plugin` (HTTP 200, public)
+
+Both were cloned and inspected. Existing content (pages 1–6 raw/md, schema v1, verify.py, compile.py, 6:74 test case, plugin v0.1.0) is preserved untouched; Phase 0 files are additive.
+
+### U8 resolved — Ibn Kathir in current data is ABRIDGED ENGLISH
+`scripts/enrich_tafsir.py` fetches **tafsir id=169** from api.quran.com/api/v4. Verified via `https://api.quran.com/api/v4/resources/tafsirs` (fetched 2026-11-26):
+
+| id | name | language |
+|---|---|---|
+| 169 | **Ibn Kathir (Abridged)** | english |
+| 14 | Tafsir Ibn Kathir | **arabic** |
+| 15 | Tafsir al-Tabari | **arabic** |
+| 90 | Al-Qurtubi | **arabic** |
+| 94 | Tafseer Al-Baghawi | **arabic** |
+
+Consequences:
+1. The `tafsir_summary` fields in pages 1–6 raw files are excerpts of the **abridged English** translation (Darussalam-style edition) — a **copyrighted modern translation**, and explicitly not the full classical Arabic tafsir. Per policy: marked restricted, **excluded from published dataset/training outputs**, retained in-repo pending replacement.
+2. Clean replacement route identified: ids **14/15/90** serve **full Arabic classical tafsir** (public-domain originals) through the public API — adopted as the Sunni tafsir ingestion source in Phase 3/4 with per-verse raw storage + sha256.
+3. Additional license flags found while merging: `raw/*.json` also embeds **Saheeh International** English translation (`translations.sahih_international`, a copyrighted translation, currently carrying HTML footnote artifacts) — same treatment: restricted, not for publication. `006-074.json` enrichment content (roots/meanings, hadith summaries, Bukhari #3350 details) was authored **from recall, not from stored sources** — marked `verification: unverified_recall` in schema v2 and routed to the review queue instead of being deleted (no-discard rule).
+
+---
+
+## 1. Method
+
+- Each candidate source was checked for: Arabic original vs modern edition vs translation; copyright holder; whether redistribution on Hugging Face is permitted; access method (API / bulk download / scrape / manual); format.
+- License statements were **fetched directly** from the cited pages on 2026-11-26 and are quoted verbatim below. Claims that could not be verified in this session are marked **unknown** (per working rule: "Do not fill gaps from memory").
+- Verdicts use three confidence levels:
+  - **verified (page_fetched)** — license page fetched and quoted;
+  - **verified (legal_analysis)** — public-domain conclusion for classical works, argued not asserted; edition metadata still recorded at ingest;
+  - **unknown** — excluded from the published dataset until resolved.
+
+---
+
+## 2. Summary matrix
+
+| # | Source | Category | Tradition | Arabic original | Editions / translations | HF redistribution | Access route | Proposed state |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Tanzil Quran Text | verse text | shared | custom verbatim license (verified) | — | allowed w/ attribution | bulk download | use_with_notice |
+| 2 | Quranic Arabic Corpus v0.4 | morphology | shared | verbatim license, labeled GPL (verified) | — | allowed w/ attribution + notice | bulk download (email gate) | use_with_notice |
+| 3 | CAMeL Tools + Camel Morph MSA | morphology cross-check | shared | MIT code / CC BY 4.0 data (verified) | — | allowed w/ attribution | GitHub | use_with_notice |
+| 4 | **Al-Mizan (Arabic)** | tafsir | imami | **unknown — author d. 1981** | Qom editions; apparatus excluded | **blocked** | none identified w/ clean license | exclude_until_resolved |
+| 5 | **Al-Mizan English (almizan.org)** | tafsir translation | imami | © 2013–2026 Tawheed Institute Australia (verified); **forbids AI/database use** | WOFIS 13 vols (unknown) | **blocked** | read/link only | **exclude_entirely** |
+| 6 | Majma' al-Bayan | tafsir | imami | PD (d. 1153) | edition apparatus excluded | allowed | transcription from PD print | use |
+| 7 | Tafsir al-Qummi | tafsir | imami | PD (attributed; d. 307/329 AH) | same | allowed | transcription | use |
+| 8 | Tabari | tafsir | sunni | PD (d. 923) | SUNY/OUP English translation copyrighted — excluded | allowed | transcription | use |
+| 9 | Ibn Kathir | tafsir | sunni | PD **full text only** (d. 1373) | Dar Tayba abridgment + Darussalam translation copyrighted — excluded | allowed | transcription | use |
+| 10 | Qurtubi | tafsir | sunni | PD (d. 1273) | — | allowed | transcription | use |
+| 11 | Razi | tafsir | sunni | PD (d. 1209) | — | allowed | transcription | use |
+| 12 | Al-Kafi | hadith | imami | PD base text (d. 941) | Khoei edition apparatus NOT copied | allowed (base text) | transcription | use |
+| 13 | Man la Yahduruhu al-Faqih | hadith | imami | PD base text (d. 991) | — | allowed | transcription | use |
+| 14 | Tahdhib al-Ahkam | hadith | imami | PD base text (d. 1067) | — | allowed | transcription | use |
+| 15 | Al-Istibsar | hadith | imami | PD base text (d. 1067) | — | allowed | transcription | use |
+| 16 | Kutub al-Sittah | hadith | sunni | PD base texts (all classical) | sunnah.com EN translations are theirs | allowed only for independently-sourced PD text | **API sanctioned; scraping forbidden (verified)** | use |
+| 17 | Rijal al-Najashi | rijal | imami | PD (d. 1058) | — | allowed | transcription | use |
+| 18 | Rijal al-Tusi | rijal | imami | PD (d. 1067) | — | allowed | transcription | use |
+| 19 | Fihrist al-Tusi | rijal | imami | PD (d. 1067) | — | allowed | transcription | use |
+| 20 | Rijal al-Kashshi | rijal | imami | PD (early 4th/5th c. AH; survives via Tusi's redaction) | — | allowed | transcription | use |
+| 21 | **Khoei, Mu'jam Rijal al-Hadith** | rijal | imami | **in copyright (d. 1992)** | Mu'assasat al-Khoei, 23–24 vols | **blocked** | manual facts-only extraction | exclude_until_resolved |
+| 22 | Tahdhib al-Kamal | rijal | sunni | PD (d. 1341) | — | allowed | transcription | use |
+| 23 | Taqrib al-Tahdhib | rijal | sunni | PD (d. 1449) | — | allowed | transcription | use |
+| 24 | Mizan al-I'tidal | rijal | sunni | PD (d. 1348) | — | allowed | transcription | use |
+
+Counts: 24 sources — 18 `use`, 3 `use_with_notice`, 2 `exclude_until_resolved`, 1 `exclude_entirely`. (Recomputed by `scripts/validate_manifest.py`; it fails the build if the manifest and these counts ever disagree.)
+
+---
+
+## 3. Verified license statements (fetched 2026-11-26, quoted verbatim)
+
+### 3.1 Tanzil Quran Text — https://tanzil.net/docs/text_license
+```
+Tanzil Quran Text
+Copyright (C) 2007-2021 Tanzil Project
+License: Creative Commons Attribution 3.0
+...
+TERMS OF USE:
+- Permission is granted to copy and distribute verbatim copies
+of this text, but CHANGING IT IS NOT ALLOWED.
+- This Quran text can be used in any website or application,
+provided that its source (Tanzil Project) is clearly indicated,
+and a link is made to tanzil.net to enable users to keep
+track of changes.
+- This copyright notice shall be included in all verbatim copies
+of the text, and shall be reproduced appropriately in all files
+derived from or containing substantial portion of this text.
+```
+**Decision:** use as the canonical verse-text store. We store verbatim and never modify, which is exactly what the license contemplates. NOTICE file ships with any published dataset.
+
+### 3.2 Quranic Arabic Corpus v0.4 — https://corpus.quran.com/download
+```
+Quranic Arabic Corpus (Version 0.4)
+Copyright (C) 2011 Kais Dukes
+License: GNU General Public License
+...
+# The Quranic Arabic Corpus includes syntactic and morphological
+# annotation of the Quran, and builds on the verified Arabic text
+# distributed by the Tanzil project.
+#
+# TERMS OF USE:
+# - Permission is granted to copy and distribute verbatim copies
+#   of this file, but CHANGING IT IS NOT ALLOWED.
+# - This annotation can be used in any website or application,
+#   provided its source (the Quranic Arabic Corpus) is clearly
+#   indicated, and a link is made to http://corpus.quran.com to enable
+#   users to keep track of changes.
+# - This copyright notice shall be included in all verbatim copies
+#   of the text, and shall be reproduced appropriately in all works
+#   derived from or containing substantial portion of this file.
+```
+Site footer: *"Copyright © Kais Dukes, 2009-2017. Maintained by the quran.com team. This is an open source project. The Quranic Arabic Corpus is available under the GNU public license with terms of use."*
+
+**Decision:** use for Phase 2 (`word` records: form/lemma/root/pos per `s:a:w`). Clause 3 explicitly contemplates *works derived from or containing substantial portions*, which covers our schema-populated roots/lemmas, provided the notice + link are reproduced. **Flag:** the corpus is *labeled* GPL but its operative terms are a Tanzil-style verbatim license — we follow the stricter reading and will request a one-line confirmation from the maintainers when downloading (the download form requires an email anyway). Bonus: the header confirms QAC builds on **Tanzil** text — so verse grounding and morphology share one base text.
+
+### 3.3 CAMeL Tools / Camel Morph — github.com/CAMeL-Lab
+- `camel_tools` LICENSE (fetched): *"MIT License — Copyright 2018-2026 New York University Abu Dhabi"*.
+- `camel_morph` README (fetched): data *"licensed under a Creative Commons Attribution 4.0 International License"*, required notice: *"Camel Morph MSA v1.0 © 2024 by New York University Abu Dhabi is licensed under CC BY 4.0."*
+
+**Decision:** use as Phase 2 cross-check (tool + MSA lexicon). **Unknown:** the CALIMA-Star analyzer lexicon bundled with `camel_tools` — license not verified; analysis may run locally, but no CALIMA-Star-derived data gets published until confirmed. Note camel_morph data is accessible "upon demand" (sheets), and it is MSA-oriented — expect limited Quranic coverage; it is a QA cross-check, not a second morphology source.
+
+### 3.4 almizan.org English translation of Tafsir al-Mizan — https://almizan.org/copyright
+Fetched verbatim (abridged here; full quotes in manifest):
+- *"The English translation of Tafsīr al-Mīzān published on this website, together with its notes, editing and arrangement, is © 2013–2026 Tawheed Institute Australia Ltd. All rights reserved."*
+- Permitted: read on site; *"quote short passages … provided that you quote them accurately, name the source, and link to the page on almizan.org."*
+- Prohibited without prior written permission: *"copy, download or extract the commentary in whole or in substantial part, by hand or by automated means (scraping, crawling or bulk downloading)"*; *"reproduce, republish or distribute it in any form"*; and — decisive for us — *"use it to build or train software, databases or artificial-intelligence models."*
+- Unauthorized circulating PDFs are declared infringing and *"do not quote from it"* is instructed for them.
+
+**Decision: EXCLUDE ENTIRELY.** Not into `/raw`, not into LLM extraction context, not into training data. The dataset may *link* to almizan.org pages for human readers, labeled as external reference. This is stricter than the generic "no copyrighted translations" rule because the holder explicitly forbids database/AI use. This affects nothing in Phases 2–3 and does not block Phase 4's Arabic ingestion, which depends on the Arabic original anyway (separately blocked — see 3.5).
+
+### 3.5 Al-Mizan Arabic original — **UNRESOLVED (primary Phase 4 blocker)**
+Author 'Allamah Tabataba'i died 1981. Under life+70 regimes the Arabic original remains in copyright until ~2052; under life+50/life+30 regimes the answer differs (Iranian term **not verified** this session). No rights holder page or open-licensed text was found. Candidate access channels all fail the audit:
+- al-islam.org — verified: *"All content hosted on Al-Islam.org is solely for non-commercial purposes and with the permission of original copyright holders. Any other use of the hosted content, such as for financial gain, requires express approval from the copyright owners."*
+- shiaonlinelibrary.com / Iranian portals — ToS unverified → `unknown`.
+
+**Decision:** `exclude_until_resolved` (manifest entry `tafsir_al_mizan`). Two paths for the user to choose (D1): (a) request written permission from the Qom publisher / heirs; (b) run Phase 4 bring-up on **Majma' al-Bayan + Tafsir al-Qummi (PD)** and ingest Al-Mizan later. Private `/raw` storage of an obtained copy with hash, for verification research only, is acceptable and is not publication; HF publishing stays blocked.
+
+### 3.6 sunnah.com (Kutub al-Sittah access) — https://sunnah.com/about, section 8
+Fetched verbatim:
+> *"We do not permit the scraping of our data, nor mass reproduction of entire books or collections on other websites. Our data is undergoing continuous refinement and this website is designed as a central and up-to-date resource. If you would like a snapshot of hadith data, consider using our API. Reproducing individual hadith or selections of hadith for a teaching/didactic/presentation purpose is permitted."*
+
+**Decision:** the API is the sanctioned structured-access route (API key required); the PD Arabic base text stored in `/raw` for verbatim verification is obtained independently (print-edition transcription), so the published dataset never depends on sunnah.com's data layer, and we never bulk-republish their collection data. Their English translations: not stored. Primary hadith keys use in-book numbering + edition reference, not site IDs. dorar.net has an official Hadith API but its terms were not verified in this session → `unknown`, usable only after a terms check.
+
+### 3.7 QUL (qul.tarteel.ai) — candidate secondary source
+Code repo is MIT (GitHub). Dataset licensing is **per-dataset**; docs say to *"Check repository license terms and dataset-specific licensing details before production use."* QUL hosts Quranic grammar/morphology data and **Mutashabihat ul-Quran** data — the latter is directly relevant to Phase 3's parallel-phrase detection. **Unknown until each dataset's license is checked at adoption**; not used meanwhile.
+
+### 3.8 shamela.ws / wikishia.net — unknown
+Shamela's terms page was not locatable at the checked URL; homepage describes a free non-profit project with no visible reuse policy. Wikishia license statement could not be fetched during this audit. Both marked **unknown**: usable for human reading, never for bulk fetching.
+
+---
+
+## 4. Jurisdiction and edition analysis
+
+1. **Classical Arabic originals are public domain everywhere** — every classical source in the table has an author who died between 870 and 1449 CE. The conclusion is a legal analysis (confidence: high), not a fetched license page; each ingest still records the specific print edition used.
+2. **Edition hygiene rule** (recorded in manifest policy): only the base classical text is stored; a modern edition's introductions, footnotes, variant apparatus and commentary are **not** copied. This matters for al-Kafi (Khoei edition), Tabari (Shakir edition), and any critical edition.
+3. **The two in-copyright Arabic works** are Al-Mizan (author d. 1981) and Khoei's Mu'jam Rijal al-Hadith (author d. 1992). Both are in copyright under life+70 regimes; jurisdiction-specific lapses (e.g., shorter terms) were **not** verified and are not relied on.
+4. **Modern translations are categorically excluded** from ingestion and redistribution; where the holder forbids AI/database use explicitly (almizan.org), the exclusion is absolute.
+5. **HF redistribution summary:** allowed (with attribution/notice) for PD Arabic originals + Tanzil + QAC-derived data; blocked for Al-Mizan Arabic, almizan.org English, Khoei Mu'jam text, sunnah.com-derived collection snapshots.
+
+---
+
+## 5. Unresolved items
+
+| # | Item | Blocks | Needed to resolve |
+|---|---|---|---|
+| U1 | Upstream repos inaccessible (private/404) | merge, schema v2 alignment, Ibn Kathir check | access (public/invite/token/archive) |
+| U2 | Al-Mizan Arabic rights holder + terms | Phase 4 on Al-Mizan | user decision D1; publisher permission |
+| U3 | almizan.org English — confirm total exclusion | nothing (excluded) | user confirmation D2 |
+| U4 | Khoei Mu'jam — facts-only vs permission | Phase 5 (partial; PD rijal suffice for MVP) | user decision D4 |
+| U5 | CALIMA-Star lexicon license | publishing analyzer-derived data | check with CAMeL Lab |
+| U6 | QUL per-dataset licenses (morphology, mutashabihat) | Phase 3 mutashabihat shortcut | per-dataset check at adoption |
+| U7 | shamela.ws / wikishia.net / dorar.net terms | nothing (not used) | direct contact or ToS page |
+| U8 | Ibn Kathir full-vs-abridged in current data | data hygiene in /md | repo access (U1), then diff-check |
+| U9 | WOFIS Al-Mizan English translation rights | nothing (excluded) | check at acquisition if ever needed |
+
+---
+
+## 6. Issues flagged in the prompt / for the record
+
+Per the instruction *"Tell me about anything you believe is wrong in this prompt or in the existing schema before building on it"*:
+
+1. **Verse-text source missing from the Phase 0 list.** `verify.py` substring grounding needs a canonical mushaf text with char offsets; the candidate list covers tafsir/hadith/morphology/rijal but not the Quran text itself. Proposed: Tanzil (verified license; QAC builds on it, keeping both layers aligned). Decision D6.
+2. **"Scrape" is not a safe access method for most candidate hosts.** sunnah.com explicitly forbids scraping and mass reproduction; almizan.org forbids bulk extraction; Shamela/ShiaOnlineLibrary ToS are unverified. The pipeline's default should be transcription from owned PD print editions + sanctioned APIs, which also yields cleaner provenance (edition, volume, page, hash).
+3. **QAC license anomaly.** Labeled GPL but operative terms are a verbatim-attribution license; derived-works clause supports our use with NOTICE. Phase 2 should ship `NOTICE.md` (Tanzil + QAC + CC BY 4.0 notices) with any published dataset.
+4. **Al-Mizan Arabic is not public domain** — unlike everything else on the tafsir list. Phase 4's stated start ("Pages 1–6 and 6:74") on Al-Mizan needs rights resolution first; recommend bring-up on Majma' al-Bayan / Tafsir al-Qummi instead.
+5. **`xref_edge.relation` closed set** (`elaborates | qualifies | parallel_narrative | contrast | same_usage | different_usage`) reads as exegetical semantics. For `source: "lexical"` edges (shared root/lemma + IDF weighting), most of the set is meaningless (a lexical edge can't "parallel_narrative"). Suggest: lexical edges restricted to `same_usage | different_usage`, or a separate closed set — flagged for schema v2 (Phase 1), pending repo access to see the current schema.
+6. **sunnah.com identifiers should not be primary keys** (their numbering/refinement is their data layer). In-book numbering + edition references as canonical keys, site IDs as external links.
+7. **Phase 6 operational dependency:** "Rejected = real, on-policy outputs from a base model" requires choosing a base model and inference access well before Phase 6; flagging now so it's budgeted.
+8. **Existing `verify.py` could not be run** (repo inaccessible). Once merged, run it against the Phase 0 files as the first post-merge action; `validate_manifest.py` stands in for now.
+
+---
+
+## 7. Decisions requested (STOP — awaiting review)
+
+| ID | Decision | Recommendation |
+|---|---|---|
+| D1 | Al-Mizan Arabic: permission request vs PD bring-up (Majma' + Qummi) first | PD bring-up; request permission in parallel |
+| D2 | Confirm almizan.org English stays excluded from ALL processing (link-only) | Yes |
+| D3 | sunnah.com: API key for lookups + independent PD Arabic text for dataset | Yes |
+| D4 | Khoei Mu'jam: manual facts-only extraction vs seek permission | Facts-only now; permission in parallel |
+| D5 | Grant repo access | Required before merge / U8 |
+| D6 | Adopt Tanzil as canonical verse text | Yes |
+
+On approval: commit this manifest into `bravesigma/quran-md-data` (or this working copy), then Phase 1 (schema v2) can be planned against the real schema.
+
+*— End of audit. No ingestion performed.*
