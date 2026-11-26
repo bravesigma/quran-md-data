@@ -41,9 +41,16 @@ def main():
         return w, "shared_lemma", lem
 
     applied = 0
+    def _already_created(m, d) -> bool:
+        return any(e["from"] == m["from"] and e["to"] == m["to"] and e["source"] == m["source"]
+                   and e.get("relation") == d["relation"] and e.get("classifier_rationale") == d["rationale"]
+                   for e in edges)
+
     for d in dec["decisions"]:
         m = d["match"]
         if d.get("create"):
+            if _already_created(m, d):
+                continue
             edges.append({
                 "from": m["from"],
                 "to": m["to"],
@@ -79,6 +86,9 @@ def main():
                 matched = True
                 break
         if not matched:
+            if _already_created(m, d):
+                matched = True
+                continue
             # classifier-created edge (e.g. narrative link not present in citation graph)
             edges.append({
                 "from": m["from"],

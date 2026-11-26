@@ -61,3 +61,21 @@ repos (environment variable), never commit it.
 | tafsir_al_mizan | exclude_until_resolved | `use` (per granted scope) → Phase 4 Imami ingestion begins (pages 1–6, then 6:74) |
 | rijal_mujam_al_khoei | exclude_until_resolved | `use` (facts-only or text per scope) → Phase 5 evaluations grounded |
 | hadith_kutub_sittah | use (independent PD text) | add sanctioned API access for structured lookups |
+<!-- majma-permission-2026-11-27 -->
+
+### ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah) — Majma' al-Bayan, Dar al-Ma'rifa edition (book 86854)
+
+To: the Madrasat al-Fiqahah library team (contact via eshia.ir)
+
+We (the quran.md project) have stored per-page Arabic text of Majma' al-Bayan fi Tafsir al-Qur'an
+(Tabrisi, d. 548 AH), Dar al-Ma'rifa edition, as served by your library at ar.lib.eshia.ir/86854,
+for a non-profit scholarly dataset whose every quote is verified verbatim against the stored substrate
+and attributed to your library in every record (source field `retrieval_url`).
+
+The underlying work is a public-domain classical text. We found no terms on your site forbidding such
+extraction, but since no explicit license is stated either, we are asking for your explicit permission
+to keep and redistribute this transcription within an openly licensed research dataset. We commit to
+remove it promptly on your request and to keep your attribution regardless.
+
+Fetch profile: 289 pages on 2026-11-27, 0.65 s between requests, generic research user-agent, no
+account/key bypass, no AI-derived paraphrase of your text (verbatim storage only).

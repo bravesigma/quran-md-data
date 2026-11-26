@@ -214,3 +214,23 @@ Per the instruction *"Tell me about anything you believe is wrong in this prompt
 On approval: commit this manifest into `bravesigma/quran-md-data` (or this working copy), then Phase 1 (schema v2) can be planned against the real schema.
 
 *— End of audit. No ingestion performed.*
+<!-- majma-addendum-2026-11-27 -->
+
+## Addendum 2026-11-27 — Majma' al-Bayan (Imami) acquisition
+
+- Work: Majma' al-Bayan fi Tafsir al-Qur'an, al-Fadl ibn al-Hasan al-Tabrisi (d. 548 AH / 1153 CE). The
+  classical Arabic original is public domain by duration everywhere.
+- Acquisition channel: ar.lib.eshia.ir book 86854 (Dar al-Ma'rifa edition), free-access Islamic library.
+  Site pages inspected on 2026-11-27 contain no terms forbidding scholarly extraction; no explicit
+  license is granted. Classification: use_with_notice (same category the audit already uses for
+  restricted-but-not-forbidden sources). Permission letter drafted; removal pledge recorded.
+- ar.wikisource.org was checked first (tafsir index page): it hosts ONLY Sunni works (Tabari, Ibn Kathir,
+  Qurtubi, Jalalayn, ...) — Majma' al-Bayan and Tafsir al-Qummi are absent there. shamela.ws was not used
+  (bulk ToS unverified, consistent with the existing Tabari/Ibn Kathir access notes).
+- Text integrity: per-page HTML stored with sha256 (289 pages); substrate = normalized page text
+  (bidi/ZWNJ removed, whitespace collapsed; diacritics kept); every commentary quote must be a verbatim
+  substring of its stored per-verse file (G2). The host's AI widgets (translation/i'rab) were not used.
+- Detection limits carried into unit flags: short-ayah (<12 folded chars) citations undetectable; verses
+  whose discussion carries no directly matchable quote get merged segments flagged in attribution_flags.
+- Still open: Tafsir al-Qummi (d. 329 AH) — no machine-usable transcription located yet (eshia hosting
+  status unverified); Al-Mizan remains license-blocked as before.
