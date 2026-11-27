@@ -277,3 +277,43 @@ On approval: commit this manifest into `bravesigma/quran-md-data` (or this worki
 - Coverage outcome on the 192 ingested verses: 130 anchored units (surah yields: S1 5/7, S2 34/55,
   S6 17/17, S9 1/1, S14 1/1, S19 63/98, S60 9/13); 62 verses without a Qummi comment remain Sunni+Majma
   only and are listed in the report (honest gap).
+<!-- bukhari-addendum-2026-11-27 -->
+## Addendum 2026-11-27 — Sahih al-Bukhari grounding from sunnah.com individual pages
+
+- Work: Sahih al-Bukhari (Muhammad ibn Isma'il al-Bukhari, d. 256 AH / 870 CE). The
+  classical Arabic base text is public domain by duration everywhere.
+- Registered as per-work source `hadith_sahih_bukhari` (split out of the umbrella
+  `hadith_kutub_sittah` entry; the umbrella entry keeps the verbatim terms quote and
+  remains the plan for the other five collections).
+- Acquisition channel: sunnah.com INDIVIDUAL hadith pages. api.sunnah.com/v1 was
+  attempted first (X-API-Key without a registered key) and returned 403 Forbidden —
+  the key-gated API was NOT used. Two individual pages fetched, 2026-11-27:
+  bukhari:3350 (grounding target for h_006-074_sunni, linked to 6:74) and
+  bukhari:3351 (auxiliary conflation check for the legacy 'hyena-like creature'
+  summary element). This is "reproducing individual hadith", explicitly permitted by
+  sunnah.com terms section 8 (verbatim-quoted in the manifest); no scraping of
+  listing/bulk endpoints; no collection snapshot; no API snapshot dump.
+- Copyright hygiene: sunnah.com's English translations (Muhsin Khan) are present on
+  the live pages but REMOVED from the stored captures before commit — the published
+  dataset stores the Arabic matn only. Full-page capture sha256 of the original
+  response is recorded in extraction_report.json as retrieval evidence; the stored
+  HTML sha256 is of the English-stripped artifact.
+- Text integrity: substrate = verbatim Arabic matn block extracted from the page
+  (raw/sources/hadith_sahih_bukhari/sunnah_com_bukhari_3350.txt, sha256 sidecar);
+  data/hadith.jsonl text_ar is a byte-level substring of that substrate (verify.py
+  gate G2). Chain (sanad) and matn are stored exactly as displayed, including the
+  full Isma'il ibn Abdillah -> Abu Hurayrah chain.
+- Verification uplift: h_006-074_sunni moves from verification=unverified_recall
+  (memory-based legacy enrichment, empty text_ar) to verification=verified
+  (verbatim text_ar, stored substrate, full provenance). The rijal/audit states stay
+  unresolved by design: isnaad evaluation still requires stored Tahdhib al-Kamal /
+  Taqrib text (not ingested), and the ghayb rule keeps the matn audited for
+  transmission and internal coherence only.
+- Honesty finding recorded in the audit: the legacy memory-based summary claimed
+  Azar is "transformed into a hyena-like creature and cast into the Fire". The
+  verbatim #3350 text contains NO transformation/hyena wording (تعحول absent); what
+  the matn says is that Azar is shown a blood-stained dhabh (ذِيخٍ مُلْتَطِخ) caught
+  by its legs and thrown into the Fire. The auxiliary check of bukhari:3351 under
+  sunnah.com numbering found an entirely different hadith (Ka'ba images of Ibrahim
+  and Maryam), so the legacy hyena element cannot be attributed to that number
+  either; its source narration is recorded as UNRESOLVED, not guessed.

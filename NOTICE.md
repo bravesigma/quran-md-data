@@ -94,3 +94,18 @@ and MUST NOT appear in any published release:
 ## 5. Dataset code/schema license
 
 Repository schema/scripts/plugin code: MIT (see repo LICENSE fields).
+<!-- bukhari-notice-2026-11-27 -->
+## 3c. Sahih al-Bukhari — sunnah.com individual-page grounding
+
+The classical Arabic text of Sahih al-Bukhari (al-Bukhari, d. 256 AH / 870 CE) is
+public domain. The hadith grounded in `data/hadith.jsonl` (`h_006-074_sunni`,
+linked to 6:74) was retrieved from the individual page
+<https://sunnah.com/bukhari:3350> on 2026-11-27 (sha256 sidecars recorded in
+`raw/sources/hadith_sahih_bukhari/`). This is reproduction of an individual hadith
+with attribution for research/teaching purposes, permitted by sunnah.com's terms of
+use (section 8); no collection snapshot, no bulk/scraped retrieval, and no API
+snapshot was used (the key-gated API returned 403 and was not used).
+sunnah.com's English translations are not stored — they were removed from the page
+captures before storage. Retrieval URL, date and sha256 hashes are recorded in
+`raw/sources/hadith_sahih_bukhari/extraction_report.json` and in the hadith record's
+provenance. Attribution: text via sunnah.com (https://sunnah.com).

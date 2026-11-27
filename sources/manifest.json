@@ -1321,6 +1321,65 @@
     "use_with_notice: host (ar.lib.eshia.ir) grants no explicit license; permission requested, removal pledged (NOTICE.md 3a)",
     "inline Dar al-Ma'rifa edition footnotes are retained inside flagged segments (attribution_flags on every unit) and never presented as Tabrisi's own words"
    ]
+  },
+  {
+   "id": "hadith_sahih_bukhari",
+   "category": "hadith",
+   "traditions": [
+    "sunni"
+   ],
+   "title_ar": "صحيح البخاري",
+   "title_en": "Sahih al-Bukhari",
+   "author": "Muhammad ibn Isma'il al-Bukhari",
+   "author_death": "256 AH / 870 CE",
+   "work_class": "classical",
+   "license": {
+    "value": "public_domain_base_text",
+    "verified": "legal_analysis",
+    "evidence_urls": [
+     "https://sunnah.com/bukhari:3350",
+     "https://sunnah.com/about"
+    ],
+    "summary": "Base classical Arabic text is public domain (author d. 256 AH / 870 CE). Retrieval route: sunnah.com individual hadith pages — per sunnah.com terms section 8 ('Reproducing individual hadith or selections of hadith for a teaching/didactic/presentation purpose is permitted'), individual-hadith retrieval with attribution is permitted; mass reproduction of entire books/collections is NOT permitted and is not done. sunnah.com's English translations are not stored (stripped from captures). The structured API requires a key and was not used (403 without key)."
+   },
+   "redistribution": {
+    "huggingface": "allowed",
+    "basis": "PD base Arabic text via individual-hadith page retrieval with full attribution (retrieval_url, retrieval_date, sha256); two individual pages captured, not a collection snapshot; English translations excluded."
+   },
+   "access": {
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://sunnah.com/bukhari:3350"
+    ],
+    "terms_verified": true,
+    "rate_or_key": "API key required for structured bulk access (sunnah.com API); not needed for the two individual pages used here",
+    "notes": "VERBATIM from sunnah.com/about, section 8 'Reproduction, Copying, Scraping': 'We do not permit the scraping of our data, nor mass reproduction of entire books or collections on other websites... Reproducing individual hadith or selections of hadith for a teaching/didactic/presentation purpose is permitted.' This source stores individual hadith pages only, each with attribution per retrieval; api.sunnah.com/v1 returned 403 without a key (attempted 2026-11-27) and no bulk route was used."
+   },
+   "format": "HTML individual-hadith pages (sunnah.com); G2 gate substrate = verbatim Arabic matn extraction (.txt) with sha256 sidecar",
+   "provenance_plan": {
+    "recorded_fields": [
+     "source_id",
+     "edition",
+     "volume",
+     "page",
+     "sha256",
+     "retrieval_url",
+     "retrieval_date",
+     "collection_numbering"
+    ],
+    "retrieval_date": null,
+    "sha256": null
+   },
+   "planned_use": [
+    "Sunni hadith linked to 6:74 (audit MVP grounding)",
+    "Kutub al-Sittah citations inside tafsir (mufassir_cited edges)"
+   ],
+   "proposed_state": "use",
+   "blocking_phases": [],
+   "flags": [
+    "Numbering policy: primary keys use in-book numbering + edition reference, NOT sunnah.com IDs; site IDs stored only as external cross-reference (retrieval_url).",
+    "One work per identity: per-work source entry, split out from the umbrella hadith_kutub_sittah entry (which remains for the other five collections)."
+   ]
   }
  ],
  "digital_platforms_not_ingested": {
@@ -1378,8 +1437,8 @@
   ]
  },
  "summary_counts": {
-  "total_sources": 24,
-  "proposed_use": 16,
+  "total_sources": 25,
+  "proposed_use": 17,
   "proposed_use_with_notice": 5,
   "exclude_until_resolved": 2,
   "exclude_entirely": 1,

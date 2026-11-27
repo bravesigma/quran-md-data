@@ -1,0 +1,30 @@
+{
+ "grounding_target": {
+  "collection_source_id": "hadith_sahih_bukhari",
+  "hadith_number": "3350",
+  "retrieval_url": "https://sunnah.com/bukhari:3350",
+  "retrieval_date": "2026-11-27",
+  "capture_sha256_full_page": "d2522aaf3ed9216ac5b8b5940a6a839b13abd4c0901bb599ed353aa0473159e9",
+  "stored_html_sha256_english_stripped": "9284d8690005920b49eeb52355c5a44a582f8e93c700afd0fc5ad70a5ea9686c",
+  "substrate_txt_sha256": "243c4e4fd80ec446f6451c80205b89b9f4947eb7f3f28c6ef59950f2075e13ce",
+  "substrate_chars": 804,
+  "arabic_chapter": "بَابُ قَوْلِ اللَّهِ تَعَالَى: {وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلاً}",
+  "english_chapter": "Chapter: The Statement of Allah Taa'la: \"...And Allah did take Ibrahim as a Khalil.\"",
+  "grade_elements_on_page": false,
+  "english_translation_stored": false,
+  "english_translation_note": "sunnah.com English translation present on live page but removed from the stored capture (copyrighted translation not redistributed); retrieval evidence = capture_sha256_full_page + retrieval_url/date"
+ },
+ "aux_conflation_check_3351": {
+  "url": "https://sunnah.com/bukhari:3351",
+  "matn_length": 470,
+  "contains_ta_hul (تعحول)": false,
+  "contains_dhihk (ذِيخ)": false,
+  "stored_sha256": "54384be901197fb0a8761f87029077de2b64dee3c0e46c6c899f9bcce8a565ac"
+ },
+ "route_and_license_basis": {
+  "api_attempted": "https://api.sunnah.com/v1/ with X-API-Key: returned 403 Forbidden without a key",
+  "pages_fetched": 2,
+  "basis": "sunnah.com terms section 8 (verbatim-quoted in sources/manifest.json hadith_kutub_sittah entry): individual-hadith reproduction for didactic/research purposes permitted; no scraping, no bulk endpoints, no collection snapshot"
+ },
+ "pipeline_note": "substrate .txt is the G2 verbatim gate reference; data/hadith.jsonl text_ar must be a byte-level substring of it"
+}
