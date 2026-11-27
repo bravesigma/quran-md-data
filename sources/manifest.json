@@ -598,23 +598,29 @@
    "author_death": "329 AH / 941 CE",
    "work_class": "classical",
    "license": {
-    "value": "public_domain_base_text",
+    "value": "public_domain_underlying_text_transcription_hosted",
     "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "Base classical text PD. Widely-used edited edition is al-Khoei's 8-volume edition (Mu'assasat al-Khoei al-Khayriyya) - the edition's tahqiq, commentary and editorial material are separate copyrighted contributions and are NOT stored; only base text + edition/page metadata as provenance."
+    "evidence_urls": [
+     "https://ar.lib.eshia.ir/11005",
+     "https://ar.lib.eshia.ir/11005/8/366"
+    ],
+    "summary": "Base classical text PD (al-Kulayni d. 329 AH / 941 CE). Digital transcription acquired from ar.lib.eshia.ir book 11005 (al-Kafi, al-Islamiyyah edition, Ghaffari/Akhundi), the free-access Madrasat al-Fiqahah library already classified use_with_notice for books 86854 and 12015. Pages inspected 2026-11-27: no terms forbidding scholarly extraction, no explicit license granted. The edition's tahqiq and footnote apparatus are NOT presented as al-Kulayni's words; inline footnote markers inside quotes are retained verbatim and flagged. Edition choice is recorded on every grounded hadith (variant readings differ between the al-Islamiyyah and Khoei editions)."
    },
    "redistribution": {
     "huggingface": "allowed",
-    "basis": "PD base Arabic text; edition apparatus excluded."
+    "basis": "use_with_notice: PD base Arabic text via scholarly verbatim extraction from the eshia transcription with attribution; permission requested (letter chain extended to book 11005); removal pledged on host request; edition apparatus not published as hadith text."
    },
    "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://ar.lib.eshia.ir/11005/8/366",
+     "https://ar.lib.eshia.ir/11005/8/367"
+    ],
+    "terms_verified": true,
     "rate_or_key": null,
-    "notes": "Digital hosts checked: shiaonlinelibrary.com (ToS unknown), al-islam.org (permission-based) - none used for bulk. Transcribe from a chosen print edition; record edition, volume, page per hadith."
+    "notes": "Pages inspected 2026-11-27: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. TWO individual print pages fetched for hadith 558 grounding (v8 pp 366-367); NOT bulk; shiaonlinelibrary.com (ToS unknown) and al-islam.org (permission-based) remain unused. The host's AI widgets (translation/i'rab/summary) were not used."
    },
-   "format": "print edition, 8 vols (Khoei ed.)",
+   "format": "eshia digital library, book 11005 (al-Islamiyyah ed.); G2 gate substrate = normalized main-text extraction with sha256 sidecar",
    "provenance_plan": {
     "recorded_fields": [
      "source_id",
@@ -637,7 +643,7 @@
    "proposed_state": "use",
    "blocking_phases": [],
    "flags": [
-    "Choosing the Khoei edition changes variant readings - edition choice must be recorded on every hadith record so variant text is never silently normalized."
+    "Numbering policy: hadith numbers recorded from the chosen print edition (al-Islamiyyah, Ghaffari/Akhundi) — edition choice must be recorded on every hadith record so variant text is never silently normalized; any future Khoei-edition transcription must record its own edition."
    ]
   },
   {

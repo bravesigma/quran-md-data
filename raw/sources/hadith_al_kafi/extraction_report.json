@@ -1,0 +1,30 @@
+{
+ "source_id": "hadith_al_kafi",
+ "edition": "al-Rawda, vol 8, pp 366-367, al-Islamiyyah ed. (Ghaffari/Akhundi) as served by ar.lib.eshia.ir book 11005",
+ "hadith_number_in_edition": "558",
+ "route": "eshia use_with_notice host precedent (books 86854, 12015); 2 pages, individual hadith grounding, no bulk, AI widgets not used",
+ "pages": {
+  "366": {
+   "retrieval_url": "https://ar.lib.eshia.ir/11005/8/366",
+   "retrieval_date": "2026-11-27",
+   "capture_sha256_full_page": "67368d9f30a7c9e4bb17e6da6ec0109aaa4e5096dcfecb8dc16efde4bbb766ae",
+   "stored_html_sha256": "67368d9f30a7c9e4bb17e6da6ec0109aaa4e5096dcfecb8dc16efde4bbb766ae",
+   "main_text_chars": 1697,
+   "footnote_block_cut_at": " [8] [1] قوله",
+   "footnote_policy": "footnote apparatus excluded from substrate; present in stored raw HTML; inline [n] markers inside the quote retained verbatim (flagged)"
+  },
+  "367": {
+   "retrieval_url": "https://ar.lib.eshia.ir/11005/8/367",
+   "retrieval_date": "2026-11-27",
+   "capture_sha256_full_page": "f81e08da0501d54be7be9dea9371a73953b144f269dd513cadf11fed6c0892cb",
+   "stored_html_sha256": "f81e08da0501d54be7be9dea9371a73953b144f269dd513cadf11fed6c0892cb",
+   "main_text_chars": 2715,
+   "footnote_block_cut_at": " [1] الغار",
+   "footnote_policy": "footnote apparatus excluded from substrate; present in stored raw HTML; inline [n] markers inside the quote retained verbatim (flagged)"
+  }
+ },
+ "substrate_txt_sha256": "8a2908f44ac740c1c7ac98d5bba92311b73f57a9899a348b6f700d3d48aa4634",
+ "substrate_chars": 4413,
+ "substrate_note": "main text of pp 366-367 concatenated with a single space at the page join; hadith 558 spans the join",
+ "pipeline_note": "substrate .txt is the G2 verbatim gate reference; data/hadith.jsonl text_ar must be a byte-level substring of it"
+}

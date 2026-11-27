@@ -109,3 +109,19 @@ sunnah.com's English translations are not stored — they were removed from the 
 captures before storage. Retrieval URL, date and sha256 hashes are recorded in
 `raw/sources/hadith_sahih_bukhari/extraction_report.json` and in the hadith record's
 provenance. Attribution: text via sunnah.com (https://sunnah.com).
+<!-- kafi-notice-2026-11-27 -->
+## 3d. al-Kafi (al-Kulayni, d. 329 AH) — eshia individual-page grounding
+
+The classical Arabic text of al-Kafi is public domain. The hadith grounded in
+`data/hadith.jsonl` (`h_006-074_imami`, hadith 558 of the al-Islamiyyah edition,
+vol 8 pp 366-367, linked to 6:74) was retrieved from the individual pages
+<https://ar.lib.eshia.ir/11005/8/366> and <https://ar.lib.eshia.ir/11005/8/367>
+on 2026-11-27 (sha256 sidecars recorded in `raw/sources/hadith_al_kafi/`).
+Classification per `docs/LICENSE_AUDIT.md`: **use_with_notice** — the same
+Madrasat al-Fiqahah digital library already used with notice for Majma' al-Bayan
+and Tafsir al-Qummi; permission requested; removal pledged on host request.
+Two individual pages were retrieved; no bulk or collection snapshot; the host's
+AI tool widgets were not used. The edition's footnote apparatus is not presented
+as al-Kulayni's words; inline footnote markers retained inside quotes are
+flagged in the record. Attribution: text via ar.lib.eshia.ir (Maktabat Madrasat
+al-Fiqahah), al-Islamiyyah edition (Ghaffari/Akhundi).

@@ -317,3 +317,33 @@ On approval: commit this manifest into `bravesigma/quran-md-data` (or this worki
   sunnah.com numbering found an entirely different hadith (Ka'ba images of Ibrahim
   and Maryam), so the legacy hyena element cannot be attributed to that number
   either; its source narration is recorded as UNRESOLVED, not guessed.
+<!-- kafi-addendum-2026-11-27 -->
+## Addendum 2026-11-27 — al-Kafi grounding from eshia individual pages
+
+- Work: al-Kafi fi al-Usul min al-Din (Muhammad ibn Ya'qub al-Kulayni, d. 329 AH /
+  941 CE). The classical Arabic base text is public domain by duration everywhere.
+- Acquisition channel: ar.lib.eshia.ir book 11005 (al-Kafi, al-Islamiyyah edition,
+  Ghaffari/Akhundi) — the SAME host already classified use_with_notice for Majma'
+  al-Bayan (book 86854, addendum above) and Tafsir al-Qummi (book 12015, addendum
+  above); the permission letter chain is extended to book 11005; removal pledged on
+  host request. Pages inspected 2026-11-27: no terms forbidding scholarly extraction,
+  no explicit license granted. Classification: **use_with_notice**.
+- Scope of retrieval: TWO individual print pages (v8 pp 366-367) for the grounding of
+  hadith 558 (linked to 6:74). NOT bulk; no collection snapshot; the host's AI widgets
+  (translation/i'rab/summary) were not used. The entry's previous state
+  (manual_transcription, no digital host used) is superseded for this grounding only;
+  the rest of al-Kafi remains ungrounded.
+- Text integrity: substrate = normalized main-text of print pages 366-367
+  (raw/sources/hadith_al_kafi/kafi_v8_p366-367.txt, sha256 sidecar), concatenated with
+  a single space at the page join; the edition's trailing footnote apparatus blocks are
+  excluded from the substrate (they remain in the stored raw HTML captures); inline
+  footnote markers [1]/[2] inside the quote are retained verbatim and flagged.
+  data/hadith.jsonl text_ar is a byte-level substring of the substrate (verify.py G2).
+- Honesty finding recorded in the audit: hadith 558's verbatim matn states
+  "أَنَّ آزَرَ أَبَا إِبْرَاهِيمَ ع" — Azar WAS Ibrahim's father in Al-Kafi's
+  transmission — and narrates the Nimrud astrologer-birth story. The legacy memory-based
+  summary claimed "Azar was Ibrahim's uncle"; the uncle wording exists in OTHER Imami
+  transmissions (e.g. Qisas al-Anbiya' al-Rawandi via Abu Basir, per secondary sources —
+  not stored), so the divergence between transmissions is recorded as UNRESOLVED, not
+  adjudicated. The edition's own footnote [8] (editorial text, not hadith) remarks
+  "هذا الخبر صريح في كون والده عليه السلام آزر فلعله ورد تقية".
