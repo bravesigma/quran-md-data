@@ -57,7 +57,10 @@ def main():
             by_ref[v["ref"]] = v
 
     existing = [json.loads(l) for l in (DATA_DIR / "commentary_units.jsonl").open(encoding="utf-8")]
-    have = {u["id"] for u in existing}
+    # replace semantics: regenerate ALL units of this work from the current
+    # substrate (idempotent re-ingest after extraction changes)
+    existing = [u for u in existing if u.get("work") != WORK]
+    have: set = set()
     added = 0
     for ref in sorted(by_ref, key=lambda r: (int(r.split(":")[0]), int(r.split(":")[1]))):
         info = by_ref[ref]
@@ -101,6 +104,7 @@ def main():
                 "work": META["title_ar"],
                 "author": META["author"],
                 "edition": "Dar al-Ma'rifa, Beirut; digital transcription served by ar.lib.eshia.ir (book 86854)",
+                "extraction": "v2: eshia td#book-page-content fenced; sticky-menue tool chrome + page footer removed; inline Dar al-Ma'rifa footnotes kept (flagged)",
                 "license": "public_domain underlying text (author d. 548 AH); transcription hosted by ar.lib.eshia.ir - use_with_notice, permission pending, removal pledged",
                 "retrieval_url": "https://ar.lib.eshia.ir/86854",
                 "retrieval_date": "2026-11-27",

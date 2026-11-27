@@ -46,6 +46,19 @@ public-domain classical Arabic texts. Text obtained via the public api.quran.com
 API; retrieval URLs, dates and sha256 hashes are recorded per commentary unit in
 `data/commentary_units.jsonl`.
 
+## 3a. Majma' al-Bayan fi Tafsir al-Qur'an (al-Tabrisi, d. 548 AH) — Imami
+
+The classical Arabic text is public domain by duration everywhere. The digital
+transcription used is from the Dar al-Ma'rifa (Beirut) print served by the Madrasat
+al-Fiqahah digital library (ar.lib.eshia.ir, book 86854); the host grants no explicit
+license. Classification per `docs/LICENSE_AUDIT.md`: **use_with_notice** — scholarly
+verbatim extraction with attribution; permission requested; removal pledged on host
+request. Retrieval URLs, dates and sha256 hashes are recorded per page
+(`raw/sources/tafsir_majma_albayan/pages/`) and per commentary unit in
+`data/commentary_units.jsonl`. The host's AI tool widgets (translation/i'rab/summary)
+were not used. Inline edition footnotes of the print are retained inside flagged
+segments and are never presented as Tabrisi's own words.
+
 ## 4. Restricted content — NOT for publication
 
 The following are stored (or flagged) in the working repo for internal research only

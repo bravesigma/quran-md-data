@@ -57,7 +57,7 @@ TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")
 CTRL = re.compile(r"[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]")
 SURAH_HEAD = re.compile(r"\((\d+)\)\s+سورة\s+([^\n(]{1,30})")
-JUNK = re.compile(r"جستجوی سریع.*?اعراب گذاری")
+JUNK = re.compile(r"جستجوی سریع.*?اعراب گذاری", re.DOTALL)
 BRACKETS = "«»﴿﴾()[]{}<>\"'.,:;!?؟،؛…ـ"
 
 
@@ -84,17 +84,36 @@ def page_url(v: int, p: int) -> str:
     return f"{BASE}/{v}/{p}"
 
 
+def html_to_text(html: str) -> str:
+    """Normalize a stored page HTML into the book-content text only.
+
+    v2 extraction: fence to td#book-page-content (the book text container),
+    drop the sticky-menue tool chrome inside it, and strip the leading
+    printed page number. Site nav, header, footer (Book_Title edition line)
+    and tool panels never enter the substrate. Inline edition footnotes stay
+    in the flow — they are flagged downstream, never silently dropped.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    content = soup.find("td", id="book-page-content")
+    if content is None:
+        # defensive fallback to the v1 fencing (should not trigger on eshia)
+        t = soup.get_text()
+        i = t.find("اسم الکتاب")
+        if i < 0:
+            return ""
+        j = t.find("اسم الکتاب", i + 10)
+        seg = t[i:j] if j > 0 else t[i:]
+        return normalize(JUNK.sub(" ", seg))
+    for junk in content.find_all(class_="sticky-menue"):
+        junk.decompose()
+    seg = content.get_text(" ", strip=True)
+    seg = re.sub(r"^\d{1,4}\s+", "", seg)  # eshia prints the page number first
+    return normalize(JUNK.sub(" ", seg))
+
+
 def page_text(v: int, p: int) -> str:
-    """Fetch page, return its normalized CONTENT text (nav stripped)."""
-    html = http_get(page_url(v, p))
-    t = BeautifulSoup(html, "html.parser").get_text()
-    i = t.find("اسم الکتاب")
-    if i < 0:
-        return ""
-    j = t.find("اسم الکتاب", i + 10)
-    seg = t[i:j] if j > 0 else t[i:]
-    seg = JUNK.sub(" ", seg)
-    return normalize(seg)
+    """Fetch (cache-first) a page and return its normalized CONTENT text."""
+    return html_to_text(fetch_page_cached(v, p))
 
 
 def mfold(s: str) -> str:
@@ -236,6 +255,9 @@ def main():
     if mode == "fetch":
         fetch_all(tz)
         return
+    if mode == "rebuild":
+        build_all(tz, cache_only=True)
+        return
     print(__doc__)
 
 
@@ -273,7 +295,12 @@ def fetch_page_cached(v: int, p: int) -> str:
     return html
 
 
-def fetch_all(tz: dict):
+def build_all(tz: dict, cache_only: bool):
+    """Rebuild substrate + per-verse segments + report from stored page HTML.
+
+    cache_only=True never touches the network and fails loudly if any span
+    page is missing from the cache (used by the `rebuild` mode).
+    """
     targets = ingested_targets()
     PAGES.mkdir(parents=True, exist_ok=True)
     TEXT.mkdir(parents=True, exist_ok=True)
@@ -282,10 +309,15 @@ def fetch_all(tz: dict):
         parts = []
         for (v, lo, hi) in spans:
             for p in range(lo, hi + 1):
-                html = fetch_page_cached(v, p)
+                pf = PAGES / f"{v}_{p:03d}.html"
+                if pf.exists() and pf.stat().st_size > 12000:
+                    html = pf.read_text(encoding="utf-8", errors="replace")
+                elif cache_only:
+                    raise SystemExit(f"rebuild: cached page missing {pf.name}")
+                else:
+                    html = fetch_page_cached(v, p)
                 if len(html) <= 12000:
                     continue
-                pf = PAGES / f"{v}_{p:03d}.html"
                 report["pages"][f"{v}:{p}"] = {"sha256": sha256(pf.read_bytes()).hexdigest(), "bytes": len(html)}
                 parts.append(f"### PAGE {v}:{p}\n{page_text(v, p)}")
         blob = "\n".join(parts)
@@ -297,6 +329,10 @@ def fetch_all(tz: dict):
         print(f"surah {S}: substrate sha={sha256(sub.read_bytes()).hexdigest()[:12]}… anchored {n_ok}/{len(rep['verses'])}")
     (OUT / "extraction_report.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def fetch_all(tz: dict):
+    build_all(tz, cache_only=False)
 
 
 def scan_anchors(blob: str, S: int, tz: dict) -> list:

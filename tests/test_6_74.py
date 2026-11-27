@@ -67,16 +67,21 @@ def main():
              and p.get("citations")]
     imami = [p for p in pos if p["tradition"] == "imami"]
     check("Sunni position on Azar with verified stored-text citation", len(sunni) >= 1)
-    check("Imami position present and honestly flagged pending", len(imami) >= 1
-          and imami[0].get("verification") in ("unverified_recall", "not_verified"),
-          "Al-Mizan license-blocked; Majma'/Qummi pending transcription")
+    imami_grounded = (len(imami) >= 1
+                      and imami[0].get("verification") == "verified"
+                      and any(c.get("work") == "tafsir_majma_albayan"
+                              for c in imami[0].get("citations", []))
+                      and imami[0].get("grounding", {}).get("pending"))
+    check("Imami position grounded from stored Majma' text; pending list honest",
+          imami_grounded,
+          "Majma' ingested (v2 substrate); Al-Mizan license-blocked; Qummi pending transcription")
     ok = True
-    for p in sunni:
-        for c in p["citations"]:
+    for p in pos:
+        for c in p.get("citations", []):
             t = (ROOT / c["source_id"]).read_text(encoding="utf-8")
             if c["quote_ar"] not in t:
                 ok = False
-    check("all position citations verbatim in stored substrate", ok)
+    check("all position citations verbatim in stored substrate (sunni + imami)", ok)
 
     # 7. review queue discipline
     classified = [e for e in E if e.get("relation")]

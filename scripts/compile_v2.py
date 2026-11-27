@@ -243,7 +243,9 @@ def main():
     with (TRAIN_DIR / "eval" / "hallucination_probe.jsonl").open("w", encoding="utf-8") as f:
         for r in probe:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
-    print(f"hallucination probe: {len(probe)} items (1 real, {len(probe) - 1} fake labeled)")
+    n_real = sum(1 for r in probe if r["ground_truth"] == "real")
+    n_fake = sum(1 for r in probe if r["ground_truth"] == "fake")
+    print(f"hallucination probe: {len(probe)} items ({n_real} real, {n_fake} fake labeled)")
 
     # DPO: chosen = grounded answers; rejected = on-policy model outputs (NOT available here)
     dpo = []

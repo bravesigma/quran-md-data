@@ -1,1458 +1,1409 @@
 {
- "schema_version": "1.0.0",
- "phase": "0-source-license-audit",
- "generated_on": "2026-11-26",
- "auditor_notes": "License statements below marked verification='page_fetched' were read directly from the cited URL on 2026-11-26. Items marked 'legal_analysis' rest on stated reasoning (classical authorship; no known rights claim) and still require edition metadata at ingest. Items marked 'not_verified' must remain excluded from any published dataset until resolved. No source text has been downloaded or stored yet; nothing in /raw has been touched.",
- "status": "PROPOSED_AWAITING_USER_REVIEW",
- "review_gate": {
-  "rule": "No bulk ingestion starts until the user approves this manifest.",
-  "prompt_reference": "PHASE 0: 'Report findings and STOP for my review before bulk ingestion.'"
- },
- "upstream_repos": {
-  "expected": [
-   "bravesigma/quran-md-data",
-   "bravesigma/quran-md-plugin"
+  "schema_version": "1.0.0",
+  "phase": "0-source-license-audit",
+  "generated_on": "2026-11-26",
+  "auditor_notes": "License statements below marked verification='page_fetched' were read directly from the cited URL on 2026-11-26. Items marked 'legal_analysis' rest on stated reasoning (classical authorship; no known rights claim) and still require edition metadata at ingest. Items marked 'not_verified' must remain excluded from any published dataset until resolved. No source text has been downloaded or stored yet; nothing in /raw has been touched.",
+  "status": "PROPOSED_AWAITING_USER_REVIEW",
+  "review_gate": {
+    "rule": "No bulk ingestion starts until the user approves this manifest.",
+    "prompt_reference": "PHASE 0: 'Report findings and STOP for my review before bulk ingestion.'"
+  },
+  "upstream_repos": {
+    "expected": [
+      "bravesigma/quran-md-data",
+      "bravesigma/quran-md-plugin"
+    ],
+    "accessibility_check_2026-11-26": "Both GitHub URLs return 'Page not found' (user bravesigma exists; repos are private or not yet created). No credentials in environment. Consequence: existing schema/scripts/manifest could not be read; this manifest is ADDITIVE ONLY and must be merged into the real repo without touching existing files.",
+    "unresolved": true
+  },
+  "policy": {
+    "arabic_originals": "Store Arabic originals of public-domain classical works and derived structured extractions. In-copyright modern works (Al-Mizan Arabic; Khoei's Mu'jam) may be stored privately in /raw with hash for research/verification only, but are excluded from the published dataset until rights are resolved with the holder.",
+    "translations": "No copyrighted modern translation is ingested or redistributed. Where a rights holder explicitly forbids database/AI use (almizan.org English translation), the translation is excluded from ALL processing, including LLM extraction.",
+    "unknown_license": "license=unknown => excluded from published dataset until resolved. Internal /raw storage allowed only where the access channel's own terms permit it.",
+    "verbatim_or_fail": "Every stored text records source_id, edition, volume/page, sha256 and char offsets at ingest; scripts/verify.py fails the build on any failed substring check. quote_ar must be a substring of the stored raw text of the cited work.",
+    "verse_text_grounding": "Canonical verse text = Tanzil Quran Text (imla'i); all ayah refs and quote grounding for verses use it. Tanzil text is stored verbatim, never modified.",
+    "provenance": "work, author, edition, license, retrieval URL, retrieval date, hash are recorded per artifact at first fetch (retrieval_date and sha256 are null here because nothing has been fetched yet).",
+    "scraping": "No bulk scraping where terms forbid it. Verified-fetched: sunnah.com (no scraping; API sanctioned), almizan.org (no bulk extraction; no AI/database use). Unknown ToS (shamela.ws, shiaonlinelibrary.com, wikishia.net): do not bulk-fetch from them.",
+    "neutral_by_construction": "Every ingested item carries tradition labels (tradition: imami | sunni | shared); disagreement stored as positions[], never adjudicated in prose.",
+    "attribution_notices": "Published dataset must ship NOTICE file containing: Tanzil Quran Text notice (Copyright (C) 2007-2021 Tanzil Project; link to tanzil.net) and Quranic Arabic Corpus notice (Copyright (C) 2011 Kais Dukes; link to http://corpus.quran.com), because derived data contains substantial portions of both.",
+    "editions": "For classical works, prefer a widely-cited print edition; record edition name, publisher, year, volume/page. Do NOT copy a modern edition's critical apparatus, footnotes, or commentary - only the base classical text."
+  },
+  "sources": [
+    {
+      "id": "quran_text_tanzil",
+      "category": "quran_text",
+      "traditions": [
+        "shared"
+      ],
+      "title_ar": "المصحف (نص عربي الإملاء)",
+      "title_en": "Quran verse text (Arabic imla'i script), Tanzil edition",
+      "author": null,
+      "author_death": null,
+      "work_class": "infrastructure",
+      "license": {
+        "value": "custom_verbatim_attribution",
+        "verified": "page_fetched",
+        "evidence_urls": [
+          "https://tanzil.net/docs/text_license",
+          "https://tanzil.net/download"
+        ],
+        "summary": "Notice states 'Copyright (C) 2007-2021 Tanzil Project / License: Creative Commons Attribution 3.0' plus TERMS OF USE: verbatim copies may be copied and distributed; CHANGING THE TEXT IS NOT ALLOWED; source must be clearly indicated with a link to tanzil.net; the copyright notice must be included in all verbatim copies and reproduced in files derived from or containing substantial portions."
+      },
+      "redistribution": {
+        "huggingface": "allowed_with_attribution",
+        "basis": "Verbatim redistribution explicitly permitted with source attribution + link + notice. Our usage stores the text verbatim and never modifies it; derived files containing substantial portions must carry the notice."
+      },
+      "access": {
+        "method": "bulk_download",
+        "urls": [
+          "https://tanzil.net/download"
+        ],
+        "terms_verified": true,
+        "rate_or_key": "none",
+        "notes": "Public download page offers imla'i and Uthmani variants in text/XML/Excel formats. Fetch after approval; record sha256 + retrieval date at fetch."
+      },
+      "format": "UTF-8 text per verse; ayah-numbering scheme 1:1..6236 (Kufan verse numbering as used by Tanzil)",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "sha256",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "canonical verse text for char-offset verification of all quote_ar on verses",
+        "morphology join key sanity (s:a:w count = 77,430 approx check at ingest)",
+        "not used as a source of roots/lemmas"
+      ],
+      "proposed_state": "use_with_notice",
+      "blocking_phases": [],
+      "flags": [
+        "WHY THIS ENTRY EXISTS: the prompt's Phase 0 candidate list omits a verse-text source, but verify.py's substring grounding and quote offsets require a canonical mushaf text. Tanzil is proposed; QAC itself 'builds on the verified Arabic text distributed by the Tanzil project' (stated in the QAC data header), so both layers share one base text.",
+        "Tanzil license forbids modification: ingestion scripts must never normalize/alter stored verse text (no tashkeel stripping, no letter normalization on the stored copy)."
+      ]
+    },
+    {
+      "id": "morphology_quranic_arabic_corpus",
+      "category": "morphology",
+      "traditions": [
+        "shared"
+      ],
+      "title_ar": "المدونة القرآنية العربية",
+      "title_en": "Quranic Arabic Corpus v0.4 (morphological annotation)",
+      "author": "Kais Dukes; maintained by the quran.com team since 2017",
+      "author_death": null,
+      "work_class": "infrastructure",
+      "license": {
+        "value": "custom_verbatim_attribution_labeled_GPL",
+        "verified": "page_fetched",
+        "evidence_urls": [
+          "https://corpus.quran.com/download",
+          "https://corpus.quran.com"
+        ],
+        "summary": "Download page header: 'Quranic Arabic Corpus (Version 0.4) Copyright (C) 2011 Kais Dukes ... License: GNU General Public License'. The data file TERMS OF USE block states: permission to copy and distribute verbatim copies, but CHANGING IT IS NOT ALLOWED; the annotation can be used in any website or application provided its source is clearly indicated and a link is made to http://corpus.quran.com; the copyright notice must be included in all verbatim copies and reproduced appropriately in all works derived from or containing substantial portions. Site footer: 'Copyright (C) Kais Dukes, 2009-2017. Maintained by the quran.com team. This is an open source project.'"
+      },
+      "redistribution": {
+        "huggingface": "allowed_with_attribution",
+        "basis": "Verbatim distribution permitted; our word-level extraction (form/lemma/root/pos per s:a:w) is a work 'derived from or containing substantial portions', which the terms contemplate provided the notice and link are reproduced. Ship notice in dataset."
+      },
+      "access": {
+        "method": "bulk_download",
+        "urls": [
+          "https://corpus.quran.com/download"
+        ],
+        "terms_verified": true,
+        "rate_or_key": "download form requires a contact e-mail (stated purpose: verification only)",
+        "notes": "Official route is the v0.4 data download. Unofficial GitHub mirrors exist; do not use them - provenance requires the official copy plus its embedded license header."
+      },
+      "format": "v0.4 morphology dataset (XML/TSV word-level annotation; exact file inventory recorded at fetch)",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition=0.4",
+          "sha256",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "populate word records (ref s:a:w, form, lemma, root, pos)",
+        "populate roots[] and lemmas[] per verse",
+        "lexical xref edges (shared root/lemma with IDF weighting)"
+      ],
+      "proposed_state": "use_with_notice",
+      "blocking_phases": [
+        "2 (depends on this for deterministic morphology)"
+      ],
+      "flags": [
+        "LICENSE ANOMALY, flagged per instruction to report prompt/schema issues: the corpus is labeled 'GNU General Public License' but the operative terms in the data header are a Tanzil-style verbatim+attribution license, and clause 3 explicitly contemplates derived works. We proceed under the stricter reading (attribution + notice + link in all derived/published data) and recommend a one-line confirmation from the corpus maintainers when requesting the download.",
+        "QAC morphological tagging has known scholarly debates on a minority of words; word records keep provenance so any disagreement with tafsir claims stays auditable."
+      ]
+    },
+    {
+      "id": "morphology_camel_tools_crosscheck",
+      "category": "morphology",
+      "traditions": [
+        "shared"
+      ],
+      "title_ar": null,
+      "title_en": "CAMeL Tools (code, MIT) + Camel Morph MSA v1.0 data (CC BY 4.0) as cross-check",
+      "author": "CAMeL Lab, New York University Abu Dhabi",
+      "author_death": null,
+      "work_class": "infrastructure",
+      "license": {
+        "value": "mit_code_cc_by_4_data",
+        "verified": "page_fetched",
+        "evidence_urls": [
+          "https://github.com/CAMeL-Lab/camel_tools",
+          "https://github.com/CAMeL-Lab/camel_morph"
+        ],
+        "summary": "camel_tools LICENSE fetched verbatim: MIT License, 'Copyright 2018-2026 New York University Abu Dhabi'. camel_morph README fetched verbatim: data 'licensed under a Creative Commons Attribution 4.0 International License' with required notice 'Camel Morph MSA v1.0 © 2024 by New York University Abu Dhabi is licensed under CC BY 4.0'; code MIT."
+      },
+      "redistribution": {
+        "huggingface": "allowed_with_attribution",
+        "basis": "MIT code; CC BY 4.0 data permits redistribution with attribution. Cross-check outputs stored as structured analysis records cite the tool/data; raw lexicon not republished."
+      },
+      "access": {
+        "method": "bulk_download",
+        "urls": [
+          "https://github.com/CAMeL-Lab/camel_tools",
+          "https://github.com/CAMeL-Lab/camel_morph"
+        ],
+        "terms_verified": true,
+        "rate_or_key": "none",
+        "notes": "camel_morph data sheets are 'only accessible upon demand' per README (Google Sheets access). The analyzer lexicon CALIMA-Star bundled with camel_tools: LICENSE NOT VERIFIED - treat as unknown; do not redistribute CALIMA-Star-derived output until its data license is confirmed. Cross-checking can run on installed tools locally without republishing the lexicon."
+      },
+      "format": "Python package + morphological analyzer data; camel_morph MSA lexicon sheets",
+      "provenance_plan": {
+        "recorded_fields": [
+          "tool_version",
+          "lexicon_version",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "cross-check lemma/root/pos disagreement rate against QAC on sampled words (Phase 2 QA)",
+        "NOT a source of Quran-specific morphology: MSA-oriented, low expected coverage of Quranic forms"
+      ],
+      "proposed_state": "use_with_notice",
+      "blocking_phases": [],
+      "flags": [
+        "CALIMA-Star bundled lexicon license unresolved (marked unknown) - analysis only, no redistribution of lexicon-derived data until resolved."
+      ]
+    },
+    {
+      "id": "tafsir_al_mizan",
+      "category": "tafsir",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "الميزان في تفسير القرآن",
+      "title_en": "Al-Mizan fi Tafsir al-Qur'an (Arabic original)",
+      "author": "Sayyid Muhammad Husayn Tabataba'i",
+      "author_death": "1401 AH / 1981 CE (death year to confirm at ingest)",
+      "work_class": "modern",
+      "license": {
+        "value": "unknown",
+        "verified": "not_verified",
+        "evidence_urls": [],
+        "summary": "Author died 1981. Under life+70 regimes the Arabic original remains in copyright until ~2052; under life+50/life+30 regimes status differs (Iranian term NOT verified this audit). Rights holder (publisher/heirs) not verified online. No confirmed open-licensed Arabic text source identified."
+      },
+      "redistribution": {
+        "huggingface": "blocked",
+        "basis": "license=unknown and likely in copyright in most redistribution-relevant jurisdictions. Policy: unknown => excluded from published dataset until resolved."
+      },
+      "access": {
+        "method": "not_identified",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Candidate channels exist (al-islam.org Arabic pages: non-commercial + permission required; shiaonlinelibrary.com scans: ToS unknown; Iranian library portals: ToS unknown). None verified. Recommended: obtain permission from the publisher (Islamic Publications, Qom / author's heirs) OR restrict to private research storage of a purchased copy."
+      },
+      "format": "print 20-volume editions (Qom, e.g. Islamic Publications); digital text not yet sourced",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Phase 4 Imami tafsir ingestion: commentary units with bayan/bahth-riwa'i segmentation",
+        "primary Imami source for 6:74 Azar case"
+      ],
+      "proposed_state": "exclude_until_resolved",
+      "blocking_phases": [
+        "4"
+      ],
+      "flags": [
+        "PRIMARY LICENSE BLOCKER. Phase 4 cannot begin on Al-Mizan until rights are resolved. Recommendation: bring the Phase 4 pipeline up on Majma' al-Bayan and Tafsir al-Qummi (public domain) first; ingest Al-Mizan when permission or a licensed text is obtained.",
+        "Short attributed quote_ar excerpts inside commentary_unit records are a separate question from bulk text redistribution - decision requested from user (and ultimately the rights holder).",
+        "Private /raw storage of a purchased/obtained copy for verification research is acceptable under standard research-use practice and does not equal publication; publishing (HF) stays blocked."
+      ]
+    },
+    {
+      "id": "tafsir_al_mizan_translation_en",
+      "category": "tafsir",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": null,
+      "title_en": "The Message of the Qur'an / Tafsir al-Mizan English translation (almizan.org) + WOFIS 13-volume translation",
+      "author": "Translated from Tabataba'i",
+      "author_death": null,
+      "work_class": "translation",
+      "license": {
+        "value": "in_copyright_rights_holder_forbids_ai_database_use",
+        "verified": "page_fetched",
+        "evidence_urls": [
+          "https://almizan.org/copyright",
+          "https://www.tawheed.com.au"
+        ],
+        "summary": "VERBATIM from almizan.org/copyright: 'The English translation of Tafsir al-Mizan published on this website, together with its notes, editing and arrangement, is © 2013-2026 Tawheed Institute Australia Ltd. All rights reserved.' Permitted: read on site; 'quote short passages for study, teaching, research, review or a sermon, provided that you quote them accurately, name the source, and link to the page on almizan.org.' Prohibited without prior written permission: 'copy, download or extract the commentary in whole or in substantial part, by hand or by automated means (scraping, crawling or bulk downloading)'; 'reproduce, republish or distribute it in any form'; and 'use it to build or train software, databases or artificial-intelligence models.' The site also states circulating unauthorized PDFs infringe copyright and must not be quoted or shared. WOFIS 13-volume English translation: separate copyright, not verified -> unknown -> excluded."
+      },
+      "redistribution": {
+        "huggingface": "blocked",
+        "basis": "Explicit rights-holder prohibition on extraction and on use to build databases or train AI models."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [
+          "https://almizan.org"
+        ],
+        "terms_verified": true,
+        "rate_or_key": null,
+        "notes": "Reading/linking for human reference is allowed; NO ingestion of any kind - not into /raw, not into LLM context for extraction, not into training data. This is stricter than the generic translation rule because the holder explicitly forbids database/AI use."
+      },
+      "format": "HTML on almizan.org (40 volumes translation); WOFIS print 13 vols",
+      "provenance_plan": {
+        "recorded_fields": [
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "none in pipeline. Dataset md output may LINK to almizan.org pages for human readers, clearly labeled as external reference, never as stored quote."
+      ],
+      "proposed_state": "exclude_entirely",
+      "blocking_phases": [],
+      "flags": [
+        "This exclusion is absolute per the rights holder's stated terms. If the project ever wants the English translation, the only route is written permission from Tawheed Institute Australia Ltd."
+      ]
+    },
+    {
+      "id": "tafsir_al_qummi",
+      "category": "tafsir",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "تفسير القمي",
+      "title_en": "Tafsir al-Qummi (attributed)",
+      "author": "attributed to Ali ibn Ibrahim al-Qummi",
+      "author_death": "307 or 329 AH / 919-940 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "Classical text, PD. Attribution is by transmission: the text reached us through a transmission chain (usually cited as transmission from al-Qummi via his student(s)), not as an autograph - this is a DATA-QUALITY matter handled by Phase 4 flags, not a license matter."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Same clean-source rule as Majma' al-Bayan: transcribe from PD print edition (e.g. Dar al-Kitab edition, 4 vols, ed. al-Tayyib al-Musawi al-Jaza'iri), record edition."
+      },
+      "format": "print edition, 4 volumes",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Phase 4 bring-up source #2",
+        "Imami position for 6:74 - with attribution/transmission-debate flag on every unit"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": [
+        "Every commentary_unit from this source carries attribution_debate flag: the narrator chain between al-Qummi and the compiled text is itself a rijal question; store as positions[], never resolved silently."
+      ]
+    },
+    {
+      "id": "tafsir_tabari",
+      "category": "tafsir",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "جامع البيان عن تأويل آي القرآن",
+      "title_en": "Jami' al-Bayan (Tafsir al-Tabari)",
+      "author": "Muhammad ibn Jarir al-Tabari",
+      "author_death": "310 AH / 923 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD Arabic original. English translation 'The Commentary on the Qur'an' (Oxford University Press / SUNY series, 37 vols) is a modern copyrighted translation - excluded from ingestion; specific terms checked at acquisition if ever needed."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic original only."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe/OCR from PD print edition (e.g. Dar al-Ma'rifa, ed. Ahmad Shakir / Shakir-Muhammad-Amin series), record edition. No bulk fetch from Shamela (ToS unverified)."
+      },
+      "format": "print edition, 24 volumes (Shakir) or 12 (Dar al-Ma'rifa)",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Sunni positions side-by-side with Imami",
+        "exegetical xref edges: Tabari's isnad-style ayah citations create hadith->ayah and mufassir_cited edges"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": [
+        "Tabari reports routes through named isnads - ideal structured source for Phase 3 exegetical edges with citing_mufassir."
+      ]
+    },
+    {
+      "id": "tafsir_ibn_kathir",
+      "category": "tafsir",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "تفسير القرآن العظيم",
+      "title_en": "Tafsir al-Qur'an al-'Azim (Tafsir Ibn Kathir)",
+      "author": "Ibn Kathir",
+      "author_death": "774 AH / 1373 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain_full_text_only",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "The FULL classical Arabic tafsir is PD. Modern ABRIDGMENTS (e.g. المختصر - Dar Tayba) are separate modern works, copyrighted; English translations (e.g. Darussalam 6-vol abridged translation) are copyrighted. Must ingest only the full classical Arabic text."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic full text only; abridged/translated derivatives never published."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe/OCR from a PD print edition of the full tafsir; record edition. No bulk fetch from Shamela (ToS unverified)."
+      },
+      "format": "print edition, 8 vols (typical)",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Sunni positions"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": [
+        "UNRESOLVED (repo access): the prompt asks to 'confirm abridged vs full in the current data'. Both repos are inaccessible, so the Ibn Kathir text currently in /md cannot be inspected. ACTION: diff-check existing Ibn Kathir text against the full edition once repo access is granted; if an abridged/translated text is found in current data, quarantine it."
+      ]
+    },
+    {
+      "id": "tafsir_qurtubi",
+      "category": "tafsir",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "الجامع لأحكام القرآن",
+      "title_en": "al-Jami' li-Ahkam al-Qur'an (Tafsir al-Qurtubi)",
+      "author": "Muhammad ibn Ahmad al-Qurtubi",
+      "author_death": "671 AH / 1273 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD Arabic original."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic original."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from PD print edition (e.g. Dar al-Kutub al-Misriyya 20 vols), record edition."
+      },
+      "format": "print edition, 20 volumes",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Sunni legal-exegetical positions"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "tafsir_razi",
+      "category": "tafsir",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "مفاتيح الغيب (التفسير الكبير)",
+      "title_en": "Mafatih al-Ghayb (al-Tafsir al-Kabir)",
+      "author": "Fakhr al-Din al-Razi",
+      "author_death": "604 AH / 1209 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD Arabic original."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic original."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from PD print edition (e.g. Dar Ihya al-Turath al-Arabi 32 vols), record edition."
+      },
+      "format": "print edition, 32 volumes",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Sunni rationalist/lexical discussions",
+        "same_usage / different_usage evidence for xref lexical-vs-exegetical split"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "hadith_al_kafi",
+      "category": "hadith",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "الكافي",
+      "title_en": "al-Kafi",
+      "author": "Muhammad ibn Ya'qub al-Kulayni",
+      "author_death": "329 AH / 941 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain_base_text",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "Base classical text PD. Widely-used edited edition is al-Khoei's 8-volume edition (Mu'assasat al-Khoei al-Khayriyya) - the edition's tahqiq, commentary and editorial material are separate copyrighted contributions and are NOT stored; only base text + edition/page metadata as provenance."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD base Arabic text; edition apparatus excluded."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Digital hosts checked: shiaonlinelibrary.com (ToS unknown), al-islam.org (permission-based) - none used for bulk. Transcribe from a chosen print edition; record edition, volume, page per hadith."
+      },
+      "format": "print edition, 8 vols (Khoei ed.)",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Phase 5 rijal/audit MVP hadith set linked to 6:74",
+        "isnad -> narrator graph",
+        "audit records under Imami criteria set"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": [
+        "Choosing the Khoei edition changes variant readings - edition choice must be recorded on every hadith record so variant text is never silently normalized."
+      ]
+    },
+    {
+      "id": "hadith_man_la_yahduruhu_al_faqih",
+      "category": "hadith",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "من لا يحضره الفقيه",
+      "title_en": "Man la Yahduruhu al-Faqih",
+      "author": "Ibn Babawayh (al-Saduq)",
+      "author_death": "381 AH / 991 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain_base_text",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD base text; edition apparatus excluded."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD base Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition (e.g. Mu'assasat al-'Alami, ed. Ghaffari), record edition."
+      },
+      "format": "print edition, 4 vols",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Phase 5 audit MVP"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "hadith_tahdhib_al_ahkam",
+      "category": "hadith",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "تهذيب الأحكام",
+      "title_en": "Tahdhib al-Ahkam",
+      "author": "Muhammad ibn al-Hasan al-Tusi (Shaykh al-Ta'ifa)",
+      "author_death": "460 AH / 1067 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain_base_text",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD base text; edition apparatus excluded."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD base Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition (e.g. Dar al-Kutub al-Islamiyya, ed. Mirza Husayn Nuri), record edition."
+      },
+      "format": "print edition, 10 vols",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Phase 5 audit MVP"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "hadith_al_istibsar",
+      "category": "hadith",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "الاستبصار فيما اختلف من الأخبار",
+      "title_en": "al-Istibsar fima Ikhtulifa min al-Akhbar",
+      "author": "Muhammad ibn al-Hasan al-Tusi (Shaykh al-Ta'ifa)",
+      "author_death": "460 AH / 1067 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain_base_text",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD base text; edition apparatus excluded."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD base Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition, record edition."
+      },
+      "format": "print edition, 4 vols",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Phase 5 audit MVP"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "hadith_kutub_sittah",
+      "category": "hadith",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "الكتب الستة",
+      "title_en": "Kutub al-Sittah: Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' al-Tirmidhi, Sunan al-Nasa'i, Sunan Ibn Majah",
+      "author": "al-Bukhari (d. 256 AH/870 CE), Muslim (d. 261/875), Abu Dawud (d. 275/889), al-Tirmidhi (d. 279/892), al-Nasa'i (d. 303/915), Ibn Majah (d. 273/887)",
+      "author_death": "870-915 CE (all classical)",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain_base_text",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "Base classical Arabic texts PD. sunnah.com's English translations and their refined data layer (numbering, collections metadata) are theirs; individual hadith reproduction for didactic purposes is explicitly permitted by their terms, but mass reproduction of entire books/collections is not. dorar.net API terms: NOT verified -> unknown."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "Allowed only for Arabic base text obtained independently of restricted channels (print editions/transcription). NOT allowed: wholesale republication of sunnah.com-derived collection snapshots (their terms forbid mass reproduction of entire collections)."
+      },
+      "access": {
+        "method": "api",
+        "urls": [
+          "https://sunnah.com/developers",
+          "https://sunnah.com/about"
+        ],
+        "terms_verified": true,
+        "rate_or_key": "API key required (request via sunnah.com)",
+        "notes": "VERBATIM from sunnah.com/about, section 8 'Reproduction, Copying, Scraping': 'We do not permit the scraping of our data, nor mass reproduction of entire books or collections on other websites... If you would like a snapshot of hadith data, consider using our API. Reproducing individual hadith or selections of hadith for a teaching/didactic/presentation purpose is permitted.' Consequence: sunnah.com API is the sanctioned internal access route for structured lookups and cross-referencing; the PD Arabic base text stored in /raw for verification must come from print-edition transcription or another independently licensed channel, so the published dataset does not depend on their data layer."
+      },
+      "format": "API JSON (Arabic + metadata); print editions for canonical text",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date",
+          "collection_numbering"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Kutub al-Sittah citations inside tafsir (mufassir_cited edges)",
+        "Sunni hadith linked to 6:74 for audit MVP"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": [
+        "Numbering policy: primary keys use in-book numbering + edition reference, NOT sunnah.com IDs; site IDs stored only as external cross-reference links.",
+        "API key request must state non-commercial research use and agree to their terms."
+      ]
+    },
+    {
+      "id": "rijal_al_najashi",
+      "category": "rijal",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "رجال النجاشي (فهرست أسماء مصنفي الشيعه)",
+      "title_en": "Rijal al-Najashi",
+      "author": "Ahmad ibn Ali al-Najashi",
+      "author_death": "450 AH / 1058 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD classical text."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition (e.g. Islamic Publications Institute, Qom), record edition."
+      },
+      "format": "print edition",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "narrator graph: evaluations[] under Imami criteria (Najashi is itself an evaluator source)"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "rijal_tusi",
+      "category": "rijal",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "رجال الطوسي",
+      "title_en": "Rijal al-Tusi (Fihrist al-Tusi listed separately)",
+      "author": "Muhammad ibn al-Hasan al-Tusi",
+      "author_death": "460 AH / 1067 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD classical text."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition, record edition."
+      },
+      "format": "print edition",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "narrator graph + evaluations[]; Fihrist covers works, Rijal covers narrators"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "rijal_tusi_fihrist",
+      "category": "rijal",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "فهرست الطوسي",
+      "title_en": "Fihrist al-Tusi",
+      "author": "Muhammad ibn al-Hasan al-Tusi",
+      "author_death": "460 AH / 1067 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD classical text."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition, record edition."
+      },
+      "format": "print edition",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "work-level identities for candidate_identities[] (never auto-merge works)"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "rijal_kashshi",
+      "category": "rijal",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "اختيار معرفة الرجال (رجال الكششي)",
+      "title_en": "Ikhtiyar Ma'rifat al-Rijal (Rijal al-Kashshi, Tusi's redaction)",
+      "author": "Muhammad ibn Umar al-Kashshi; redacted by al-Tusi",
+      "author_death": "al-Kashshi: early 4th/5th c. AH; al-Tusi d. 460 AH / 1067 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD classical text. NOTE the work survives as al-Tusi's redaction (Ikhtiyar ma'rifat al-rijal), so provenance records BOTH authors and the redaction relationship."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition (Mu'assasat Aal al-Bayt edition), record edition."
+      },
+      "format": "print edition",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "narrator graph; especially transmission-debate evidence for Tafsir al-Qummi attribution question"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": [
+        "Provenance rule: citations to Kashshi record 'transmitted via al-Tusi's Ikhtiyar' - never cite Kashshi as if the autograph survived."
+      ]
+    },
+    {
+      "id": "rijal_mujam_al_khoei",
+      "category": "rijal",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "معجم رجال الحديث",
+      "title_en": "Mu'jam Rijal al-Hadith (al-Khoei)",
+      "author": "Abu al-Qasim al-Khoei",
+      "author_death": "1413 AH / 1992 CE",
+      "work_class": "modern",
+      "license": {
+        "value": "in_copyright",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "20th-century work (author died 1992; published by Mu'assasat al-Khoei al-Islamiyya / Al-Khoei Islamic Institute, 23-24 vols). In copyright in redistribution-relevant jurisdictions under life+70 regimes (until ~2062). Rights holder: Mu'assasat al-Khoei / heirs - not verified online."
+      },
+      "redistribution": {
+        "huggingface": "blocked",
+        "basis": "In-copyright modern work; license=unknown for text storage => excluded from published dataset until resolved."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "No bulk ingestion. Permitted use: MANUAL structured extraction of non-copyrightable FACTS (narrator name variants, death years, verdict summaries with volume/page citation) entered by hand into narrator.evaluations[] - facts, not text. Verbatim quote_ar from Mu'jam only as short attributed quotations with volume/page, stored privately; not published in bulk."
+      },
+      "format": "print edition, 23-24 vols",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "narrator evaluations from a modern Imami perspective (structured facts only)"
+      ],
+      "proposed_state": "exclude_until_resolved",
+      "blocking_phases": [
+        "5 (partial)"
+      ],
+      "flags": [
+        "Phase 5 MVP can proceed WITHOUT Mu'jam: narrator graph built from Najashi/Tusi/Taqrib/Tahdhib (PD); Khoei verdicts added manually as cited structured facts. Full-text ingestion requires permission from Mu'assasat al-Khoei - decision requested."
+      ]
+    },
+    {
+      "id": "rijal_tahdhib_al_kamal",
+      "category": "rijal",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "تهذيب الكمال في أسماء الرجال",
+      "title_en": "Tahdhib al-Kamal fi Asma' al-Rijal (al-Mizzi)",
+      "author": "al-Mizzi",
+      "author_death": "742 AH / 1341 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD classical text. Companion: Tahdhib al-Tahdhib and its abridgment Taqrib al-Tahdhib by Ibn Hajar - equally PD."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition, record edition."
+      },
+      "format": "print edition, 35 vols",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Sunni criteria-set evaluations for isnad audit"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "rijal_taqrib_al_tahdhib",
+      "category": "rijal",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "تقريب التهذيب",
+      "title_en": "Taqrib al-Tahdhib (Ibn Hajar)",
+      "author": "Ibn Hajar al-Asqalani",
+      "author_death": "852 AH / 1449 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD classical text."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition, record edition."
+      },
+      "format": "print edition",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Sunni criteria-set evaluations (concise verdict classes) for isnad audit"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "rijal_mizan_al_iftidal",
+      "category": "rijal",
+      "traditions": [
+        "sunni"
+      ],
+      "title_ar": "ميزان الاعتدال في نقد الرجال",
+      "title_en": "Mizan al-I'tidal fi Naqd al-Rijal (al-Dhahabi)",
+      "author": "al-Dhahabi",
+      "author_death": "748 AH / 1348 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain",
+        "verified": "legal_analysis",
+        "evidence_urls": [],
+        "summary": "PD classical text."
+      },
+      "redistribution": {
+        "huggingface": "allowed",
+        "basis": "PD Arabic text."
+      },
+      "access": {
+        "method": "manual_transcription",
+        "urls": [],
+        "terms_verified": false,
+        "rate_or_key": null,
+        "notes": "Transcribe from chosen print edition, record edition."
+      },
+      "format": "print edition, 4 vols",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_date": null,
+        "sha256": null
+      },
+      "planned_use": [
+        "Sunni criteria-set evaluations incl. criticism cases for isnad audit"
+      ],
+      "proposed_state": "use",
+      "blocking_phases": [],
+      "flags": []
+    },
+    {
+      "id": "tafsir_majma_albayan",
+      "category": "tafsir",
+      "traditions": [
+        "imami"
+      ],
+      "title_ar": "مجمع البيان في تفسير القرآن",
+      "title_en": "Majma' al-Bayan fi Tafsir al-Quran (Tafsir al-Tabrisi)",
+      "author": "al-Fadl ibn al-Hasan al-Tabrisi",
+      "author_death": "548 AH / 1153 CE",
+      "work_class": "classical",
+      "license": {
+        "value": "public_domain_underlying_text_transcription_hosted",
+        "verified": "legal_analysis",
+        "evidence_urls": [
+          "https://ar.lib.eshia.ir/86854",
+          "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86"
+        ],
+        "summary": "Underlying classical text is public domain (author d. 548 AH / 1153 CE). Digital transcription acquired from ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah, book 86854, Dar al-Ma'rifa edition), a free-access Islamic digital library. Pages inspected 2026-11-27 show NO terms forbidding scholarly extraction, but no explicit license is granted either, so the modern digital transcription is taken as use_with_notice with attribution, a permission request (docs/PERMISSION_REQUESTS.md) and a removal pledge. The host's AI-assist features (auto-i'rab, translation widgets) were NOT used; only the page text itself was stored."
+      },
+      "redistribution": {
+        "huggingface": "allowed_with_attribution",
+        "basis": "Public-domain classical Arabic text as transcribed on ar.lib.eshia.ir; host credited in every unit's provenance and in DATASET_CARD; removal on rights-holder request. Published with the attribution/removal-notice in NOTICE.md 3a (use_with_notice classification per LICENSE_AUDIT addendum)."
+      },
+      "access": {
+        "method": "programmatic_page_fetch",
+        "urls": [
+          "https://ar.lib.eshia.ir/86854/1/87",
+          "https://ar.lib.eshia.ir/1/111",
+          "https://ar.lib.eshia.ir/86854/4/481",
+          "https://ar.lib.eshia.ir/86854/5/108",
+          "https://ar.lib.eshia.ir/86854/6/486",
+          "https://ar.lib.eshia.ir/86854/6/773",
+          "https://ar.lib.eshia.ir/86854/9/405"
+        ],
+        "terms_verified": false,
+        "rate_or_key": "0.65 s per page, UA quran-md-research/0.1, no key required",
+        "notes": "Volume/page numbering of the Dar al-Ma'rifa set restarts across volumes and eshia's vol->page URL mapping is non-monotonic; all 289 stored pages carry their own self-label (h1) and sha256 (raw/sources/tafsir_majma_albayan/extraction_report.json). Substrate normalization: bidi/ZWNJ control chars removed, whitespace collapsed; diacritics kept verbatim. The host's surahs 17-19 ordering has gaps in vol 6->7 (Isra/Kahf/Maryam zone is continuous but pages of surah 19 sit at vol 6 pp. 773-826); spans resolved empirically by verse-quote matching against stored Tanzil text."
+      },
+      "format": "Dar al-Ma'rifa, Beirut (digital transcription on eshia), 10 vols; 289 per-page HTML files + per-surah/per-verse text substrates",
+      "provenance_plan": {
+        "recorded_fields": [
+          "source_id",
+          "edition",
+          "volume",
+          "page",
+          "sha256",
+          "char_offsets",
+          "retrieval_url",
+          "retrieval_date"
+        ],
+        "retrieval_url": "https://ar.lib.eshia.ir/86854",
+        "retrieval_date": "2026-11-27",
+        "sha256": "8bdb0e32e26795957aa720f0282739906f8e3eb04af51d3686a27c5bf7fe7eb3"
+      },
+      "planned_use": [
+        "Imami positions side-by-side with the Sunni trio on the same ingested verses",
+        "compare_traditions plugin output",
+        "exegetical xref edges with citing_mufassir=tafsir_majma_albayan"
+      ],
+      "proposed_state": "use_with_notice",
+      "blocking_issues": [
+        "eshia explicit permission pending (letter drafted in docs/PERMISSION_REQUESTS.md)",
+        "Dar al-Ma'rifa edition footnote text is not separable in the eshia HTML; it remains in the substrate and is flagged per commentary unit (attribution_flags)",
+        "citations of short ayahs (< 12 folded chars) are undetectable in plain text (same documented detection limit as the Sunni works)"
+      ],
+      "flags": [
+        "use_with_notice: host (ar.lib.eshia.ir) grants no explicit license; permission requested, removal pledged (NOTICE.md 3a)",
+        "inline Dar al-Ma'rifa edition footnotes are retained inside flagged segments (attribution_flags on every unit) and never presented as Tabrisi's own words"
+      ]
+    }
   ],
-  "accessibility_check_2026-11-26": "Both GitHub URLs return 'Page not found' (user bravesigma exists; repos are private or not yet created). No credentials in environment. Consequence: existing schema/scripts/manifest could not be read; this manifest is ADDITIVE ONLY and must be merged into the real repo without touching existing files.",
-  "unresolved": true
- },
- "policy": {
-  "arabic_originals": "Store Arabic originals of public-domain classical works and derived structured extractions. In-copyright modern works (Al-Mizan Arabic; Khoei's Mu'jam) may be stored privately in /raw with hash for research/verification only, but are excluded from the published dataset until rights are resolved with the holder.",
-  "translations": "No copyrighted modern translation is ingested or redistributed. Where a rights holder explicitly forbids database/AI use (almizan.org English translation), the translation is excluded from ALL processing, including LLM extraction.",
-  "unknown_license": "license=unknown => excluded from published dataset until resolved. Internal /raw storage allowed only where the access channel's own terms permit it.",
-  "verbatim_or_fail": "Every stored text records source_id, edition, volume/page, sha256 and char offsets at ingest; scripts/verify.py fails the build on any failed substring check. quote_ar must be a substring of the stored raw text of the cited work.",
-  "verse_text_grounding": "Canonical verse text = Tanzil Quran Text (imla'i); all ayah refs and quote grounding for verses use it. Tanzil text is stored verbatim, never modified.",
-  "provenance": "work, author, edition, license, retrieval URL, retrieval date, hash are recorded per artifact at first fetch (retrieval_date and sha256 are null here because nothing has been fetched yet).",
-  "scraping": "No bulk scraping where terms forbid it. Verified-fetched: sunnah.com (no scraping; API sanctioned), almizan.org (no bulk extraction; no AI/database use). Unknown ToS (shamela.ws, shiaonlinelibrary.com, wikishia.net): do not bulk-fetch from them.",
-  "neutral_by_construction": "Every ingested item carries tradition labels (tradition: imami | sunni | shared); disagreement stored as positions[], never adjudicated in prose.",
-  "attribution_notices": "Published dataset must ship NOTICE file containing: Tanzil Quran Text notice (Copyright (C) 2007-2021 Tanzil Project; link to tanzil.net) and Quranic Arabic Corpus notice (Copyright (C) 2011 Kais Dukes; link to http://corpus.quran.com), because derived data contains substantial portions of both.",
-  "editions": "For classical works, prefer a widely-cited print edition; record edition name, publisher, year, volume/page. Do NOT copy a modern edition's critical apparatus, footnotes, or commentary - only the base classical text."
- },
- "sources": [
-  {
-   "id": "quran_text_tanzil",
-   "category": "quran_text",
-   "traditions": [
-    "shared"
-   ],
-   "title_ar": "المصحف (نص عربي الإملاء)",
-   "title_en": "Quran verse text (Arabic imla'i script), Tanzil edition",
-   "author": null,
-   "author_death": null,
-   "work_class": "infrastructure",
-   "license": {
-    "value": "custom_verbatim_attribution",
-    "verified": "page_fetched",
-    "evidence_urls": [
-     "https://tanzil.net/docs/text_license",
-     "https://tanzil.net/download"
-    ],
-    "summary": "Notice states 'Copyright (C) 2007-2021 Tanzil Project / License: Creative Commons Attribution 3.0' plus TERMS OF USE: verbatim copies may be copied and distributed; CHANGING THE TEXT IS NOT ALLOWED; source must be clearly indicated with a link to tanzil.net; the copyright notice must be included in all verbatim copies and reproduced in files derived from or containing substantial portions."
-   },
-   "redistribution": {
-    "huggingface": "allowed_with_attribution",
-    "basis": "Verbatim redistribution explicitly permitted with source attribution + link + notice. Our usage stores the text verbatim and never modifies it; derived files containing substantial portions must carry the notice."
-   },
-   "access": {
-    "method": "bulk_download",
-    "urls": [
-     "https://tanzil.net/download"
-    ],
-    "terms_verified": true,
-    "rate_or_key": "none",
-    "notes": "Public download page offers imla'i and Uthmani variants in text/XML/Excel formats. Fetch after approval; record sha256 + retrieval date at fetch."
-   },
-   "format": "UTF-8 text per verse; ayah-numbering scheme 1:1..6236 (Kufan verse numbering as used by Tanzil)",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "sha256",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "canonical verse text for char-offset verification of all quote_ar on verses",
-    "morphology join key sanity (s:a:w count = 77,430 approx check at ingest)",
-    "not used as a source of roots/lemmas"
-   ],
-   "proposed_state": "use_with_notice",
-   "blocking_phases": [],
-   "flags": [
-    "WHY THIS ENTRY EXISTS: the prompt's Phase 0 candidate list omits a verse-text source, but verify.py's substring grounding and quote offsets require a canonical mushaf text. Tanzil is proposed; QAC itself 'builds on the verified Arabic text distributed by the Tanzil project' (stated in the QAC data header), so both layers share one base text.",
-    "Tanzil license forbids modification: ingestion scripts must never normalize/alter stored verse text (no tashkeel stripping, no letter normalization on the stored copy)."
-   ]
+  "digital_platforms_not_ingested": {
+    "description": "Access-platform terms recorded for the audit; none of these are ingested as sources. They may only be used through a route their terms permit.",
+    "platforms": [
+      {
+        "id": "al_islam_org",
+        "operator": "Ahlul Bayt Digital Islamic Library Project",
+        "terms_summary": "VERBATIM (copyright FAQ page, fetched 2026-11-26): 'All content hosted on Al-Islam.org is solely for non-commercial purposes and with the permission of original copyright holders. Any other use of the hosted content, such as for financial gain, requires express approval from the copyright owners.'",
+        "verdict": "reading/linking OK; reuse of hosted texts requires permission; not used for bulk fetch",
+        "url": "https://www.al-islam.org"
+      },
+      {
+        "id": "sunnah_com",
+        "operator": "sunnah.com",
+        "terms_summary": "See hadith_kutub_sittah - verbatim quote recorded there.",
+        "verdict": "API sanctioned; scraping forbidden; no mass reproduction of collections",
+        "url": "https://sunnah.com"
+      },
+      {
+        "id": "almizan_org",
+        "operator": "Tawheed Institute Australia Ltd",
+        "terms_summary": "See tafsir_al_mizan_translation_en - verbatim quotes recorded there.",
+        "verdict": "reading/linking OK; no extraction, no AI/database use",
+        "url": "https://almizan.org"
+      },
+      {
+        "id": "qul_tarteel",
+        "operator": "Tarteel AI (Quranic Universal Library)",
+        "terms_summary": "Code repo MIT (GitHub). Dataset licensing is per-dataset; QUL docs state to 'Check repository license terms and dataset-specific licensing details before production use'. Specific datasets (incl. morphology/grammar and Mutashabihat ul Quran) NOT yet individually verified.",
+        "verdict": "candidate secondary source for Phase 2 morphology and Phase 3 mutashabihat detection; per-dataset license check required at adoption; until then unknown => not used",
+        "url": "https://qul.tarteel.ai"
+      },
+      {
+        "id": "shamela_ws",
+        "operator": "al-Maktaba al-Shamela",
+        "terms_summary": "Terms page not locatable at checked URL; homepage describes a free non-profit project. No explicit reuse policy verified.",
+        "verdict": "license: unknown => no bulk fetch, no scraping; convenient for HUMAN reading only",
+        "url": "https://shamela.ws"
+      },
+      {
+        "id": "wikishia",
+        "operator": "Ahl al-Bayt World Assembly",
+        "terms_summary": "License statement not verified (page fetch attempts failed during audit).",
+        "verdict": "license: unknown => not ingested; usable as a research pointer only",
+        "url": "https://en.wikishia.net"
+      },
+      {
+        "id": "dorar_net",
+        "operator": "Dorar al-Saniyyah (Zad Academy org)",
+        "terms_summary": "Official Hadith API exists (developer docs); API terms not verified during audit.",
+        "verdict": "candidate authenticated API for Sunni hadith lookups; verify terms before any fetch",
+        "url": "https://dorar.net"
+      }
+    ]
   },
-  {
-   "id": "morphology_quranic_arabic_corpus",
-   "category": "morphology",
-   "traditions": [
-    "shared"
-   ],
-   "title_ar": "المدونة القرآنية العربية",
-   "title_en": "Quranic Arabic Corpus v0.4 (morphological annotation)",
-   "author": "Kais Dukes; maintained by the quran.com team since 2017",
-   "author_death": null,
-   "work_class": "infrastructure",
-   "license": {
-    "value": "custom_verbatim_attribution_labeled_GPL",
-    "verified": "page_fetched",
-    "evidence_urls": [
-     "https://corpus.quran.com/download",
-     "https://corpus.quran.com"
-    ],
-    "summary": "Download page header: 'Quranic Arabic Corpus (Version 0.4) Copyright (C) 2011 Kais Dukes ... License: GNU General Public License'. The data file TERMS OF USE block states: permission to copy and distribute verbatim copies, but CHANGING IT IS NOT ALLOWED; the annotation can be used in any website or application provided its source is clearly indicated and a link is made to http://corpus.quran.com; the copyright notice must be included in all verbatim copies and reproduced appropriately in all works derived from or containing substantial portions. Site footer: 'Copyright (C) Kais Dukes, 2009-2017. Maintained by the quran.com team. This is an open source project.'"
-   },
-   "redistribution": {
-    "huggingface": "allowed_with_attribution",
-    "basis": "Verbatim distribution permitted; our word-level extraction (form/lemma/root/pos per s:a:w) is a work 'derived from or containing substantial portions', which the terms contemplate provided the notice and link are reproduced. Ship notice in dataset."
-   },
-   "access": {
-    "method": "bulk_download",
-    "urls": [
-     "https://corpus.quran.com/download"
-    ],
-    "terms_verified": true,
-    "rate_or_key": "download form requires a contact e-mail (stated purpose: verification only)",
-    "notes": "Official route is the v0.4 data download. Unofficial GitHub mirrors exist; do not use them - provenance requires the official copy plus its embedded license header."
-   },
-   "format": "v0.4 morphology dataset (XML/TSV word-level annotation; exact file inventory recorded at fetch)",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition=0.4",
-     "sha256",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "populate word records (ref s:a:w, form, lemma, root, pos)",
-    "populate roots[] and lemmas[] per verse",
-    "lexical xref edges (shared root/lemma with IDF weighting)"
-   ],
-   "proposed_state": "use_with_notice",
-   "blocking_phases": [
-    "2 (depends on this for deterministic morphology)"
-   ],
-   "flags": [
-    "LICENSE ANOMALY, flagged per instruction to report prompt/schema issues: the corpus is labeled 'GNU General Public License' but the operative terms in the data header are a Tanzil-style verbatim+attribution license, and clause 3 explicitly contemplates derived works. We proceed under the stricter reading (attribution + notice + link in all derived/published data) and recommend a one-line confirmation from the corpus maintainers when requesting the download.",
-    "QAC morphological tagging has known scholarly debates on a minority of words; word records keep provenance so any disagreement with tafsir claims stays auditable."
-   ]
+  "summary_counts": {
+    "total_sources": 24,
+    "proposed_use": 17,
+    "proposed_use_with_notice": 4,
+    "exclude_until_resolved": 2,
+    "exclude_entirely": 1,
+    "note": "proposed_use counts plain 'use' only; 'use_with_notice' is counted separately (see per-source proposed_state)"
   },
-  {
-   "id": "morphology_camel_tools_crosscheck",
-   "category": "morphology",
-   "traditions": [
-    "shared"
-   ],
-   "title_ar": null,
-   "title_en": "CAMeL Tools (code, MIT) + Camel Morph MSA v1.0 data (CC BY 4.0) as cross-check",
-   "author": "CAMeL Lab, New York University Abu Dhabi",
-   "author_death": null,
-   "work_class": "infrastructure",
-   "license": {
-    "value": "mit_code_cc_by_4_data",
-    "verified": "page_fetched",
-    "evidence_urls": [
-     "https://github.com/CAMeL-Lab/camel_tools",
-     "https://github.com/CAMeL-Lab/camel_morph"
-    ],
-    "summary": "camel_tools LICENSE fetched verbatim: MIT License, 'Copyright 2018-2026 New York University Abu Dhabi'. camel_morph README fetched verbatim: data 'licensed under a Creative Commons Attribution 4.0 International License' with required notice 'Camel Morph MSA v1.0 © 2024 by New York University Abu Dhabi is licensed under CC BY 4.0'; code MIT."
-   },
-   "redistribution": {
-    "huggingface": "allowed_with_attribution",
-    "basis": "MIT code; CC BY 4.0 data permits redistribution with attribution. Cross-check outputs stored as structured analysis records cite the tool/data; raw lexicon not republished."
-   },
-   "access": {
-    "method": "bulk_download",
-    "urls": [
-     "https://github.com/CAMeL-Lab/camel_tools",
-     "https://github.com/CAMeL-Lab/camel_morph"
-    ],
-    "terms_verified": true,
-    "rate_or_key": "none",
-    "notes": "camel_morph data sheets are 'only accessible upon demand' per README (Google Sheets access). The analyzer lexicon CALIMA-Star bundled with camel_tools: LICENSE NOT VERIFIED - treat as unknown; do not redistribute CALIMA-Star-derived output until its data license is confirmed. Cross-checking can run on installed tools locally without republishing the lexicon."
-   },
-   "format": "Python package + morphological analyzer data; camel_morph MSA lexicon sheets",
-   "provenance_plan": {
-    "recorded_fields": [
-     "tool_version",
-     "lexicon_version",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "cross-check lemma/root/pos disagreement rate against QAC on sampled words (Phase 2 QA)",
-    "NOT a source of Quran-specific morphology: MSA-oriented, low expected coverage of Quranic forms"
-   ],
-   "proposed_state": "use_with_notice",
-   "blocking_phases": [],
-   "flags": [
-    "CALIMA-Star bundled lexicon license unresolved (marked unknown) - analysis only, no redistribution of lexicon-derived data until resolved."
-   ]
-  },
-  {
-   "id": "tafsir_al_mizan",
-   "category": "tafsir",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "الميزان في تفسير القرآن",
-   "title_en": "Al-Mizan fi Tafsir al-Qur'an (Arabic original)",
-   "author": "Sayyid Muhammad Husayn Tabataba'i",
-   "author_death": "1401 AH / 1981 CE (death year to confirm at ingest)",
-   "work_class": "modern",
-   "license": {
-    "value": "unknown",
-    "verified": "not_verified",
-    "evidence_urls": [],
-    "summary": "Author died 1981. Under life+70 regimes the Arabic original remains in copyright until ~2052; under life+50/life+30 regimes status differs (Iranian term NOT verified this audit). Rights holder (publisher/heirs) not verified online. No confirmed open-licensed Arabic text source identified."
-   },
-   "redistribution": {
-    "huggingface": "blocked",
-    "basis": "license=unknown and likely in copyright in most redistribution-relevant jurisdictions. Policy: unknown => excluded from published dataset until resolved."
-   },
-   "access": {
-    "method": "not_identified",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Candidate channels exist (al-islam.org Arabic pages: non-commercial + permission required; shiaonlinelibrary.com scans: ToS unknown; Iranian library portals: ToS unknown). None verified. Recommended: obtain permission from the publisher (Islamic Publications, Qom / author's heirs) OR restrict to private research storage of a purchased copy."
-   },
-   "format": "print 20-volume editions (Qom, e.g. Islamic Publications); digital text not yet sourced",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Phase 4 Imami tafsir ingestion: commentary units with bayan/bahth-riwa'i segmentation",
-    "primary Imami source for 6:74 Azar case"
-   ],
-   "proposed_state": "exclude_until_resolved",
-   "blocking_phases": [
-    "4"
-   ],
-   "flags": [
-    "PRIMARY LICENSE BLOCKER. Phase 4 cannot begin on Al-Mizan until rights are resolved. Recommendation: bring the Phase 4 pipeline up on Majma' al-Bayan and Tafsir al-Qummi (public domain) first; ingest Al-Mizan when permission or a licensed text is obtained.",
-    "Short attributed quote_ar excerpts inside commentary_unit records are a separate question from bulk text redistribution - decision requested from user (and ultimately the rights holder).",
-    "Private /raw storage of a purchased/obtained copy for verification research is acceptable under standard research-use practice and does not equal publication; publishing (HF) stays blocked."
-   ]
-  },
-  {
-   "id": "tafsir_al_mizan_translation_en",
-   "category": "tafsir",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": null,
-   "title_en": "The Message of the Qur'an / Tafsir al-Mizan English translation (almizan.org) + WOFIS 13-volume translation",
-   "author": "Translated from Tabataba'i",
-   "author_death": null,
-   "work_class": "translation",
-   "license": {
-    "value": "in_copyright_rights_holder_forbids_ai_database_use",
-    "verified": "page_fetched",
-    "evidence_urls": [
-     "https://almizan.org/copyright",
-     "https://www.tawheed.com.au"
-    ],
-    "summary": "VERBATIM from almizan.org/copyright: 'The English translation of Tafsir al-Mizan published on this website, together with its notes, editing and arrangement, is © 2013-2026 Tawheed Institute Australia Ltd. All rights reserved.' Permitted: read on site; 'quote short passages for study, teaching, research, review or a sermon, provided that you quote them accurately, name the source, and link to the page on almizan.org.' Prohibited without prior written permission: 'copy, download or extract the commentary in whole or in substantial part, by hand or by automated means (scraping, crawling or bulk downloading)'; 'reproduce, republish or distribute it in any form'; and 'use it to build or train software, databases or artificial-intelligence models.' The site also states circulating unauthorized PDFs infringe copyright and must not be quoted or shared. WOFIS 13-volume English translation: separate copyright, not verified -> unknown -> excluded."
-   },
-   "redistribution": {
-    "huggingface": "blocked",
-    "basis": "Explicit rights-holder prohibition on extraction and on use to build databases or train AI models."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [
-     "https://almizan.org"
-    ],
-    "terms_verified": true,
-    "rate_or_key": null,
-    "notes": "Reading/linking for human reference is allowed; NO ingestion of any kind - not into /raw, not into LLM context for extraction, not into training data. This is stricter than the generic translation rule because the holder explicitly forbids database/AI use."
-   },
-   "format": "HTML on almizan.org (40 volumes translation); WOFIS print 13 vols",
-   "provenance_plan": {
-    "recorded_fields": [
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "none in pipeline. Dataset md output may LINK to almizan.org pages for human readers, clearly labeled as external reference, never as stored quote."
-   ],
-   "proposed_state": "exclude_entirely",
-   "blocking_phases": [],
-   "flags": [
-    "This exclusion is absolute per the rights holder's stated terms. If the project ever wants the English translation, the only route is written permission from Tawheed Institute Australia Ltd."
-   ]
-  },
-  {
-   "id": "tafsir_majma_al_bayan",
-   "category": "tafsir",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "مجمع البيان في علوم القرآن",
-   "title_en": "Majma' al-Bayan li-'Ulum al-Qur'an",
-   "author": "Fadl ibn Hasan al-Tabrisi",
-   "author_death": "548 AH / 1153 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "Classical work, author died 1153 CE; text predates copyright systems everywhere. Author's own Persian translation within the work is equally PD. Modern print editions add only editorial metadata - we copy the base text only, never an edition's apparatus."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "Public-domain Arabic original; store edition metadata as provenance, not as copied expression."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Digital hosts (al-islam.org: permission-based; shamela.ws / shiaonlinelibrary.com: ToS unverified) are NOT used for bulk fetch. Recommended: transcription/OCR from a PD print edition we own/scan, so provenance is clean and HF publication is unproblematic. Edition selection (e.g. Beirut Dar al-Ma'rifa / Qom Nashr al-Ilmi) to be fixed at ingest and recorded."
-   },
-   "format": "print edition, 12 volumes (typical); PDF scans acceptable input",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Phase 4 pipeline bring-up source #1 (Al-Mizan blocked)",
-    "Imami positions for 6:74 with sources"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": [
-    "Edition must be chosen and recorded before segmentation; pages 1-6 bring-up maps to the chosen edition's front matter + Surat al-Baqra beginning."
-   ]
-  },
-  {
-   "id": "tafsir_al_qummi",
-   "category": "tafsir",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "تفسير القمي",
-   "title_en": "Tafsir al-Qummi (attributed)",
-   "author": "attributed to Ali ibn Ibrahim al-Qummi",
-   "author_death": "307 or 329 AH / 919-940 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "Classical text, PD. Attribution is by transmission: the text reached us through a transmission chain (usually cited as transmission from al-Qummi via his student(s)), not as an autograph - this is a DATA-QUALITY matter handled by Phase 4 flags, not a license matter."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Same clean-source rule as Majma' al-Bayan: transcribe from PD print edition (e.g. Dar al-Kitab edition, 4 vols, ed. al-Tayyib al-Musawi al-Jaza'iri), record edition."
-   },
-   "format": "print edition, 4 volumes",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Phase 4 bring-up source #2",
-    "Imami position for 6:74 - with attribution/transmission-debate flag on every unit"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": [
-    "Every commentary_unit from this source carries attribution_debate flag: the narrator chain between al-Qummi and the compiled text is itself a rijal question; store as positions[], never resolved silently."
-   ]
-  },
-  {
-   "id": "tafsir_tabari",
-   "category": "tafsir",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "جامع البيان عن تأويل آي القرآن",
-   "title_en": "Jami' al-Bayan (Tafsir al-Tabari)",
-   "author": "Muhammad ibn Jarir al-Tabari",
-   "author_death": "310 AH / 923 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD Arabic original. English translation 'The Commentary on the Qur'an' (Oxford University Press / SUNY series, 37 vols) is a modern copyrighted translation - excluded from ingestion; specific terms checked at acquisition if ever needed."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic original only."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe/OCR from PD print edition (e.g. Dar al-Ma'rifa, ed. Ahmad Shakir / Shakir-Muhammad-Amin series), record edition. No bulk fetch from Shamela (ToS unverified)."
-   },
-   "format": "print edition, 24 volumes (Shakir) or 12 (Dar al-Ma'rifa)",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Sunni positions side-by-side with Imami",
-    "exegetical xref edges: Tabari's isnad-style ayah citations create hadith->ayah and mufassir_cited edges"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": [
-    "Tabari reports routes through named isnads - ideal structured source for Phase 3 exegetical edges with citing_mufassir."
-   ]
-  },
-  {
-   "id": "tafsir_ibn_kathir",
-   "category": "tafsir",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "تفسير القرآن العظيم",
-   "title_en": "Tafsir al-Qur'an al-'Azim (Tafsir Ibn Kathir)",
-   "author": "Ibn Kathir",
-   "author_death": "774 AH / 1373 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain_full_text_only",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "The FULL classical Arabic tafsir is PD. Modern ABRIDGMENTS (e.g. المختصر - Dar Tayba) are separate modern works, copyrighted; English translations (e.g. Darussalam 6-vol abridged translation) are copyrighted. Must ingest only the full classical Arabic text."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic full text only; abridged/translated derivatives never published."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe/OCR from a PD print edition of the full tafsir; record edition. No bulk fetch from Shamela (ToS unverified)."
-   },
-   "format": "print edition, 8 vols (typical)",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Sunni positions"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": [
-    "UNRESOLVED (repo access): the prompt asks to 'confirm abridged vs full in the current data'. Both repos are inaccessible, so the Ibn Kathir text currently in /md cannot be inspected. ACTION: diff-check existing Ibn Kathir text against the full edition once repo access is granted; if an abridged/translated text is found in current data, quarantine it."
-   ]
-  },
-  {
-   "id": "tafsir_qurtubi",
-   "category": "tafsir",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "الجامع لأحكام القرآن",
-   "title_en": "al-Jami' li-Ahkam al-Qur'an (Tafsir al-Qurtubi)",
-   "author": "Muhammad ibn Ahmad al-Qurtubi",
-   "author_death": "671 AH / 1273 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD Arabic original."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic original."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from PD print edition (e.g. Dar al-Kutub al-Misriyya 20 vols), record edition."
-   },
-   "format": "print edition, 20 volumes",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Sunni legal-exegetical positions"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "tafsir_razi",
-   "category": "tafsir",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "مفاتيح الغيب (التفسير الكبير)",
-   "title_en": "Mafatih al-Ghayb (al-Tafsir al-Kabir)",
-   "author": "Fakhr al-Din al-Razi",
-   "author_death": "604 AH / 1209 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD Arabic original."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic original."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from PD print edition (e.g. Dar Ihya al-Turath al-Arabi 32 vols), record edition."
-   },
-   "format": "print edition, 32 volumes",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Sunni rationalist/lexical discussions",
-    "same_usage / different_usage evidence for xref lexical-vs-exegetical split"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "hadith_al_kafi",
-   "category": "hadith",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "الكافي",
-   "title_en": "al-Kafi",
-   "author": "Muhammad ibn Ya'qub al-Kulayni",
-   "author_death": "329 AH / 941 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain_base_text",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "Base classical text PD. Widely-used edited edition is al-Khoei's 8-volume edition (Mu'assasat al-Khoei al-Khayriyya) - the edition's tahqiq, commentary and editorial material are separate copyrighted contributions and are NOT stored; only base text + edition/page metadata as provenance."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD base Arabic text; edition apparatus excluded."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Digital hosts checked: shiaonlinelibrary.com (ToS unknown), al-islam.org (permission-based) - none used for bulk. Transcribe from a chosen print edition; record edition, volume, page per hadith."
-   },
-   "format": "print edition, 8 vols (Khoei ed.)",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Phase 5 rijal/audit MVP hadith set linked to 6:74",
-    "isnad -> narrator graph",
-    "audit records under Imami criteria set"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": [
-    "Choosing the Khoei edition changes variant readings - edition choice must be recorded on every hadith record so variant text is never silently normalized."
-   ]
-  },
-  {
-   "id": "hadith_man_la_yahduruhu_al_faqih",
-   "category": "hadith",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "من لا يحضره الفقيه",
-   "title_en": "Man la Yahduruhu al-Faqih",
-   "author": "Ibn Babawayh (al-Saduq)",
-   "author_death": "381 AH / 991 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain_base_text",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD base text; edition apparatus excluded."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD base Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition (e.g. Mu'assasat al-'Alami, ed. Ghaffari), record edition."
-   },
-   "format": "print edition, 4 vols",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Phase 5 audit MVP"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "hadith_tahdhib_al_ahkam",
-   "category": "hadith",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "تهذيب الأحكام",
-   "title_en": "Tahdhib al-Ahkam",
-   "author": "Muhammad ibn al-Hasan al-Tusi (Shaykh al-Ta'ifa)",
-   "author_death": "460 AH / 1067 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain_base_text",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD base text; edition apparatus excluded."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD base Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition (e.g. Dar al-Kutub al-Islamiyya, ed. Mirza Husayn Nuri), record edition."
-   },
-   "format": "print edition, 10 vols",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Phase 5 audit MVP"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "hadith_al_istibsar",
-   "category": "hadith",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "الاستبصار فيما اختلف من الأخبار",
-   "title_en": "al-Istibsar fima Ikhtulifa min al-Akhbar",
-   "author": "Muhammad ibn al-Hasan al-Tusi (Shaykh al-Ta'ifa)",
-   "author_death": "460 AH / 1067 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain_base_text",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD base text; edition apparatus excluded."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD base Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
-   },
-   "format": "print edition, 4 vols",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Phase 5 audit MVP"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "hadith_kutub_sittah",
-   "category": "hadith",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "الكتب الستة",
-   "title_en": "Kutub al-Sittah: Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' al-Tirmidhi, Sunan al-Nasa'i, Sunan Ibn Majah",
-   "author": "al-Bukhari (d. 256 AH/870 CE), Muslim (d. 261/875), Abu Dawud (d. 275/889), al-Tirmidhi (d. 279/892), al-Nasa'i (d. 303/915), Ibn Majah (d. 273/887)",
-   "author_death": "870-915 CE (all classical)",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain_base_text",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "Base classical Arabic texts PD. sunnah.com's English translations and their refined data layer (numbering, collections metadata) are theirs; individual hadith reproduction for didactic purposes is explicitly permitted by their terms, but mass reproduction of entire books/collections is not. dorar.net API terms: NOT verified -> unknown."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "Allowed only for Arabic base text obtained independently of restricted channels (print editions/transcription). NOT allowed: wholesale republication of sunnah.com-derived collection snapshots (their terms forbid mass reproduction of entire collections)."
-   },
-   "access": {
-    "method": "api",
-    "urls": [
-     "https://sunnah.com/developers",
-     "https://sunnah.com/about"
-    ],
-    "terms_verified": true,
-    "rate_or_key": "API key required (request via sunnah.com)",
-    "notes": "VERBATIM from sunnah.com/about, section 8 'Reproduction, Copying, Scraping': 'We do not permit the scraping of our data, nor mass reproduction of entire books or collections on other websites... If you would like a snapshot of hadith data, consider using our API. Reproducing individual hadith or selections of hadith for a teaching/didactic/presentation purpose is permitted.' Consequence: sunnah.com API is the sanctioned internal access route for structured lookups and cross-referencing; the PD Arabic base text stored in /raw for verification must come from print-edition transcription or another independently licensed channel, so the published dataset does not depend on their data layer."
-   },
-   "format": "API JSON (Arabic + metadata); print editions for canonical text",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date",
-     "collection_numbering"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Kutub al-Sittah citations inside tafsir (mufassir_cited edges)",
-    "Sunni hadith linked to 6:74 for audit MVP"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": [
-    "Numbering policy: primary keys use in-book numbering + edition reference, NOT sunnah.com IDs; site IDs stored only as external cross-reference links.",
-    "API key request must state non-commercial research use and agree to their terms."
-   ]
-  },
-  {
-   "id": "rijal_al_najashi",
-   "category": "rijal",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "رجال النجاشي (فهرست أسماء مصنفي الشيعه)",
-   "title_en": "Rijal al-Najashi",
-   "author": "Ahmad ibn Ali al-Najashi",
-   "author_death": "450 AH / 1058 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD classical text."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition (e.g. Islamic Publications Institute, Qom), record edition."
-   },
-   "format": "print edition",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "narrator graph: evaluations[] under Imami criteria (Najashi is itself an evaluator source)"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "rijal_tusi",
-   "category": "rijal",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "رجال الطوسي",
-   "title_en": "Rijal al-Tusi (Fihrist al-Tusi listed separately)",
-   "author": "Muhammad ibn al-Hasan al-Tusi",
-   "author_death": "460 AH / 1067 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD classical text."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
-   },
-   "format": "print edition",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "narrator graph + evaluations[]; Fihrist covers works, Rijal covers narrators"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "rijal_tusi_fihrist",
-   "category": "rijal",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "فهرست الطوسي",
-   "title_en": "Fihrist al-Tusi",
-   "author": "Muhammad ibn al-Hasan al-Tusi",
-   "author_death": "460 AH / 1067 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD classical text."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
-   },
-   "format": "print edition",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "work-level identities for candidate_identities[] (never auto-merge works)"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "rijal_kashshi",
-   "category": "rijal",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "اختيار معرفة الرجال (رجال الكششي)",
-   "title_en": "Ikhtiyar Ma'rifat al-Rijal (Rijal al-Kashshi, Tusi's redaction)",
-   "author": "Muhammad ibn Umar al-Kashshi; redacted by al-Tusi",
-   "author_death": "al-Kashshi: early 4th/5th c. AH; al-Tusi d. 460 AH / 1067 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD classical text. NOTE the work survives as al-Tusi's redaction (Ikhtiyar ma'rifat al-rijal), so provenance records BOTH authors and the redaction relationship."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition (Mu'assasat Aal al-Bayt edition), record edition."
-   },
-   "format": "print edition",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "narrator graph; especially transmission-debate evidence for Tafsir al-Qummi attribution question"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": [
-    "Provenance rule: citations to Kashshi record 'transmitted via al-Tusi's Ikhtiyar' - never cite Kashshi as if the autograph survived."
-   ]
-  },
-  {
-   "id": "rijal_mujam_al_khoei",
-   "category": "rijal",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "معجم رجال الحديث",
-   "title_en": "Mu'jam Rijal al-Hadith (al-Khoei)",
-   "author": "Abu al-Qasim al-Khoei",
-   "author_death": "1413 AH / 1992 CE",
-   "work_class": "modern",
-   "license": {
-    "value": "in_copyright",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "20th-century work (author died 1992; published by Mu'assasat al-Khoei al-Islamiyya / Al-Khoei Islamic Institute, 23-24 vols). In copyright in redistribution-relevant jurisdictions under life+70 regimes (until ~2062). Rights holder: Mu'assasat al-Khoei / heirs - not verified online."
-   },
-   "redistribution": {
-    "huggingface": "blocked",
-    "basis": "In-copyright modern work; license=unknown for text storage => excluded from published dataset until resolved."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "No bulk ingestion. Permitted use: MANUAL structured extraction of non-copyrightable FACTS (narrator name variants, death years, verdict summaries with volume/page citation) entered by hand into narrator.evaluations[] - facts, not text. Verbatim quote_ar from Mu'jam only as short attributed quotations with volume/page, stored privately; not published in bulk."
-   },
-   "format": "print edition, 23-24 vols",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "narrator evaluations from a modern Imami perspective (structured facts only)"
-   ],
-   "proposed_state": "exclude_until_resolved",
-   "blocking_phases": [
-    "5 (partial)"
-   ],
-   "flags": [
-    "Phase 5 MVP can proceed WITHOUT Mu'jam: narrator graph built from Najashi/Tusi/Taqrib/Tahdhib (PD); Khoei verdicts added manually as cited structured facts. Full-text ingestion requires permission from Mu'assasat al-Khoei - decision requested."
-   ]
-  },
-  {
-   "id": "rijal_tahdhib_al_kamal",
-   "category": "rijal",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "تهذيب الكمال في أسماء الرجال",
-   "title_en": "Tahdhib al-Kamal fi Asma' al-Rijal (al-Mizzi)",
-   "author": "al-Mizzi",
-   "author_death": "742 AH / 1341 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD classical text. Companion: Tahdhib al-Tahdhib and its abridgment Taqrib al-Tahdhib by Ibn Hajar - equally PD."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
-   },
-   "format": "print edition, 35 vols",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Sunni criteria-set evaluations for isnad audit"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "rijal_taqrib_al_tahdhib",
-   "category": "rijal",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "تقريب التهذيب",
-   "title_en": "Taqrib al-Tahdhib (Ibn Hajar)",
-   "author": "Ibn Hajar al-Asqalani",
-   "author_death": "852 AH / 1449 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD classical text."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
-   },
-   "format": "print edition",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Sunni criteria-set evaluations (concise verdict classes) for isnad audit"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "rijal_mizan_al_iftidal",
-   "category": "rijal",
-   "traditions": [
-    "sunni"
-   ],
-   "title_ar": "ميزان الاعتدال في نقد الرجال",
-   "title_en": "Mizan al-I'tidal fi Naqd al-Rijal (al-Dhahabi)",
-   "author": "al-Dhahabi",
-   "author_death": "748 AH / 1348 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain",
-    "verified": "legal_analysis",
-    "evidence_urls": [],
-    "summary": "PD classical text."
-   },
-   "redistribution": {
-    "huggingface": "allowed",
-    "basis": "PD Arabic text."
-   },
-   "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
-    "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
-   },
-   "format": "print edition, 4 vols",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_date": null,
-    "sha256": null
-   },
-   "planned_use": [
-    "Sunni criteria-set evaluations incl. criticism cases for isnad audit"
-   ],
-   "proposed_state": "use",
-   "blocking_phases": [],
-   "flags": []
-  },
-  {
-   "id": "tafsir_majma_albayan",
-   "category": "tafsir",
-   "traditions": [
-    "imami"
-   ],
-   "title_ar": "مجمع البيان في تفسير القرآن",
-   "title_en": "Majma' al-Bayan fi Tafsir al-Quran (Tafsir al-Tabrisi)",
-   "author": "al-Fadl ibn al-Hasan al-Tabrisi",
-   "author_death": "548 AH / 1153 CE",
-   "work_class": "classical",
-   "license": {
-    "value": "public_domain_underlying_text_transcription_hosted",
-    "verified": "legal_analysis + site inspection 2026-11-27",
-    "evidence_urls": [
-     "https://ar.lib.eshia.ir/86854",
-     "https://ar.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D8%B9_%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86"
-    ],
-    "summary": "Underlying classical text is public domain (author d. 548 AH / 1153 CE). Digital transcription acquired from ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah, book 86854, Dar al-Ma'rifa edition), a free-access Islamic digital library. Pages inspected 2026-11-27 show NO terms forbidding scholarly extraction, but no explicit license is granted either, so the modern digital transcription is taken as use_with_notice with attribution, a permission request (docs/PERMISSION_REQUESTS.md) and a removal pledge. The host's AI-assist features (auto-i'rab, translation widgets) were NOT used; only the page text itself was stored."
-   },
-   "redistribution": {
-    "huggingface": "allowed_with_notice",
-    "basis": "Public-domain classical Arabic text as transcribed on ar.lib.eshia.ir; host credited in every unit's provenance and in DATASET_CARD; removal on rights-holder request."
-   },
-   "access": {
-    "method": "programmatic_page_fetch",
-    "urls": [
-     "https://ar.lib.eshia.ir/86854/1/87",
-     "https://ar.lib.eshia.ir/1/111",
-     "https://ar.lib.eshia.ir/86854/4/481",
-     "https://ar.lib.eshia.ir/86854/5/108",
-     "https://ar.lib.eshia.ir/86854/6/486",
-     "https://ar.lib.eshia.ir/86854/6/773",
-     "https://ar.lib.eshia.ir/86854/9/405"
-    ],
-    "terms_verified": false,
-    "rate_or_key": "0.65 s per page, UA quran-md-research/0.1, no key required",
-    "notes": "Volume/page numbering of the Dar al-Ma'rifa set restarts across volumes and eshia's vol->page URL mapping is non-monotonic; all 289 stored pages carry their own self-label (h1) and sha256 (raw/sources/tafsir_majma_albayan/extraction_report.json). Substrate normalization: bidi/ZWNJ control chars removed, whitespace collapsed; diacritics kept verbatim. The host's surahs 17-19 ordering has gaps in vol 6->7 (Isra/Kahf/Maryam zone is continuous but pages of surah 19 sit at vol 6 pp. 773-826); spans resolved empirically by verse-quote matching against stored Tanzil text."
-   },
-   "format": "Dar al-Ma'rifa, Beirut (digital transcription on eshia), 10 vols; 289 per-page HTML files + per-surah/per-verse text substrates",
-   "provenance_plan": {
-    "recorded_fields": [
-     "source_id",
-     "edition",
-     "volume",
-     "page",
-     "sha256",
-     "char_offsets",
-     "retrieval_url",
-     "retrieval_date"
-    ],
-    "retrieval_url": "https://ar.lib.eshia.ir/86854",
-    "retrieval_date": "2026-11-27",
-    "sha256": "8bdb0e32e26795957aa720f0282739906f8e3eb04af51d3686a27c5bf7fe7eb3"
-   },
-   "planned_use": [
-    "Imami positions side-by-side with the Sunni trio on the same ingested verses",
-    "compare_traditions plugin output",
-    "exegetical xref edges with citing_mufassir=tafsir_majma_albayan"
-   ],
-   "proposed_state": "use_with_notice",
-   "blocking_issues": [
-    "eshia explicit permission pending (letter drafted in docs/PERMISSION_REQUESTS.md)",
-    "Dar al-Ma'rifa edition footnote text is not separable in the eshia HTML; it remains in the substrate and is flagged per commentary unit (attribution_flags)",
-    "citations of short ayahs (< 12 folded chars) are undetectable in plain text (same documented detection limit as the Sunni works)"
-   ]
-  }
- ],
- "digital_platforms_not_ingested": {
-  "description": "Access-platform terms recorded for the audit; none of these are ingested as sources. They may only be used through a route their terms permit.",
-  "platforms": [
-   {
-    "id": "al_islam_org",
-    "operator": "Ahlul Bayt Digital Islamic Library Project",
-    "terms_summary": "VERBATIM (copyright FAQ page, fetched 2026-11-26): 'All content hosted on Al-Islam.org is solely for non-commercial purposes and with the permission of original copyright holders. Any other use of the hosted content, such as for financial gain, requires express approval from the copyright owners.'",
-    "verdict": "reading/linking OK; reuse of hosted texts requires permission; not used for bulk fetch",
-    "url": "https://www.al-islam.org"
-   },
-   {
-    "id": "sunnah_com",
-    "operator": "sunnah.com",
-    "terms_summary": "See hadith_kutub_sittah - verbatim quote recorded there.",
-    "verdict": "API sanctioned; scraping forbidden; no mass reproduction of collections",
-    "url": "https://sunnah.com"
-   },
-   {
-    "id": "almizan_org",
-    "operator": "Tawheed Institute Australia Ltd",
-    "terms_summary": "See tafsir_al_mizan_translation_en - verbatim quotes recorded there.",
-    "verdict": "reading/linking OK; no extraction, no AI/database use",
-    "url": "https://almizan.org"
-   },
-   {
-    "id": "qul_tarteel",
-    "operator": "Tarteel AI (Quranic Universal Library)",
-    "terms_summary": "Code repo MIT (GitHub). Dataset licensing is per-dataset; QUL docs state to 'Check repository license terms and dataset-specific licensing details before production use'. Specific datasets (incl. morphology/grammar and Mutashabihat ul Quran) NOT yet individually verified.",
-    "verdict": "candidate secondary source for Phase 2 morphology and Phase 3 mutashabihat detection; per-dataset license check required at adoption; until then unknown => not used",
-    "url": "https://qul.tarteel.ai"
-   },
-   {
-    "id": "shamela_ws",
-    "operator": "al-Maktaba al-Shamela",
-    "terms_summary": "Terms page not locatable at checked URL; homepage describes a free non-profit project. No explicit reuse policy verified.",
-    "verdict": "license: unknown => no bulk fetch, no scraping; convenient for HUMAN reading only",
-    "url": "https://shamela.ws"
-   },
-   {
-    "id": "wikishia",
-    "operator": "Ahl al-Bayt World Assembly",
-    "terms_summary": "License statement not verified (page fetch attempts failed during audit).",
-    "verdict": "license: unknown => not ingested; usable as a research pointer only",
-    "url": "https://en.wikishia.net"
-   },
-   {
-    "id": "dorar_net",
-    "operator": "Dorar al-Saniyyah (Zad Academy org)",
-    "terms_summary": "Official Hadith API exists (developer docs); API terms not verified during audit.",
-    "verdict": "candidate authenticated API for Sunni hadith lookups; verify terms before any fetch",
-    "url": "https://dorar.net"
-   }
+  "decisions_requested": [
+    {
+      "id": "D1",
+      "question": "Al-Mizan Arabic original: pursue written permission from the Qom publisher / author's heirs, or run Phase 4 bring-up on Majma' al-Bayan + Tafsir al-Qummi (PD) and defer Al-Mizan?",
+      "recommendation": "Start Phase 4 on the PD sources; request permission for Al-Mizan in parallel."
+    },
+    {
+      "id": "D2",
+      "question": "Confirm almizan.org English translation stays excluded from ALL processing (link-only), per its explicit no-AI/no-database clause?",
+      "recommendation": "Yes - exclude entirely."
+    },
+    {
+      "id": "D3",
+      "question": "sunnah.com: request an API key for structured lookups while storing PD Arabic base text independently for the published dataset?",
+      "recommendation": "Yes - respects their terms (no scraping, no mass reproduction) and keeps the dataset clean."
+    },
+    {
+      "id": "D4",
+      "question": "Khoei's Mu'jam Rijal al-Hadith: accept manual structured-facts-only extraction (no bulk text) for Phase 5, or seek permission from Mu'assasat al-Khoei?",
+      "recommendation": "Manual facts-only now; permission request in parallel."
+    },
+    {
+      "id": "D5",
+      "question": "Grant repo access (public clone, collaborator invite, or uploaded archive) so Phase 0 can be merged into bravesigma/quran-md-data and the Ibn Kathir full-vs-abridged check can run?",
+      "recommendation": "Required before any merge or /md verification work."
+    },
+    {
+      "id": "D6",
+      "question": "Adopt Tanzil as canonical verse text (proposed here because the prompt's Phase 0 list omitted a mushaf text source)?",
+      "recommendation": "Yes - QAC itself builds on Tanzil, keeping both layers aligned."
+    }
+  ],
+  "unresolved_summary": [
+    "upstream repos inaccessible (blocks merge, schema v2 alignment, Ibn Kathir data check)",
+    "Al-Mizan Arabic rights holder + jurisdiction terms not verified (D1)",
+    "CALIMA-Star lexicon license (camel_tools bundled data) unknown",
+    "QUL per-dataset licenses (morphology, mutashabihat) not individually verified",
+    "shamela.ws / wikishia.net / dorar.net terms not verified",
+    "Ibn Kathir full-vs-abridged status in current data not verifiable without repo access",
+    "WOFIS English translation of Al-Mizan - rights not verified (excluded meanwhile)"
   ]
- },
- "summary_counts": {
-  "total_sources": 24,
-  "proposed_use": 18,
-  "proposed_use_with_notice": 3,
-  "exclude_until_resolved": 2,
-  "exclude_entirely": 1,
-  "note": "proposed_use counts plain 'use' only; 'use_with_notice' is counted separately (see per-source proposed_state)"
- },
- "decisions_requested": [
-  {
-   "id": "D1",
-   "question": "Al-Mizan Arabic original: pursue written permission from the Qom publisher / author's heirs, or run Phase 4 bring-up on Majma' al-Bayan + Tafsir al-Qummi (PD) and defer Al-Mizan?",
-   "recommendation": "Start Phase 4 on the PD sources; request permission for Al-Mizan in parallel."
-  },
-  {
-   "id": "D2",
-   "question": "Confirm almizan.org English translation stays excluded from ALL processing (link-only), per its explicit no-AI/no-database clause?",
-   "recommendation": "Yes - exclude entirely."
-  },
-  {
-   "id": "D3",
-   "question": "sunnah.com: request an API key for structured lookups while storing PD Arabic base text independently for the published dataset?",
-   "recommendation": "Yes - respects their terms (no scraping, no mass reproduction) and keeps the dataset clean."
-  },
-  {
-   "id": "D4",
-   "question": "Khoei's Mu'jam Rijal al-Hadith: accept manual structured-facts-only extraction (no bulk text) for Phase 5, or seek permission from Mu'assasat al-Khoei?",
-   "recommendation": "Manual facts-only now; permission request in parallel."
-  },
-  {
-   "id": "D5",
-   "question": "Grant repo access (public clone, collaborator invite, or uploaded archive) so Phase 0 can be merged into bravesigma/quran-md-data and the Ibn Kathir full-vs-abridged check can run?",
-   "recommendation": "Required before any merge or /md verification work."
-  },
-  {
-   "id": "D6",
-   "question": "Adopt Tanzil as canonical verse text (proposed here because the prompt's Phase 0 list omitted a mushaf text source)?",
-   "recommendation": "Yes - QAC itself builds on Tanzil, keeping both layers aligned."
-  }
- ],
- "unresolved_summary": [
-  "upstream repos inaccessible (blocks merge, schema v2 alignment, Ibn Kathir data check)",
-  "Al-Mizan Arabic rights holder + jurisdiction terms not verified (D1)",
-  "CALIMA-Star lexicon license (camel_tools bundled data) unknown",
-  "QUL per-dataset licenses (morphology, mutashabihat) not individually verified",
-  "shamela.ws / wikishia.net / dorar.net terms not verified",
-  "Ibn Kathir full-vs-abridged status in current data not verifiable without repo access",
-  "WOFIS English translation of Al-Mizan - rights not verified (excluded meanwhile)"
- ]
 }

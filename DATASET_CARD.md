@@ -57,8 +57,11 @@ any violation).
 
 ## Known gaps (see LICENSE_AUDIT.md §5)
 
-- Imami tafsir (Al-Mizan: license-blocked; Majma' al-Bayan / Tafsir al-Qummi: pending
-  clean-source transcription) — no Imami commentary units yet.
+- Al-Mizan Arabic: license-blocked (`exclude_until_resolved`). Tafsir al-Qummi: not yet
+  transcribed. Majma' al-Bayan: INGESTED — 192 Imami commentary units over the 192-verse
+  KB (Dar al-Ma'rifa edition via ar.lib.eshia.ir, v2 `td#book-page-content` extraction;
+  inline edition footnotes kept and flagged; underlying text public domain, transcription
+  use-with-notice, permission pending, removal pledged).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion.
 - DPO negative responses pending real on-policy base-model generation.
 

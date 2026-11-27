@@ -234,3 +234,20 @@ On approval: commit this manifest into `bravesigma/quran-md-data` (or this worki
   whose discussion carries no directly matchable quote get merged segments flagged in attribution_flags.
 - Still open: Tafsir al-Qummi (d. 329 AH) — no machine-usable transcription located yet (eshia hosting
   status unverified); Al-Mizan remains license-blocked as before.
+
+### Re-extraction v2 (same day) — substrate cleanup
+
+- The v1 fence (between the first two "اسم الکتاب" markers of the flattened page) admitted
+  site chrome into the substrate: the sticky-menue widget line ("جستجوی سریع / خلاصه ساز /
+  اعراب گذاری") and the Book_Title edition footer. 138/192 unit quotes contained it.
+- v2 extraction fences to `td#book-page-content`, decomposes the sticky-menue node, strips
+  the leading printed page number; site nav/header/footer/tool panels never enter the
+  substrate. Inline Dar al-Ma'rifa footnotes remain in the flow and stay flagged. All 289
+  span pages, per-verse segment files and the 192 units were regenerated offline from the
+  stored page HTML (`fetch_majma_eshia.py rebuild`, cache-only); quote windows now carry
+  commentary text only. 0/192 per-verse files contain any site chrome.
+- Post-cleanup gates: verify.py G1–G6 PASS (0 warnings); tests 11/11 + 10/10 PASS;
+  512 exegetical edges cite tafsir_majma_albayan (all in review queue, human_reviewed=false).
+- pos_6_74_imami_ab_uncle grounded with a verbatim main-text citation (the al-Zajjaj /
+  as'habana passage); scope explicitly limited to Majma' — Al-Mizan and Qummi stay in
+  blocked_sources with their pending reasons unchanged.

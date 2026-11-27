@@ -163,7 +163,7 @@
     ]
   },
   "shia_perspectives": {
-    "tafsir_summary": "Shia exegetes (Tabataba'i in Al-Mizan, Tabrisi in Majma' al-Bayan) hold that Azar was Ibrahim's paternal uncle (or guardian), not his biological father, citing internal Quranic usage of 'ab' (2:133) and the theological principle that all direct ancestors of Prophets were monotheists.",
+    "tafsir_summary": "Shia exegetes (Tabataba'i in Al-Mizan — license-blocked, still unverified; Tabrisi in Majma' al-Bayan — ingested, verbatim grounded) hold that Azar was Ibrahim's maternal grandfather or his uncle, not his biological father, citing internal Quranic usage of 'ab' (2:133) and the theological principle that all direct ancestors of Prophets were monotheists.",
     "tafsir_sources": [
       "Al-Mizan fi Tafsir al-Quran (6:74)",
       "Majma' al-Bayan (6:74)"
@@ -238,16 +238,35 @@
     {
       "id": "pos_6_74_imami_ab_uncle",
       "tradition": "imami",
-      "claim": "Imami tafsir (Al-Mizan, Majma' al-Bayan, Tafsir al-Qummi) holds 'ab' in 6:74 may denote uncle/guardian, citing internal usage; direct ancestors of prophets are taken as monotheists. PENDING INGESTION: Al-Mizan Arabic is license-blocked (exclude_until_resolved), Majma'/Qummi not yet transcribed — this position is NOT yet sourced from stored text and is marked unverified_recall from the legacy enrichment.",
+      "claim": "Imami tafsir holds 'ab' in 6:74 may denote uncle (and specifically that Azar was Ibrahim's maternal grandfather or his uncle), citing internal Quranic usage of 'ab' (2:133) and the principle that all ancestors of the Prophet up to Adam were monotheists. GROUNDED from stored text: Majma' al-Bayan (Tabrisi) states that al-Zajjaj's reading strengthens what the Imami school (as'habana) says. The broader attribution to Al-Mizan and Tafsir al-Qummi remains pending their ingestion.",
       "claim_type": "empirical_historical",
       "consensus_level": "majority",
-      "verification": "unverified_recall",
-      "citations": [],
+      "verification": "verified",
+      "citations": [
+        {
+          "quote_ar": "و هذا الذي قال الزجاج يقوي ما قاله أصحابنا أن آزر كان جد إبراهيم لأمه أو كان عمه من حيث صح عندهم أن آباء النبي إلى آدم كلهم كانوا موحدين و اجتمعت الطائفة على ذلك",
+          "translation_en": "This — what al-Zajjaj said — strengthens what our associates (as'habana, the Imami school) say: that Azar was Ibrahim's maternal grandfather or was his uncle, given that it is established with them that all the fathers of the Prophet up to Adam were monotheists, and the community agreed on that.",
+          "work": "tafsir_majma_albayan",
+          "commentary_unit_id": "cu_tafsir_majma_albayan_6_74",
+          "source_id": "raw/sources/tafsir_majma_albayan/text/6-074.txt",
+          "source_sha256": "b1c6e6f3cee390091a8474f8ebea5abd8bd805c0eead58ccae6835e0e625077b",
+          "note": "Tabrisi main-text discussion; 'as'habana' = the Imami school; located by folded matching, copied byte-for-byte"
+        }
+      ],
       "blocked_sources": [
         "tafsir_al_mizan (license)",
-        "tafsir_majma_al_bayan (no clean digital source)",
         "tafsir_al_qummi (no clean digital source)"
-      ]
+      ],
+      "grounding": {
+        "grounded_from_stored_text": [
+          "tafsir_majma_albayan"
+        ],
+        "pending": [
+          "tafsir_al_mizan (license-blocked, exclude_until_resolved)",
+          "tafsir_al_qummi (not yet transcribed)"
+        ],
+        "note": "citation verified verbatim against stored v2 substrate (td#book-page-content extraction); scope limited to Majma'"
+      }
     }
   ]
 }

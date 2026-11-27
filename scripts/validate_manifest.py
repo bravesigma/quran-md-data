@@ -20,6 +20,7 @@ CATEGORIES = {"quran_text", "morphology", "tafsir", "hadith", "rijal"}
 WORK_CLASSES = {"classical", "modern", "translation", "infrastructure"}
 LICENSE_VALUES = {
     "public_domain", "public_domain_base_text", "public_domain_full_text_only",
+    "public_domain_underlying_text_transcription_hosted",
     "custom_verbatim_attribution", "custom_verbatim_attribution_labeled_GPL",
     "mit_code_cc_by_4_data", "in_copyright", "in_copyright_rights_holder_forbids_ai_database_use",
     "unknown",
@@ -74,7 +75,8 @@ for s in m.get("sources", []):
         errors.append(f"{sid}: redistribution.basis is required (reasoning must be recorded)")
 
     acc = s.get("access", {})
-    if acc.get("method") not in {"bulk_download", "api", "manual_transcription", "not_identified"}:
+    if acc.get("method") not in {"bulk_download", "api", "programmatic_page_fetch",
+                                 "manual_transcription", "not_identified"}:
         errors.append(f"{sid}: bad access.method {acc.get('method')!r}")
     if acc.get("terms_verified") is True and not acc.get("urls"):
         errors.append(f"{sid}: terms_verified=true requires access.urls")
