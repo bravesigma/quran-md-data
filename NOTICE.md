@@ -59,6 +59,22 @@ request. Retrieval URLs, dates and sha256 hashes are recorded per page
 were not used. Inline edition footnotes of the print are retained inside flagged
 segments and are never presented as Tabrisi's own words.
 
+## 3b. Tafsir al-Qummi (attributed to Ali ibn Ibrahim al-Qummi, d. 307/329 AH) — Imami
+
+Same classification as 3a: the classical Arabic text is public domain by duration
+everywhere; the digital transcription used is from the Najaf: Maktabat al-Huda 1387 AH /
+1967 print (ed. Sayyid Tayyib al-Musawi al-Jaza'iri) served by the same Madrasat
+al-Fiqahah digital library (ar.lib.eshia.ir, book 12015); the host grants no explicit
+license. Classification per `docs/LICENSE_AUDIT.md`: **use_with_notice** — scholarly
+verbatim extraction with attribution; permission requested (same letter chain, extended
+to book 12015); removal pledged on host request. Retrieval URLs, dates and sha256
+hashes are recorded per page (`raw/sources/tafsir_al_qummi/pages/`) and per commentary
+unit in `data/commentary_units.jsonl`. The host's AI tool widgets
+(translation/i'rab/summary) were not used. Inline edition footnote text/markers of the
+print are retained inside flagged segments and are never presented as al-Qummi's own
+words. The attribution of the work to al-Qummi is by transmission; unit-level flags
+carry this data-quality note rather than presenting it as an autograph.
+
 ## 4. Restricted content — NOT for publication
 
 The following are stored (or flagged) in the working repo for internal research only

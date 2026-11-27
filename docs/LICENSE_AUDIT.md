@@ -251,3 +251,29 @@ On approval: commit this manifest into `bravesigma/quran-md-data` (or this worki
 - pos_6_74_imami_ab_uncle grounded with a verbatim main-text citation (the al-Zajjaj /
   as'habana passage); scope explicitly limited to Majma' — Al-Mizan and Qummi stay in
   blocked_sources with their pending reasons unchanged.
+<!-- qummi-addendum-2026-11-27 -->
+
+## Addendum 2026-11-27 — Tafsir al-Qummi (Imami) acquisition
+
+- Work: Tafsir al-Qummi, attributed to Ali ibn Ibrahim al-Qummi (d. 307 AH / 919-920 CE; 329 AH per
+  some biographers). The classical Arabic original is public domain by duration everywhere; the
+  attribution is by transmission (student transmission, not autograph) — a data-quality matter already
+  handled by Phase 4 attribution flags, not a license matter.
+- Acquisition channel: ar.lib.eshia.ir book 12015 (Najaf: Maktabat al-Huda 1387 AH / 1967, ed. Sayyid
+  Tayyib al-Musawi al-Jaza'iri), free-access Islamic library — the same host already classified
+  use_with_notice for Majma' al-Bayan (addendum above). Pages inspected 2026-11-27: no terms forbidding
+  scholarly extraction, no explicit license granted. Classification: use_with_notice; permission letter
+  drafted; removal pledge recorded.
+- Resolution of the open item in the Majma' addendum above ("no machine-usable transcription located
+  yet"): FOUND on the same host, book 12015.
+- Text integrity: per-page HTML stored with sha256; substrate = normalized page text (bidi/ZWNJ removed,
+  whitespace collapsed; diacritics kept); every commentary quote must be a verbatim substring of its
+  stored per-verse file (G2). The host's AI widgets (translation/i'rab) were not used.
+- Detection method (no recall): page spans derived from the edition's own pericope TOC as served by the
+  host; anchoring by bracketed quote, longest consecutive word-run under a nospace fold (the Najaf text
+  interleaves Qummi's word-glosses between verse phrases), a hamza-loose second pass, and a whole-word
+  pass for muqatta'ah-class openers — all method-flagged per unit. Verses with no anchor are NOT
+  ingested; the skip list is preserved in raw/sources/tafsir_al_qummi/extraction_report.json.
+- Coverage outcome on the 192 ingested verses: 130 anchored units (surah yields: S1 5/7, S2 34/55,
+  S6 17/17, S9 1/1, S14 1/1, S19 63/98, S60 9/13); 62 verses without a Qummi comment remain Sunni+Majma
+  only and are listed in the report (honest gap).

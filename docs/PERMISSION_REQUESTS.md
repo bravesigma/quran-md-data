@@ -79,3 +79,24 @@ remove it promptly on your request and to keep your attribution regardless.
 
 Fetch profile: 289 pages on 2026-11-27, 0.65 s between requests, generic research user-agent, no
 account/key bypass, no AI-derived paraphrase of your text (verbatim storage only).
+<!-- qummi-permission-2026-11-27 -->
+
+### ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah) — Tafsir al-Qummi, Najaf: Maktabat al-Huda 1387/1967 edition (book 12015)
+
+To: the Madrasat al-Fiqahah library team (contact via eshia.ir) — extends the request above to a
+second work hosted in the same library.
+
+We (the quran.md project) have stored per-page Arabic text of Tafsir al-Qummi (attributed to Ali ibn
+Ibrahim al-Qummi, d. 307/329 AH), Najaf: Maktabat al-Huda 1387 AH / 1967 edition, as served by your
+library at ar.lib.eshia.ir/12015, for a non-profit scholarly dataset whose every quote is verified
+verbatim against the stored substrate and attributed to your library in every record (source field
+`retrieval_url`).
+
+The underlying work is a public-domain classical text. We found no terms on your site forbidding such
+extraction, but since no explicit license is stated either, we are asking for your explicit permission
+to keep and redistribute this transcription within an openly licensed research dataset. We commit to
+remove it promptly on your request and to keep your attribution regardless.
+
+Fetch profile: 63 pages on 2026-11-27 (plus the two TOC pages the host serves as out-of-range ids),
+0.65 s between requests, generic research user-agent, no account/key bypass, no AI-derived paraphrase
+of your text (verbatim storage only).

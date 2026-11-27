@@ -3,7 +3,8 @@
 Acceptance test: Imami (Majma' al-Bayan) commentary units in the KB.
 
 Checks (no recall anywhere — everything is asserted from stored data):
-  1. every ingested verse has an Imami unit alongside the Sunni trio (768 total)
+  1. every ingested verse has an Imami unit alongside the Sunni trio (898 total:
+     576 sunni + 192 Majma + 130 Qummi)
   2. Imami quotes are verbatim substrings of their stored per-verse files
      (G2 covers this; here we assert it again for the Ibrahim chain explicitly)
   3. the 6:74 Ibrahim chain has Imami units for 6:74, 19:41-49, 60:4, 2:133, 14:41, 9:114
@@ -38,13 +39,18 @@ def check(name, ok, detail=""):
 
 def main():
     units = [json.loads(l) for l in (DATA / "commentary_units.jsonl").open(encoding="utf-8")]
-    imami = {u["span"]["start"]: u for u in units if u["tradition"] == "imami"}
+    # scope to the Majma work: the imami tradition now also carries Qummi units
+    imami = {u["span"]["start"]: u for u in units
+             if u["tradition"] == "imami" and u.get("work") == "tafsir_majma_albayan"}
+    all_imami_spans = {u["span"]["start"] for u in units if u["tradition"] == "imami"}
     sunni_spans = {u["span"]["start"] for u in units if u["tradition"] == "sunni"}
 
-    check("total units 768 (576 sunni + 192 imami)", len(units) == 768 and len(imami) == 192,
-          f"{len(units)}/{len(imami)}")
+    qummi = sum(1 for u in units if u.get("work") == "tafsir_al_qummi")
+    check("total units 898 (576 sunni + 192 majma + 130 qummi)",
+          len(units) == 898 and len(imami) == 192 and qummi == 130,
+          f"{len(units)}/{len(imami)}/{qummi}")
 
-    gaps = [r for r in sunni_spans if r not in imami]
+    gaps = [r for r in sunni_spans if r not in all_imami_spans]
     check("every Sunni-covered span also has an Imami unit", not gaps, f"gaps={gaps[:6]}")
 
     bad_quote = [r for r, u in imami.items()

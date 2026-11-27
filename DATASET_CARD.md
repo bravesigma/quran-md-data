@@ -57,11 +57,20 @@ any violation).
 
 ## Known gaps (see LICENSE_AUDIT.md §5)
 
-- Al-Mizan Arabic: license-blocked (`exclude_until_resolved`). Tafsir al-Qummi: not yet
-  transcribed. Majma' al-Bayan: INGESTED — 192 Imami commentary units over the 192-verse
-  KB (Dar al-Ma'rifa edition via ar.lib.eshia.ir, v2 `td#book-page-content` extraction;
-  inline edition footnotes kept and flagged; underlying text public domain, transcription
-  use-with-notice, permission pending, removal pledged).
+- Al-Mizan Arabic: license-blocked (`exclude_until_resolved`). Majma' al-Bayan: INGESTED —
+  192 Imami commentary units over the 192-verse KB (Dar al-Ma'rifa edition via
+  ar.lib.eshia.ir, v2 `td#book-page-content` extraction; inline edition footnotes kept and
+  flagged; underlying text public domain, transcription use-with-notice, permission
+  pending, removal pledged). Tafsir al-Qummi: INGESTED — 130 Imami commentary units
+  (Najaf: Maktabat al-Huda 1387 AH/1967 edition via ar.lib.eshia.ir book 12015; page
+  spans derived from the edition's own pericope TOC; anchoring by bracketed quote or
+  longest consecutive word-run under a nospace fold — the Najaf text interleaves Qummi's
+  word-glosses between verse phrases; hamza-loose and opener-word passes method-flagged
+  per unit; 62 verses without a matchable Qummi comment are listed in
+  `raw/sources/tafsir_al_qummi/extraction_report.json` and carry NO unit — honest gap;
+  underlying text public domain, transcription use-with-notice, permission pending,
+  removal pledged). Total KB: 898 commentary units = 576 Sunni + 322 Imami (192 Majma'
+  + 130 Qummi).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion.
 - DPO negative responses pending real on-policy base-model generation.
 
