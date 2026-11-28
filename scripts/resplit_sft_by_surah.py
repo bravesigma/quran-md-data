@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""
+Re-split SFT by surah (deterministic, never random).
+
+Before: training/sft.jsonl = 7 rows (surah 1 only); training/eval/sft_eval.jsonl
+        = 185 rows (surahs 2, 6, 9, 14, 19, 60) — inverted split.
+
+After:
+  train  -> training/sft.jsonl          surahs 1, 2, 19  (7 + 55 + 98 = 160 rows)
+  heldout-> training/eval/sft_eval.jsonl surahs 6, 9, 14, 60 (17 + 1 + 1 + 13 = 32 rows)
+
+Surahs 6/9/14/60 are held out because they carry the 6:74 "ab" (آزر/أبيه) hadith-grounded
+cases used as the anti-hallucination evaluation set. Rows are untouched except their file
+membership; split_key already equals each row's own surah and is preserved verbatim.
+Rows are written sorted by (surah, ayah) for determinism.
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+TRAIN = ROOT / "training/sft.jsonl"
+EVAL = ROOT / "training/eval/sft_eval.jsonl"
+
+TRAIN_SURAHS = {"1", "2", "19"}
+HELDOUT_SURAHS = {"6", "9", "14", "60"}
+
+
+def load(p):
+    return [json.loads(l) for l in p.read_text(encoding="utf-8").splitlines() if l.strip()]
+
+
+def verse_key_of(row):
+    out = row.get("output") or {}
+    vk = out.get("verse_key")
+    if not vk:
+        raise SystemExit(f"row without output.verse_key: {row.get('instruction', '')[:60]}")
+    return vk
+
+
+def sort_key(row):
+    s, a = verse_key_of(row).split(":")
+    return (int(s), int(a))
+
+
+def write(p, rows):
+    p.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+
+
+def main():
+    sft = load(TRAIN)
+    sev = load(EVAL)
+    all_rows = sft + sev
+
+    train, heldout = [], []
+    for r in all_rows:
+        s = verse_key_of(r).split(":")[0]
+        if s in TRAIN_SURAHS:
+            train.append(r)
+        elif s in HELDOUT_SURAHS:
+            heldout.append(r)
+        else:
+            sys.exit(f"row in unexpected surah {s} — refusing silent drop")
+
+    # sanity: split_key must agree with surah membership
+    for r in train + heldout:
+        vk = verse_key_of(r)
+        expected = f"surah_{vk.split(':')[0]}"
+        if r["split_key"] != expected:
+            sys.exit(f"split_key '{r['split_key']}' != surah {expected} for {vk}")
+
+    train.sort(key=sort_key)
+    heldout.sort(key=sort_key)
+
+    # unchanged-row guarantee: same object content, only membership moves
+    assert len(train) + len(heldout) == len(all_rows)
+
+    write(TRAIN, train)
+    write(EVAL, heldout)
+
+    from collections import Counter
+    tdist = Counter(r["output"]["verse_key"].split(":")[0] for r in train)
+    hdist = Counter(r["output"]["verse_key"].split(":")[0] for r in heldout)
+    print(f"train sft.jsonl: {len(train)} rows  by surah {dict(sorted(tdist.items()))}")
+    print(f"heldout sft_eval.jsonl: {len(heldout)} rows  by surah {dict(sorted(hdist.items()))}")
+    print("split_key values:", dict(Counter(r["split_key"] for r in train)),
+          "|", dict(Counter(r["split_key"] for r in heldout)))
+
+
+if __name__ == "__main__":
+    main()
