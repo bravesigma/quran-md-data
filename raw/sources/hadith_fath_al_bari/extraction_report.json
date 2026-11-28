@@ -1,0 +1,132 @@
+{
+ "source_id": "hadith_fath_al_bari",
+ "retrieval_date": "2026-11-28",
+ "edition": "Fath al-Bari bi-Sharh Sahih al-Bukhari, Ibn Hajar al-'Asqalani (d. 852 AH), al-Maktaba al-Salafiyya ed. (tahqiq Muhammad Fu'ad Abd al-Baqi numbering; Muhibb al-Din al-Khatib) as served by shamela.ws book 1673.",
+ "route": "targeted per-chapter/per-hadith retrieval for the 6:74 composite isnaad evaluations (phase5-takhrij); windows enumerated in 'entries'; NOT bulk, no collection snapshot; host AI widgets (translation/summary/i'rab) not used; shamela ajax search used only to LOCATE the commentary pages (evidence below).",
+ "terms_inspection": "2026-11-29: eshia pages inspected (no terms forbidding scholarly extraction, no explicit license -> use_with_notice, same precedent as books 86854/12015/11005/14028/86760); shamela.ws inspected (footer has no terms page; the site itself offers the full library for free download at /page/download; no terms forbidding scholarly extraction, no explicit license grant -> use_with_notice, same precedent as books 8609/3722/1293).",
+ "search_evidence": [
+  {
+   "book": 1673,
+   "term": "يلقى إبراهيم أباه آزر",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1673,
+     "page": 4846
+    },
+    {
+     "book": 1673,
+     "page": 3581
+    },
+    {
+     "book": 1673,
+     "page": 3584
+    },
+    {
+     "book": 1673,
+     "page": 4847
+    },
+    {
+     "book": 1673,
+     "page": 3718
+    },
+    {
+     "book": 1673,
+     "page": 6680
+    }
+   ]
+  }
+ ],
+ "substrate": {
+  "file": "takhrij_slices_hadith_fath_al_bari.txt",
+  "sha256": "71ec6ee9895d2345bb33c8b47e3f4c149a21fc0694047cb8800384ea355704eb",
+  "chars": 13479,
+  "note": "anchor-cut slices joined with a blank line; each slice is a byte-level substring of the stored page captures (G2-discipline)"
+ },
+ "entries": [
+  {
+   "name": "fath_anbiya_baba_wattakhadha",
+   "slice_chars": 2012,
+   "start_anchor": "واتخذ الله إبراهيم خليلا",
+   "end_anchor_used": "٣٣٥١ -",
+   "pages": [
+    {
+     "page": 3580,
+     "file": "fath_anbiya_baba_wattakhadha_p3580.html",
+     "html_sha256": "02fdc98a5ad6c6de0385dd1f4b2953a759cab924d939f6e45b2e3f0888e8f9d3",
+     "url": "https://shamela.ws/book/1673/3580"
+    },
+    {
+     "page": 3581,
+     "file": "fath_anbiya_baba_wattakhadha_p3581.html",
+     "html_sha256": "993f182fbb09383a699034f2c355d822ec29c5dfb47998aba1343f3ac9a5e95a",
+     "url": "https://shamela.ws/book/1673/3581"
+    },
+    {
+     "page": 3582,
+     "file": "fath_anbiya_baba_wattakhadha_p3582.html",
+     "html_sha256": "45b1b99b5d797c15f61af4bdbc3e0234b81381840dabe5bc811c4885a0d4e095",
+     "url": "https://shamela.ws/book/1673/3582"
+    },
+    {
+     "page": 3583,
+     "file": "fath_anbiya_baba_wattakhadha_p3583.html",
+     "html_sha256": "f60cff26bb3d81a2b88c7aaca2093a8515d74454bac72bc5cddca37e9a19adb4",
+     "url": "https://shamela.ws/book/1673/3583"
+    },
+    {
+     "page": 3584,
+     "file": "fath_anbiya_baba_wattakhadha_p3584.html",
+     "html_sha256": "fe14314ba09160df8c6389fe84a877a490f7ab7b510e52a70396cc5631a10582",
+     "url": "https://shamela.ws/book/1673/3584"
+    },
+    {
+     "page": 3585,
+     "file": "fath_anbiya_baba_wattakhadha_p3585.html",
+     "html_sha256": "de0801e7044710e5a0230a83e8fa74668ec859abbad9bc672c76d1660c9990c0",
+     "url": "https://shamela.ws/book/1673/3585"
+    }
+   ],
+   "footnote_zone_marker": null
+  },
+  {
+   "name": "fath_tafsir_baba_waid_qala",
+   "slice_chars": 11465,
+   "start_anchor": "لا تخزني يوم يبعثون",
+   "end_anchor_used": "باب: ﴿وأنذر عشيرتك",
+   "pages": [
+    {
+     "page": 4845,
+     "file": "fath_tafsir_baba_waid_qala_p4845.html",
+     "html_sha256": "b0b112509dd38d0ec80f13b515bea9e2020190497d4693d89353f2457212c21a",
+     "url": "https://shamela.ws/book/1673/4845"
+    },
+    {
+     "page": 4846,
+     "file": "fath_tafsir_baba_waid_qala_p4846.html",
+     "html_sha256": "c77d50537d81915e81314195a605b0cf00f09baaf0bbbbdefe84733191f32631",
+     "url": "https://shamela.ws/book/1673/4846"
+    },
+    {
+     "page": 4847,
+     "file": "fath_tafsir_baba_waid_qala_p4847.html",
+     "html_sha256": "1a807c84e6e812bd12af0261521972452f7f67a5981b6b32793b27ca7ed5f23e",
+     "url": "https://shamela.ws/book/1673/4847"
+    },
+    {
+     "page": 4848,
+     "file": "fath_tafsir_baba_waid_qala_p4848.html",
+     "html_sha256": "dcd592bc2695badde4e0b990e649bb531c2a16800421597bd11909ede9327394",
+     "url": "https://shamela.ws/book/1673/4848"
+    },
+    {
+     "page": 4849,
+     "file": "fath_tafsir_baba_waid_qala_p4849.html",
+     "html_sha256": "4df7c3bc86f0a71b00a50e429df56c88aee3a07d8dd04494a05e1c2f5980c109",
+     "url": "https://shamela.ws/book/1673/4849"
+    }
+   ],
+   "footnote_zone_marker": null
+  }
+ ]
+}

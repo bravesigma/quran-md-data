@@ -1,0 +1,81 @@
+{
+ "source_id": "hadith_mirat_al_uqul",
+ "retrieval_date": "2026-11-28",
+ "edition": "Mir'at al-'Uqul fi Sharh Akhbar Al al-Rasul, Muhammad Baqir al-Majlisi (d. 1110 AH / 1699 CE), Dar al-Kutub al-Islamiyya ed. (Qom, Marwiyya, 2nd printing) as served by ar.lib.eshia.ir book 71429; inline editorial footnote markers inside slices retained verbatim and flagged (apparatus text not reproduced).",
+ "route": "targeted per-chapter/per-hadith retrieval for the 6:74 composite isnaad evaluations (phase5-takhrij); windows enumerated in 'entries'; NOT bulk, no collection snapshot; host AI widgets (translation/summary/i'rab) not used; shamela ajax search used only to LOCATE the commentary pages (evidence below).",
+ "terms_inspection": "2026-11-29: eshia pages inspected (no terms forbidding scholarly extraction, no explicit license -> use_with_notice, same precedent as books 86854/12015/11005/14028/86760); shamela.ws inspected (footer has no terms page; the site itself offers the full library for free download at /page/download; no terms forbidding scholarly extraction, no explicit license grant -> use_with_notice, same precedent as books 8609/3722/1293).",
+ "search_evidence": [
+  {
+   "book": 1673,
+   "term": "يلقى إبراهيم أباه آزر",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1673,
+     "page": 4846
+    },
+    {
+     "book": 1673,
+     "page": 3581
+    },
+    {
+     "book": 1673,
+     "page": 3584
+    },
+    {
+     "book": 1673,
+     "page": 4847
+    },
+    {
+     "book": 1673,
+     "page": 3718
+    },
+    {
+     "book": 1673,
+     "page": 6680
+    }
+   ]
+  }
+ ],
+ "substrate": {
+  "file": "takhrij_slices_hadith_mirat_al_uqul.txt",
+  "sha256": "e1012d70e6091f384f90da86b90278549faea8012f53138e3352f234c2da602f",
+  "chars": 5954,
+  "note": "anchor-cut slices joined with a blank line; each slice is a byte-level substring of the stored page captures (G2-discipline)"
+ },
+ "entries": [
+  {
+   "name": "mirat_rawda_hadith_558",
+   "slice_chars": 5954,
+   "start_anchor": "٥٥٨ علي بن إبراهيم",
+   "end_anchor_used": "@END@",
+   "pages": [
+    {
+     "page": 548,
+     "file": "mirat_rawda_hadith_558_p548.html",
+     "html_sha256": "41970963ec11468a2b702780e8f570e18a36f2036d02044000ca5239bb3981d2",
+     "url": "https://ar.lib.eshia.ir/71429/26/548"
+    },
+    {
+     "page": 549,
+     "file": "mirat_rawda_hadith_558_p549.html",
+     "html_sha256": "fee4140abaf236d22f250ad1e0e13651a2f124475edc22253d9caa5009cb0d3c",
+     "url": "https://ar.lib.eshia.ir/71429/26/549"
+    },
+    {
+     "page": 550,
+     "file": "mirat_rawda_hadith_558_p550.html",
+     "html_sha256": "dfefa592806950b407a8f393052616b4343963f18104b117b4cc0f2ea8eb10c9",
+     "url": "https://ar.lib.eshia.ir/71429/26/550"
+    },
+    {
+     "page": 551,
+     "file": "mirat_rawda_hadith_558_p551.html",
+     "html_sha256": "c7edfc82cd3c7a30eb2084a26da1c8c9d5678a4d531f87c168228d1a6ddbd2a8",
+     "url": "https://ar.lib.eshia.ir/71429/26/551"
+    }
+   ],
+   "footnote_zone_marker": null
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "phase5-takhrij: direct grounding of Bukhari's two Kitab al-Tafsir instances of the Ibrahim/Azar hadith complex, so the composite 'compiler-condition admission' basis rests on Bukhari's own text, not on the Fath al-Bari editorial cross-reference alone.",
+ "targets": [
+  {
+   "hadith_number": "4768",
+   "role": "Kitab al-Tafsir bab {wa-la tukhzini yawma yub'athun} — parallel instance of the Ibrahim/Azar hadith named by Fath al-Bari (al-Salafiyya apparatus cross-ref 'طرفاه في: ٤٧٦٨، ٤٧٦٩')",
+   "retrieval_url": "https://sunnah.com/bukhari:4768",
+   "retrieval_date": "2026-11-28",
+   "capture_sha256_full_page": "4ca511509dadb488664f9bad1b4b03f83125fe7e586f85029e956a6257607a05",
+   "stored_html_sha256_english_stripped": "64197b17b1ed866a5ba8157fe4d0044235abdd8d6d62082ec54ac524eded8585",
+   "substrate_txt_sha256": "a013ed3fe4532a9e47ac9f800c6aa5edd639bba653f16a8ca6fae325b742da2b",
+   "substrate_chars": 372,
+   "arabic_chapter": "باب ‏{‏وَلاَ تُخْزِنِي يَوْمَ يُبْعَثُونَ‏}‏",
+   "english_translation_stored": false,
+   "expected_fragments_found": true
+  },
+  {
+   "hadith_number": "4769",
+   "role": "Kitab al-Tafsir bab {wa-la tukhzini yawma yub'athun} — parallel instance of the Ibrahim/Azar hadith named by Fath al-Bari (al-Salafiyya apparatus cross-ref 'طرفاه في: ٤٧٦٨، ٤٧٦٩')",
+   "retrieval_url": "https://sunnah.com/bukhari:4769",
+   "retrieval_date": "2026-11-28",
+   "capture_sha256_full_page": "a48ce2ba0d7c5075efbdc696cfb4343b24d7095a7df04e6d448efd36afa99e33",
+   "stored_html_sha256_english_stripped": "cf9201d315cc699320b5b4b8a6a3000c30d4cf2ef5a5d2315ff639c4da1c2e56",
+   "substrate_txt_sha256": "23aea85e67f066fbeac4e61abc46d4b5e13914efe5f6060385a0b46e28e5a5fc",
+   "substrate_chars": 365,
+   "arabic_chapter": "باب ‏{‏وَلاَ تُخْزِنِي يَوْمَ يُبْعَثُونَ‏}‏",
+   "english_translation_stored": false,
+   "expected_fragments_found": true
+  }
+ ],
+ "route_and_license_basis": {
+  "api_attempted": "not attempted again (known 403 without key, 2026-11-27)",
+  "pages_fetched": 2,
+  "basis": "sunnah.com terms section 8 (verbatim-quoted in sources/manifest.json hadith_sahih_bukhari entry): individual-hadith reproduction for didactic/research purposes permitted; no scraping, no bulk endpoints, no collection snapshot; English translations stripped before storage"
+ }
+}

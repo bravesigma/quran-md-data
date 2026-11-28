@@ -151,3 +151,27 @@ tahqiq/footnote apparatus is not presented as the classical authors' words;
 editorial markers retained inside slices are flagged in the records. Text via
 ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah) and shamela.ws (al-Maktaba
 al-Shamela), editions as recorded per source in `sources/manifest.json`.
+<!-- takhrij-notice-2026-11-29 -->
+## 3d. phase5-takhrij — Fath al-Bari and Mir'at al-'Uqul (classical commentaries)
+
+Two classical hadith commentaries were used, in targeted per-chapter /
+per-hadith windows only, to conclude the composite isnaad evaluations of the
+6:74-linked hadith records:
+
+- Fath al-Bari bi-Sharh Sahih al-Bukhari (Ibn Hajar al-'Asqalani, d. 852 AH /
+  1449 CE) — public domain by duration. al-Salafiyya print as served by
+  shamela.ws book 1673; windows j6 pp 386-391 and j8 pp 499-503 captured
+  2026-11-29 (sha256 sidecars in `raw/sources/hadith_fath_al_bari/`). The
+  print's cross-reference apparatus is modern editorial material, flagged per
+  quote.
+- Mir'at al-'Uqul fi Sharh Akhbar Al al-Rasul (al-Majlisi, d. 1110 AH /
+  1699 CE) — public domain by duration. Dar al-Kutub al-Islamiyya ed. as
+  served by ar.lib.eshia.ir book 71429; window j26 pp 548-551 captured
+  2026-11-29 (sha256 sidecars in `raw/sources/hadith_mirat_al_uqul/`). The
+  serving's tahqiq/inline footnote apparatus is modern editorial material,
+  retained verbatim in captures but never cited as al-Majlisi's words.
+
+Both retrievals are targeted page windows (no bulk retrieval, no collection
+snapshot, host AI widgets not used), attributed per retrieval with URL, date
+and sha256. Attribution: shamela.ws (al-Maktaba al-Shamela) and
+ar.lib.eshia.ir (Madrasat al-Fiqahah library).

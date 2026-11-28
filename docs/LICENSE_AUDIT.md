@@ -378,3 +378,38 @@ On approval: commit this manifest into `bravesigma/quran-md-data` (or this worki
   biography (94 books, d. 217, carried 'علي بن إبراهيم عن أبيه عن ابن أبي عمير بجميع
   كتبه') — stored verbatim; identity candidates recorded as unresolved, never
   silently normalized.
+<!-- takhrij-addendum-2026-11-29 -->
+## Addendum 2026-11-29 — phase5-takhrij: hadith-specific commentaries (Fath al-Bari + Mir'at al-'Uqul)
+
+- Purpose: close the two composite isnaad blockers named by the phase5-rijal
+  audits ("hadith-specific takhrij not stored" for h_006-074_sunni; "Mir'at
+  al-'Uqul et al. not ingested" for h_006-074_imami).
+- hadith_fath_al_bari (Ibn Hajar, d. 852 AH / 1449 CE): classical PD base text;
+  al-Salafiyya print hosted by shamela.ws book 1673 (use_with_notice, same
+  host precedent as 8609/3722/1293). Targeted windows only — j6 pp 386-391
+  (bab {وَاتَّخَذَ اللهُ إِبْرَاهِيمَ خَلِيلاً}) and j8 pp 499-503 (bab {وَلا
+  تُخْزِنِي يَوْمَ يُبْعَثُونَ}), 9 page captures, located via the shamela ajax
+  search (search evidence stored). The print's cross-reference apparatus
+  ('طرفاه في: ٤٧٦٨، ٤٧٦٩') is MODERN editorial material — flagged per quote,
+  and independently confirmed against the two live sunnah.com pages
+  (bukhari:4768 / bukhari:4769, captured as individual pages under the
+  sunnah.com terms section 8 route, English stripped).
+- hadith_mirat_al_uqul (al-Majlisi, d. 1110 AH / 1699 CE): classical PD base
+  text; Dar al-Kutub al-Islamiyya ed. served by ar.lib.eshia.ir book 71429
+  (same host/edition family and use_with_notice precedent as the ingested
+  Al-Kafi book 11005). One window: j26 pp 548-551 (commentary on al-Rawda
+  hadith 558). Inline footnote markers retained verbatim, apparatus excluded
+  from citation. DISTINCT from the manifest-blocked rijal_mujam_al_khoei
+  (al-Khoei's Mu'jam Rijal al-Hadith, in-copyright) — that block is untouched.
+- Verification uplift: h_006-074_sunni sunni_classical composite -> 'passes'
+  (compiler-condition admission x3 + Ibn Hajar's hadith-specific defense + Ibn
+  Ma'in leg ranking; ikhlat-timing qualification recorded); h_006-074_imami
+  imami_classical composite -> 'passes' (al-Majlisi's hadith-specific grading
+  'حسن' + grounded 5/6-leg biographical layer; identity candidates stay
+  unmerged). Legacy 'hyena' element resolved to Ibn Hajar's quoted variant
+  routes ('فَيَمْسَخُ اللَّهُ أَبَاهُ ضَبُعًا' / 'صُورَةِ ضِبْعَانَ') plus his lexical
+  note ('ذَكَرُ الضِّبَاعِ'); the Ghaffari Al-Kafi footnote[8] remark is traced
+  to Majlisi's own words (footnote = editorial apparatus quoting him).
+- Editorial-apparatus discipline unchanged: edition tahqiq/footnote apparatus
+  is NEVER presented as the classical author's words; every quoted passage was
+  anchor-checked against the stored substrates before grounding.

@@ -41,7 +41,7 @@ any violation).
 | `training/sft.jsonl`, `training/eval/*` | grounded SFT (split **by surah**), hallucination probe (real + labeled-fake citations) |
 | `training/dpo.jsonl` | chosen = grounded answers; rejected side gated on real on-policy model outputs |
 | `schema/*.json` | JSON Schema v2.0.0 (verse, word, commentary_unit, xref_edge, hadith, narrator, audit, sources) |
-| `sources/manifest.json` | 24-source license/access audit — license-unknown sources are excluded from published data |
+| `sources/manifest.json` | 28-source license/access audit — license-unknown sources are excluded from published data |
 | `NOTICE.md` | attribution notices required by upstream licenses |
 | `docs/LICENSE_AUDIT.md` | full license audit with verbatim license quotes and unresolved items |
 
@@ -53,7 +53,12 @@ any violation).
 4. Cross-sectarian disagreement is stored as `positions[]` with per-citation verification
    states — never adjudicated.
 5. Hadith audits never collapse evaluations into one score; ghayb/eschatological claims
-   are audited for transmission and internal coherence only.
+   are audited for transmission and internal coherence only. Composite isnaad
+   determinations conclude ONLY on stored hadith-specific takhrij (phase5-takhrij:
+   Bukhari #3350 sunni_classical 'passes' on compiler-condition admission + Ibn Hajar's
+   Fath al-Bari defense; Al-Kafi al-Rawda 558 imami_classical 'passes' on al-Majlisi's
+   Mir'at j26 grading 'حسن' + grounded biographical layer — identity candidates stay
+   unmerged; qualifications recorded in the audits).
 
 ## Known gaps (see LICENSE_AUDIT.md §5)
 
@@ -71,7 +76,16 @@ any violation).
   underlying text public domain, transcription use-with-notice, permission pending,
   removal pledged). Total KB: 898 commentary units = 576 Sunni + 322 Imami (192 Majma'
   + 130 Qummi).
-- Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion.
+- Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
+  individual hadith pages + targeted commentary windows are stored, per-license-route).
+- phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two
+  6:74-linked hadiths — Fath al-Bari (Ibn Hajar d. 852 AH, shamela.ws book 1673,
+  windows j6 386-391 + j8 499-503) and Mir'at al-'Uqul (al-Majlisi d. 1110 AH,
+  ar.lib.eshia.ir book 71429 j26 548-551); plus Bukhari #4768/#4769 individual pages.
+  Legacy 'hyena-like creature' element resolved to Ibn Hajar's quoted variant routes
+  ('فيَمسخُ اللهُ أباهُ ضَبعًا' / 'صُورةِ ضِبعانَ') + the lexical note 'ذَكرُ الضِّباعِ';
+  the Ghaffari footnote[8] remark traced to Majlisi's own words. al-Khoei's Mu'jam
+  Rijal al-Hadith remains manifest-blocked (in-copyright).
 - DPO negative responses pending real on-policy base-model generation.
 
 ## Attribution

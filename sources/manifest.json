@@ -1487,6 +1487,120 @@
    "proposed_state": "use",
    "blocking_phases": [],
    "flags": []
+  },
+  {
+   "id": "hadith_fath_al_bari",
+   "category": "hadith",
+   "traditions": [
+    "sunni"
+   ],
+   "title_ar": "فتح الباري بشرح صحيح البخاري",
+   "title_en": "Fath al-Bari bi-Sharh Sahih al-Bukhari",
+   "author": "Ahmad ibn 'Ali Ibn Hajar al-'Asqalani",
+   "author_death": "852 AH / 1449 CE",
+   "work_class": "classical",
+   "license": {
+    "value": "public_domain_base_text",
+    "verified": "legal_analysis",
+    "evidence_urls": [
+     "https://shamela.ws/book/1673"
+    ],
+    "summary": "Base classical Arabic text is public domain by duration (author d. 852 AH / 1449 CE). Digital transcription hosted by al-Maktaba al-Shamela (shamela.ws book 1673, al-Maktaba al-Salafiyya print, tahqiq numbering by Muhammad Fu'ad Abd al-Baqi [d. 1388 AH] — the print's cross-reference apparatus is MODERN editorial material and is flagged per quote, never presented as Ibn Hajar's words). Host terms posture: same use_with_notice precedent recorded for books 8609/3722/1293 (footer has no terms page; the site offers the full library for free download; no terms forbidding scholarly extraction, no explicit license grant)."
+   },
+   "redistribution": {
+    "huggingface": "allowed_with_attribution",
+    "basis": "PD base Arabic text (classical author) via targeted per-chapter page retrieval with full attribution (retrieval_url, retrieval_date, sha256); three page-window captures (9 pages), not a collection snapshot; editorial apparatus flagged per quote."
+   },
+   "access": {
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://shamela.ws/book/1673/3580",
+     "https://shamela.ws/book/1673/4845"
+    ],
+    "terms_verified": true,
+    "rate_or_key": "none needed for targeted page fetches; shamela ajax search used only to LOCATE the commentary pages (search evidence stored in extraction_report.json)",
+    "notes": "Host terms inspection 2026-11-28/29 recorded in raw/sources/hadith_fath_al_bari/extraction_report.json; retrieval windows: j6 pp 386-391 (Kitab Ahadith al-Anbiya, bab {وَاتَّخَذَ اللهُ إِبْرَاهِيمَ خَلِيلاً}) and j8 pp 499-503 (Kitab al-Tafsir, bab {وَلا تُخْزِنِي يَوْمَ يُبْعَثُونَ})."
+   },
+   "format": "HTML page captures + anchor-cut G2-discipline slices (takhrij_slices_hadith_fath_al_bari.txt) with sha256 sidecars",
+   "provenance_plan": {
+    "recorded_fields": [
+     "source_id",
+     "edition",
+     "volume",
+     "page",
+     "sha256",
+     "retrieval_url",
+     "retrieval_date"
+    ],
+    "retrieval_date": null,
+    "sha256": null
+   },
+   "planned_use": [
+    "Hadith-specific takhrij for h_006-074_sunni (Bukhari #3350, linked to 6:74): variant apparatus across the three Sa'id routes, al-Isma'ili/al-Kirmani objections and Ibn Hajar's replies, closing ruling"
+   ],
+   "proposed_state": "use_with_notice",
+   "blocking_phases": [],
+   "flags": [
+    "One work per identity: per-work source entry.",
+    "Editorial apparatus (print cross-ref brackets, shamela serving notes) flagged per quote — never cited as Ibn Hajar's words."
+   ]
+  },
+  {
+   "id": "hadith_mirat_al_uqul",
+   "category": "hadith",
+   "traditions": [
+    "imami"
+   ],
+   "title_ar": "مرآة العقول في شرح أخبار آل الرسول",
+   "title_en": "Mir'at al-'Uqul fi Sharh Akhbar Al al-Rasul",
+   "author": "Muhammad Baqir al-Majlisi",
+   "author_death": "1110 AH / 1699 CE",
+   "work_class": "classical",
+   "license": {
+    "value": "public_domain_base_text",
+    "verified": "legal_analysis",
+    "evidence_urls": [
+     "https://ar.lib.eshia.ir/71429/26/548"
+    ],
+    "summary": "Base classical Arabic text is public domain by duration (author d. 1110 AH / 1699 CE). Served by ar.lib.eshia.ir book 71429 (Dar al-Kutub al-Islamiyya, Qom, Marwiyya, 2nd printing) — same host and edition family as the ingested Al-Kafi (book 11005) with the recorded use_with_notice precedent; the serving's tahqiq/inline footnote apparatus is MODERN editorial material — inline footnote markers inside slices are retained verbatim and flagged, apparatus text never presented as al-Majlisi's words."
+   },
+   "redistribution": {
+    "huggingface": "allowed_with_attribution",
+    "basis": "PD base Arabic text (classical author, d. 1699 CE) via targeted per-hadith page retrieval with full attribution; one page-window capture (4 pages), not a collection snapshot; apparatus flagged per quote."
+   },
+   "access": {
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://ar.lib.eshia.ir/71429/26/548",
+     "https://ar.lib.eshia.ir/71429/26/551"
+    ],
+    "terms_verified": true,
+    "rate_or_key": "none needed for targeted page fetches",
+    "notes": "Host terms inspection 2026-11-28/29 recorded in raw/sources/hadith_mirat_al_uqul/extraction_report.json; host AI widgets (translation/summary/i'rab) not used; retrieval window: j26 pp 548-551 (commentary on al-Rawda hadith 558)."
+   },
+   "format": "HTML page captures + anchor-cut G2-discipline slices (takhrij_slices_hadith_mirat_al_uqul.txt) with sha256 sidecars",
+   "provenance_plan": {
+    "recorded_fields": [
+     "source_id",
+     "edition",
+     "volume",
+     "page",
+     "sha256",
+     "retrieval_url",
+     "retrieval_date"
+    ],
+    "retrieval_date": null,
+    "sha256": null
+   },
+   "planned_use": [
+    "Hadith-specific classical Imami evaluation for h_006-074_imami (Al-Kafi al-Rawda hadith 558, linked to 6:74): al-Majlisi's grading 'حسن' + matn commentary (Azar father-vs-uncle divergence, taqiyya note, Bihar pointer)"
+   ],
+   "proposed_state": "use_with_notice",
+   "blocking_phases": [],
+   "flags": [
+    "One work per identity: per-work source entry.",
+    "DISTINCT from the manifest-blocked rijal_mujam_al_khoei (al-Khoei's Mu'jam Rijal al-Hadith, in-copyright) — different work, different author; the block on al-Khoei is untouched."
+   ]
   }
  ],
  "digital_platforms_not_ingested": {
@@ -1544,9 +1658,9 @@
   ]
  },
  "summary_counts": {
-  "total_sources": 26,
+  "total_sources": 28,
   "proposed_use": 18,
-  "proposed_use_with_notice": 5,
+  "proposed_use_with_notice": 7,
   "exclude_until_resolved": 2,
   "exclude_entirely": 1,
   "note": "proposed_use counts plain 'use' only; 'use_with_notice' is counted separately (see per-source proposed_state)"
