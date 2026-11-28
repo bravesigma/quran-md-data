@@ -1,0 +1,745 @@
+{
+ "source_id": "rijal_tahdhib_al_tahdhib",
+ "phase": 2,
+ "retrieval_date": "2026-11-28",
+ "edition": "Tahdhib al-Tahdhib, Ibn Hajar al-'Asqalani (d. 852 AH), al-Risala ed. ('Izzat al-Zibaq/'Adil Murshid) as served by shamela.ws book 1293 (same edition as phase 1); footnote markers and bracketed apparatus retained verbatim and flagged.",
+ "route": "phase-2 targeted page-level evidence for the SUNNI-RIJAL ABSENCE question on the Al-Kafi 558 chain narrators (h_006-074_imami): live shamela ajax search evidence (below) plus kunya/name zones and nearest same-name entries stored verbatim; NOT bulk, no collection snapshot; host AI widgets (translation/summary/i'rab) not used; phase-1 files and report left untouched.",
+ "absence_check_limitation": "A search-index zero/absence result is evidence about the HOST'S served text index, not a full-text proof of the printed edition; the stored kunya/name zones are the page-level evidence of which entries Ibn Hajar does list in the relevant sections. The finding is therefore recorded as 'no entry located in the served text', never as an absolute negative on the printed work.",
+ "substrate": {
+  "file": "rijal_entries_rijal_tahdhib_al_tahdhib_phase2.txt",
+  "sha256": "cec9fa9770a564c51a372d6edb471f7e6c000bd8884f9134b90bbd5607a7697b",
+  "chars": 1580,
+  "note": "evidence slices joined with a blank line; each slice is a byte-level substring of the stored page captures' normalized main text (G2-discipline); host boilerplate stripped and never stored inside a slice"
+ },
+ "entries": [
+  {
+   "name": "p2_ali_ibrahim_wasiti_entry",
+   "entry_chars": 947,
+   "start_anchor": "من اسمه علي خ - علي بن إبراهيم. عن: روح بن عبادة.",
+   "end_anchor_used": "وأما ابن إشكاب، والبغدادي فسيأتي ذكرهما",
+   "pages": [
+    {
+     "page": 1472,
+     "file": "p2_ali_ibrahim_wasiti_entry_p1472.html",
+     "html_sha256": "9aeca483e92ba22e3011c402155f69bf35f8762fac55dd574b3028a1c31a17ae",
+     "url": "https://shamela.ws/book/1293/1472"
+    }
+   ],
+   "sanity_anchors": [
+    "علي بن إبراهيم بن عبد المجيد الواسطي",
+    "كان بقم",
+    "الدارقطني: ثقة"
+   ]
+  },
+  {
+   "name": "p2_abu_basir_kunya_index",
+   "entry_chars": 408,
+   "start_anchor": "من كنيته أبو بصرة وأبو بصير وأبو بكار",
+   "end_anchor_used": "أبو بكار الغزال. هو الحكم بن فروخ",
+   "pages": [
+    {
+     "page": 2556,
+     "file": "p2_abu_basir_kunya_index_p2556.html",
+     "html_sha256": "32d8d558a0e635e2dc540da58f0688ea8f39c901989f59f0ceb90963d0865c15",
+     "url": "https://shamela.ws/book/1293/2556"
+    },
+    {
+     "page": 2557,
+     "file": "p2_abu_basir_kunya_index_p2557.html",
+     "html_sha256": "e2b187695e9e65e082af39181049fa8a88243ff48edad0e1a310230a2a5e5d6d",
+     "url": "https://shamela.ws/book/1293/2557"
+    }
+   ],
+   "sanity_anchors": [
+    "أبو بصير العبدي الكوفي الأعمى",
+    "أبو بصرة الغفاري"
+   ]
+  },
+  {
+   "name": "p2_khazzaz_kunya_index",
+   "entry_chars": 221,
+   "start_anchor": "الخراز، هو: عبد الله بن عون",
+   "end_anchor_used": "الخوزي، هو: إبراهيم بن يزيد",
+   "pages": [
+    {
+     "page": 2698,
+     "file": "p2_khazzaz_kunya_index_p2698.html",
+     "html_sha256": "ff048f4072e86585138ff4dc88a5748beed35cae55dd68f1f4eed9361d9bdcd3",
+     "url": "https://shamela.ws/book/1293/2698"
+    }
+   ],
+   "sanity_anchors": [
+    "الخزاز أبو عامر",
+    "صالح بن رستم"
+   ]
+  }
+ ],
+ "search_evidence": [
+  {
+   "book": 8609,
+   "term": "بختاري",
+   "hit_count_returned": 0,
+   "first_links": []
+  },
+  {
+   "book": 1293,
+   "term": "بختاري",
+   "hit_count_returned": 0,
+   "first_links": []
+  },
+  {
+   "book": 3722,
+   "term": "بختاري",
+   "hit_count_returned": 0,
+   "first_links": []
+  },
+  {
+   "book": 8609,
+   "term": "أبو بصير",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 547
+    },
+    {
+     "book": 8609,
+     "page": 482
+    },
+    {
+     "book": 8609,
+     "page": 223
+    },
+    {
+     "book": 8609,
+     "page": 612
+    },
+    {
+     "book": 8609,
+     "page": 652
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "أبو أيوب",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 545
+    },
+    {
+     "book": 8609,
+     "page": 176
+    },
+    {
+     "book": 8609,
+     "page": 178
+    },
+    {
+     "book": 8609,
+     "page": 179
+    },
+    {
+     "book": 8609,
+     "page": 636
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "علي بن إبراهيم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 324
+    },
+    {
+     "book": 8609,
+     "page": 326
+    },
+    {
+     "book": 8609,
+     "page": 391
+    },
+    {
+     "book": 8609,
+     "page": 18
+    },
+    {
+     "book": 8609,
+     "page": 631
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "إبراهيم بن هاشم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 496
+    },
+    {
+     "book": 8609,
+     "page": 605
+    },
+    {
+     "book": 8609,
+     "page": 643
+    },
+    {
+     "book": 8609,
+     "page": 543
+    },
+    {
+     "book": 8609,
+     "page": 469
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "ابن أبي عمير",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 357
+    },
+    {
+     "book": 8609,
+     "page": 358
+    },
+    {
+     "book": 8609,
+     "page": 303
+    },
+    {
+     "book": 8609,
+     "page": 479
+    },
+    {
+     "book": 8609,
+     "page": 68
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "هشام بن سالم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 153
+    },
+    {
+     "book": 8609,
+     "page": 152
+    },
+    {
+     "book": 8609,
+     "page": 74
+    },
+    {
+     "book": 8609,
+     "page": 662
+    },
+    {
+     "book": 8609,
+     "page": 120
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "هشام الجعفي",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 197
+    },
+    {
+     "book": 8609,
+     "page": 654
+    },
+    {
+     "book": 8609,
+     "page": 83
+    },
+    {
+     "book": 8609,
+     "page": 281
+    },
+    {
+     "book": 8609,
+     "page": 418
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "يحيى بن عثمان",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 520
+    },
+    {
+     "book": 8609,
+     "page": 519
+    },
+    {
+     "book": 8609,
+     "page": 513
+    },
+    {
+     "book": 8609,
+     "page": 515
+    },
+    {
+     "book": 8609,
+     "page": 313
+    }
+   ]
+  },
+  {
+   "book": 8609,
+   "term": "الخزاز",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 8609,
+     "page": 198
+    },
+    {
+     "book": 8609,
+     "page": 631
+    },
+    {
+     "book": 8609,
+     "page": 578
+    },
+    {
+     "book": 8609,
+     "page": 372
+    },
+    {
+     "book": 8609,
+     "page": 470
+    }
+   ]
+  },
+  {
+   "book": 1293,
+   "term": "علي بن إبراهيم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1293,
+     "page": 52
+    },
+    {
+     "book": 1293,
+     "page": 70
+    },
+    {
+     "book": 1293,
+     "page": 67
+    },
+    {
+     "book": 1293,
+     "page": 1472
+    },
+    {
+     "book": 1293,
+     "page": 60
+    }
+   ]
+  },
+  {
+   "book": 1293,
+   "term": "إبراهيم بن هاشم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1293,
+     "page": 2331
+    },
+    {
+     "book": 1293,
+     "page": 60
+    },
+    {
+     "book": 1293,
+     "page": 70
+    },
+    {
+     "book": 1293,
+     "page": 67
+    },
+    {
+     "book": 1293,
+     "page": 354
+    }
+   ]
+  },
+  {
+   "book": 1293,
+   "term": "ابن أبي عمير",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1293,
+     "page": 2562
+    },
+    {
+     "book": 1293,
+     "page": 727
+    },
+    {
+     "book": 1293,
+     "page": 2579
+    },
+    {
+     "book": 1293,
+     "page": 1310
+    },
+    {
+     "book": 1293,
+     "page": 1405
+    }
+   ]
+  },
+  {
+   "book": 1293,
+   "term": "هشام بن سالم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1293,
+     "page": 1236
+    },
+    {
+     "book": 1293,
+     "page": 675
+    },
+    {
+     "book": 1293,
+     "page": 2663
+    },
+    {
+     "book": 1293,
+     "page": 334
+    },
+    {
+     "book": 1293,
+     "page": 1059
+    }
+   ]
+  },
+  {
+   "book": 1293,
+   "term": "هشام الجعفي",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1293,
+     "page": 1470
+    },
+    {
+     "book": 1293,
+     "page": 426
+    },
+    {
+     "book": 1293,
+     "page": 279
+    },
+    {
+     "book": 1293,
+     "page": 280
+    },
+    {
+     "book": 1293,
+     "page": 559
+    }
+   ]
+  },
+  {
+   "book": 1293,
+   "term": "الخزاز",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1293,
+     "page": 884
+    },
+    {
+     "book": 1293,
+     "page": 2322
+    },
+    {
+     "book": 1293,
+     "page": 886
+    },
+    {
+     "book": 1293,
+     "page": 2698
+    },
+    {
+     "book": 1293,
+     "page": 1236
+    }
+   ]
+  },
+  {
+   "book": 1293,
+   "term": "محمد بن أبي عمير",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 1293,
+     "page": 2562
+    },
+    {
+     "book": 1293,
+     "page": 1995
+    },
+    {
+     "book": 1293,
+     "page": 106
+    },
+    {
+     "book": 1293,
+     "page": 2014
+    },
+    {
+     "book": 1293,
+     "page": 2663
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "علي بن إبراهيم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 17353
+    },
+    {
+     "book": 3722,
+     "page": 10449
+    },
+    {
+     "book": 3722,
+     "page": 12649
+    },
+    {
+     "book": 3722,
+     "page": 14002
+    },
+    {
+     "book": 3722,
+     "page": 331
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "إبراهيم بن هاشم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 13047
+    },
+    {
+     "book": 3722,
+     "page": 16193
+    },
+    {
+     "book": 3722,
+     "page": 2060
+    },
+    {
+     "book": 3722,
+     "page": 556
+    },
+    {
+     "book": 3722,
+     "page": 289
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "ابن أبي عمير",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 6146
+    },
+    {
+     "book": 3722,
+     "page": 9409
+    },
+    {
+     "book": 3722,
+     "page": 12238
+    },
+    {
+     "book": 3722,
+     "page": 9408
+    },
+    {
+     "book": 3722,
+     "page": 3536
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "هشام بن سالم",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 2376
+    },
+    {
+     "book": 3722,
+     "page": 4927
+    },
+    {
+     "book": 3722,
+     "page": 4928
+    },
+    {
+     "book": 3722,
+     "page": 4936
+    },
+    {
+     "book": 3722,
+     "page": 4926
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "هشام الجعفي",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 12948
+    },
+    {
+     "book": 3722,
+     "page": 11608
+    },
+    {
+     "book": 3722,
+     "page": 3117
+    },
+    {
+     "book": 3722,
+     "page": 13698
+    },
+    {
+     "book": 3722,
+     "page": 881
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "الخزاز",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 11917
+    },
+    {
+     "book": 3722,
+     "page": 12128
+    },
+    {
+     "book": 3722,
+     "page": 16755
+    },
+    {
+     "book": 3722,
+     "page": 2788
+    },
+    {
+     "book": 3722,
+     "page": 16388
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "ليث البختاري",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 12796
+    },
+    {
+     "book": 3722,
+     "page": 12795
+    },
+    {
+     "book": 3722,
+     "page": 12775
+    },
+    {
+     "book": 3722,
+     "page": 1563
+    },
+    {
+     "book": 3722,
+     "page": 17957
+    }
+   ]
+  },
+  {
+   "book": 3722,
+   "term": "محمد بن أبي عمير",
+   "hit_count_returned": 10,
+   "first_links": [
+    {
+     "book": 3722,
+     "page": 6146
+    },
+    {
+     "book": 3722,
+     "page": 9408
+    },
+    {
+     "book": 3722,
+     "page": 9407
+    },
+    {
+     "book": 3722,
+     "page": 12238
+    },
+    {
+     "book": 3722,
+     "page": 493
+    }
+   ]
+  }
+ ]
+}

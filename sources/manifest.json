@@ -1217,11 +1217,15 @@
      "https://shamela.ws/book/8609/389",
      "https://shamela.ws/book/8609/419",
      "https://shamela.ws/book/8609/605",
-     "https://shamela.ws/book/8609/606"
+     "https://shamela.ws/book/8609/606",
+     "https://shamela.ws/book/8609/324",
+     "https://shamela.ws/book/8609/519",
+     "https://shamela.ws/book/8609/545",
+     "https://shamela.ws/book/8609/547"
     ],
     "terms_verified": true,
     "rate_or_key": null,
-    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Host notes the edition text source as al-Dorar al-Saniya site (recorded in NOTICE attribution). Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages."
+    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Host notes the edition text source as al-Dorar al-Saniya site (recorded in NOTICE attribution). Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages. Phase 2 (2026-11-28): page-level ABSENCE evidence for the Al-Kafi chain narrators added (kunya/name zones + nearest same-name entries; live ajax-search evidence in extraction_report_phase2.json; search-level absence limitation stated there)."
    },
    "format": "shamela.ws digital library, book 8609 (Dar al-Rashid ed., tahqiq Muhammad 'Awwama, 1406/1986); bracketed editorial variants [...] retained verbatim and flagged; G2-discipline substrate = anchor-verified entry slices, sha256 sidecar",
    "provenance_plan": {
@@ -1452,11 +1456,15 @@
      "https://shamela.ws/book/1293",
      "https://shamela.ws/book/1293/712",
      "https://shamela.ws/book/1293/713",
-     "https://shamela.ws/book/1293/1167"
+     "https://shamela.ws/book/1293/1167",
+     "https://shamela.ws/book/1293/1472",
+     "https://shamela.ws/book/1293/2556",
+     "https://shamela.ws/book/1293/2557",
+     "https://shamela.ws/book/1293/2698"
     ],
     "terms_verified": true,
     "rate_or_key": null,
-    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages."
+    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages. Phase 2 (2026-11-28): page-level ABSENCE evidence for the Al-Kafi chain narrators added (kunya/name zones + nearest same-name entries; live ajax-search evidence in extraction_report_phase2.json; search-level absence limitation stated there)."
    },
    "format": "shamela.ws digital library, book 1293 (al-Risala ed., 'Izzat al-Zibaq/'Adil Murshid); G2-discipline substrate = anchor-verified entry slices from stored page captures, sha256 sidecar",
    "provenance_plan": {
