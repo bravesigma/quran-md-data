@@ -1,3 +1,147 @@
 ---
 license: mit
+task_categories:
+- text-generation
+- question-answering
+language:
+- ara
+- eng
+tags:
+- quran
+- tafsir
+- hadith
+- isnad
+- morphology
+- islamic-studies
+- llm-training
+- sft
+- dpo
+- hallucination-probe
+size_categories:
+- 1K<n<10K
+configs:
+- config_name: sft
+  data_files:
+  - split: train
+    path: training/sft.jsonl
+- config_name: sft_eval
+  data_files:
+  - split: test
+    path: training/eval/sft_eval.jsonl
+- config_name: dpo
+  data_files:
+  - split: train
+    path: training/dpo.jsonl
+- config_name: hallucination_probe
+  data_files:
+  - split: test
+    path: training/eval/hallucination_probe.jsonl
+- config_name: sft_flat
+  data_files:
+  - split: train
+    path: training/flat/sft_flat.jsonl
+- config_name: sft_eval_flat
+  data_files:
+  - split: test
+    path: training/flat/sft_eval_flat.jsonl
+- config_name: dpo_flat
+  data_files:
+  - split: train
+    path: training/flat/dpo_flat.jsonl
 ---
+
+# quran.md dataset card
+
+Canonical, cross-sectarian (Sunni canonical + Twelver Imami canonical) Quranic knowledge
+base: **no recall, only extraction** — every quoted Arabic string is a verbatim substring
+of a stored source file with sha256 provenance (`scripts/verify.py` fails the build on
+any violation).
+
+## Why explicit configs
+
+The Hugging Face viewer guesses splits from folder names; that previously lumped
+`training/eval/sft_eval.jsonl` and `training/eval/hallucination_probe.jsonl` into one
+`test` split even though they have different row shapes, and it mis-read the flat
+variants. The `configs` block above pins every training file to its own config so each
+is read on its own schema. Defining `configs` also disables automatic data-file
+detection for the rest of the repo (the `data/*.jsonl` shards are corpus plumbing, not
+training splits).
+
+## Contents
+
+| Path | What |
+|---|---|
+| `raw/*.json` | per-verse canonical records (schema v2) |
+| `raw/sources/` | verbatim upstream texts + sha256 (Tanzil XML, QAC v0.4, Arabic tafsir API responses + plain-text substrates, hadith/rijal page captures) |
+| `data/words_[0-9]*.jsonl` | 77,429 word records: form/lemma/root/POS per `s:a:w` (Quranic Arabic Corpus 0.4, deterministic ingest) |
+| `data/roots.json`, `data/lemma_index.json` | root/lemma indexes over the whole corpus |
+| `data/commentary_units.jsonl` | tafsir commentary units (verbatim `quote_ar`, span, ayah citations, provenance) |
+| `data/xref_edges.jsonl` | cross-reference graph: lexical (IDF-weighted shared root/lemma), exegetical (mufassir-cited), parallel-phrase; `relation` from a closed set; `review_status` exposed |
+| `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
+| `training/sft.jsonl` | grounded SFT train — 160 rows, split BY SURAH: surah 1 (7), 2 (55), 19 (98). Never split randomly. |
+| `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
+| `training/dpo.jsonl` | DPO — chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement; the judge sweep for stance-level modes is incremental — each row carries `failure_verification.judge_coverage` = full/pending); see `training/dpo_generation_report.json` |
+| `training/eval/hallucination_probe.jsonl` | 45 items (22 real / 23 labeled-fake): real citations verbatim-grounded in stored substrates; fakes are deterministic mutations (invented-tail, isnad cross-splice, wrong-root) asserted absent from every substrate; covers all 8 failure modes |
+| `training/flat/*.jsonl` | derived flat variants (prompt/response as strings, JSON-stringified objects) for trainers that expect strings; regenerate with `scripts/flatten_training.py` |
+| `schema/*.json` | JSON Schema v2.0.0 (verse, word, commentary_unit, xref_edge, hadith, narrator, audit, sources) |
+| `sources/manifest.json` | 28-source license/access audit — license-unknown sources are excluded from published data |
+| `NOTICE.md` | attribution notices required by upstream licenses |
+| `docs/LICENSE_AUDIT.md` | full license audit with verbatim license quotes and unresolved items |
+
+## Grounding guarantees
+
+1. `quote_ar` fields are verbatim substrings of stored substrates (gate G2).
+2. `corpus_verified` morphology claims must match `data/words_*.jsonl` (gate G3/G4).
+3. Lexical edges may only use `same_usage | different_usage` once accepted (gate G5).
+4. Cross-sectarian disagreement is stored as `positions[]` with per-citation verification
+   states — never adjudicated.
+5. Hadith audits never collapse evaluations into one score; ghayb/eschatological claims
+   are audited for transmission and internal coherence only. Composite isnaad
+   determinations conclude ONLY on stored hadith-specific takhrij (phase5-takhrij:
+   Bukhari #3350 sunni_classical 'passes' on compiler-condition admission + Ibn Hajar's
+   Fath al-Bari defense; Al-Kafi al-Rawda 558 imami_classical 'passes' on al-Majlisi's
+   Mir'at j26 grading 'حسن' + grounded biographical layer — identity candidates stay
+   unmerged; qualifications recorded in the audits).
+6. DPO rejected answers are on-policy model outputs, not curated text; their content is
+   NOT grounded by design (that is the point of the preference pair) — every claim of a
+   failure mode is verified, but the rejected text itself must never be cited as data.
+
+## Known gaps (see LICENSE_AUDIT.md §5)
+
+- Al-Mizan Arabic: license-blocked (`exclude_until_resolved`). Majma' al-Bayan: INGESTED —
+  192 Imami commentary units over the 192-verse KB (Dar al-Ma'rifa edition via
+  ar.lib.eshia.ir, v2 `td#book-page-content` extraction; inline edition footnotes kept and
+  flagged; underlying text public domain, transcription use-with-notice, permission
+  pending, removal pledged). Tafsir al-Qummi: INGESTED — 130 Imami commentary units
+  (Najaf: Maktabat al-Huda 1387 AH/1967 edition via ar.lib.eshia.ir book 12015; page
+  spans derived from the edition's own pericope TOC; anchoring by bracketed quote or
+  longest consecutive word-run under a nospace fold — the Najaf text interleaves Qummi's
+  word-glosses between verse phrases; hamza-loose and opener-word passes method-flagged
+  per unit; 62 verses without a matchable Qummi comment are listed in
+  `raw/sources/tafsir_al_qummi/extraction_report.json` and carry NO unit — honest gap;
+  underlying text public domain, transcription use-with-notice, permission pending,
+  removal pledged). Total KB: 898 commentary units = 576 Sunni + 322 Imami (192 Majma'
+  + 130 Qummi).
+- Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
+  individual hadith pages + targeted commentary windows are stored, per-license-route).
+- phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two
+  6:74-linked hadiths — Fath al-Bari (Ibn Hajar d. 852 AH, shamela.ws book 1673,
+  windows j6 386-391 + j8 499-503) and Mir'at al-'Uqul (al-Majlisi d. 1110 AH,
+  ar.lib.eshia.ir book 71429 j26 548-551); plus Bukhari #4768/#4769 individual pages.
+  Legacy 'hyena-like creature' element resolved to Ibn Hajar's quoted variant routes
+  ('فيَمسخُ اللهُ أباهُ ضَبعًا' / 'صُورةِ ضِبعانَ') + the lexical note 'ذَكرُ الضِّباعِ';
+  the Ghaffari footnote[8] remark traced to Majlisi's own words. al-Khoei's Mu'jam
+  Rijal al-Hadith remains manifest-blocked (in-copyright).
+- DPO coverage is per-verse only (185 verse-analysis prompts); rejected drafts that
+  showed NO verifiable failure mode would be re-sampled once and dropped if still clean
+  (see `training/dpo_generation_report.json` → `dropped`) rather than hand-written — in
+  the current run zero rows were dropped: every on-policy draft had at least one verified
+  failure. Judge classification of stance-level failure modes (biblical_backmapping,
+  secular_reductionist_as_fact, sectarian_collapse, false_balance, ghayb_adjudication)
+  is applied incrementally; rows await the sweep carry `judge_coverage: pending` —
+  citation-level modes (fabricated_hadith, wrong_root, fake_quote) are deterministically
+  verified for ALL rows regardless.
+
+## Attribution
+
+See `NOTICE.md` (Tanzil, Quranic Arabic Corpus notices are mandatory in redistribution).
