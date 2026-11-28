@@ -125,3 +125,29 @@ AI tool widgets were not used. The edition's footnote apparatus is not presented
 as al-Kulayni's words; inline footnote markers retained inside quotes are
 flagged in the record. Attribution: text via ar.lib.eshia.ir (Maktabat Madrasat
 al-Fiqahah), al-Islamiyyah edition (Ghaffari/Akhundi).
+<!-- rijal-notice-2026-11-28 -->
+## 4. Classical rijal works — targeted entry-level grounding (2026-11-28)
+
+The classical Arabic texts of Rijal al-Najashi (d. 450 AH), Rijal al-Tusi
+(d. 460 AH), Taqrib al-Tahdhib and Tahdhib al-Tahdhib (Ibn Hajar, d. 852 AH)
+and Tahdhib al-Kamal (al-Mizzi, d. 742 AH) are public domain. The biographical
+entries grounded in `data/narrators.jsonl` and `data/audits.jsonl` were
+retrieved as individual entries from:
+
+- <https://ar.lib.eshia.ir/14028> (Rijal al-Najashi, Islamic Publications
+  Institute ed., tahqiq Zanjani) and <https://ar.lib.eshia.ir/86760>
+  (Rijal al-Tusi) — Maktabat Madrasat al-Fiqahah;
+- <https://shamela.ws/book/8609> (Taqrib al-Tahdhib, Dar al-Rashid ed.,
+  tahqiq Muhammad 'Awwama; the host notes the edition text source as the
+  al-Dorar al-Saniya site), <https://shamela.ws/book/3722> (Tahdhib al-Kamal,
+  ed. Bashshar 'Awwad Ma'ruf) and <https://shamela.ws/book/1293>
+  (Tahdhib al-Tahdhib, al-Risala ed.) — al-Maktaba al-Shamela.
+
+Classification per `docs/LICENSE_AUDIT.md`: **use_with_notice** for both hosts;
+permission requested; removal pledged on host request. 22 individual entries
+(31 pages) were retrieved for the 6:74 isnad evaluation only — no bulk or
+collection snapshot; the hosts' AI tool widgets were not used. The edition's
+tahqiq/footnote apparatus is not presented as the classical authors' words;
+editorial markers retained inside slices are flagged in the records. Text via
+ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah) and shamela.ws (al-Maktaba
+al-Shamela), editions as recorded per source in `sources/manifest.json`.

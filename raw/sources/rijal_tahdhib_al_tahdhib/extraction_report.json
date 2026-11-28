@@ -1,0 +1,55 @@
+{
+ "source_id": "rijal_tahdhib_al_tahdhib",
+ "retrieval_date": "2026-11-28",
+ "edition": "Tahdhib al-Tahdhib, Ibn Hajar al-'Asqalani (d. 852 AH), al-Risala ed. ('Izzat al-Zibaq/'Adil Murshid) as served by shamela.ws book 1293.",
+ "route": "targeted per-entry retrieval for the 6:74 isnad evaluation; entries enumerated in 'entries'; NOT bulk, no collection snapshot; host AI widgets (translation/summary/i'rab) not used; shamela ajax search used only to LOCATE the entry pages.",
+ "terms_inspection": "2026-11-28: eshia pages inspected (no terms forbidding scholarly extraction, no explicit license -> use_with_notice, same precedent as books 86854/12015/11005); shamela.ws inspected (footer has no terms page; the site itself offers the full library for free download at /page/download; no terms forbidding scholarly extraction, no explicit license grant -> use_with_notice).",
+ "substrate": {
+  "file": "rijal_entries_rijal_tahdhib_al_tahdhib.txt",
+  "sha256": "6ac87e52d710a58c1a518c2b568ea679b19600a69fa0bdc6c312cf3dd06b44ae",
+  "chars": 3685,
+  "note": "entry slices joined with a blank line; each slice is a byte-level substring of the stored page captures (G2-discipline)"
+ },
+ "entries": [
+  {
+   "name": "tahdhib_said_ibn_abi_said",
+   "entry_chars": 2984,
+   "start_anchor": "سعيد بن أبي سعيد - واسمه كيسان",
+   "end_anchor_used": "سعيد بن أبي سعيد البيروتي",
+   "pages": [
+    {
+     "page": 712,
+     "file": "tahdhib_said_ibn_abi_said_p712.html",
+     "html_sha256": "753cb16b191d0dadf45084e23fceff5de56b7ece1a9f5c0adee8c1e33df4615f",
+     "url": "https://shamela.ws/book/1293/712"
+    },
+    {
+     "page": 713,
+     "file": "tahdhib_said_ibn_abi_said_p713.html",
+     "html_sha256": "3fe85d1b6ba467bab5191deeafb9ab22fea8190b90af2a48449bb925dde23e86",
+     "url": "https://shamela.ws/book/1293/713"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "tahdhib_abd_al_hamid_uways",
+   "entry_chars": 699,
+   "start_anchor": "عبد الحميد بن عبد الله بن عبد الله بن أويس بن مالك",
+   "end_anchor_used": "عبد الحميد بن عبد الله بن عبد الله بن عمر",
+   "pages": [
+    {
+     "page": 1167,
+     "file": "tahdhib_abd_al_hamid_uways_p1167.html",
+     "html_sha256": "f950bac67db4ae5a33690f8312e3b2b4062d117a3b53a975c0801b874c974967",
+     "url": "https://shamela.ws/book/1293/1167"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  }
+ ]
+}

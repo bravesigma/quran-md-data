@@ -1,0 +1,96 @@
+{
+ "source_id": "rijal_tahdhib_al_kamal",
+ "retrieval_date": "2026-11-28",
+ "edition": "Tahdhib al-Kamal fi Asma' al-Rijal, al-Mizzi (d. 742 AH), ed. Bashshar 'Awwad Ma'ruf as served by shamela.ws book 3722; footnote markers (1)(2)... inside slices retained verbatim (apparatus text not reproduced).",
+ "route": "targeted per-entry retrieval for the 6:74 isnad evaluation; entries enumerated in 'entries'; NOT bulk, no collection snapshot; host AI widgets (translation/summary/i'rab) not used; shamela ajax search used only to LOCATE the entry pages.",
+ "terms_inspection": "2026-11-28: eshia pages inspected (no terms forbidding scholarly extraction, no explicit license -> use_with_notice, same precedent as books 86854/12015/11005); shamela.ws inspected (footer has no terms page; the site itself offers the full library for free download at /page/download; no terms forbidding scholarly extraction, no explicit license grant -> use_with_notice).",
+ "substrate": {
+  "file": "rijal_entries_rijal_tahdhib_al_kamal.txt",
+  "sha256": "fa0177fb4188bf06d4d2eb3184853905d8eec5c47bda07fbc96653fee179fb4f",
+  "chars": 4829,
+  "note": "entry slices joined with a blank line; each slice is a byte-level substring of the stored page captures (G2-discipline)"
+ },
+ "entries": [
+  {
+   "name": "kamal_ismail_459",
+   "entry_chars": 3972,
+   "start_anchor": "(٤٥٩) - خ م د ت ق",
+   "end_anchor_used": "@END@",
+   "pages": [
+    {
+     "page": 1139,
+     "file": "kamal_ismail_459_p1139.html",
+     "html_sha256": "41bd3f2c066b4d95b6acd7dab02a169b712ea2a3999b392f72fb794a28d95dc1",
+     "url": "https://shamela.ws/book/3722/1139"
+    },
+    {
+     "page": 1140,
+     "file": "kamal_ismail_459_p1140.html",
+     "html_sha256": "ee65743c128eeb80a8a79d38f2998427eface68537b696d87b76310a0ede9b2e",
+     "url": "https://shamela.ws/book/3722/1140"
+    },
+    {
+     "page": 1141,
+     "file": "kamal_ismail_459_p1141.html",
+     "html_sha256": "de71dfcbfb082705bfb9e283b4d4426e318707cd5fc4d4664f5eb05be05db2b0",
+     "url": "https://shamela.ws/book/3722/1141"
+    },
+    {
+     "page": 1142,
+     "file": "kamal_ismail_459_p1142.html",
+     "html_sha256": "72d370e7795504b80f579260029c8d3ed8299f4f3a29c500ec785991c5c09a28",
+     "url": "https://shamela.ws/book/3722/1142"
+    },
+    {
+     "page": 1143,
+     "file": "kamal_ismail_459_p1143.html",
+     "html_sha256": "c53e1f3d7dd544f3b3e1c78f8f787b9bc1c3e7540e735bb3a43a66649ae3efb2",
+     "url": "https://shamela.ws/book/3722/1143"
+    },
+    {
+     "page": 1144,
+     "file": "kamal_ismail_459_p1144.html",
+     "html_sha256": "5caebcfb7deeec3e93dcbc0b85c243aaad5f1a544336e772ae035397a39020af",
+     "url": "https://shamela.ws/book/3722/1144"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "kamal_ibn_abi_dhib_head_5408",
+   "entry_chars": 293,
+   "start_anchor": "٥٤٠٨ - ع:",
+   "end_anchor_used": "@PAGE@END",
+   "pages": [
+    {
+     "page": 13724,
+     "file": "kamal_ibn_abi_dhib_head_5408_p13724.html",
+     "html_sha256": "f23ce0d8ceaf204d106dd348d1f5718de43b727fbc4a2dd673f946c58a9e5da0",
+     "url": "https://shamela.ws/book/3722/13724"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "kamal_ibn_abi_dhib_maqburi_quote",
+   "entry_chars": 560,
+   "start_anchor": "ابن أَبي ذئب أثبت من ابن عجلان",
+   "end_anchor_used": "@PAGE@END",
+   "pages": [
+    {
+     "page": 13733,
+     "file": "kamal_ibn_abi_dhib_maqburi_quote_p13733.html",
+     "html_sha256": "08a83146d6b687b11c98dc8a4ae22a529a01d9527b2520ff6a73361d578c8083",
+     "url": "https://shamela.ws/book/3722/13733"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  }
+ ]
+}

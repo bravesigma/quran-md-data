@@ -1,0 +1,123 @@
+{
+ "source_id": "rijal_al_najashi",
+ "retrieval_date": "2026-11-28",
+ "edition": "Rijal al-Najashi (Fihrist Asma' Musannifi al-Shi'a), Ahmad b. 'Ali al-Najashi (d. 450 AH), Islamic Publications Institute Qom ed. (tahqiq Sayyid Musa al-Shabiri al-Zanjani) as served by ar.lib.eshia.ir book 14028; host marks the served copy 'نسخة غير مصححة' (uncorrected) — textual anomalies stored verbatim and flagged.",
+ "route": "targeted per-entry retrieval for the 6:74 isnad evaluation; entries enumerated in 'entries'; NOT bulk, no collection snapshot; host AI widgets (translation/summary/i'rab) not used; shamela ajax search used only to LOCATE the entry pages.",
+ "terms_inspection": "2026-11-28: eshia pages inspected (no terms forbidding scholarly extraction, no explicit license -> use_with_notice, same precedent as books 86854/12015/11005); shamela.ws inspected (footer has no terms page; the site itself offers the full library for free download at /page/download; no terms forbidding scholarly extraction, no explicit license grant -> use_with_notice).",
+ "substrate": {
+  "file": "rijal_entries_rijal_al_najashi.txt",
+  "sha256": "e42ead7ffe7ce235dc58b7f207c963ef4d74e4ab5c5bde053c6c9e07062470bd",
+  "chars": 4236,
+  "note": "entry slices joined with a blank line; each slice is a byte-level substring of the stored page captures (G2-discipline)"
+ },
+ "entries": [
+  {
+   "name": "najashi_ibrahim_ibn_hashim",
+   "entry_chars": 402,
+   "start_anchor": "[ ١٨ ] إبراهيم بن هاشم",
+   "end_anchor_used": "[ ١٩ ] إبراهيم بن محمد",
+   "pages": [
+    {
+     "page": 16,
+     "file": "najashi_ibrahim_ibn_hashim_p16.html",
+     "html_sha256": "652f9cacdcba2f1b051c46fbaab653ab9cca95721cc6670b65d9a6069093c101",
+     "url": "https://ar.lib.eshia.ir/14028/1/16"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "najashi_ali_ibn_ibrahim",
+   "entry_chars": 553,
+   "start_anchor": "[ ٦٨٠ ] علي بن إبراهيم بن هاشم",
+   "end_anchor_used": "[ ٦٨١ ] علي بن سليمان",
+   "pages": [
+    {
+     "page": 260,
+     "file": "najashi_ali_ibn_ibrahim_p260.html",
+     "html_sha256": "eae10271dbea4fb51fc61ae29fbbd0de191bbdd67140e33b1a07b18f39e1fb6f",
+     "url": "https://ar.lib.eshia.ir/14028/1/260"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "najashi_ibn_abi_umayr",
+   "entry_chars": 2427,
+   "start_anchor": "[ ٨٨٧ ] محمد بن أبي عمير",
+   "end_anchor_used": "@END@",
+   "pages": [
+    {
+     "page": 326,
+     "file": "najashi_ibn_abi_umayr_p326.html",
+     "html_sha256": "d842177cf4590e0cb3b73023273d56e19921dfe4b5536b09172cc800227d0ab3",
+     "url": "https://ar.lib.eshia.ir/14028/1/326"
+    },
+    {
+     "page": 327,
+     "file": "najashi_ibn_abi_umayr_p327.html",
+     "html_sha256": "409e8994ab3f6e508d46b706ffe11e23d68178586351492c0397c067eba79499",
+     "url": "https://ar.lib.eshia.ir/14028/1/327"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "najashi_hisham_ibn_salem",
+   "entry_chars": 320,
+   "start_anchor": "[ ١١٦٥ ] هشام بن سالم",
+   "end_anchor_used": "[ ١١٦٦ ] هشام بن محمد",
+   "pages": [
+    {
+     "page": 434,
+     "file": "najashi_hisham_ibn_salem_p434.html",
+     "html_sha256": "2464ea20effef3d7cec571e26d59ae1fba71b0400619d4da5d89962fed1946f0",
+     "url": "https://ar.lib.eshia.ir/14028/1/434"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "najashi_yahya_abu_basir",
+   "entry_chars": 402,
+   "start_anchor": "[ ١١٨٧ ] يحيى بن القاسم",
+   "end_anchor_used": "[ ١١٨٨ ] يحيى بن عليم",
+   "pages": [
+    {
+     "page": 441,
+     "file": "najashi_yahya_abu_basir_p441.html",
+     "html_sha256": "ce2ed042000662bcfb1978c83b8410002b768ff87c3598bd54cff841c5ff682f",
+     "url": "https://ar.lib.eshia.ir/14028/1/441"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  },
+  {
+   "name": "najashi_abu_ayyub_madani",
+   "entry_chars": 122,
+   "start_anchor": "[ ١٢٣٢ ] أبو أيوب المدني",
+   "end_anchor_used": "[ ١٢٣٣ ] أبو الربيع",
+   "pages": [
+    {
+     "page": 455,
+     "file": "najashi_abu_ayyub_madani_p455.html",
+     "html_sha256": "d6249cc83240fd8abfdb5bedd1262722dd5c1bf0359732d4b1bdfd191ca2d16b",
+     "url": "https://ar.lib.eshia.ir/14028/1/455"
+    }
+   ],
+   "footnote_zone_marker": null,
+   "footnote_apparatus_captured": false,
+   "footnote_apparatus_text": null
+  }
+ ]
+}

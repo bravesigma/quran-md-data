@@ -1,0 +1,100 @@
+{
+ "source_id": "rijal_tusi",
+ "retrieval_date": "2026-11-28",
+ "edition": "Rijal al-Tusi, Muhammad b. al-Hasan al-Tusi (d. 460 AH), as served by ar.lib.eshia.ir book 86760; serving carries inline editorial footnotes (apparatus) — flagged per quote, never presented as al-Tusi's words.",
+ "route": "targeted per-entry retrieval for the 6:74 isnad evaluation; entries enumerated in 'entries'; NOT bulk, no collection snapshot; host AI widgets (translation/summary/i'rab) not used; shamela ajax search used only to LOCATE the entry pages.",
+ "terms_inspection": "2026-11-28: eshia pages inspected (no terms forbidding scholarly extraction, no explicit license -> use_with_notice, same precedent as books 86854/12015/11005); shamela.ws inspected (footer has no terms page; the site itself offers the full library for free download at /page/download; no terms forbidding scholarly extraction, no explicit license grant -> use_with_notice).",
+ "substrate": {
+  "file": "rijal_entries_rijal_tusi.txt",
+  "sha256": "b3b6709a504e1d894ca34ca11138d862735b7b11a03dac2bf9f19bd4ce260f2c",
+  "chars": 412,
+  "note": "entry slices joined with a blank line; each slice is a byte-level substring of the stored page captures (G2-discipline)"
+ },
+ "entries": [
+  {
+   "name": "tusi_hisham_sadiq_chapter",
+   "entry_chars": 64,
+   "start_anchor": "17 * (هشام) * بن سالم",
+   "end_anchor_used": "18 * (هشام) * بن الحكم",
+   "pages": [
+    {
+     "page": 329,
+     "file": "tusi_hisham_sadiq_chapter_p329.html",
+     "html_sha256": "e441798890c9cb926da3dd20f4dc17ec7616ba03fe73c6389803e5712aeb07a5",
+     "url": "https://ar.lib.eshia.ir/86760/1/329"
+    }
+   ],
+   "footnote_zone_marker": "[1] في بعض النسخ",
+   "footnote_apparatus_captured": true,
+   "footnote_apparatus_text": "[1] في بعض النسخ \" بن عمير \" بدل \" بن عمر \". [2] في بعض النسخ \" هارون ابوسلمة \". [3] يأتي لهشام بن سالم هذا ذكر في باب اصحاب الكاظم (عليه السلام) ، وهو جعفي علاف مولى بشير بن مروان، وقيل كنيته ابوالحكم، وذكره الشيخ (رحمه الله) في الفهرست وقال له أصل، ويقول النجاشي في رجاله إنه كان من سبي الجوزجان وروى عن أبي عبدالله وأبي الحسن (عليهما السلام) ، ثقة، له كتاب، وقد روى الكشي في مدحه روايات، فراجعها. [4] هشام بن الحكم هذا ممن اتفق الاعلام على وثاقته وجلالته وعظم قدره ورفعة منزلته عند الائمة الاطهار (عليهم السلام) ، وهو من اكبر اصحاب أبي عبدالله الصادق (عليه السلام) ، وكان تقيا وكان حاذقا بصناعة الكلام حاضر الجواب، وروى -"
+  },
+  {
+   "name": "tusi_yahya_sadiq_chapter",
+   "entry_chars": 127,
+   "start_anchor": "9 * (يحيى) * بن القاسم",
+   "end_anchor_used": "10 * (يحيى) * بن زكريا",
+   "pages": [
+    {
+     "page": 333,
+     "file": "tusi_yahya_sadiq_chapter_p333.html",
+     "html_sha256": "74978817fe12db712e23f8cac9f64d96d174fd03ca710fcace74e4e61e2720cf",
+     "url": "https://ar.lib.eshia.ir/86760/1/333"
+    }
+   ],
+   "footnote_zone_marker": "في بعض النسخ (البصري)",
+   "footnote_apparatus_captured": true,
+   "footnote_apparatus_text": "في بعض النسخ (البصري) بدل (الهروي). [4] في بعض النسخ (بأبي بصير) بالباء قبل الصاد المهملة، كما ذكره في باب اصحاب الباقر (عليه السلام) ، وكما هو المشهور عند ارباب المعاجم الرجالية، ويأتي له ذكر في باب اصحاب الكاظم (عليه السلام) بعنوان \" يحيى بن القاسم الحذاء واقفي \" وذكره في الفهرستت قائلا: \" يحيى بن القاسم يكنى أبا بصير له كتاب مناسك الحج \" وقد أورد الكشي أحاديث في احواله، فراجعها."
+  },
+  {
+   "name": "tusi_ibrahim_b_uthman_kazim_chapter",
+   "entry_chars": 144,
+   "start_anchor": "أصحاب أبى الحسن موسى بن جعفر الكاظم (ع) باب الهمزة 1",
+   "end_anchor_used": "2 * (اسحاق)",
+   "pages": [
+    {
+     "page": 342,
+     "file": "tusi_ibrahim_b_uthman_kazim_chapter_p342.html",
+     "html_sha256": "bd439038978b82699d76a94c724d1dd73c293c8510182354192589421c498768",
+     "url": "https://ar.lib.eshia.ir/86760/1/342"
+    }
+   ],
+   "footnote_zone_marker": "[1] تقدم لابراهيم",
+   "footnote_apparatus_captured": true,
+   "footnote_apparatus_text": "[1] تقدم لابراهيم هذا ذكر في باب اصحاب الصادق (عليه السلام) ، واسم أبي البلاد يحيى بن سليم \" مصغرا \" وقيل ابن سليمان \" مصغرا \" مولى بني عبدالله بن غطفان بالغين المعجمة والطاء المهملة المفتوحتين، وكان ابوالبلاد ضريرا راوية للشعر على ما صرح به الكشي في رجاله، قال: وله يقول الفرزدق (يا لهف نفسي على عينيك من رجل) وكان يكنى أبا اسماعيل ايضا، وكان لابراهيم ابنان محمد ويحيى، رويا الحديث ويأتي له ذكر في باب اصحاب الرضا (عليه السلام) ، وله (عليه السلام) اليه رسالة واثنى عليه، وذكره ايضا الشيخ في الفهرست وقال: له أصل، والنجاشي قال له كتاب. [2] تقدم له ذكر في باب اصحاب الصادق (عليه السلام) ."
+  },
+  {
+   "name": "tusi_hisham_kazim_chapter",
+   "entry_chars": 22,
+   "start_anchor": "2 * (هشام) * بن سالم",
+   "end_anchor_used": "3 * (هشام) * بن احمر",
+   "pages": [
+    {
+     "page": 363,
+     "file": "tusi_hisham_kazim_chapter_p363.html",
+     "html_sha256": "093b388038646cf8abb2c5508499909322211628f61d27c290938ad5bf7d34fa",
+     "url": "https://ar.lib.eshia.ir/86760/1/363"
+    }
+   ],
+   "footnote_zone_marker": "[1] تقدم لهؤلاء",
+   "footnote_apparatus_captured": true,
+   "footnote_apparatus_text": "[1] تقدم لهؤلاء الثلاثة ذكر في باب اصحاب الصادق (عليه السلام) . [2] هو يعقوب بن شعيب بن ميثم بن يحيى التمار مولى بني أسد، ابومحمد، وقد تقدم له محمد ذكر في بابي اصحاب الباقر والصادق (عليهما السلام) ، وذكره الشيخ (رحمه الله) ايضا في الفهرست وقال له كتاب ثم رواه عنه. [3] تقدم ليحيى الازرق ذكر في باب اصحاب الصادق (عليه السلام) . [4] عده الشيخ المفيد (رحمه الله) في ارشاده في باب النص على الرضا (عليه السلام) من خاصة الكاظم (ع) وثقاته وأهل الورع والعلم والفقه من شيعته الرواين عنه النص على إمامة الرضا (ع) ، وهو زيدي النسب لا زيدي المذهب كما قيل، فراجع. [5] هو يونس بن يعقوب بن قيس او علي الجلاب البجلي الدهني الكوفي الذي تقدم له ذكر في باب اصحاب الصادق (عليه السلام) \" وانظر تعليقتنا هناك \" ويأتي له ذكر في باب اصحاب الرضا (ع) بعنوان يونس بن يعقوب. [6] هو يعقوب بن سالم البزاز الاحمر اخو اسباط بن سالم وعم علي بن اسباط والذي تقدم له ذكر في باب اصحاب الصادق (عليه السلام) مرتين، له كتاب مبوب في الحلال والحرام."
+  },
+  {
+   "name": "tusi_yahya_kazim_chapter",
+   "entry_chars": 47,
+   "start_anchor": "18 * (يحيى) * بن أبي القاسم",
+   "end_anchor_used": "19 * (يزيد) * بن الحسن",
+   "pages": [
+    {
+     "page": 364,
+     "file": "tusi_yahya_kazim_chapter_p364.html",
+     "html_sha256": "12ca15f3c3d6c7695c267cc50449a0c72a8fb7a324bc1adbb49c1412ef518a08",
+     "url": "https://ar.lib.eshia.ir/86760/1/364"
+    }
+   ],
+   "footnote_zone_marker": "[1] هو ابن عبدالرحمان",
+   "footnote_apparatus_captured": true,
+   "footnote_apparatus_text": "[1] هو ابن عبدالرحمان الازرق الانصاري الذي تقدم له ذكر في باب اصحاب الصادق (عليه السلام) وذكره في الفهرست. [2] يأتي له ذكر في باب اصحاب الرضا (عليه السلام) . [3] هذا هو الذي تقدم له ذكر في باب اصحاب الصادق (ع) بعنوان يحيى ابن القاسم ابومحمد \" وانظر تعليقتنا هناك \". [4] لا يوجد هذا الاسم والذي بعده في بعض النسخ."
+  }
+ ]
+}

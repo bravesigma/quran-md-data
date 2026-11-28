@@ -866,23 +866,32 @@
    "author_death": "450 AH / 1058 CE",
    "work_class": "classical",
    "license": {
-    "value": "public_domain",
+    "value": "public_domain_underlying_text_transcription_hosted",
     "verified": "legal_analysis",
     "evidence_urls": [],
-    "summary": "PD classical text."
+    "summary": "Base classical text PD by duration (al-Najashi d. 450 AH / 1058 CE). Digital transcription acquired from ar.lib.eshia.ir (Madrasat al-Fiqahah library), the free-access host already classified use_with_notice for books 86854, 12015 and 11005; the permission letter chain is extended to these two books. Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. The edition's tahqiq and footnote apparatus are NOT presented as the classical author's words; editorial bracketed variants/inline markers inside slices are retained verbatim and flagged."
    },
    "redistribution": {
     "huggingface": "allowed",
-    "basis": "PD Arabic text."
+    "basis": "use_with_notice: PD base Arabic text via scholarly verbatim entry-level extraction from the eshia transcription with attribution; permission requested (letter chain extended to books 14028 and 86760); removal pledged on host request; edition apparatus not published as classical text."
    },
    "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://ar.lib.eshia.ir/14028",
+     "https://ar.lib.eshia.ir/14028/1/16",
+     "https://ar.lib.eshia.ir/14028/1/260",
+     "https://ar.lib.eshia.ir/14028/1/326",
+     "https://ar.lib.eshia.ir/14028/1/327",
+     "https://ar.lib.eshia.ir/14028/1/434",
+     "https://ar.lib.eshia.ir/14028/1/441",
+     "https://ar.lib.eshia.ir/14028/1/455"
+    ],
+    "terms_verified": true,
     "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition (e.g. Islamic Publications Institute, Qom), record edition."
+    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. The served copy is marked 'نسخة غير مصححة' (uncorrected) by the host — anomalies stored verbatim and flagged. Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages."
    },
-   "format": "print edition",
+   "format": "eshia digital library, book 14028 (Islamic Publications Institute ed., tahqiq Zanjani); G2-discipline substrate = anchor-verified entry slices from stored page captures, sha256 sidecar",
    "provenance_plan": {
     "recorded_fields": [
      "source_id",
@@ -902,7 +911,9 @@
    ],
    "proposed_state": "use",
    "blocking_phases": [],
-   "flags": []
+   "flags": [
+    "Served copy 'نسخة غير مصححة': entry [٨٨٧] (محمد بن أبي عمير) opens with 'زياد بن عيسى أبو أحمد الازدي' while its body carries the classical Ibn Abi 'Umayr biography (94 books, d. 217); stored verbatim, identity candidates recorded as unresolved, never silently normalized."
+   ]
   },
   {
    "id": "rijal_tusi",
@@ -916,23 +927,30 @@
    "author_death": "460 AH / 1067 CE",
    "work_class": "classical",
    "license": {
-    "value": "public_domain",
+    "value": "public_domain_underlying_text_transcription_hosted",
     "verified": "legal_analysis",
     "evidence_urls": [],
-    "summary": "PD classical text."
+    "summary": "Base classical text PD by duration (al-Tusi d. 460 AH / 1067 CE). Digital transcription acquired from ar.lib.eshia.ir (Madrasat al-Fiqahah library), the free-access host already classified use_with_notice for books 86854, 12015 and 11005; the permission letter chain is extended to these two books. Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. The edition's tahqiq and footnote apparatus are NOT presented as the classical author's words; editorial bracketed variants/inline markers inside slices are retained verbatim and flagged."
    },
    "redistribution": {
     "huggingface": "allowed",
     "basis": "PD Arabic text."
    },
    "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://ar.lib.eshia.ir/86760",
+     "https://ar.lib.eshia.ir/86760/1/329",
+     "https://ar.lib.eshia.ir/86760/1/333",
+     "https://ar.lib.eshia.ir/86760/1/342",
+     "https://ar.lib.eshia.ir/86760/1/363",
+     "https://ar.lib.eshia.ir/86760/1/364"
+    ],
+    "terms_verified": true,
     "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
+    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages."
    },
-   "format": "print edition",
+   "format": "eshia digital library, book 86760; serving carries inline editorial footnotes (apparatus) — flagged per quote, never presented as al-Tusi's words; G2-discipline substrate = anchor-verified entry slices, sha256 sidecar",
    "provenance_plan": {
     "recorded_fields": [
      "source_id",
@@ -1119,23 +1137,33 @@
    "author_death": "742 AH / 1341 CE",
    "work_class": "classical",
    "license": {
-    "value": "public_domain",
+    "value": "public_domain_underlying_text_transcription_hosted",
     "verified": "legal_analysis",
     "evidence_urls": [],
-    "summary": "PD classical text. Companion: Tahdhib al-Tahdhib and its abridgment Taqrib al-Tahdhib by Ibn Hajar - equally PD."
+    "summary": "Base classical text PD by duration (al-Mizzi d. 742 AH / 1341 CE). Digital transcription acquired from shamela.ws (al-Maktaba al-Shamela); the host itself distributes the full library for free download (shamela.ws/page/download); footer carries no terms page; no terms forbidding scholarly extraction, no explicit license granted. Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. The edition's tahqiq and footnote apparatus are NOT presented as the classical author's words; editorial bracketed variants/inline markers inside slices are retained verbatim and flagged."
    },
    "redistribution": {
     "huggingface": "allowed",
-    "basis": "PD Arabic text."
+    "basis": "use_with_notice: PD base Arabic text via scholarly verbatim entry-level extraction from the shamela transcription with attribution; permission requested; removal pledged on host request; edition apparatus not published as classical text."
    },
    "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://shamela.ws/book/3722",
+     "https://shamela.ws/book/3722/1139",
+     "https://shamela.ws/book/3722/1140",
+     "https://shamela.ws/book/3722/1141",
+     "https://shamela.ws/book/3722/1142",
+     "https://shamela.ws/book/3722/1143",
+     "https://shamela.ws/book/3722/1144",
+     "https://shamela.ws/book/3722/13724",
+     "https://shamela.ws/book/3722/13733"
+    ],
+    "terms_verified": true,
     "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
+    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages."
    },
-   "format": "print edition, 35 vols",
+   "format": "shamela.ws digital library, book 3722 (ed. Bashshar 'Awwad Ma'ruf); footnote markers (n) inside slices retained verbatim; G2-discipline substrate = anchor-verified entry slices, sha256 sidecar",
    "provenance_plan": {
     "recorded_fields": [
      "source_id",
@@ -1169,23 +1197,33 @@
    "author_death": "852 AH / 1449 CE",
    "work_class": "classical",
    "license": {
-    "value": "public_domain",
+    "value": "public_domain_underlying_text_transcription_hosted",
     "verified": "legal_analysis",
     "evidence_urls": [],
-    "summary": "PD classical text."
+    "summary": "Base classical text PD by duration (Ibn Hajar d. 852 AH / 1449 CE). Digital transcription acquired from shamela.ws (al-Maktaba al-Shamela); the host itself distributes the full library for free download (shamela.ws/page/download); footer carries no terms page; no terms forbidding scholarly extraction, no explicit license granted. Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. The edition's tahqiq and footnote apparatus are NOT presented as the classical author's words; editorial bracketed variants/inline markers inside slices are retained verbatim and flagged."
    },
    "redistribution": {
     "huggingface": "allowed",
-    "basis": "PD Arabic text."
+    "basis": "use_with_notice: PD base Arabic text via scholarly verbatim entry-level extraction from the shamela transcription with attribution; permission requested; removal pledged on host request; edition apparatus not published as classical text."
    },
    "access": {
-    "method": "manual_transcription",
-    "urls": [],
-    "terms_verified": false,
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://shamela.ws/book/8609",
+     "https://shamela.ws/book/8609/34",
+     "https://shamela.ws/book/8609/162",
+     "https://shamela.ws/book/8609/259",
+     "https://shamela.ws/book/8609/260",
+     "https://shamela.ws/book/8609/389",
+     "https://shamela.ws/book/8609/419",
+     "https://shamela.ws/book/8609/605",
+     "https://shamela.ws/book/8609/606"
+    ],
+    "terms_verified": true,
     "rate_or_key": null,
-    "notes": "Transcribe from chosen print edition, record edition."
+    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Host notes the edition text source as al-Dorar al-Saniya site (recorded in NOTICE attribution). Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages."
    },
-   "format": "print edition",
+   "format": "shamela.ws digital library, book 8609 (Dar al-Rashid ed., tahqiq Muhammad 'Awwama, 1406/1986); bracketed editorial variants [...] retained verbatim and flagged; G2-discipline substrate = anchor-verified entry slices, sha256 sidecar",
    "provenance_plan": {
     "recorded_fields": [
      "source_id",
@@ -1386,6 +1424,61 @@
     "Numbering policy: primary keys use in-book numbering + edition reference, NOT sunnah.com IDs; site IDs stored only as external cross-reference (retrieval_url).",
     "One work per identity: per-work source entry, split out from the umbrella hadith_kutub_sittah entry (which remains for the other five collections)."
    ]
+  },
+  {
+   "id": "rijal_tahdhib_al_tahdhib",
+   "category": "rijal",
+   "traditions": [
+    "sunni"
+   ],
+   "title_ar": "تهذيب التهذيب",
+   "title_en": "Tahdhib al-Tahdhib (Ibn Hajar's reworking of Tahdhib al-Kamal for Kutub al-Sitta narrators)",
+   "author": "Ibn Hajar al-Asqalani",
+   "author_death": "852 AH / 1449 CE",
+   "work_class": "classical",
+   "license": {
+    "value": "public_domain_underlying_text_transcription_hosted",
+    "verified": "legal_analysis",
+    "evidence_urls": [],
+    "summary": "Base classical text PD by duration (Ibn Hajar d. 852 AH / 1449 CE). Digital transcription acquired from shamela.ws (al-Maktaba al-Shamela); the host itself distributes the full library for free download (shamela.ws/page/download); footer carries no terms page; no terms forbidding scholarly extraction, no explicit license granted. Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. The edition's tahqiq and footnote apparatus are NOT presented as the classical author's words; editorial bracketed variants/inline markers inside slices are retained verbatim and flagged."
+   },
+   "redistribution": {
+    "huggingface": "allowed",
+    "basis": "use_with_notice: PD base Arabic text via scholarly verbatim entry-level extraction from the shamela transcription with attribution; permission requested; removal pledged on host request; edition apparatus not published as classical text."
+   },
+   "access": {
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://shamela.ws/book/1293",
+     "https://shamela.ws/book/1293/712",
+     "https://shamela.ws/book/1293/713",
+     "https://shamela.ws/book/1293/1167"
+    ],
+    "terms_verified": true,
+    "rate_or_key": null,
+    "notes": "Pages inspected 2026-11-28: no terms forbidding scholarly extraction, no explicit license granted -> use_with_notice. Retrieval scope: TARGETED entry-level only for the 6:74 isnad evaluation (5 sanad legs of Bukhari 3350 + 6 sanad legs of Al-Kafi 558); 22 biographical entries / 31 page fetches total across the five rijal sources; NOT bulk; no collection snapshot; the hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search used only to locate entry pages."
+   },
+   "format": "shamela.ws digital library, book 1293 (al-Risala ed., 'Izzat al-Zibaq/'Adil Murshid); G2-discipline substrate = anchor-verified entry slices from stored page captures, sha256 sidecar",
+   "provenance_plan": {
+    "recorded_fields": [
+     "source_id",
+     "edition",
+     "volume",
+     "page",
+     "sha256",
+     "char_offsets",
+     "retrieval_url",
+     "retrieval_date"
+    ],
+    "retrieval_date": null,
+    "sha256": null
+   },
+   "planned_use": [
+    "Sunni criteria-set biographical evaluations for the Bukhari 3350 isnad audit ('Abd al-Hamid b. 'Abd Allah b. Uways; Sa'id b. Abi Sa'id al-Maqburi)"
+   ],
+   "proposed_state": "use",
+   "blocking_phases": [],
+   "flags": []
   }
  ],
  "digital_platforms_not_ingested": {
@@ -1443,8 +1536,8 @@
   ]
  },
  "summary_counts": {
-  "total_sources": 25,
-  "proposed_use": 17,
+  "total_sources": 26,
+  "proposed_use": 18,
   "proposed_use_with_notice": 5,
   "exclude_until_resolved": 2,
   "exclude_entirely": 1,

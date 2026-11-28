@@ -347,3 +347,34 @@ On approval: commit this manifest into `bravesigma/quran-md-data` (or this worki
   not stored), so the divergence between transmissions is recorded as UNRESOLVED, not
   adjudicated. The edition's own footnote [8] (editorial text, not hadith) remarks
   "هذا الخبر صريح في كون والده عليه السلام آزر فلعله ورد تقية".
+<!-- rijal-addendum-2026-11-28 -->
+## Addendum 2026-11-28 — rijal grounding (Najashi / Tusi / Taqrib / Tahdhib al-Kamal / Tahdhib al-Tahdhib)
+
+- Works: five classical rijal works, all PD by duration — Rijal al-Najashi (d. 450 AH),
+  Rijal al-Tusi (d. 460 AH), Taqrib al-Tahdhib (Ibn Hajar, d. 852 AH), Tahdhib al-Kamal
+  (al-Mizzi, d. 742 AH), Tahdhib al-Tahdhib (Ibn Hajar, d. 852 AH).
+- Acquisition channels: ar.lib.eshia.ir books 14028 and 86760 (Madrasat al-Fiqahah
+  library — the SAME host already classified use_with_notice for books 86854, 12015
+  and 11005; the permission letter chain is extended); shamela.ws books 8609, 3722
+  and 1293 (al-Maktaba al-Shamela — the host itself distributes the full library for
+  free download at /page/download; footer carries no terms page; pages inspected
+  2026-11-28: no terms forbidding scholarly extraction, no explicit license granted).
+  Classification for all five: **use_with_notice**.
+- Scope of retrieval: TARGETED entry-level only for the 6:74 isnad evaluation —
+  22 biographical entries / 31 page fetches across the five sources (5 sanad legs of
+  Bukhari 3350; 6 sanad legs of Al-Kafi 558). NOT bulk; no collection snapshot; the
+  hosts' AI widgets (translation/summary/i'rab) were not used; shamela's ajax search
+  was used only to locate entry pages. The previous 'manual_transcription' access
+  plans for these sources are superseded for these entries only; the rest of each
+  work remains ungrounded.
+- Text integrity: per-source substrate = anchor-verified entry slices from stored
+  page captures (raw/sources/rijal_*/rijal_entries_*.txt with sha256 sidecars; each
+  slice is a byte-level substring of its stored page captures). Edition tahqiq and
+  footnote apparatus are NEVER presented as the classical author's words; the Tusi
+  serving's inline editorial footnotes and the Taqrib edition's bracketed variants
+  [...] are retained verbatim inside slices and flagged per quote. The Najashi
+  served copy is host-marked 'نسخة غير مصححة' (uncorrected): entry [٨٨٧] opens with
+  'زياد بن عيسى أبو أحمد الازدي' while its body carries the classical Ibn Abi 'Umayr
+  biography (94 books, d. 217, carried 'علي بن إبراهيم عن أبيه عن ابن أبي عمير بجميع
+  كتبه') — stored verbatim; identity candidates recorded as unresolved, never
+  silently normalized.
