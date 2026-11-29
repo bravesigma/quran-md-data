@@ -30,6 +30,7 @@ Usage:
 """
 import concurrent.futures as cf
 import json
+import os
 import re
 import subprocess
 import sys
@@ -234,7 +235,8 @@ def phase_retry():
 
 # ---------------------------------------------------------------- judge ---
 
-def phase_judge(limit=None, batch=1):
+def phase_judge(limit=None, batch=1, workers=None):
+    workers = workers or int(os.environ.get("DPO_JUDGE_WORKERS", "2"))
     rows = [json.loads(l) for l in DPO.open(encoding="utf-8") if l.strip()]
     drafts = load_jsonl(WORK / "gen_results.jsonl")
     judged = load_jsonl(WORK / "judge_results.jsonl")
@@ -264,7 +266,7 @@ def phase_judge(limit=None, batch=1):
             "user": (f"VERSE: {p['id']}\n\nREJECTED ANSWER (raw model output):\n{p['rejected_txt']}"
                      f"\n\nCHOSEN REFERENCE ANSWER (grounded):\n{p['chosen']}"),
         } for p in pending]
-        res = llm_pool(jobs, workers=2, label="judge",
+        res = llm_pool(jobs, workers=workers, label="judge",
                        on_result=lambda vid, c: append_jsonl(
                            WORK / "judge_results.jsonl", {"id": vid, "raw": c}))
         return
@@ -289,7 +291,7 @@ def phase_judge(limit=None, batch=1):
             append_jsonl(WORK / "judge_results.jsonl", {"id": vid, "raw": raw,
                                                         "batch": gid, "batched": True})
 
-    res = llm_pool(jobs, workers=2, label="judge-batch", on_result=on_result)
+    res = llm_pool(jobs, workers=workers, label="judge-batch", on_result=on_result)
 
 
 def split_batch_result(gid, content):
