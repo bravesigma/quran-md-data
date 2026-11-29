@@ -136,6 +136,8 @@ def llm_call(system: str, user: str, timeout: int = 180, attempts: int = 6) -> s
                 err = "empty content"
             except subprocess.TimeoutExpired:
                 err = "timeout"
+            except FileNotFoundError:
+                err = "no response file (endpoint rejected the call)"
             except (json.JSONDecodeError, KeyError, IndexError):
                 err = "bad/empty response file"
             time.sleep(delays[min(a, len(delays) - 1)])
