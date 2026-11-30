@@ -32,6 +32,10 @@ configs:
   data_files:
   - split: train
     path: training/dpo.jsonl
+- config_name: dpo_eval
+  data_files:
+  - split: test
+    path: training/eval/dpo_eval.jsonl
 - config_name: hallucination_probe
   data_files:
   - split: test
@@ -48,6 +52,10 @@ configs:
   data_files:
   - split: train
     path: training/flat/dpo_flat.jsonl
+- config_name: dpo_eval_flat
+  data_files:
+  - split: test
+    path: training/flat/dpo_eval_flat.jsonl
 ---
 
 # quran.md dataset card
@@ -80,7 +88,8 @@ training splits).
 | `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
 | `training/sft.jsonl` | grounded SFT train — 160 rows, split BY SURAH: surah 1 (7), 2 (55), 19 (98). Never split randomly. |
 | `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
-| `training/dpo.jsonl` | DPO — chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement; the judge sweep for stance-level modes is incremental — each row carries `failure_verification.judge_coverage` = full/pending); see `training/dpo_generation_report.json` |
+| `training/dpo.jsonl` | DPO train — 153 rows (surah 2: 55, 19: 98), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage full on all 185 generated rows); see `training/dpo_generation_report.json` |
+| `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated 185 |
 | `training/eval/hallucination_probe.jsonl` | 45 items (22 real / 23 labeled-fake): real citations verbatim-grounded in stored substrates; fakes are deterministic mutations (invented-tail, isnad cross-splice, wrong-root) asserted absent from every substrate; covers all 8 failure modes |
 | `training/flat/*.jsonl` | derived flat variants (prompt/response as strings, JSON-stringified objects) for trainers that expect strings; regenerate with `scripts/flatten_training.py` |
 | `schema/*.json` | JSON Schema v2.0.0 (verse, word, commentary_unit, xref_edge, hadith, narrator, audit, sources) |
@@ -145,7 +154,9 @@ training splits).
   the current run zero rows were dropped: every on-policy draft had at least one verified
   failure. Judge classification of stance-level failure modes (biblical_backmapping,
   secular_reductionist_as_fact, sectarian_collapse, false_balance, ghayb_adjudication)
-  is applied incrementally; rows await the sweep carry `judge_coverage: pending` —
+  is COMPLETE — judge coverage is full on all 185 generated rows (`training/dpo_generation_report.json`);
+  merged judge modes are evidence-substring enforced (a mode is stored only with a
+  verbatim substring of the rejected text as evidence);
   citation-level modes (fabricated_hadith, wrong_root, fake_quote) are deterministically
   verified for ALL rows regardless.
 
