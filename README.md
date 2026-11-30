@@ -118,7 +118,14 @@ training splits).
   longest consecutive word-run under a nospace fold — the Najaf text interleaves Qummi's
   word-glosses between verse phrases; hamza-loose and opener-word passes method-flagged
   per unit; 62 verses without a matchable Qummi comment are listed in
-  `raw/sources/tafsir_al_qummi/extraction_report.json` and carry NO unit — honest gap;
+  `raw/sources/tafsir_al_qummi/extraction_report.json` and carry NO unit — honest gap,
+  verified genuine by a cache-only negative audit (`scripts/qummi_gap_audit.py`,
+  artifact `raw/sources/tafsir_al_qummi/gap_audit.json`): every pericope page the
+  edition TOC assigns to a gap verse is in the cache (0 missing), 22 of the 62 have no
+  pericope in the edition TOC at all, and for the other 40 the pericope substrate
+  contains no >=3-word/>=12-char folded run of the verse text (ceiling: 3 words / 10
+  chars = noise) — any looser matcher would fabricate anchors, which the no-recall
+  rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
   removal pledged). Total KB: 898 commentary units = 576 Sunni + 322 Imami (192 Majma'
   + 130 Qummi).
