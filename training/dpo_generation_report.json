@@ -13,7 +13,7 @@
    "fabricated_hadith": 31,
    "wrong_root": 178,
    "fake_quote": 185,
-   "biblical_backmapping": 6,
+   "biblical_backmapping": 8,
    "sectarian_collapse": 2
   },
   "structure_match_counts": {
@@ -142,9 +142,10 @@
    "failure_mode": "wrong_root",
    "failure_modes": [
     "wrong_root",
-    "fake_quote"
+    "fake_quote",
+    "biblical_backmapping"
    ],
-   "n_failures": 7,
+   "n_failures": 8,
    "judge_coverage": "full",
    "len_chosen": 4313,
    "len_rejected": 1335
@@ -274,9 +275,10 @@
    "failure_mode": "wrong_root",
    "failure_modes": [
     "wrong_root",
-    "fake_quote"
+    "fake_quote",
+    "biblical_backmapping"
    ],
-   "n_failures": 48,
+   "n_failures": 49,
    "judge_coverage": "full",
    "len_chosen": 5329,
    "len_rejected": 4857
