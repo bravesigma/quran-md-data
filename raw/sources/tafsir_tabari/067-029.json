@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:29": {
+    "id": 5270
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله تعالى :  قُلْ هُوَ الرَّحْمَنُ آمَنَّا بِهِ وَعَلَيْهِ تَوَكَّلْنَا فَسَتَعْلَمُونَ مَنْ هُوَ فِي ضَلالٍ مُبِينٍ <span class=\"arabic qpc-hafs green\">(29)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم قل يا محمد: ربنا<span class=\"arabic qpc-hafs green\">(الرَّحْمَنُ آمَنَّا بِهِ )</span> يقول: صدّقنا به <span class=\"arabic qpc-hafs green\">(وَعَلَيْهِ تَوَكَّلْنَا )</span> يقول: وعليه اعتمدنا في أمورنا، وبه وثقنا فيها<span class=\"arabic qpc-hafs green\">(فَسَتَعْلَمُونَ مَنْ هُوَ فِي ضَلالٍ مُبِينٍ )</span> يقول: فستعلمون أيها المشركون بالله الذي هو في ذهاب عن الحقّ، والذي هو على غير طريق مستقيم منا ومنكم إذا صرنا إليه، وحشرنا جميعا.</p>"
+ }
+}

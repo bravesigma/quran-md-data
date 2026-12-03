@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:29": {
+    "id": 5270
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( قل هو الرحمن آمنا به وعليه توكلنا )</span> أي : آمنا برب العالمين الرحمن الرحيم ، وعليه توكلنا في جميع أمورنا ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( فاعبده وتوكل عليه )</span> <span class=\"reference brown\">[ هود : 123 ]</span> .<span class=\"blue\"> ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( فستعلمون من هو في ضلال مبين )</span> ؟<span class=\"blue\"> أي :</span> منا ومنكم ، ولمن تكون العاقبة في الدنيا والآخرة ؟ .</p>"
+ }
+}

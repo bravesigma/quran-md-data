@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:26": {
+    "id": 5267
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  قُلْ إِنَّمَا الْعِلْمُ عِنْدَ اللَّهِ وَإِنَّمَا أَنَا نَذِيرٌ مُبِينٌ <span class=\"arabic qpc-hafs green\">(26)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه صلى الله عليه وَسلم: قل يا محمد لهؤلاء المستعجليك بالعذاب وقيام الساعة: إنما علم الساعة، ومتى تقوم القيامة عند الله لا يعلم ذلك غيره <span class=\"arabic qpc-hafs green\">( وَإِنَّمَا أَنَا نَذِيرٌ مُبِينٌ )</span> يقول: وما أنا إلا نذير لكم أنذركم عذاب الله على كفركم به <span class=\"arabic qpc-hafs green\">( مُبِينٌ )</span> : قد أبان لكم إنذاره.</p>"
+ }
+}

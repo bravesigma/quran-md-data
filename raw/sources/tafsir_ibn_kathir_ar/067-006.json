@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:6": {
+    "id": 5247
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : <span class=\"arabic qpc-hafs\">( و )</span> أعتدنا <span class=\"arabic qpc-hafs\">( للذين كفروا بربهم عذاب جهنم وبئس المصير )</span> أي : بئس المآل والمنقلب .</p>"
+ }
+}

@@ -1371,6 +1371,220 @@
      "sha256": "e1203885f86261b863869a61dd1b797650d0bd185dedeef0e04861251ed438b3"
     }
    ]
+  },
+  "67": {
+   "verses": [
+    {
+     "ref": "67:1",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 1008,
+     "sha256": "faea985768656effb0810b242f2e8ee1cc5869bf012ff9bbbcd52a8a06f38b54"
+    },
+    {
+     "ref": "67:2",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 1008,
+     "sha256": "faea985768656effb0810b242f2e8ee1cc5869bf012ff9bbbcd52a8a06f38b54"
+    },
+    {
+     "ref": "67:3",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 1008,
+     "sha256": "faea985768656effb0810b242f2e8ee1cc5869bf012ff9bbbcd52a8a06f38b54"
+    },
+    {
+     "ref": "67:4",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 1008,
+     "sha256": "faea985768656effb0810b242f2e8ee1cc5869bf012ff9bbbcd52a8a06f38b54"
+    },
+    {
+     "ref": "67:5",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 1008,
+     "sha256": "faea985768656effb0810b242f2e8ee1cc5869bf012ff9bbbcd52a8a06f38b54"
+    },
+    {
+     "ref": "67:6",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 1008,
+     "sha256": "faea985768656effb0810b242f2e8ee1cc5869bf012ff9bbbcd52a8a06f38b54"
+    },
+    {
+     "ref": "67:7",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 430,
+     "sha256": "697ba6494a444887665ee261603b207c2cc543a3e4ca4a1c5696f05cfb2b0a25"
+    },
+    {
+     "ref": "67:8",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 504,
+     "sha256": "bebc7483b209a068bf64c58fe9af164a426a4ef31871ccd1fa8e3d7776b028fc"
+    },
+    {
+     "ref": "67:9",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 873,
+     "sha256": "1eb630a9b2fae31ce7c633d184da0619f32878e9901efe26978d210af8499b27"
+    },
+    {
+     "ref": "67:10",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 1809,
+     "sha256": "b3ace9b25348f69a2436953a8c0e58885406e60bdbd57a80f7851e1c8dc0ec44"
+    },
+    {
+     "ref": "67:11",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 2287,
+     "sha256": "7cd9a377335fdc2cb28ef97816d03f6143f4fa98bc56cf3614a91914be210953"
+    },
+    {
+     "ref": "67:12",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 1741,
+     "sha256": "2e4bf24a0950992125b3689e02c5b197da88c8132bac2f194f5daea87a733a92"
+    },
+    {
+     "ref": "67:13",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 4305,
+     "sha256": "ce2830a2b9b847e20af1e48820a69fe087fe14ce2d159c6719007bd7c2cbec39"
+    },
+    {
+     "ref": "67:14",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 4305,
+     "sha256": "ce2830a2b9b847e20af1e48820a69fe087fe14ce2d159c6719007bd7c2cbec39"
+    },
+    {
+     "ref": "67:15",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 938,
+     "sha256": "883c1d05166f3391cefedb32b0b8d00554180b8e3c2a93af6cdc6404f961329e"
+    },
+    {
+     "ref": "67:16",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 442,
+     "sha256": "52b168a65e86534fcfdd71b5ec228a086010774cf69027122cf41fd848bd6064"
+    },
+    {
+     "ref": "67:17",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 301,
+     "sha256": "76ee002a843a986291f7328380762fe8d0998b2ad96ced19a8e1327ec640531c"
+    },
+    {
+     "ref": "67:18",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 390,
+     "sha256": "204bfdf2411e42c9ff6e0f64d364c32c9de47f5ae614f092b7566f8fbd1a4b15"
+    },
+    {
+     "ref": "67:19",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 343,
+     "sha256": "4b7a6a8ea945916ab223f42300808746c8320f5c0194ab91d4bf8d6641a1344f"
+    },
+    {
+     "ref": "67:20",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 531,
+     "sha256": "0922eff22bd162df75c5bca56faa2eedf2d561bc642116113bf5d0fc5d2b310c"
+    },
+    {
+     "ref": "67:21",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 247,
+     "sha256": "4d9b930435f94a42398faad0b7411486bddc7027a7f1289f63e69249c04dda07"
+    },
+    {
+     "ref": "67:22",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:23",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:24",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:25",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:26",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:27",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:28",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:29",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    },
+    {
+     "ref": "67:30",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 10334,
+     "sha256": "cecfec2664ee6e2525270b503d62d34902f31549bd9c38bc136be828a01a3d4e"
+    }
+   ]
   }
  },
  "pages": {
@@ -2529,6 +2743,30 @@
   "9:419": {
    "sha256": "9b3535a494b25f67c70923e44ce2f8494e3d9ff7271ffe2c8a4d8b238fd14494",
    "bytes": 22918
+  },
+  "10:486": {
+   "sha256": "cb16c092c5c7226447605021a3be16bdffae6e4c9e03f41419d8a0d2e9de73fe",
+   "bytes": 38424
+  },
+  "10:487": {
+   "sha256": "1b8e241307273b4a5bb14f4410de5c838ca465ca643c87aacac9c9d26644f80a",
+   "bytes": 37050
+  },
+  "10:488": {
+   "sha256": "ba83c690ecc2eef6cb6f1f4ac26f70c2298185716decbfce2a36965b89c2998f",
+   "bytes": 37404
+  },
+  "10:489": {
+   "sha256": "baf22490313e47459278a65118b39425880683f937046727c4aa8dee536fcd49",
+   "bytes": 38059
+  },
+  "10:490": {
+   "sha256": "d39ad0362b7a9b1d5f8f41d195d3e473cab96ffef870222316f9e9fe2d023972",
+   "bytes": 38575
+  },
+  "10:491": {
+   "sha256": "43aa823fd4b133e52cb910f0727618cbe144348614a04055e05fb9f508ff047c",
+   "bytes": 38682
   }
  }
 }

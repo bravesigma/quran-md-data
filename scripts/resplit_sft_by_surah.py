@@ -6,11 +6,13 @@ Before: training/sft.jsonl = 7 rows (surah 1 only); training/eval/sft_eval.jsonl
         = 185 rows (surahs 2, 6, 9, 14, 19, 60) — inverted split.
 
 After:
-  train  -> training/sft.jsonl          surahs 1, 2, 19  (7 + 55 + 98 = 160 rows)
+  train  -> training/sft.jsonl          surahs 1, 2, 19, 67  (7 + 55 + 98 + 30 = 190 rows)
   heldout-> training/eval/sft_eval.jsonl surahs 6, 9, 14, 60 (17 + 1 + 1 + 13 = 32 rows)
 
 Surahs 6/9/14/60 are held out because they carry the 6:74 "ab" (آزر/أبيه) hadith-grounded
-cases used as the anti-hallucination evaluation set. Rows are untouched except their file
+cases used as the anti-hallucination evaluation set. Surah 67 (al-Mulk) joined the train
+side in the 2026-12-04 coverage expansion (full-surah ingest, same pipeline, split_key
+already surah_67 per row). Rows are untouched except their file
 membership; split_key already equals each row's own surah and is preserved verbatim.
 Rows are written sorted by (surah, ayah) for determinism.
 """
@@ -22,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TRAIN = ROOT / "training/sft.jsonl"
 EVAL = ROOT / "training/eval/sft_eval.jsonl"
 
-TRAIN_SURAHS = {"1", "2", "19"}
+TRAIN_SURAHS = {"1", "2", "19", "67"}
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 

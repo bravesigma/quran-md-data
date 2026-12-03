@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:11": {
+    "id": 5252
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>قال الله تعالى : <span class=\"arabic qpc-hafs\">( فاعترفوا بذنبهم فسحقا لأصحاب السعير )</span></p><p lang=\"ar\" class=\"ar \">قال الإمام أحمد : حدثنا محمد بن جعفر ، حدثنا ، شعبة ، عن عمرو بن مرة ،<span class=\"blue\"> عن أبي البختري الطائي قال :</span> أخبرني من سمعه من رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> أنه قال :</span> <span class=\"red\">\" لن يهلك الناس حتى يعذروا من أنفسهم \"</span> وفي حديث آخر : <span class=\"red\">\" لا يدخل أحد النار ، إلا وهو يعلم أن النار أولى به من الجنة \"</span> .</p>"
+ }
+}

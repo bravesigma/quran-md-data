@@ -295,12 +295,26 @@ def ingested_targets() -> dict:
     return {s: sorted(ay) for s, ay in targets.items()}
 
 
-def compute_plan(pericopes: list, targets: dict) -> dict:
+def compute_plan(pericopes: list, targets: dict, tz: dict = None,
+                 content_extend: set = None) -> dict:
     """Plan per-surah fetch spans from the TOC pericope map.
 
     Returns {surah: {"vol", "lo", "hi", "pages", "missing_verses", "covered_verses"}}.
     A verse with no TOC pericope is genuinely uncovered by this work: it is
     listed in missing_verses and gets NO unit.
+
+    content_extend: opt-in set of surahs whose span end-bound may be extended
+    BEYOND the TOC bound by a content check. The edition TOC lists the page
+    where a pericope STARTS; when the next surah's TOC start-page is off by
+    one (al-Mulk: TOC says al-Qalam starts p.379, but p.379 demonstrably still
+    carries al-Mulk commentary), the last page(s) of commentary would be
+    silently dropped. Extension rule (deterministic, string-matching only,
+    same grounding class as the anchor matcher): page hi+1 is added iff
+    match_refs() on its own text finds >=1 verse-text ref of THIS surah;
+    stops at the first page without such a ref, bounded by the volume's last
+    content page. Never applied by default — pass the surah explicitly
+    (e.g. `fetch 67`), so already-built substrate for other surahs cannot
+    change underneath a verified build.
     """
     plan = {}
     all_pages = sorted(set((pc["page"], pc["vol"]) for pc in pericopes))
@@ -328,7 +342,23 @@ def compute_plan(pericopes: list, targets: dict) -> dict:
         if end < hi:  # next pericope starts on the same page: keep fetching
             end = hi
         end = min(end, VOL_PAGES[vol][1])  # bound by volume content pages
-        plan[S] = {"vol": vol, "lo": lo, "hi": max(lo, end),
+        hi_eff = max(lo, end)
+        if content_extend and S in content_extend and tz:
+            # opt-in content-grounded extension (see docstring): extend while
+            # the next page's own text still quotes THIS surah's verses.
+            while hi_eff < VOL_PAGES[vol][1]:
+                nxt_page = hi_eff + 1
+                try:
+                    text = page_text(vol, nxt_page)
+                except Exception:
+                    break
+                refs = match_refs(text, tz)  # keys are (surah, ayah) tuples
+                if not any(s == S for (s, _) in refs.keys()):
+                    break
+                hi_eff = nxt_page
+                print(f"  content-extend surah {S}: TOC bound exceeded, page {vol}:{nxt_page} "
+                      f"carries surah-{S} verse-text refs -> span extended")
+        plan[S] = {"vol": vol, "lo": lo, "hi": hi_eff,
                    "missing_verses": missing,
                    "covered_verses": [v for v in ayat if v not in missing]}
     return plan
@@ -348,10 +378,13 @@ def fetch_page_cached(v: int, p: int) -> str:
     return html
 
 
-def build_all(tz: dict, cache_only: bool):
+def build_all(tz: dict, cache_only: bool, plan_override: dict = None):
     targets = ingested_targets()
-    pericopes = load_pericopes(cache_only=cache_only)
-    plan = compute_plan(pericopes, targets)
+    if plan_override is not None:
+        plan = plan_override
+    else:
+        pericopes = load_pericopes(cache_only=cache_only)
+        plan = compute_plan(pericopes, targets)
     (OUT / "fetch_plan.json").write_text(
         json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     PAGES.mkdir(parents=True, exist_ok=True)
@@ -554,8 +587,9 @@ def main():
         load_pericopes(cache_only=False)
         return
     if mode == "plan":
+        extend = set(int(x) for x in sys.argv[2:]) if len(sys.argv) > 2 else set()
         pericopes = load_pericopes(cache_only=False)
-        plan = compute_plan(pericopes, ingested_targets())
+        plan = compute_plan(pericopes, ingested_targets(), tanzil_index(), extend)
         for S, sp in sorted(plan.items()):
             if sp["vol"] is None:
                 print(f"surah {S:2d}: NOT COVERED ({len(sp['missing_verses'])} verses)")
@@ -564,11 +598,14 @@ def main():
             print(f"surah {S:2d}: vol {sp['vol']} pages {sp['lo']}-{sp['hi']}"
                   f" covered {len(sp['covered_verses'])}{miss}")
         return
-    if mode == "fetch":
-        build_all(tanzil_index(), cache_only=False)
-        return
-    if mode == "rebuild":
-        build_all(tanzil_index(), cache_only=True)
+    if mode in ("fetch", "rebuild"):
+        # optional positional surahs: content-grounded span extension, opt-in
+        # (see compute_plan docstring). No args -> TOC-only spans, unchanged.
+        extend = set(int(x) for x in sys.argv[2:]) if len(sys.argv) > 2 else set()
+        tz = tanzil_index()
+        pericopes = load_pericopes(cache_only=(mode == "rebuild"))
+        plan = compute_plan(pericopes, ingested_targets(), tz, extend)
+        build_all(tz, cache_only=(mode == "rebuild"), plan_override=plan)
         return
     print(__doc__)
 

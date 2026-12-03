@@ -86,7 +86,7 @@ training splits).
 | `data/commentary_units.jsonl` | tafsir commentary units (verbatim `quote_ar`, span, ayah citations, provenance) |
 | `data/xref_edges.jsonl` | cross-reference graph: lexical (IDF-weighted shared root/lemma), exegetical (mufassir-cited), parallel-phrase; `relation` from a closed set; `review_status` exposed |
 | `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
-| `training/sft.jsonl` | grounded SFT train — 160 rows, split BY SURAH: surah 1 (7), 2 (55), 19 (98). Never split randomly. |
+| `training/sft.jsonl` | grounded SFT train — 190 rows, split BY SURAH: surah 1 (7), 2 (55), 19 (98), 67 (30). Never split randomly. |
 | `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
 | `training/dpo.jsonl` | DPO train — 153 rows (surah 2: 55, 19: 98), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage full on all 185 generated rows); see `training/dpo_generation_report.json` |
 | `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated 185 |
@@ -118,16 +118,19 @@ training splits).
 ## Known gaps (see LICENSE_AUDIT.md §5)
 
 - Al-Mizan Arabic: license-blocked (`exclude_until_resolved`). Majma' al-Bayan: INGESTED —
-  192 Imami commentary units over the 192-verse KB (Dar al-Ma'rifa edition via
+  222 Imami commentary units over the 222-verse KB (Dar al-Ma'rifa edition via
   ar.lib.eshia.ir, v2 `td#book-page-content` extraction; inline edition footnotes kept and
   flagged; underlying text public domain, transcription use-with-notice, permission
-  pending, removal pledged). Tafsir al-Qummi: INGESTED — 130 Imami commentary units
+  pending, removal pledged). Tafsir al-Qummi: INGESTED — 142 Imami commentary units
   (Najaf: Maktabat al-Huda 1387 AH/1967 edition via ar.lib.eshia.ir book 12015; page
-  spans derived from the edition's own pericope TOC; anchoring by bracketed quote or
+  spans derived from the edition's own pericope TOC, with a content-grounded
+  opt-in span extension for al-Mulk where the TOC's next-surah start page was
+  off by one (scripts/fetch_qummi_eshia.py `fetch 67`); anchoring by bracketed quote or
   longest consecutive word-run under a nospace fold — the Najaf text interleaves Qummi's
   word-glosses between verse phrases; hamza-loose and opener-word passes method-flagged
-  per unit; 62 verses without a matchable Qummi comment are listed in
-  `raw/sources/tafsir_al_qummi/extraction_report.json` and carry NO unit — honest gap,
+  per unit; 80 verses without a matchable Qummi comment are listed in
+  `raw/sources/tafsir_al_qummi/extraction_report.json` and carry NO unit — honest gap
+  (62 in the original 192-verse set + 18 of al-Mulk's 30),
   verified genuine by a cache-only negative audit (`scripts/qummi_gap_audit.py`,
   artifact `raw/sources/tafsir_al_qummi/gap_audit.json`): every pericope page the
   edition TOC assigns to a gap verse is in the cache (0 missing), 22 of the 62 have no
@@ -136,8 +139,16 @@ training splits).
   chars = noise) — any looser matcher would fabricate anchors, which the no-recall
   rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 898 commentary units = 576 Sunni + 322 Imami (192 Majma'
-  + 130 Qummi).
+  removal pledged). Total KB: 1,030 commentary units = 666 Sunni + 364 Imami (222 Majma'
+  + 142 Qummi).
+- Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
+  same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
+  located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
+  with content-grounded span extension). Unit coverage per verse: Tabari 30/30,
+  Ibn Kathir 30/30, Qurtubi 30/30, Majma' 30/30, Qummi 12/30 (18 verses without a
+  matchable Qummi anchor — honest gap, same reporting as above). SFT train grew
+  160 -> 190; DPO NOT regenerated for the new verses (rejected sides require real
+  on-policy base-model generation — a deliberate gap, not silently synthesized).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

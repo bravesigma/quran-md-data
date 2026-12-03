@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "67:1",
+  "surah_number": 67,
+  "ayah_number": 1,
+  "surah_name_en": "Al-Mulk",
+  "surah_name_ar": "الملك",
+  "page": 562,
+  "revelation_type": "Meccan",
+  "revelation_order": 67,
+  "arabic_text": " تَبَـٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "translations": {
+    "sahih_international": "Blessed is He in whose hand is dominion, and He is over all things competent -",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ]
+}

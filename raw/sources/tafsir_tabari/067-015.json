@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:15": {
+    "id": 5256
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله تعالى :  أَلا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّطِيفُ الْخَبِيرُ <span class=\"arabic qpc-hafs green\">(14)</span> هُوَ الَّذِي جَعَلَ لَكُمُ الأَرْضَ ذَلُولا فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِنْ رِزْقِهِ وَإِلَيْهِ النُّشُورُ <span class=\"arabic qpc-hafs green\">(15)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">(أَلا يَعْلَمُ )</span> الربّ جلّ ثناؤه <span class=\"arabic qpc-hafs green\">(مَنْ خَلَقَ )</span> من خلقه؟<span class=\"blue\"> يقول:</span> كيف يخفي عليه خلقه الذي خلق <span class=\"arabic qpc-hafs green\">(وَهُوَ اللَّطِيفُ )</span> بعباده <span class=\"arabic qpc-hafs green\">(الْخَبِيرُ )</span> بهم وبأعمالهم.</p>"
+ }
+}

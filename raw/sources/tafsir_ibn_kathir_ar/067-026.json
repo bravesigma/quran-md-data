@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:26": {
+    "id": 5267
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قل إنما العلم عند الله )</span> أي : لا يعلم وقت ذلك على التعيين إلا الله ، عز وجل ، لكنه أمرني أن أخبركم أن هذا كائن وواقع لا محالة فاحذروه ، <span class=\"arabic qpc-hafs\">( وإنما أنا نذير مبين )</span> وإنما علي البلاغ ، وقد أديته إليكم .</p>"
+ }
+}

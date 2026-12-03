@@ -271,7 +271,8 @@ def ingested_targets() -> dict:
     return {s: sorted(ay) for s, ay in targets.items()}
 
 
-# walk spans resolved by the locate scans (2026-11-27)
+# walk spans resolved by the locate scans (2026-11-27; 67 added 2026-12-04
+# via scripts/locate_majma_67.py: bisect by max_ref, walk-forward evidence)
 SPANS = {
     1: [(1, 87, 110)],
     2: [(1, 111, 210), (1, 380, 416)],
@@ -280,6 +281,7 @@ SPANS = {
     14: [(6, 486, 496)],
     19: [(6, 773, 826)],
     60: [(9, 405, 419)],
+    67: [(10, 486, 491)],
 }
 
 

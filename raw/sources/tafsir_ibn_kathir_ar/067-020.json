@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:20": {
+    "id": 5261
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى للمشركين الذين عبدوا غيره ، يبتغون عندهم نصرا ورزقا ، منكرا عليهم فيما اعتقدوه ، ومخبرا لهم أنه لا يحصل لهم ما أملوه ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( أمن هذا الذي هو جند لكم ينصركم من دون الرحمن )</span> أي : ليس لكم من دونه من ولي ولا واق ،<span class=\"blue\"> ولا ناصر لكم غيره ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( إن الكافرون إلا في غرور )</span></p>"
+ }
+}

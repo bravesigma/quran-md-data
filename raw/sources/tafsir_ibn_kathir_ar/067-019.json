@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:19": {
+    "id": 5260
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( أولم يروا إلى الطير فوقهم صافات ويقبضن )</span> أي : تارة يصففن أجنحتهن في الهواء ،<span class=\"blue\"> وتارة تجمع جناحا وتنشر جناحا ) ما يمسكهن ) أي :</span> في الجو ) إلا الرحمن ) أي : بما سخر لهن من الهواء ، من رحمته ولطفه ، <span class=\"arabic qpc-hafs\">( إنه بكل شيء بصير )</span> أي : بما يصلح كل شيء من مخلوقاته .<span class=\"blue\"> وهذه كقوله :</span> <span class=\"arabic qpc-hafs\">( ألم يروا إلى الطير مسخرات في جو السماء ما يمسكهن إلا الله إن في ذلك لآيات لقوم يؤمنون )</span> <span class=\"reference brown\">[ النحل : 79 ]</span> .</p>"
+ }
+}

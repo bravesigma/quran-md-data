@@ -1755,6 +1755,280 @@
      "sha256": "9b177f328161c08be75a628a4b4b1391a3152a809ea3bbe89ad6431038278041"
     }
    ]
+  },
+  "67": {
+   "verses": [
+    {
+     "ref": "67:1",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 263,
+     "sha256": "29bd3e9580fbb87272b3346a5cc5ebd91fb9083797e7a4476531acbf91c276c9"
+    },
+    {
+     "ref": "67:2",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 127,
+     "sha256": "ec3ec20f1ac16fc8467786c566354e6a10372a616412dd7e7c5f01ee3b2e40c4"
+    },
+    {
+     "ref": "67:3",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 209,
+     "sha256": "31184360a5045aa979bbc9ece0384f303276746f4d9daa2f6ccc28a6d7fa66e2"
+    },
+    {
+     "ref": "67:4",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 109,
+     "sha256": "136060d2eca5b5735a77db3244abe69fe74869d43e0022c32fc6d9e97ec4815d"
+    },
+    {
+     "ref": "67:5",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 80,
+     "sha256": "6a9f01b19dc115b93fcd434a7ea30ed17be3f9be8e77555c6cd8e2a8589eea62"
+    },
+    {
+     "ref": "67:6",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:7",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 149,
+     "sha256": "cc3f2ff0082e97eb97f2a2bfcd792f32264bcb829a8a79d5cd548ea7cd4d6f8e"
+    },
+    {
+     "ref": "67:8",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 151,
+     "sha256": "d2ec46eb3e5ebcbce14f86acbdb36c52b3e98af4aef8c61339ed77469be22c19"
+    },
+    {
+     "ref": "67:9",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:10",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 236,
+     "sha256": "ee12a7a3735c50356c7e00e390593bfaabfdb85ae0c8725cb96395b89bcfa39f"
+    },
+    {
+     "ref": "67:11",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 67,
+     "sha256": "7a613cb1545307555b27a8e229c1b3d9fefdfee21af2423f07882a51613a30ac"
+    },
+    {
+     "ref": "67:12",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:13",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:14",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:15",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
+    },
+    {
+     "ref": "67:16",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:17",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:18",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:19",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:20",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:21",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:22",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:23",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:24",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:25",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:26",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:27",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 462,
+     "sha256": "a7b2812a79b527a6d3e64b713a021aa5a4b47487c884137a3b20970da990897c"
+    },
+    {
+     "ref": "67:28",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:29",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "67:30",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 1549,
+     "sha256": "4ae5060da3ecb908143d342d2cb6781434fac4339520ba46510b88108620d641"
+    }
+   ]
   }
  },
  "pages": {
@@ -1940,59 +2214,59 @@
   },
   "1:293": {
    "sha256": "0b753323b9036947db847b8dcbdbe490d60dff6fe7fc825c15e69ab1b0987b4c",
-   "bytes": 23208
+   "bytes": 22678
   },
   "1:294": {
    "sha256": "9394c1cf4c200e6b88d4a05ac576007eb02c5af3d8058385b8630d80acd9c8cf",
-   "bytes": 23241
+   "bytes": 22709
   },
   "1:295": {
    "sha256": "3c6e9e59b72eb6eef0014764077eaa5ae9b4435aa3ad679d0bc07a69d7a4aac8",
-   "bytes": 23421
+   "bytes": 22887
   },
   "1:296": {
    "sha256": "35bf969f18d39d86cb2bcb3b1c0a79e55f6e44156da4949cc10cd18f715eb0c1",
-   "bytes": 23199
+   "bytes": 22669
   },
   "1:297": {
    "sha256": "5ada5621be618a1b75b82c21c21eec7f0360e4a09cf6f0cfae8372f77698c3fa",
-   "bytes": 23143
+   "bytes": 22614
   },
   "1:298": {
    "sha256": "a5b318976b4a8ac9ff305e0b89b37ada60d280a953b292c7e02fcd0b830bab8a",
-   "bytes": 23468
+   "bytes": 22934
   },
   "1:299": {
    "sha256": "ee2bcab210e0d05764e640b0eec8501f3a7a306e6964ef8c83bce57f5dbb5e12",
-   "bytes": 22912
+   "bytes": 22387
   },
   "1:300": {
    "sha256": "85268eefb0e43dd21d13927224909f520b8217e09b9f6eeb9f09d1c0802bddad",
-   "bytes": 23905
+   "bytes": 23367
   },
   "1:301": {
    "sha256": "d5660e9d4a07fc77182cfc04f32cf8dcf549634d567cb3e56d3d888c3cdc9250",
-   "bytes": 24097
+   "bytes": 23551
   },
   "1:302": {
    "sha256": "40a6d7b65ee7187d1912d2c46d6754f629e80ca94a0b0e86c7cb1347f85789ac",
-   "bytes": 23716
+   "bytes": 23179
   },
   "1:303": {
    "sha256": "2ac1d2fea1a582a5329737e89d87def5194f269400c25fce33b463b008a64bbf",
-   "bytes": 23443
+   "bytes": 22910
   },
   "1:304": {
    "sha256": "f3b12320a47c3732e4d38f7cfe3ecafe3f5a8625c7d2b066c0e72f93f7281072",
-   "bytes": 23379
+   "bytes": 22844
   },
   "1:305": {
    "sha256": "e62707c360598ff38f968931de76c57220375fd5f9b21468f42f21ad95b1fb8b",
-   "bytes": 23559
+   "bytes": 23024
   },
   "1:306": {
    "sha256": "ac7266976c6d6fe14ff32550f58af57e56503de0a08190fe4a6dee135def228e",
-   "bytes": 23309
+   "bytes": 22779
   },
   "1:371": {
    "sha256": "589e3719493db4845abcacb1de35f7811b41b7225022fd660eea51653edbc566",
@@ -2028,11 +2302,11 @@
   },
   "2:55": {
    "sha256": "5c385e997cdcc8e1dd51ff19a01fa0d75ab2e5c1bff98a36b596fcc142521464",
-   "bytes": 23055
+   "bytes": 22522
   },
   "2:56": {
    "sha256": "f937c15838956df28b9dc2355e0fea45256ee6a73d04bc205711e1365eba5e34",
-   "bytes": 23370
+   "bytes": 22836
   },
   "2:361": {
    "sha256": "c5fe6c9613a9f25f951943660d5849bc6352ba9da89533b4233d5fea7a8f13ac",
@@ -2049,6 +2323,14 @@
   "2:364": {
    "sha256": "672acc76ac0131852b8d0943f1fe92fe7299e7a91aa3153c6320b60943ff1ac9",
    "bytes": 22403
+  },
+  "2:378": {
+   "sha256": "eb62b08497d4f3b29fda9f01893b42f7dbe418143b9becf803b4a30674ba68b2",
+   "bytes": 37406
+  },
+  "2:379": {
+   "sha256": "d7b3051857101d7f12f568abe1f1ee96573a96172c9a49f96bfab59bb8af7208",
+   "bytes": 37342
   }
  },
  "uncovered_verses": {
@@ -2098,6 +2380,9 @@
    5,
    6,
    8,
+   9
+  ],
+  "67": [
    9
   ]
  }

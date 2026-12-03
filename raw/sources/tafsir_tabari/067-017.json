@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:17": {
+    "id": 5258
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">(أَأَمِنْتُمْ مَنْ فِي السَّمَاءِ )</span> أيها الكافرون <span class=\"arabic qpc-hafs green\">(أَنْ يَخْسِفَ بِكُمُ الأرْضَ فَإِذَا هِيَ تَمُورُ )</span> يقول: فإذا الأرض تذهب بكم وتجيء وتضطرب</p>"
+ }
+}

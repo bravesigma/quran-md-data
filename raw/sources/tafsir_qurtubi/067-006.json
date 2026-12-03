@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:6": {
+    "id": 5247
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وللذين كفروا بربهم عذاب جهنم وبئس المصير"
+ }
+}

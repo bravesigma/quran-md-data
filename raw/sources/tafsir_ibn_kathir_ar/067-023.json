@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:23": {
+    "id": 5264
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( قل هو الذي أنشأكم )</span> أي : ابتدأ خلقكم بعد أن لم تكونوا شيئا مذكورا ، <span class=\"arabic qpc-hafs\">( وجعل لكم السمع والأبصار والأفئدة )</span> أي : العقول والإدراك ، <span class=\"arabic qpc-hafs\">( قليلا ما تشكرون )</span> أي : ما أقل تستعملون هذه القوى التي أنعم الله بها عليكم ، في طاعته ، وامتثال أوامره ، وترك زواجره .</p>"
+ }
+}

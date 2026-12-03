@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:6": {
+    "id": 5247
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">(وَلِلَّذِينَ كَفَرُوا بِرَبِّهِمْ )</span> الذي خلقهم في الدنيا<span class=\"arabic qpc-hafs green\">( عَذَابُ جَهَنَّمَ )</span> في الآخرة <span class=\"arabic qpc-hafs green\">(وَبِئْسَ الْمَصِيرُ )</span> يقول: وبئس المصير عذاب جهنم.</p>"
+ }
+}

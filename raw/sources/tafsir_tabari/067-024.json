@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:24": {
+    "id": 5265
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله تعالى :  قُلْ هُوَ الَّذِي ذَرَأَكُمْ فِي الأَرْضِ وَإِلَيْهِ تُحْشَرُونَ <span class=\"arabic qpc-hafs green\">(24)</span> وَيَقُولُونَ مَتَى هَذَا الْوَعْدُ إِنْ كُنْتُمْ صَادِقِينَ <span class=\"arabic qpc-hafs green\">(25)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: قل يا محمد، الله <span class=\"arabic qpc-hafs green\">(الَّذِي ذَرَأَكُمْ فِي الأرْضِ )</span> يقول: الله الذي خلقكم في الأرض <span class=\"arabic qpc-hafs green\">(وَإِلَيْهِ تُحْشَرُونَ )</span> يقول: وإلى الله تحشرون، فتجمعون من قبوركم لموقف الحساب</p>"
+ }
+}

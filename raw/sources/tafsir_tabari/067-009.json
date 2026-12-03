@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:9": {
+    "id": 5250
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فأجابهم المساكين <span class=\"arabic qpc-hafs green\">(قَالُوا بَلَى قَدْ جَاءَنَا نَذِيرٌ )</span> ينذرنا هذا، فَكَذَّبْناهُ وَقُلْنَا له <span class=\"arabic qpc-hafs green\">(مَا نـزلَ اللَّهُ مِنْ شَيْءٍ إِنْ أَنْتُمْ إِلا فِي ضَلالٍ كَبِيرٍ )</span> يقول: في ذهاب عن الحقّ بعيد.</p>"
+ }
+}

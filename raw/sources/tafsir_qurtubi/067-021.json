@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:21": {
+    "id": 5262
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : أم من هذا الذي يرزقكم أي يعطيكم منافع الدنيا . وقيل المطر من [ ص: 202 ] آلهتكم .إن أمسك - يعني الله تعالى - رزقه .بل لجوا أي تمادوا وأصروا .في عتو طغيانونفور عن الحق"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:4": {
+    "id": 5245
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ثم ارجع البصر كرتين )</span> قال : مرتين . <span class=\"arabic qpc-hafs\">( ينقلب إليك البصر خاسئا )</span> قال ابن عباس : ذليلا ؟ وقال مجاهد ،<span class=\"blue\"> وقتادة :</span> صاغرا .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وهو حسير )</span> قال ابن عباس : يعني : وهو كليل . وقال مجاهد ، وقتادة ،<span class=\"blue\"> والسدي :</span> الحسير : المنقطع من الإعياء .</p><p lang=\"ar\" class=\"ar \">ومعنى الآية : إنك لو كررت البصر ، مهما كررت ، لانقلب إليك ،<span class=\"blue\"> أي :</span> لرجع إليك البصر ، <span class=\"arabic qpc-hafs\">( خاسئا )</span> عن أن يرى عيبا أو خللا <span class=\"arabic qpc-hafs\">( وهو حسير )</span> أي : كليل قد انقطع من الإعياء من كثرة التكرر ، ولا يرى نقصا .</p>"
+ }
+}

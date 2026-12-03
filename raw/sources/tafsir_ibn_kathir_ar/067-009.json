@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:9": {
+    "id": 5250
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يذكر تعالى عدله في خلقه ، وأنه لا يعذب أحدا إلا بعد قيام الحجة عليه وإرسال الرسول إليه ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( وما كنا معذبين حتى نبعث رسولا )</span> <span class=\"reference brown\">[ الإسراء : 15 ]</span> وقال تعالى : <span class=\"arabic qpc-hafs\">( حتى إذا جاءوها فتحت أبوابها وقال لهم خزنتها ألم يأتكم رسل منكم يتلون عليكم آيات ربكم وينذرونكم لقاء يومكم هذا قالوا بلى ولكن حقت كلمة العذاب على الكافرين )</span> <span class=\"reference brown\">[ الزمر : 71 ]</span> . وهكذا عادوا على أنفسهم بالملامة ، وندموا حيث لا تنفعهم الندامة ،</p>"
+ }
+}

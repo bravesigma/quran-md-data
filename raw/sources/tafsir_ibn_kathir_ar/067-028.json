@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:28": {
+    "id": 5269
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : <span class=\"arabic qpc-hafs\">( قل )</span> يا محمد لهؤلاء المشركين بالله الجاحدين لنعمه : <span class=\"arabic qpc-hafs\">( أرأيتم إن أهلكني الله ومن معي أو رحمنا فمن يجير الكافرين من عذاب أليم )</span> أي : خلصوا أنفسكم ، فإنه لا منقذ لكم من الله إلا التوبة والإنابة ، والرجوع إلى دينه ، ولا ينفعكم وقوع ما تتمنون لنا من العذاب والنكال ، فسواء عذبنا الله أو رحمنا ، فلا مناص لكم من نكاله وعذابه الأليم الواقع بكم .</p>"
+ }
+}

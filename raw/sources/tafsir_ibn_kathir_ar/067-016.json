@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:16": {
+    "id": 5257
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وهذا أيضا من لطفه ورحمته بخلقه أنه قادر على تعذيبهم ، بسبب كفر بعضهم به وعبادتهم معه غيره وهو مع هذا يحلم ويصفح ، ويؤجل ولا يعجل ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( ولو يؤاخذ الله الناس بما كسبوا ما ترك على ظهرها من دابة ولكن يؤخرهم إلى أجل مسمى فإذا جاء أجلهم فإن الله كان بعباده بصيرا )</span> <span class=\"reference brown\">[ فاطر : 45 ]</span> .</p><p lang=\"ar\" class=\"ar \">وقال ها هنا : <span class=\"arabic qpc-hafs\">( أأمنتم من في السماء أن يخسف بكم الأرض فإذا هي تمور )</span> أي : تذهب وتجيء وتضطرب</p>"
+ }
+}

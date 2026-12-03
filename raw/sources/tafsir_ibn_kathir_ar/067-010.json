@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:10": {
+    "id": 5251
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فقالوا : <span class=\"arabic qpc-hafs\">( لو كنا نسمع أو نعقل ما كنا في أصحاب السعير )</span> أي : لو كانت لنا عقول ننتفع بها أو نسمع ما أنزله الله من الحق ، لما كنا على ما كنا عليه من الكفر بالله والاغترار به ، ولكن لم يكن لنا فهم نعي به ما جاءت به الرسل ، ولا كان لنا عقل يرشدنا إلى اتباعهم ،</p>"
+ }
+}

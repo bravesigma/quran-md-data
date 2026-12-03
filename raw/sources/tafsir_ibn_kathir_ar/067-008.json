@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:8": {
+    "id": 5249
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( تكاد تميز من الغيظ )</span> أي : يكاد ينفصل بعضها من بعض ، من شدة غيظها عليهم وحنقها بهم ، ( كلما ألقي فيها فوج سألهم خزنتها ألم يأتكم نذير</p>"
+ }
+}

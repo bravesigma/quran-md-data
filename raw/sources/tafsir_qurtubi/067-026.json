@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:26": {
+    "id": 5267
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : قل إنما العلم عند الله وإنما أنا نذير مبينقوله تعالى : قل إنما العلم عند الله أي قل لهم يا محمد علم وقت قيام الساعة عند الله فلا يعلمه غيره . نظيره : قل إنما علمها عند ربي . الآية .وإنما أنا نذير مبين أي مخوف ومعلم لكم ."
+ }
+}

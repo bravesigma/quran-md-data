@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:25": {
+    "id": 5266
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال مخبرا عن الكفار المنكرين للمعاد المستبعدين وقوعه : <span class=\"arabic qpc-hafs\">( ويقولون متى هذا الوعد إن كنتم صادقين )</span> أي : متى يقع هذا الذي تخبرنا بكونه من الاجتماع بعد هذا التفرق ؟</p>"
+ }
+}

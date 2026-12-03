@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:24": {
+    "id": 5265
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قل هو الذي ذرأكم في الأرض )</span> أي : بثكم ونشركم في أقطار الأرض وأرجائها ، مع اختلاف ألسنتكم في لغاتكم وألوانكم ، وحلاكم وأشكالكم وصوركم ، <span class=\"arabic qpc-hafs\">( وإليه تحشرون )</span> أي : تجمعون بعد هذا التفرق والشتات ، يجمعكم كما فرقكم ويعيدكم كما بدأكم .</p>"
+ }
+}

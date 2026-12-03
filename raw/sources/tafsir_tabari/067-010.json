@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "67:10": {
+    "id": 5251
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله تعالى :  وَقَالُوا لَوْ كُنَّا نَسْمَعُ أَوْ نَعْقِلُ مَا كُنَّا فِي أَصْحَابِ السَّعِيرِ <span class=\"arabic qpc-hafs green\">(10)</span> فَاعْتَرَفُوا بِذَنْبِهِمْ فَسُحْقًا لأَصْحَابِ السَّعِيرِ <span class=\"arabic qpc-hafs green\">(11)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: وقال الفوج الذي ألقي في النار للخزنة: <span class=\"arabic qpc-hafs green\">(لَوْ كُنَّا )</span> في الدنيا<span class=\"arabic qpc-hafs green\">(نَسْمَعُ أَوْ نَعْقِلُ )</span> من النذر ما جاءونا به من النصيحة، أو نعقل عنهم ما كانوا يدعوننا إليه <span class=\"arabic qpc-hafs green\">(مَا كُنَّا )</span> اليوم <span class=\"arabic qpc-hafs green\">(فِي أَصْحَابِ السَّعِيرِ )</span> يعني: أهل النار.</p>"
+ }
+}
