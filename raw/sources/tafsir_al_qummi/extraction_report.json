@@ -138,8 +138,8 @@
      "emit": true,
      "method": "ns",
      "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
-     "segment_chars": 342,
-     "sha256": "dbfffc06503927004e1f404f6378633b838222884b04f204820035d5d1724086"
+     "segment_chars": 7,
+     "sha256": "f44b3beb9071963a9a08085c68b4ea380d8325055ea39817bed6fc0aba85e215"
     },
     {
      "ref": "2:9",
@@ -1868,17 +1868,17 @@
      "emit": true,
      "method": "ns",
      "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
-     "segment_chars": 185,
-     "sha256": "ab37d319674ecbd7435bf6b6839500feeea4db108d5e26a57870aa00c71bc9e5"
+     "segment_chars": 45,
+     "sha256": "49a6501b62d9adb1a6ddef752529391f6e2503ce0ca38806944eb9e5ab804a36"
     },
     {
      "ref": "55:27",
-     "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "anchored": true,
+     "emit": true,
+     "method": "short_run",
+     "flag": "multi-word short-run anchor: 11+ folded chars, >=3 verse words, single occurrence in the surah substrate (quote verbatim from substrate)",
+     "segment_chars": 139,
+     "sha256": "07cc0ab5952573077c53606e6551138eb02633455f1145fa50ddee086e92959e"
     },
     {
      "ref": "55:28",
@@ -1985,8 +1985,8 @@
      "emit": true,
      "method": "loose",
      "flag": "anchor matched with hamza-loose folding (edition orthography divergence; quote verbatim from substrate)",
-     "segment_chars": 470,
-     "sha256": "0485550c274731e642343c6e4094dc689b9fb44c7b80570620f29f7587d28ad9"
+     "segment_chars": 321,
+     "sha256": "f2986e9c49b054f55df2d27c5180ed3ac8fce369c6e7644a21e5bae27c31f229"
     },
     {
      "ref": "55:40",
@@ -2017,12 +2017,12 @@
     },
     {
      "ref": "55:43",
-     "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "anchored": true,
+     "emit": true,
+     "method": "short_run",
+     "flag": "multi-word short-run anchor: 11+ folded chars, >=3 verse words, single occurrence in the surah substrate (quote verbatim from substrate)",
+     "segment_chars": 149,
+     "sha256": "7526a3e7200c5c3b584c4619e7b6131e99bcf82b499766320f02b50e5a06b5ad"
     },
     {
      "ref": "55:44",
@@ -3016,15 +3016,15 @@
   },
   "2:343": {
    "sha256": "0b2c3e769671c2222e35bbf41fa1725fe21fecc30704d16f633f082ea1cc7936",
-   "bytes": 38029
+   "bytes": 37421
   },
   "2:344": {
    "sha256": "9bb1eca538d4147e0d4f2cc379d78226b5f50a58e5504a3fb4eb101c61506228",
-   "bytes": 37990
+   "bytes": 37382
   },
   "2:345": {
    "sha256": "32545db0c92ee92e1e2552a6d1085a61e06f4fd44284ec4025b0d5448d1cb110",
-   "bytes": 37980
+   "bytes": 37372
   },
   "2:361": {
    "sha256": "c5fe6c9613a9f25f951943660d5849bc6352ba9da89533b4233d5fea7a8f13ac",

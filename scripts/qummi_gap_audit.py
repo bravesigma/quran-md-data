@@ -85,7 +85,11 @@ def main():
             continue
         text = fq.html_to_text(pf.read_text(encoding="utf-8", errors="replace"))
         for pc in fq.parse_toc(text, vol):
-            pericopes[(pc["surah"], pc["a"], pc["b"])] = pc["page"]
+            # keep the pericope's OWN volume: page numbers alone are ambiguous
+            # (vol 1 runs 1-396, vol 2 runs 1-452, so e.g. p.343 exists in
+            # both ranges; thresholding on the page number once mislabeled
+            # Qummi 2:343/2:345/2:378 as vol-1 pages and failed the audit).
+            pericopes[(pc["surah"], pc["a"], pc["b"])] = (pc["page"], pc["vol"])
 
     cu = [json.loads(l) for l in (ROOT / "data/commentary_units.jsonl").open(encoding="utf-8") if l.strip()]
     covered = span_covered(cu)
@@ -97,14 +101,13 @@ def main():
     cat_a, cat_b, cat_c = [], [], []
     for v in missing:
         s, a = map(int, v.split(":"))
-        cands = [(k, pg) for k, pg in pericopes.items() if k[0] == s and k[1] <= a <= k[2]]
+        cands = [(k, pvol) for k, pvol in pericopes.items() if k[0] == s and k[1] <= a <= k[2]]
         if not cands:
             cat_c.append(v)
             continue
         uncovered = []
-        for (k, pg) in cands:
-            vol = 1 if pg <= fq.VOL_PAGES[1][1] else 2
-            pf = f"{vol}_{pg:03d}.html"
+        for (k, (pg, pvol)) in cands:
+            pf = f"{pvol}_{pg:03d}.html"
             if pf not in cached_pages:
                 uncovered.append({"verse": v, "pericope": list(k), "page": pg, "file": pf})
         cat_a.extend(uncovered)

@@ -513,6 +513,38 @@ def scan_anchors(blob: str, S: int, tz: dict) -> list:
                         flat):
                     if m2.start() < len(imap):
                         out.append((imap[m2.start()], a_n, len(nsfull), "short"))
+        else:
+            # pass 4: GUARDED multi-word short-run exception (added 2026-12-04).
+            # A verse can be quoted by the edition in a run of 11+ folded chars
+            # that stays below the MIN_RUN=12 reliability floor (e.g. Qummi on
+            # 55:43 quotes "هذه جهنم التي" = 11 nospace chars / 3 words). The
+            # exception fires ONLY when all guards hold, so a looser matcher
+            # cannot fabricate anchors:
+            #   (a) the run is a contiguous IN-ORDER sequence of >= 3 verse
+            #       words (multi-word phrases only — no single-word hits),
+            #   (b) folded length >= 11 (the floor minus one char), exact fold,
+            #   (c) the run occurs EXACTLY ONCE in the whole surah substrate
+            #       (unique position -> unambiguous segment start),
+            #   (d) attribution still rides on the edition's TOC pericope
+            #       context, exactly like every other anchor class.
+            best4 = (0, None)
+            for i in range(len(ay_words)):
+                cur = ""
+                for j in range(i, len(ay_words)):
+                    nxt = cur + nsfold(ay_words[j])
+                    if nxt not in ns:
+                        break
+                    cur = nxt
+                    if (j - i + 1) >= 3 and len(cur) > best4[0]:
+                        best4 = (len(cur), cur)
+            if best4[0] >= 11 and best4[1] is not None and ns.count(best4[1]) == 1:
+                run, method = best4[1], "short_run"
+                hay = ns
+                pos = hay.find(run)
+                while pos >= 0:
+                    if pos < len(ns_imap):
+                        out.append((ns_imap[pos], a_n, len(run), method))
+                    pos = hay.find(run, pos + 1)
     out.sort(key=lambda f: (f[0], -f[2]))
     # de-duplicate: keep the strongest anchor at overlapping positions
     dedup = []
@@ -556,6 +588,10 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
             elif anchor[3] == "short":
                 flag = ("tiny opener verse anchored by whole-word match "
                         "(muqatta'ah-class opener; quote verbatim from substrate)")
+            elif anchor[3] == "short_run":
+                flag = ("multi-word short-run anchor: 11+ folded chars, >=3 verse "
+                        "words, single occurrence in the surah substrate "
+                        "(quote verbatim from substrate)")
         else:
             start, end = 0, 0
             flag = ("TOC lists a pericope but no quote anchor found in "

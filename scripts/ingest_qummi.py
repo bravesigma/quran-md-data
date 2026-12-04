@@ -50,6 +50,9 @@ METHOD_FLAG = {
               "orthography divergence; quote verbatim from substrate)"),
     "short": ("tiny opener verse anchored by whole-word match (muqatta'ah-"
               "class opener; quote verbatim from substrate)"),
+    "short_run": ("multi-word short-run anchor: 11+ folded chars, >=3 verse "
+                  "words, single occurrence in the surah substrate; quote "
+                  "verbatim from substrate"),
 }
 
 

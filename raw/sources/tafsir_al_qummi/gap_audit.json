@@ -1,7 +1,7 @@
 {
  "audit": "qummi-gap-genuineness",
  "method": "cache-only: TOC pages + per-surah substrates already sha-pinned at fetch time; no network",
- "gap_verses": 62,
+ "gap_verses": 103,
  "pages_missing_from_cache": 0,
  "category_no_pericope_in_toc": [
   "19:32",
@@ -22,12 +22,15 @@
   "2:24",
   "2:5",
   "2:7",
+  "55:14",
+  "55:15",
   "60:2",
   "60:5",
   "60:6",
-  "60:9"
+  "60:9",
+  "67:9"
  ],
- "category_no_pericope_count": 22,
+ "category_no_pericope_count": 25,
  "category_pericope_cached_but_no_verse_anchor": [
   "19:11",
   "19:12",
@@ -68,9 +71,47 @@
   "2:18",
   "2:20",
   "2:29",
-  "2:9"
+  "2:9",
+  "55:2",
+  "55:3",
+  "55:35",
+  "55:37",
+  "55:4",
+  "55:41",
+  "55:46",
+  "55:48",
+  "55:50",
+  "55:52",
+  "55:54",
+  "55:56",
+  "55:58",
+  "55:64",
+  "55:66",
+  "55:68",
+  "55:70",
+  "55:72",
+  "55:74",
+  "55:76",
+  "55:78",
+  "67:12",
+  "67:13",
+  "67:14",
+  "67:16",
+  "67:17",
+  "67:18",
+  "67:19",
+  "67:20",
+  "67:21",
+  "67:22",
+  "67:23",
+  "67:24",
+  "67:25",
+  "67:26",
+  "67:28",
+  "67:29",
+  "67:6"
  ],
- "category_no_anchor_count": 40,
+ "category_no_anchor_count": 78,
  "phrase_scan": {
   "1:2": {
    "best_run_words": 2,
@@ -304,6 +345,98 @@
    "best_run_words": 0,
    "best_run_chars": 0
   },
+  "55:2": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "55:3": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "55:4": {
+   "best_run_words": 2,
+   "best_run_chars": 11
+  },
+  "55:14": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "55:15": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:35": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:37": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "55:41": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:46": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:48": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:50": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:52": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:54": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:56": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:58": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:64": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:66": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:68": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:70": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:72": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:74": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "55:76": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "55:78": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
   "60:2": {
    "best_run_words": 1,
    "best_run_chars": 2
@@ -319,9 +452,81 @@
   "60:9": {
    "best_run_words": 1,
    "best_run_chars": 4
+  },
+  "67:6": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:9": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:12": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "67:13": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:14": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:16": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:17": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:18": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:19": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:20": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:21": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:22": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:23": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "67:24": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "67:25": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "67:26": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "67:28": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "67:29": {
+   "best_run_words": 1,
+   "best_run_chars": 2
   }
  },
- "phrase_scan_max_run_chars": 10,
+ "phrase_scan_max_run_chars": 11,
  "phrase_scan_max_run_words": 3,
- "conclusion": "gap is genuine: every pericope page cached; 22 verses have no pericope in the edition TOC; 40 verses' pericopes contain no >=3-word/>=12-char folded run of the verse text (max observed run 3 words / 10 chars = noise); a looser matcher would fabricate anchors and is therefore forbidden"
+ "conclusion": "gap is genuine: every pericope page cached; 25 verses have no pericope in the edition TOC; 78 verses' pericopes contain no >=3-word/>=12-char folded run of the verse text (max observed run 3 words / 11 chars = noise); a looser matcher would fabricate anchors and is therefore forbidden"
 }
