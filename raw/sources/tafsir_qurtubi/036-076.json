@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:76": {
+    "id": 3781
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "فلا يحزنك قولهم هذه اللغة الفصيحة . ومن العرب من يقول : يحزنك . والمراد تسلية نبيه عليه السلام ، أي : لا يحزنك قولهم شاعر ساحر . وتم الكلام . إنا نعلم ما يسرون وما يعلنون من القول والعمل وما يظهرون فنجازيهم بذلك ."
+ }
+}

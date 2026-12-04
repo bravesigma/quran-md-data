@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "36:79",
+  "surah_number": 36,
+  "ayah_number": 79,
+  "surah_name_en": "Ya-Sin",
+  "surah_name_ar": "يس",
+  "page": 445,
+  "revelation_type": "Meccan",
+  "revelation_order": 36,
+  "arabic_text": "قُلْ يُحْيِيهَا ٱلَّذِىٓ أَنشَأَهَآ أَوَّلَ مَرَّةٍ ۖ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ",
+  "translations": {
+    "sahih_international": "Say, \"He will give them life who produced them the first time; and He is, of all creation, Knowing.\"",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ]
+}

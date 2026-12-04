@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:45": {
+    "id": 3750
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عن تمادي المشركين في غيهم وضلالهم ، وعدم اكتراثهم بذنوبهم التي أسلفوها ،<span class=\"blue\"> وما هم يستقبلون بين أيديهم يوم القيامة :</span> <span class=\"arabic qpc-hafs\">( وإذا قيل لهم اتقوا ما بين أيديكم وما خلفكم )</span> قال مجاهد : من الذنوب . وقال غيره بالعكس ، <span class=\"arabic qpc-hafs\">( لعلكم ترحمون )</span> أي : لعل الله باتقائكم ذلك يرحمكم ويؤمنكم من عذابه .<span class=\"blue\"> وتقدير كلامه :</span> أنهم لا يجيبون إلى ذلك ويعرضون عنه .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:14": {
+    "id": 3719
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إذ أرسلنا إليهم اثنين فكذبوهما )</span> أي : بادروهما بالتكذيب ، <span class=\"arabic qpc-hafs\">( فعززنا بثالث )</span> أي : قويناهما وشددنا أزرهما برسول ثالث .</p><p lang=\"ar\" class=\"ar \">قال ابن جريج ، عن وهب بن سليمان ،<span class=\"blue\"> عن شعيب الجبائي قال :</span> كان اسم الرسولين الأولين شمعون ويوحنا ، واسم الثالث بولص ، والقرية أنطاكية .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:61": {
+    "id": 3766
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ولهذا قال : <span class=\"arabic qpc-hafs\">( وأن اعبدوني هذا صراط مستقيم )</span> أي : قد أمرتكم في دار الدنيا بعصيان الشيطان ، وأمرتكم بعبادتي ، وهذا هو الصراط المستقيم ،<span class=\"blue\"> فسلكتم غير ذلك واتبعتم الشيطان فيما أمركم به ; ولهذا قال :</span></p>"
+ }
+}

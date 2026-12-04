@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:11": {
+    "id": 3716
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : إنما تنذر من اتبع الذكر يعني القرآن ، وعمل به . وخشي الرحمن بالغيب [ ص: 13 ] أي : ما غاب من عذابه وناره ، قاله قتادة . وقيل : أي : يخشاه في مغيبه عن أبصار الناس وانفراده بنفسه . فبشره بمغفرة : أي لذنبه ، وأجر كريم : أي الجنة ."
+ }
+}

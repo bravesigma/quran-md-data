@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:23": {
+    "id": 3728
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أأتخذ من دونه آلهة ) ؟ استفهام إنكار وتوبيخ وتقريع ، <span class=\"arabic qpc-hafs\">( إن يردن الرحمن بضر لا تغن عني شفاعتهم شيئا ولا ينقذون )</span> أي : هذه الآلهة التي تعبدونها من دونه لا يملكون من الأمر شيئا . فإن الله لو أرادني بسوء ، <span class=\"arabic qpc-hafs\">( فلا كاشف له إلا هو )</span> <span class=\"reference brown\">[ يونس : 107 ]</span> وهذه الأصنام لا تملك دفع ذلك ولا منعه ، ولا ينقذونني مما أنا فيه ،</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:21": {
+    "id": 3726
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( اتَّبِعُوا مَنْ لا يَسْأَلُكُمْ أَجْرًا وَهُمْ مُهْتَدُونَ )</span> أي: لا يسألونكم أموالكم على ما جاءوكم به من الهدى، وهم لكم ناصحون، فاتبعوهم تهتدوا بهداهم . وقوله <span class=\"arabic qpc-hafs green\">( وَهُمْ مُهْتَدُونَ )</span> يقول: وهم على استقامة من طريق الحق، فاهتدوا أيها القوم بهداهم.</p>"
+ }
+}

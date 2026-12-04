@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:74": {
+    "id": 3779
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : واتخذوا من دون الله آلهة أي : قد رأوا هذه الآيات من قدرتنا ، ثم اتخذوا من دوننا آلهة لا قدرة لها على فعل . لعلهم ينصرون أي : لما يرجون من نصرتها لهم إن نزل بهم عذاب . ومن العرب من يقول : لعله أن يفعل ."
+ }
+}

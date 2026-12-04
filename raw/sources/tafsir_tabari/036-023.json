@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:23": {
+    "id": 3728
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( أَأَتَّخِذُ مِنْ دُونِهِ آلِهَةً )</span> يقول: أأعبد من دون الله آلهة، يعني معبودًا سواه <span class=\"arabic qpc-hafs green\">( إِنْ يُرِدْنِ الرَّحْمَنُ بِضُرٍّ )</span> يقول: إذ مسني الرحمن بضر وشدة <span class=\"arabic qpc-hafs green\">( لا تُغْنِ عَنِّي شَفَاعَتُهُمْ شَيْئًا )</span> يقول: لا تغني عني شيئًا بكونها إليَّ شفعاء، ولا تقدر على رفع ذلك الضر عني <span class=\"arabic qpc-hafs green\">( وَلا يُنْقِذُونِ )</span> يقول: ولا يخلصوني من ذلك الضر إذا مسني.</p>"
+ }
+}

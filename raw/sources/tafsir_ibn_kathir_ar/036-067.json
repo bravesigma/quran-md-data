@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:67": {
+    "id": 3772
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( ولو نشاء لمسخناهم على مكانتهم )</span> قال العوفي عن ابن عباس : أهلكناهم .</p><p>وقال السدي : يعني : لغيرنا خلقهم .</p><p>وقال أبو صالح : لجعلناهم حجارة .</p><p>وقال الحسن البصري ،<span class=\"blue\"> وقتادة :</span> لأقعدهم على أرجلهم .</p><p lang=\"ar\" class=\"ar \">ولهذا قال تعالى : <span class=\"arabic qpc-hafs\">( فما استطاعوا مضيا )</span> أي : إلى أمام ، <span class=\"arabic qpc-hafs\">( ولا يرجعون )</span> أي : إلى وراء ، بل يلزمون حالا واحدا ، لا يتقدمون ولا يتأخرون .</p>"
+ }
+}

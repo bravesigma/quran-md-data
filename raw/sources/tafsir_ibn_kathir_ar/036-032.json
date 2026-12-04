@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:32": {
+    "id": 3737
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وإن كل لما جميع لدينا محضرون )</span> أي : وإن جميع الأمم الماضية والآتية ستحضر للحساب يوم القيام بين يدي الله ، عز وجل ، فيجازيهم بأعمالهم كلها خيرها وشرها ،<span class=\"blue\"> ومعنى هذه كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( وإن كلا لما ليوفينهم ربك أعمالهم )</span> <span class=\"reference brown\">[ هود : 111 ]</span> .</p><p lang=\"ar\" class=\"ar \">وقد اختلف القراء في أداء هذا الحرف ; فمنهم من قرأ : <span class=\"red\">\" وإن كل لما \"</span> بالتخفيف ، فعنده أن <span class=\"red\">\" إن \"</span> للإثبات ، ومنهم من شدد <span class=\"red\">\" لما \"</span> ، وجعل <span class=\"red\">\" إن \"</span> نافية ، و <span class=\"red\">\" لما \"</span> بمعنى <span class=\"red\">\" إلا \"</span> تقديره : وما كل إلا جميع لدينا محضرون ، ومعنى القراءتين واحد ، والله أعلم .</p>"
+ }
+}

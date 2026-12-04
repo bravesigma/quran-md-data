@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:6": {
+    "id": 3711
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله تعالى : <span class=\"arabic qpc-hafs\">( لتنذر قوما ما أنذر آباؤهم فهم غافلون )</span> يعني بهم العرب ; فإنه ما أتاهم من نذير من قبله . وذكرهم وحدهم لا ينفي من عداهم <span class=\"reference brown\">[ كما زعمه بعض النصارى ]</span> ، كما أن ذكر بعض الأفراد لا ينفي العموم . وقد تقدم ذكر الآيات والأحاديث المتواترة في عموم بعثته ، صلوات الله وسلامه عليه ،<span class=\"blue\"> عند قوله تعالى :</span> <span class=\"arabic qpc-hafs\">( قل يا أيها الناس إني رسول الله إليكم جميعا )</span> <span class=\"reference brown\">[ الأعراف : 158 ]</span> .</p>"
+ }
+}

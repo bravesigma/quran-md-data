@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:43": {
+    "id": 3748
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( وَإِنْ نَشَأْ نُغْرِقْهُمْ فَلا صَرِيخَ لَهُمْ )</span> يقول تعالى ذكره: وإن نشأ نغرق هؤلاء المشركين إذا ركبوا الفُلك في البحر <span class=\"arabic qpc-hafs green\">( فَلا صَرِيخَ لَهُمْ )</span> يقول: فلا مُغِيث لهم إذا نحن غرّقناهم يُغِيثهم، فينجيهم من الغرق.</p><p lang=\"ar\" class=\"ar \">كما حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وَإِنْ نَشَأْ نُغْرِقْهُمْ فَلا صَرِيخَ لَهُمْ )</span> أي: لا مُغِيث</p><p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( وَلا هُمْ يُنْقَذُونَ )</span> يقول: ولا هو ينقذهم من الغرق شيء إن نحن أغرقناهم في البحر، إلا أن ننقذهم نحن رحمة منا لهم، فننجيهم منه.</p>"
+ }
+}

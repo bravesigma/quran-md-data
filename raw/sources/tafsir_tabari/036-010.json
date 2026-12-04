@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:10": {
+    "id": 3715
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  وَسَوَاءٌ عَلَيْهِمْ أَأَنْذَرْتَهُمْ أَمْ لَمْ تُنْذِرْهُمْ لا يُؤْمِنُونَ <span class=\"arabic qpc-hafs green\">(10)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: وسواء يا محمد على هؤلاء الذين حق عليهم القول، أي الأمرين كان منك إليهم ؛ الإنذار، أو ترك الإنذار، فإنهم لا يؤمنون ؛ لأن الله قد حكم عليهم بذلك.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:17": {
+    "id": 3722
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( وَمَا عَلَيْنَا إِلا الْبَلاغُ الْمُبِينُ )</span> يقول: وما علينا إلا أن نبلغكم رسالة الله التي أرسلنا بها إليكم بلاغًا يبين لكم أنَّا أبلغناكموها، فإن قبلتموها فحظ أنفسكم تصيبون، وإن لم تقبلوها فقد أدينا ما علينا، والله ولي الحكم فيه.</p>"
+ }
+}

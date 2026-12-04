@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:79": {
+    "id": 3784
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول الله لنبيه محمد صَلَّى الله عَلَيْهِ وَسَلَّم <span class=\"arabic qpc-hafs green\">( قُلْ)</span> لهذا المشرك القائل لك: من يُحيي العظام وهي رميم <span class=\"arabic qpc-hafs green\">( يُحْيِيهَا الَّذِي أَنْشَأَهَا أَوَّلَ مَرَّةٍ )</span> يقول: يحييها الذي ابتدع خلْقها أول مرة ولم تكن شيئا<span class=\"arabic qpc-hafs green\">( وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ )</span> يقول: وهو بجميع خلقه ذو علم كيف يميت، وكيف يحيي، وكيف يبدىء، وكيف يعيد، لا يخفي عليه شيء من أمر خلقه.</p>"
+ }
+}

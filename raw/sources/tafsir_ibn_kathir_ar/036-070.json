@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:70": {
+    "id": 3775
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( لينذر من كان حيا )</span> أي : لينذر هذا القرآن البين كل حي على وجه الأرض ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( لأنذركم به ومن بلغ )</span> <span class=\"reference brown\">[ الأنعام : 19 ]</span> ،<span class=\"blue\"> وقال :</span> <span class=\"arabic qpc-hafs\">( ومن يكفر به من الأحزاب فالنار موعده )</span> <span class=\"reference brown\">[ هود : 17 ]</span> . وإنما ينتفع بنذارته من هو حي القلب ، مستنير البصيرة ،<span class=\"blue\"> كما قال قتادة :</span> حي القلب ، حي البصر .<span class=\"blue\"> وقال الضحاك :</span> يعني : عاقلا <span class=\"arabic qpc-hafs\">( ويحق القول على الكافرين )</span> أي : هو رحمة للمؤمن ، وحجة على الكافر .</p>"
+ }
+}

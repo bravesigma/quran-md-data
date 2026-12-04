@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:83": {
+    "id": 3788
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( فَسُبْحَانَ الَّذِي بِيَدِهِ مَلَكُوتُ كُلِّ شَيْءٍ )</span> يقول تعالى ذكره: فتنـزيه الذي بيده ملك كل شيء وخزائنه. وقوله <span class=\"arabic qpc-hafs green\">( وَإِلَيْهِ تُرْجَعُونَ )</span> يقول: وإليه تردون وتصيرون بعد مماتكم.</p><p>آخر تفسير سورة يس</p>"
+ }
+}

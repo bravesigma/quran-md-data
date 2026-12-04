@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:30": {
+    "id": 3735
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس في قوله :</span> <span class=\"arabic qpc-hafs\">( ياحسرة على العباد )</span> أي : يا ويل العباد .</p><p lang=\"ar\" class=\"ar \">وقال قتادة : <span class=\"arabic qpc-hafs\">( ياحسرة على العباد )</span> : أي يا حسرة العباد على أنفسها ، على ما ضيعت من أمر الله ، فرطت في جنب الله .<span class=\"blue\"> قال :</span> وفي بعض القراءة : <span class=\"red\">\" يا حسرة العباد على أنفسها \"</span> .</p><p lang=\"ar\" class=\"ar \">ومعنى هذا : يا حسرتهم وندامتهم يوم القيامة إذا عاينوا العذاب ، كيف كذبوا رسل الله ، وخالفوا أمر الله ، فإنهم كانوا في الدار الدنيا المكذبون منهم .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ما يأتيهم من رسول إلا كانوا به يستهزئون )</span> أي : يكذبونه ويستهزئون به ، ويجحدون ما أرسل به من الحق .</p>"
+ }
+}

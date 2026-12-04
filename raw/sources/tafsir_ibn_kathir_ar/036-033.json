@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:33": {
+    "id": 3738
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : <span class=\"arabic qpc-hafs\">( وآية لهم )</span> أي : دلالة لهم على وجود الصانع وقدرته التامة وإحيائه الموتى <span class=\"arabic qpc-hafs\">( الأرض الميتة )</span> أي : إذا كانت ميتة هامدة لا شيء فيها من النبات ، فإذا أنزل الله عليها الماء اهتزت وربت ،<span class=\"blue\"> وأنبتت من كل زوج بهيج ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( أحييناها وأخرجنا منها حبا فمنه يأكلون )</span> أي : جعلناه رزقا لهم ولأنعامهم</p>"
+ }
+}

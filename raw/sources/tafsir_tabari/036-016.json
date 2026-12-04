@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:16": {
+    "id": 3721
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( قَالُوا رَبُّنَا يَعْلَمُ إِنَّا إِلَيْكُمْ لَمُرْسَلُونَ )</span> يقول: قال الرسل: ربنا يعلم إنَّا إليكم لمرسلون فيما دعوناكم إليه، وإنَّا لصادقون</p>"
+ }
+}

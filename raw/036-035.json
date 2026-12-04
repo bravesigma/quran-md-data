@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "36:35",
+  "surah_number": 36,
+  "ayah_number": 35,
+  "surah_name_en": "Ya-Sin",
+  "surah_name_ar": "يس",
+  "page": 442,
+  "revelation_type": "Meccan",
+  "revelation_order": 36,
+  "arabic_text": "لِيَأْكُلُوا۟ مِن ثَمَرِهِۦ وَمَا عَمِلَتْهُ أَيْدِيهِمْ ۖ أَفَلَا يَشْكُرُونَ",
+  "translations": {
+    "sahih_international": "That they may eat of His fruit.<sup foot_note=197161>1</sup> And their hands have not produced it,<sup foot_note=197160>2</sup> so will they not be grateful?",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ]
+}

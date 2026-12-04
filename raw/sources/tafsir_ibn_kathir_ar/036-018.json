@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:18": {
+    "id": 3723
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>فعند ذلك قال لهم أهل القرية : <span class=\"arabic qpc-hafs\">( إنا تطيرنا بكم )</span> أي : لم نر على وجوهكم خيرا في عيشنا .</p><p>وقال قتادة : يقولون إن أصابنا شر فإنما هو من أجلكم .</p><p>وقال مجاهد : يقولون : لم يدخل مثلكم إلى قرية إلا عذب أهلها .</p><p><span class=\"arabic qpc-hafs\">( لئن لم تنتهوا لنرجمنكم )</span> : قال قتادة : بالحجارة .<span class=\"blue\"> وقال مجاهد :</span> بالشتم .</p><p><span class=\"arabic qpc-hafs\">( وليمسنكم منا عذاب أليم )</span> أي : عقوبة شديدة .</p>"
+ }
+}

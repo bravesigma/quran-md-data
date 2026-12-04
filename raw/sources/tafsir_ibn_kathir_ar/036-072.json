@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:72": {
+    "id": 3777
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فمنها ركوبهم ومنها يأكلون )</span> أي : منها ما يركبون في الأسفار ، ويحملون عليه الأثقال ، إلى سائر الجهات والأقطار . <span class=\"arabic qpc-hafs\">( ومنها يأكلون )</span> إذا شاءوا نحروا واجتزروا .</p>"
+ }
+}

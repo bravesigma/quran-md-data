@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:64": {
+    "id": 3769
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( اصلوها اليوم بما كنتم تكفرون )</span> ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( يوم يدعون إلى نار جهنم دعا هذه النار التي كنتم بها تكذبون أفسحر هذا أم أنتم لا تبصرون )</span> <span class=\"reference brown\">[ الطور : 13 - 15 ]</span> .</p>"
+ }
+}

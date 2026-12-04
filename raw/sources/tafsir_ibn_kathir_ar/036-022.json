@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:22": {
+    "id": 3727
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وما لي لا أعبد الذي فطرني )</span> أي : وما يمنعني من إخلاص العبادة للذي خلقني وحده لا شريك له ، <span class=\"arabic qpc-hafs\">( وإليه ترجعون )</span> أي : يوم المعاد ، فيجازيكم على أعمالكم ، إن خيرا فخير ، وإن شرا فشر .</p>"
+ }
+}

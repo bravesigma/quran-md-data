@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:4": {
+    "id": 3709
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله <span class=\"arabic qpc-hafs green\">( عَلَى صِرَاطٍ مُسْتَقِيمٍ )</span> يقول: على طريق لا اعوجاج فيه من الهدى وهو الإسلام.</p><p lang=\"ar\" class=\"ar \">كما حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( عَلَى صِرَاطٍ مُسْتَقِيمٍ )</span> : أي على الإسلام .</p><p lang=\"ar\" class=\"ar \">وفي قوله <span class=\"arabic qpc-hafs green\">( عَلَى صِرَاطٍ مُسْتَقِيمٍ )</span> وجهان؛<span class=\"blue\"> أحدهما:</span> أن يكون معناه: إنك لمن المرسلين على استقامة من الحق، فيكون حينئذٍ <span class=\"red\">\" على \"</span> من قوله <span class=\"arabic qpc-hafs green\">( عَلَى صِرَاطٍ مُسْتَقِيمٍ )</span> من صلة الإرسال. والآخر أن يكون خبرًا مبتدأ،<span class=\"blue\"> كأنه قيل:</span> إنك لمن المرسلين، إنك على صراط مستقيم.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:74": {
+    "id": 3779
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى منكرا على المشركين في اتخاذهم الأنداد آلهة مع الله ، يبتغون بذلك أن تنصرهم تلك الآلهة وترزقهم وتقربهم إلى الله زلفى .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:71": {
+    "id": 3776
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يذكر تعالى ما أنعم به على خلقه من هذه الأنعام التي سخرها لهم ، <span class=\"arabic qpc-hafs\">( فهم لها مالكون )</span> : قال قتادة : مطيقون أي : جعلهم يقهرونها وهي ذليلة لهم ، لا تمتنع منهم ، بل لو جاء صغير إلى بعير لأناخه ، ولو شاء لأقامه وساقه ، وذاك ذليل منقاد معه . وكذا لو كان القطار مائة بعير أو أكثر ، لسار الجميع بسير صغير .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:24": {
+    "id": 3729
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( إِنِّي إِذًا لَفِي ضَلالٍ مُبِينٍ )</span> يقول إني إن اتخذت من دون الله آلهة هذه صفتها<span class=\"arabic qpc-hafs green\">( إِذًا لَفِي ضَلالٍ مُبِينٍ )</span> لمن تأمله، جوره عن سبيل الحق.</p>"
+ }
+}

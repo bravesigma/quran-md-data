@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:51": {
+    "id": 3756
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">هذه هي النفخة الثالثة ،<span class=\"blue\"> وهي نفخة البعث والنشور للقيام من الأجداث والقبور ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( فإذا هم من الأجداث إلى ربهم ينسلون )</span> والنسلان هو : المشي السريع ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( يوم يخرجون من الأجداث سراعا كأنهم إلى نصب يوفضون )</span> <span class=\"reference brown\">[ المعارج : 43 ]</span> .</p>"
+ }
+}

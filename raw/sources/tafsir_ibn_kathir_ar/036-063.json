@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:63": {
+    "id": 3768
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقال للكفرة من بني آدم يوم القيامة ،<span class=\"blue\"> وقد برزت الجحيم لهم تقريعا وتوبيخا :</span> <span class=\"arabic qpc-hafs\">( هذه جهنم التي كنتم توعدون )</span> أي : هذه التي حذرتكم الرسل فكذبتموهم ،</p>"
+ }
+}

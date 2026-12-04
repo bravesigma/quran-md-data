@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:11": {
+    "id": 3716
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( إنما تنذر من اتبع الذكر )</span> أي : إنما ينتفع بإنذارك المؤمنون الذين يتبعون الذكر ، وهو القرآن العظيم ، <span class=\"arabic qpc-hafs\">( وخشي الرحمن )</span> أي : حيث لا يراه أحد إلا الله ، يعلم أن الله مطلع عليه ، وعالم بما يفعله ، <span class=\"arabic qpc-hafs\">( فبشره بمغفرة )</span> أي : لذنوبه ، <span class=\"arabic qpc-hafs\">( وأجر كريم )</span> أي : كبير واسع حسن جميل ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( إن الذين يخشون ربهم بالغيب لهم مغفرة وأجر كبير )</span> <span class=\"reference brown\">[ الملك : 12 ]</span> .</p>"
+ }
+}

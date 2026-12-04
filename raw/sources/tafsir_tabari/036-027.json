@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:27": {
+    "id": 3732
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">حدثنا ابن بشار،<span class=\"blue\"> قال:</span> ثنا يحيى، عن سفيان، عن عاصم الأحول، عن أبي مجلز، في قوله <span class=\"arabic qpc-hafs green\">( بِمَا غَفَرَ لِي رَبِّي )</span> قال إيماني بربي، وتصديقي رسله، والله أعلم .   &amp;; 20-510 &amp;;</p>"
+ }
+}

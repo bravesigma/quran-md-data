@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:43": {
+    "id": 3748
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وإن نشأ نغرقهم )</span> يعني : الذين في السفن ، <span class=\"arabic qpc-hafs\">( فلا صريخ لهم )</span> أي : فلا مغيث لهم مما هم فيه ، <span class=\"arabic qpc-hafs\">( ولا هم ينقذون )</span> أي : مما أصابهم .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:73": {
+    "id": 3778
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ولهم فيها منافع )</span> أي : من أصوافها وأوبارها وأشعارها أثاثا ومتاعا إلى حين ، <span class=\"arabic qpc-hafs\">( ومشارب )</span> أي : من ألبانها وأبوالها لمن يتداوى ، ونحو ذلك . <span class=\"arabic qpc-hafs\">( أفلا يشكرون )</span> ؟<span class=\"blue\"> أي :</span> أفلا يوحدون خالق ذلك ومسخره ، ولا يشركون به غيره ؟</p>"
+ }
+}

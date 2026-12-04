@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:63": {
+    "id": 3768
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( هَذِهِ جَهَنَّمُ الَّتِي كُنْتُمْ تُوعَدُونَ )</span> يقول: هذه جهنم التي كنتم توعدون بها في الدنيا على كفركم بالله، وتكذيبكم رسله، فكنتم بها تكذبون.<span class=\"blue\"> وقيل:</span> إن جهنم أول باب من أبواب النار.</p>"
+ }
+}

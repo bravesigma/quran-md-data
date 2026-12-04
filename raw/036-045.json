@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "36:45",
+  "surah_number": 36,
+  "ayah_number": 45,
+  "surah_name_en": "Ya-Sin",
+  "surah_name_ar": "يس",
+  "page": 443,
+  "revelation_type": "Meccan",
+  "revelation_order": 36,
+  "arabic_text": "وَإِذَا قِيلَ لَهُمُ ٱتَّقُوا۟ مَا بَيْنَ أَيْدِيكُمْ وَمَا خَلْفَكُمْ لَعَلَّكُمْ تُرْحَمُونَ",
+  "translations": {
+    "sahih_international": "But when it is said to them, \"Beware of what is before you and what is behind you;<sup foot_note=197166>1</sup> perhaps you will receive mercy...\"<sup foot_note=197165>2</sup>",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:60": {
+    "id": 3765
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : ألم أعهد إليكم يا بني آدم أن لا تعبدوا الشيطان إنه لكم عدو مبينقوله تعالى : ألم أعهد إليكم يا بني آدم العهد هنا بمعنى الوصية ، أي : ألم أوصكم وأبلغكم على ألسنة الرسل \" أن لا تعبدوا الشيطان \" أي لا تطيعوه في معصيتي . قال الكسائي : لا للنهي ."
+ }
+}

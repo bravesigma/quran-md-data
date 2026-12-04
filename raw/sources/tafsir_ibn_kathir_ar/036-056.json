@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:56": {
+    "id": 3761
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( هم وأزواجهم )</span> قال مجاهد : وحلائلهم <span class=\"arabic qpc-hafs\">( في ظلال )</span> أي : في ظلال الأشجار <span class=\"arabic qpc-hafs\">( على الأرائك متكئون )</span> .</p><p lang=\"ar\" class=\"ar \">قال ابن عباس ، ومجاهد وعكرمة ، ومحمد بن كعب ، والحسن ، وقتادة ، والسدي ،<span class=\"blue\"> وخصيف :</span> <span class=\"arabic qpc-hafs\">( الأرائك )</span> هي السرر تحت الحجال .</p><p>قلت : نظيره في الدنيا هذه التخوت تحت البشاخين ، والله أعلم .</p>"
+ }
+}

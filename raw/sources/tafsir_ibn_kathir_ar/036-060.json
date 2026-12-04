@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:60": {
+    "id": 3765
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله تعالى : <span class=\"arabic qpc-hafs\">( ألم أعهد إليكم يابني آدم أن لا تعبدوا الشيطان إنه لكم عدو مبين )</span> : هذا تقريع من الله للكفرة من بني آدم ، الذين أطاعوا الشيطان وهو عدو لهم مبين ، وعصوا الرحمن وهو الذي خلقهم ورزقهم</p>"
+ }
+}

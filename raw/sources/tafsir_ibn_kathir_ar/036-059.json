@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:59": {
+    "id": 3764
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عما يؤول إليه حال الكفار يوم القيامة من أمره لهم أن يمتازوا ،<span class=\"blue\"> بمعنى :</span> يتميزون عن المؤمنين في موقفهم ،<span class=\"blue\"> كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( ويوم نحشرهم جميعا ثم نقول للذين أشركوا مكانكم أنتم وشركاؤكم فزيلنا بينهم )</span> <span class=\"reference brown\">[ يونس : 28 ]</span> ،<span class=\"blue\"> وقال تعالى :</span> <span class=\"arabic qpc-hafs\">( ويوم تقوم الساعة يومئذ يتفرقون )</span> <span class=\"reference brown\">[ الروم : 14 ]</span> ، <span class=\"arabic qpc-hafs\">( يومئذ يصدعون )</span> <span class=\"reference brown\">[ الروم : 43 ]</span> أي : يصيرون صدعين فرقتين ، <span class=\"arabic qpc-hafs\">( احشروا الذين ظلموا وأزواجهم وما كانوا يعبدون من دون الله فاهدوهم إلى صراط الجحيم )</span> <span class=\"reference brown\">[ الصافات : 22 ، 23 ]</span> .</p>"
+ }
+}

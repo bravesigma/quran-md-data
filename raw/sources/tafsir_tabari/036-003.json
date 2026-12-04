@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:3": {
+    "id": 3708
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( إِنَّكَ لَمِنَ الْمُرْسَلِينَ )</span> يقول تعالى ذكره مقسمًا بوحيه وتنـزيله لنبيه محمد صَلَّى الله عَلَيْهِ وَسَلَّم : إنك يا محمد لمن المرسلين بوحي الله إلى عباده.</p><p lang=\"ar\" class=\"ar \">كما حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">(وَالْقُرْآنِ الْحَكِيمِ * إِنَّكَ لَمِنَ الْمُرْسَلِينَ)</span> قسم كما تسمعون <span class=\"arabic qpc-hafs green\">(إِنَّكَ لَمِنَ الْمُرْسَلِينَ * عَلَى صِرَاطٍ مُسْتَقِيمٍ)</span>.</p>"
+ }
+}

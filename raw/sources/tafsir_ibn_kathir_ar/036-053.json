@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:53": {
+    "id": 3758
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إن كانت إلا صيحة واحدة فإذا هم جميع لدينا محضرون )</span> ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( فإنما هي زجرة واحدة فإذا هم بالساهرة )</span> <span class=\"reference brown\">[ النازعات : 13 ، 14 ]</span> .<span class=\"blue\"> وقال تعالى :</span> <span class=\"arabic qpc-hafs\">( وما أمر الساعة إلا كلمح البصر أو هو أقرب )</span> <span class=\"reference brown\">[ النحل : 77 ]</span> ،<span class=\"blue\"> وقال :</span> <span class=\"arabic qpc-hafs\">( يوم يدعوكم فتستجيبون بحمده وتظنون إن لبثتم إلا قليلا )</span> <span class=\"reference brown\">[ الإسراء : 52 ]</span> .</p><p>أي : إنما نأمرهم أمرا واحدا ، فإذا الجميع محضرون ،</p>"
+ }
+}

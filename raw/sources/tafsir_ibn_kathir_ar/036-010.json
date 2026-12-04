@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:10": {
+    "id": 3715
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وسواء عليهم أأنذرتهم أم لم تنذرهم لا يؤمنون )</span> أي : قد ختم الله عليهم بالضلالة ، فما يفيد فيهم الإنذار ولا يتأثرون به .</p><p lang=\"ar\" class=\"ar \">وقد تقدم نظيرها في أول سورة البقرة ،<span class=\"blue\"> وكما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( إن الذين حقت عليهم كلمة ربك لا يؤمنون ولو جاءتهم كل آية حتى يروا العذاب الأليم )</span> <span class=\"reference brown\">[ يونس : 96 ، 97 ]</span> .</p>"
+ }
+}

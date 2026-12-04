@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:61": {
+    "id": 3766
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">( وَأَنِ اعْبُدُونِي هَذَا صِرَاطٌ مُسْتَقِيمٌ )</span> يقول: وألم أعهد إليكم أن اعبدوني دون كلّ ما سواي من الآلهة والأنداد، وإياي فأطيعوا، فإن إخلاص عبادتي، وإفراد طاعتي، ومعصية الشيطان، هو الدين الصحيح، والطريق المستقيم.</p>"
+ }
+}

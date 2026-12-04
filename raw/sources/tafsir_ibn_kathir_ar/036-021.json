@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:21": {
+    "id": 3726
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( اتبعوا من لا يسألكم أجرا )</span> أي : على إبلاغ الرسالة ، <span class=\"arabic qpc-hafs\">( وهم مهتدون )</span> فيما يدعونكم إليه ، من عبادة الله وحده لا شريك له .</p>"
+ }
+}

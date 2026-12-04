@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "36:48": {
+    "id": 3753
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عن استبعاد الكفرة لقيام الساعة في قولهم : <span class=\"arabic qpc-hafs\">( متى هذا الوعد <span class=\"reference brown\">[ إن كنتم صادقين ]</span> )</span> ؟ <span class=\"arabic qpc-hafs\">( يستعجل بها الذين لا يؤمنون بها )</span> <span class=\"reference brown\">[ الشورى : 18 ]</span> ،</p>"
+ }
+}
