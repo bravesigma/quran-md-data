@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:6": {
+    "id": 4907
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( والنجم والشجر يسجدان )</span> قال ابن جرير : اختلف المفسرون في معنى قوله : <span class=\"arabic qpc-hafs\">( والنجم )</span> بعد إجماعهم على أن الشجر ما قام على ساق ، فروى علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس قال :</span> النجم ما انبسط على وجه الأرض - يعني من النبات . وكذا قال سعيد بن جبير ، والسدي ، وسفيان الثوري . وقد اختاره ابن جرير رحمه الله .</p><p lang=\"ar\" class=\"ar \">وقال مجاهد : النجم الذي في السماء . وكذا قال الحسن وقتادة .<span class=\"blue\"> وهذا القول هو الأظهر والله أعلم ; لقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( ألم تر أن الله يسجد له من في السماوات ومن في الأرض والشمس والقمر والنجوم والجبال والشجر والدواب وكثير من الناس )</span> الآية <span class=\"reference brown\">[ الحج : 18 ]</span> .</p>"
+ }
+}

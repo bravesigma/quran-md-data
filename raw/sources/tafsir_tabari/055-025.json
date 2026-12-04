@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:25": {
+    "id": 4926
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَبِأَيِّ آلاءِ رَبِّكُمَا تُكَذِّبَانِ )</span> يقول تعالى ذكره : فبأيّ نعم ربكما معشر الجنّ والإنس التي أنعمها عليكم، بإجرائه الجواري المنشئات في البحر جارية بمنافعكم- تكذّبان.</p>"
+ }
+}

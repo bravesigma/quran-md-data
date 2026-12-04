@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:2": {
+    "id": 4903
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ورُوي عن قتادة في ذلك ما حدثنا ابن بشار،<span class=\"blue\"> قال:</span> ثنا محمد بن مروان العقيلي،<span class=\"blue\"> قال:</span> ثنا أبو العوام العجلي،<span class=\"blue\"> عن قتادة أنه قال:</span> في تفسير <span class=\"arabic qpc-hafs green\">( الرَّحْمَنُ عَلَّمَ الْقُرْآنَ )</span> قال: نعمة والله عظيمة.</p>"
+ }
+}

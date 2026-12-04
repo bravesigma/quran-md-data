@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:66": {
+    "id": 4967
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقال هناك : <span class=\"arabic qpc-hafs\">( فيهما عينان تجريان )</span> ،<span class=\"blue\"> وقال هاهنا :</span> <span class=\"arabic qpc-hafs\">( نضاختان )</span> ، وقال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> أي فياضتان . والجري أقوى من النضخ .</p><p>وقال الضحاك : <span class=\"arabic qpc-hafs\">( نضاختان )</span> أي ممتلئتان لا تنقطعان .</p>"
+ }
+}

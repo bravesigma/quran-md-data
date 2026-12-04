@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:38": {
+    "id": 4939
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَبِأَيِّ آلاءِ رَبِّكُمَا تُكَذِّبَانِ )</span> يقول تعالى ذكره: فبأيّ قدرة ربكما معشر الجنّ والإنس -على ما أخبركم بأنه فاعل بكم- تكذّبان.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:17": {
+    "id": 4918
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : رب المشرقين ورب المغربين أي هو رب المشرقين . وفي ( الصافات ) ورب المشارق وقد مضى الكلام في ذلك هنالك ."
+ }
+}

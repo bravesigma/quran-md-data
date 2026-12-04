@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:78": {
+    "id": 4979
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs green\">(تَبَارَكَ اسْمُ رَبِّكَ )</span> يقول تعالى ذكره: تبارك ذكر ربك يا محمد، <span class=\"arabic qpc-hafs green\">( ذِي الجَلالِ )</span>: يعني ذي العظمة، <span class=\"arabic qpc-hafs green\">(والإكْرامِ )</span> يعني: ومن له الإكرام من جميع خلقه.</p><p lang=\"ar\" class=\"ar \">كما حدثني عليّ،<span class=\"blue\"> قال:</span> ثنا أبو صالح،<span class=\"blue\"> قال:</span> ثنى معاوية، عن عليّ،<span class=\"blue\"> عن ابن عباس قوله:</span> <span class=\"arabic qpc-hafs green\">(ذِي الْجَلالِ وَالإكْرَامِ )</span> يقول: ذو العظمة والكبرياء.</p><p>آخر تفسير سورة الرحمن عزّ و جلّ</p>"
+ }
+}

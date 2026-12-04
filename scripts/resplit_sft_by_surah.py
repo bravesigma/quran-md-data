@@ -6,7 +6,7 @@ Before: training/sft.jsonl = 7 rows (surah 1 only); training/eval/sft_eval.jsonl
         = 185 rows (surahs 2, 6, 9, 14, 19, 60) — inverted split.
 
 After:
-  train  -> training/sft.jsonl          surahs 1, 2, 19, 67  (7 + 55 + 98 + 30 = 190 rows)
+  train  -> training/sft.jsonl          surahs 1, 2, 19, 55, 67  (7 + 55 + 98 + 78 + 30 = 268 rows)
   heldout-> training/eval/sft_eval.jsonl surahs 6, 9, 14, 60 (17 + 1 + 1 + 13 = 32 rows)
 
 Surahs 6/9/14/60 are held out because they carry the 6:74 "ab" (آزر/أبيه) hadith-grounded
@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TRAIN = ROOT / "training/sft.jsonl"
 EVAL = ROOT / "training/eval/sft_eval.jsonl"
 
-TRAIN_SURAHS = {"1", "2", "19", "67"}
+TRAIN_SURAHS = {"1", "2", "19", "55", "67"}
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 

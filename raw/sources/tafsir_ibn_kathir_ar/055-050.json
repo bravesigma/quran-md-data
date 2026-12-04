@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:50": {
+    "id": 4951
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فيهما عينان تجريان ) أي : تسرحان لسقي تلك الأشجار والأغصان فتثمر من جميع الألوان ، <span class=\"arabic qpc-hafs\">( فبأي آلاء ربكما تكذبان )</span> قال الحسن البصري : إحداهما يقال لها : <span class=\"red\">\" تسنيم \"</span> ، والأخرى <span class=\"red\">\" السلسبيل \"</span> .</p><p>وقال عطية : إحداهما من ماء غير آسن ، والأخرى من خمر لذة للشاربين .</p>"
+ }
+}

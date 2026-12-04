@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:34": {
+    "id": 4935
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَبِأَيِّ آلاءِ رَبِّكُمَا تُكَذِّبَانِ )</span>،<span class=\"blue\"> يقول تعالى ذكره:</span> فبأيّ نعم ربكما تكذّبان معشر الثقلين التي أنعمت عليكم -من التسوية بين جميعكم، لا يقدرون على خلاف أمر أراده بكم- تكذّبان.</p>"
+ }
+}

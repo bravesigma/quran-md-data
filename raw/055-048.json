@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "55:48",
+  "surah_number": 55,
+  "ayah_number": 48,
+  "surah_name_en": "Ar-Rahman",
+  "surah_name_ar": "الرحمن",
+  "page": 533,
+  "revelation_type": "Meccan",
+  "revelation_order": 55,
+  "arabic_text": "ذَوَاتَآ أَفْنَانٍ",
+  "translations": {
+    "sahih_international": "Having [spreading] branches.",
+    "qarai": ""
+  },
+  "roots": [],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ]
+}

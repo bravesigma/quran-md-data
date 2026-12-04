@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:7": {
+    "id": 4908
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( والسماء رفعها ووضع الميزان )</span> يعني : العدل ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( لقد أرسلنا رسلنا بالبينات وأنزلنا معهم الكتاب والميزان ليقوم الناس بالقسط )</span> <span class=\"reference brown\">[ الحديد : 25 ]</span> ،<span class=\"blue\"> وهكذا قال هاهنا :</span></p>"
+ }
+}

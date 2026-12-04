@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:8": {
+    "id": 4909
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ألا تطغوا في الميزان )</span> أي : خلق السماوات والأرض بالحق والعدل ،<span class=\"blue\"> لتكون الأشياء كلها بالحق والعدل ; ولهذا قال :</span></p>"
+ }
+}

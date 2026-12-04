@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:47": {
+    "id": 4948
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَبِأَيِّ آلاءِ رَبِّكُمَا تُكَذِّبَانِ )</span> يقول تعالى ذكره: فبأيّ نعم ربكما أيها الثقلان -التي أنعم عليكم بإثابته المحسن منكم ما وصف جلّ ثناؤه في هذه الآيات - تكذّبان.</p>"
+ }
+}

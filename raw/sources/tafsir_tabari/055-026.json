@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:26": {
+    "id": 4927
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  كُلُّ مَنْ عَلَيْهَا فَانٍ <span class=\"arabic qpc-hafs green\">(26)</span></p><p>يقول تعالى ذكره: كلّ من على ظهر الأرض من جنّ وإنس فإنه هالك،</p>"
+ }
+}

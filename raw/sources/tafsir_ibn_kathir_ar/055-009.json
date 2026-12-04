@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:9": {
+    "id": 4910
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وأقيموا الوزن بالقسط ولا تخسروا الميزان )</span> أي : لا تبخسوا الوزن ، بل زنوا بالحق والقسط ، كما قال <span class=\"reference brown\">[ تعالى ]</span> <span class=\"arabic qpc-hafs\">( وزنوا بالقسطاس المستقيم )</span> <span class=\"reference brown\">[ الشعراء : 182 ]</span> .</p>"
+ }
+}

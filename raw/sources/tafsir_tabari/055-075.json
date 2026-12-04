@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:75": {
+    "id": 4976
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">(فَبِأَيِّ آلاءِ رَبِّكُمَا تُكَذِّبَانِ )</span> يقول : فبأيّ نِعمَ ربكما التي أنعم عليكم بها -مما وصف - تكذّبان.</p>"
+ }
+}

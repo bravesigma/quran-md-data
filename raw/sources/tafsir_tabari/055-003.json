@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:3": {
+    "id": 4904
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( خَلَقَ الإنْسَانَ )</span> يقول تعالى ذكره: خلق آدم وهو الإنسان في قول بعضهم.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( خَلَقَ الإنْسَانَ )</span> قال الإنسان: آدم.</p><p lang=\"ar\" class=\"ar \">حدثنا ابن حُميد،<span class=\"blue\"> قال:</span> ثنا مهران،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( خَلَقَ الإنْسَانَ )</span> قال الإنسان: آدم صَلَّى الله عَلَيْهِ وَسَلَّم.</p><p lang=\"ar\" class=\"ar \">وقال آخرون: بل عنى بذلك الناس جميعا، وإنما وحد في اللفظ لأدائه عن جنسه،<span class=\"blue\"> كما قيل:</span>  إِنَّ الإِنْسَانَ لَفِي خُسْرٍ  ، والقولان كلاهما غير بعيدين من الصواب لاحتمال ظاهر الكلام إياهما.</p>"
+ }
+}

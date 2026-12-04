@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:10": {
+    "id": 4911
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( والأرض وضعها للأنام )</span> أي : كما رفع السماء وضع الأرض ومهدها ، وأرساها بالجبال الراسيات الشامخات ، لتستقر لما على وجهها من الأنام ، وهم الخلائق المختلفة أنواعهم وأشكالهم وألوانهم وألسنتهم ، في سائر أقطارها وأرجائها .<span class=\"blue\"> قال ابن عباس ومجاهد وقتادة وابن زيد :</span> الأنام : الخلق .</p>"
+ }
+}

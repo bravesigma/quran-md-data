@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:20": {
+    "id": 4921
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فإنه تعالى قد قال : <span class=\"arabic qpc-hafs\">( بينهما برزخ لا يبغيان )</span> أي : وجعل بينهما برزخا ، وهو الحاجز من الأرض ، لئلا يبغي هذا على هذا ، وهذا على هذا ، فيفسد كل واحد منهما الآخر ، ويزيله عن صفته التي هي مقصودة منه . وما بين السماء والأرض لا يسمى برزخا وحجرا محجورا .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:31": {
+    "id": 4932
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس في قوله :</span> <span class=\"arabic qpc-hafs\">( سنفرغ لكم أيها الثقلان )</span> ،<span class=\"blue\"> قال :</span> وعيد من الله للعباد ، وليس بالله شغل وهو فارغ .<span class=\"blue\"> وكذا قال الضحاك :</span> هذا وعيد .<span class=\"blue\"> وقال قتادة :</span> قد دنا من الله فراغ لخلقه .<span class=\"blue\"> وقال ابن جريج :</span> <span class=\"arabic qpc-hafs\">( سنفرغ لكم )</span> أي : سنقضي لكم .</p><p lang=\"ar\" class=\"ar \">وقال البخاري : سنحاسبكم ، لا يشغله شيء عن شيء ، وهو معروف في كلام العرب ، يقال لأتفرغن لك <span class=\"red\">\" وما به شغل ،<span class=\"blue\"> يقول :</span> \"</span> لآخذنك على غرتك \" .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( أيها الثقلان )</span> الثقلان : الإنس والجن ،<span class=\"blue\"> كما جاء في الصحيح :</span> <span class=\"red\">\" يسمعها كل شيء إلا الثقلين \"</span> وفي رواية : <span class=\"red\">\" إلا الجن والإنس \"</span> .<span class=\"blue\"> وفي حديث الصور :</span> <span class=\"red\">\" الثقلان الإنس والجن \"</span></p>"
+ }
+}

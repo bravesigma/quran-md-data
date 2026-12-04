@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:70": {
+    "id": 4971
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( فيهن خيرات حسان )</span> قيل : المراد خيرات كثيرة حسنة في الجنة ، قاله قتادة .<span class=\"blue\"> وقيل :</span> خيرات جمع خيرة ، وهي المرأة الصالحة الحسنة الخلق الحسنة الوجه ، قاله الجمهور . وروي مرفوعا عن أم سلمة . وفي الحديث الآخر الذي سنورده في سورة <span class=\"red\">\" الواقعة \"</span> : أن الحور العين يغنين : نحن الخيرات الحسان ، خلقنا لأزواج كرام .<span class=\"blue\"> ولهذا قرأ بعضهم :</span> <span class=\"red\">\" فيهن خيرات \"</span> ، بالتشديد <span class=\"arabic qpc-hafs\">( حسان فبأي آلاء ربكما تكذبان )</span> .</p>"
+ }
+}

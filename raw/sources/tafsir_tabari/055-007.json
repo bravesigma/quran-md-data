@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "55:7": {
+    "id": 4908
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( وَالسَّمَاءَ رَفَعَهَا )</span> يقول تعالى ذكره: والسماء رفعها فوق الأرض.</p><p>وقوله: <span class=\"arabic qpc-hafs green\">( وَوَضَعَ الْمِيزَانَ )</span> يقول: ووضع العدل بين خلقه في الأرض.</p><p lang=\"ar\" class=\"ar \">وذُكر أن ذلك في قراءة عبد الله <span class=\"arabic qpc-hafs green\">( خَفَضَ المِيزَانَ )</span>، والخفض والوضع متقاربا المعنى في كلام العرب.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني محمد بن عمرو،<span class=\"blue\"> قال:</span> ثنا أبو عاصم،<span class=\"blue\"> قال:</span> ثنا عيسى؛ وحدثني الحارث،<span class=\"blue\"> قال:</span> ثنا الحسن،<span class=\"blue\"> قال:</span> ثنا ورقاء جميعا، عن ابن أبي نجيح، عن مجاهد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( وَوَضَعَ الْمِيزَانَ )</span> قال: العدل.</p>"
+ }
+}
