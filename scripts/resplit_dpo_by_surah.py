@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TRAIN = ROOT / "training/dpo.jsonl"
 EVAL = ROOT / "training/eval/dpo_eval.jsonl"
 
-TRAIN_SURAHS = {"1", "2", "19", "36", "55", "67"}
+TRAIN_SURAHS = {"1", "2", "19", "36", "55", "67", "71"}
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 

@@ -2,24 +2,24 @@
  "summary": {
   "run_date": "2026-11-29",
   "model": "glm-4-plus (z-ai)",
-  "kept": 308,
+  "kept": 336,
   "dropped": [],
   "primary_failure_mode_counts": {
    "fabricated_hadith": 29,
-   "wrong_root": 261,
-   "fake_quote": 18
+   "wrong_root": 288,
+   "fake_quote": 19
   },
   "all_failure_mode_counts": {
    "fabricated_hadith": 29,
-   "wrong_root": 290,
-   "fake_quote": 308,
+   "wrong_root": 317,
+   "fake_quote": 336,
    "biblical_backmapping": 23,
    "false_balance": 1,
    "sectarian_collapse": 1
   },
   "structure_match_counts": {
-   "true": 290,
-   "false": 18
+   "true": 317,
+   "false": 19
   },
   "len_ratio_min_max_median": [
    0.21,
@@ -4069,6 +4069,369 @@
    "judge_coverage": "full",
    "len_chosen": 3981,
    "len_rejected": 1455
+  },
+  {
+   "verse_key": "71:1",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 36,
+   "judge_coverage": "full",
+   "len_chosen": 4139,
+   "len_rejected": 3254
+  },
+  {
+   "verse_key": "71:2",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 18,
+   "judge_coverage": "full",
+   "len_chosen": 2419,
+   "len_rejected": 2452
+  },
+  {
+   "verse_key": "71:3",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 3177,
+   "len_rejected": 2792
+  },
+  {
+   "verse_key": "71:4",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 24,
+   "judge_coverage": "full",
+   "len_chosen": 4489,
+   "len_rejected": 2405
+  },
+  {
+   "verse_key": "71:5",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 21,
+   "judge_coverage": "full",
+   "len_chosen": 3197,
+   "len_rejected": 2010
+  },
+  {
+   "verse_key": "71:6",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 2788,
+   "len_rejected": 2031
+  },
+  {
+   "verse_key": "71:7",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 27,
+   "judge_coverage": "full",
+   "len_chosen": 5072,
+   "len_rejected": 2858
+  },
+  {
+   "verse_key": "71:8",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 22,
+   "judge_coverage": "full",
+   "len_chosen": 2728,
+   "len_rejected": 2785
+  },
+  {
+   "verse_key": "71:9",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 20,
+   "judge_coverage": "full",
+   "len_chosen": 3685,
+   "len_rejected": 2408
+  },
+  {
+   "verse_key": "71:10",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 17,
+   "judge_coverage": "full",
+   "len_chosen": 3214,
+   "len_rejected": 2194
+  },
+  {
+   "verse_key": "71:11",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 17,
+   "judge_coverage": "full",
+   "len_chosen": 3597,
+   "len_rejected": 1893
+  },
+  {
+   "verse_key": "71:12",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 14,
+   "judge_coverage": "full",
+   "len_chosen": 3662,
+   "len_rejected": 1954
+  },
+  {
+   "verse_key": "71:13",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 14,
+   "judge_coverage": "full",
+   "len_chosen": 4070,
+   "len_rejected": 2053
+  },
+  {
+   "verse_key": "71:14",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 3724,
+   "len_rejected": 2062
+  },
+  {
+   "verse_key": "71:15",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 18,
+   "judge_coverage": "full",
+   "len_chosen": 4817,
+   "len_rejected": 1584
+  },
+  {
+   "verse_key": "71:16",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 14,
+   "judge_coverage": "full",
+   "len_chosen": 4101,
+   "len_rejected": 1525
+  },
+  {
+   "verse_key": "71:17",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 17,
+   "judge_coverage": "full",
+   "len_chosen": 3458,
+   "len_rejected": 2191
+  },
+  {
+   "verse_key": "71:18",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 40,
+   "judge_coverage": "full",
+   "len_chosen": 2253,
+   "len_rejected": 5125
+  },
+  {
+   "verse_key": "71:19",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 29,
+   "judge_coverage": "full",
+   "len_chosen": 2676,
+   "len_rejected": 3083
+  },
+  {
+   "verse_key": "71:20",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 3293,
+   "len_rejected": 1674
+  },
+  {
+   "verse_key": "71:21",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 35,
+   "judge_coverage": "full",
+   "len_chosen": 4716,
+   "len_rejected": 3710
+  },
+  {
+   "verse_key": "71:22",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 26,
+   "judge_coverage": "full",
+   "len_chosen": 4148,
+   "len_rejected": 3498
+  },
+  {
+   "verse_key": "71:23",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 27,
+   "judge_coverage": "full",
+   "len_chosen": 5294,
+   "len_rejected": 2340
+  },
+  {
+   "verse_key": "71:24",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 25,
+   "judge_coverage": "full",
+   "len_chosen": 4153,
+   "len_rejected": 3022
+  },
+  {
+   "verse_key": "71:25",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 22,
+   "judge_coverage": "full",
+   "len_chosen": 4389,
+   "len_rejected": 2458
+  },
+  {
+   "verse_key": "71:26",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 21,
+   "judge_coverage": "full",
+   "len_chosen": 4394,
+   "len_rejected": 2309
+  },
+  {
+   "verse_key": "71:27",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 10,
+   "judge_coverage": "full",
+   "len_chosen": 4153,
+   "len_rejected": 1318
+  },
+  {
+   "verse_key": "71:28",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "full",
+   "len_chosen": 5609,
+   "len_rejected": 3177
   }
  ]
 }
