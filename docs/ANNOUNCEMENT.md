@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed after the al-Jinn expansion)
+# quran.md — honest project announcement (2026-12-05, refreshed after the al-Jinn and Al-Mizan expansions)
 
 ## What this project is
 
@@ -16,6 +16,8 @@ bug to be smoothed away.
    verbatim against its sha256-anchored substrate with character offsets; morphology
    claims must match the Quranic Arabic Corpus; the build refuses to pass on any
    violation. This session re-verified all 1,954 units after the al-Jinn expansion: PASS.
+   The Al-Mizan expansion (+84 units, third Imami witness) re-verified all 2,038
+   units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -54,18 +56,38 @@ bug to be smoothed away.
 8. **Reproducibility:** every artifact rebuilds from `raw/` per
    `docs/REPRODUCIBILITY.md`; the only non-deterministic steps are the two declared
    LLM phases (DPO generation, judge), which are checkpointed and policy-gated.
+9. **Al-Mizan joined as a third Imami witness — with an evidence-chained license
+   analysis, not vibes.** 84 units via ar.lib.eshia.ir book 12016; Ya-Sin's
+   30-verse Imami hole is closed (Majma' upstream is stub-redirected for
+   surahs 3-4/20-40; Al-Mizan now supplies the Imami side for all 83 ingested
+   Ya-Sin verses). The license call is jurisdiction-limited and sourced: author
+   d. 15 Nov 1981; Iran reformed Art. 12 to life+50 on 22 Aug 2010 → protected
+   in Iran until 2031; but Iran is not Berne/UCC/WTO and URAA does not restore
+   Iranian works (U.S. Circ. 38a) → public domain in the US, the host
+   jurisdiction — both facts stated in the card, not buried. The uncorrected
+   transcription (نسخة غير مصححة) is flagged on every unit.
+10. **The whole project is now mirrored on GitHub:** github.com/bravesigma/
+   quran-md-data + quran-md-plugin (created and pushed 2026-12-05), alongside
+   the HF dataset — with a credential stored outside the repos, never committed.
 
 ## What is NOT great (say it before a critic does)
 
 1. **Coverage is 12 surahs of 114** (439 verses): 1, 2 (partial), 6 (74–90), 9
    (1 verse), 14 (1 verse), 19, 36, 55, 60, 67, 71, 72. This is a pilot-scale corpus, not
    a whole-Quran resource. At the audited pace this is months of work.
-2. **Al-Mizan is license-blocked.** The single most important Imami tafsir is
-   excluded from the published dataset. The Imami side rests on Qummi + Majma'
-   al-Bayan, both use-with-notice pending permission, removal pledged.
+2. **Al-Mizan: the Arabic original is in, but the analysis has real limits.** The
+   2026-12-05 no-restoration analysis puts the Arabic original in the US public
+   domain (host jurisdiction) while it stays PROTECTED IN IRAN until 2031 and is
+   not cleared for Germany (1930 bilateral caveat). The English translation
+   (Tawheed Institute Australia — which explicitly forbids AI/database use) and
+   the WOFIS translation remain excluded. The eshia transcription is marked
+   نسخة غير مصححة (uncorrected) — orthography noise is possible; the flag rides
+   on every Al-Mizan unit and the removal pledge stands if any finding is
+   challenged by a verified rights-holder claim.
 3. **Majma' al-Bayan is unavailable on the hosted source for surahs 3–4 and 20–40**
    (eshia serves only vols 1, 4, 5, 6, 9, 10; vols 2, 3, 7, 8 redirect to stubs —
-   verified this session). Ya-Sin therefore has no Majma' units at all.
+   verified). Ya-Sin therefore has no Majma' units at all — its Imami side now
+   comes from Al-Mizan instead (see above), which is a mitigation, not a fix.
 4. **154 verses have no Qummi unit** (37 with no pericope in the edition TOC, 117
    whose pericope contains no matchable verse anchor above the noise floor). The
    audit proves the gap is genuine; it is still a gap.
@@ -80,9 +102,12 @@ bug to be smoothed away.
 7. **Data scale is small for training:** 407 SFT train rows / 32 held-out eval;
    364 DPO train rows / 32 held-out eval. Useful as a groundedness probe and
    a policy demonstration; not yet a full fine-tuning corpus.
-8. **Everything is unpushed right now.** The dataset token was revoked after it
-   appeared in chat (the correct security call); dataset and plugin commits sit in
-   local git bundles awaiting a fresh push credential.
+8. **Push state:** the dataset and plugin are pushed to HF and mirrored to
+   GitHub (github.com/bravesigma/quran-md-data, github.com/bravesigma/quran-md-plugin).
+   The push credential is a user-supplied GitHub fine-grained PAT stored OUTSIDE
+   the repos with restricted permissions; the user will revoke it when pushes are
+   done — correct hygiene, and the earlier HF-token revocation after chat exposure
+   remains the security precedent.
 
 ## The one-line pitch, honestly qualified
 

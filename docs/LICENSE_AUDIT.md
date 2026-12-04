@@ -413,3 +413,37 @@ On approval: commit this manifest into `bravesigma/quran-md-data` (or this worki
 - Editorial-apparatus discipline unchanged: edition tahqiq/footnote apparatus
   is NEVER presented as the classical author's words; every quoted passage was
   anchor-checked against the stored substrates before grounding.
+
+<!-- al-mizan-addendum-2026-12-05 -->
+## Al-Mizan (tafsir_al_mizan) — acquisition addendum 2026-12-05
+
+**Decision: exclude_until_resolved → use_with_notice (jurisdiction-limited public domain).**
+
+Findings chain (all quoted at audit time):
+
+1. **Author death**: "Died | 15 November 1981 (1981-11-15) (aged 78) [Qom], [Iran]"
+   (en.wikipedia.org/wiki/Muhammad_Husayn_Tabataba%27i). Work "produced between 1954 and 1972".
+2. **Iran term**: Copyright Act 1970 Art. 12 (WIPO Lex text/495363, official UNESCO translation):
+   "The financial rights of the author … are transferred to his heirs … for a period of thirty
+   years after his death." Reformed to **life + 50** on **22 August 2010** (Commons territory
+   rules: "The creator(s) died more than 50 years ago. (Reformation of article 12 - 22 August
+   2010)"). Transitional saving covers only authors who died **before 22 August 1980**; Tabataba'i
+   died 15 Nov 1981 → **protected in Iran until 15 November 2031**.
+3. **United States** (host jurisdiction of HF + GitHub): Commons Iran rules table —
+   "WTO member | none", "URAA restoration date | none"; copyright-notes row (U.S. Circ. 38a):
+   Iran is among countries "not participants in the Berne Convention or Universal Copyright
+   Convention and there is no presidential proclamation restoring U.S. copyright"; "works
+   published by citizens of these countries in these countries are usually not subject to
+   copyright protection outside of these countries". The Arabic original (Iranian author,
+   published in Iran 1954-1972, no US notice/registration) → **public domain in the US**.
+4. **Source**: ar.lib.eshia.ir book 12016 (منشورات اسماعيليان print, marked نسخة غير مصححة) —
+   same host/precedent as books 86854 (Majma), 12015 (Qummi), 11005 (al-Kafi), 71429 (Mirat).
+   Pages inspected 2026-12-05: no terms forbidding scholarly extraction, no explicit license
+   granted → use_with_notice + permission request + removal pledge.
+5. **Unchanged**: the English translation (Tawheed Institute Australia, almizan.org/copyright —
+   "© 2013-2026 … Prohibited … 'use it to build or train software, databases or
+   artificial-intelligence models'") stays excluded; WOFIS translation stays excluded.
+
+Honest limits recorded: not PD in Iran until 2031; Germany caveat not cleared; transcription
+uncorrected; removal pledged if any finding is challenged.
+

@@ -100,3 +100,15 @@ remove it promptly on your request and to keep your attribution regardless.
 Fetch profile: 63 pages on 2026-11-27 (plus the two TOC pages the host serves as out-of-range ids),
 0.65 s between requests, generic research user-agent, no account/key bypass, no AI-derived paraphrase
 of your text (verbatim storage only).
+
+<!-- al-mizan-permission-2026-12-05 -->
+### Al-Mizan (tafsir_al_mizan) — permission request note 2026-12-05
+
+- Host: ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah), book 12016 — added to the existing
+  permission chain for books 86854/12015/11005/71429.
+- Request: confirm that scholarly verbatim extraction with attribution and a removal pledge is
+  acceptable for the digital transcription of the Ismailian print (marked نسخة غير مصححة).
+- Rights-holder track (unchanged): publisher/heirs of the Arabic original may be contacted for
+  an explicit blessing; until then the US no-restoration PD analysis (see LICENSE_AUDIT
+  al-mizan addendum) carries the use, and removal is pledged on a verified claim.
+

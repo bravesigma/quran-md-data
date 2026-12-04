@@ -146,8 +146,8 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 1,954 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 641 Imami (356 Majma' + 285 Qummi).
+  removal pledged). Total KB: 2,038 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 725 Imami (356 Majma' + 285 Qummi + 84 Al-Mizan).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -211,6 +211,29 @@ training splits).
   deterministic round-robin fill across the 5 works (`--prune-auto` re-harvests the
   auto side; curated seeds and the fake side untouched). Probe now 228 items
   (115 real / 113 fake) with 19-25 real items per work.
+- Al-Mizan fi Tafsir al-Qur'an ingested as a third Imami witness (2026-12-05): 84
+  commentary units via ar.lib.eshia.ir book 12016 (منشورات اسماعيليان print, marked
+  نسخة غير مصححة — the uncorrected-transcription flag is carried on every unit).
+  Coverage: surah 36 (Ya-Sin) all 83 ingested verses + the existing 14:41 verse.
+  This CLOSES the dataset's only Imami hole: Ya-Sin's 30 verses that had no Qummi/
+  Majma' unit (Majma' upstream vols for surahs 3-4/20-40 are stub-redirects) now
+  have an Imami unit. License: jurisdiction-limited public domain, evidence chain
+  in sources/manifest.json + docs/LICENSE_AUDIT.md — author d. 15 Nov 1981, Qom
+  (Wikipedia, verified); Iran term life+50 after the 22 Aug 2010 reformation of
+  Art. 12 (WIPO's official 1970 translation had 30y) → protected in Iran until
+  15 Nov 2031; but public domain in the UNITED STATES (Iran is not Berne/UCC/WTO,
+  no URAA restoration per Commons rules + U.S. Circ. 38a; the dataset is hosted on
+  HF/GitHub, US). NOT claimed PD in Iran. The English translation (Tawheed Institute
+  Australia) and WOFIS stay excluded unchanged. Anchoring: paren/«» quote spans
+  matched against stored Tanzil text (>=0.55 containment / >=10-char fragment);
+  multi-ayah group quotes emit one anchor per contained ayah; the substrate blob is
+  hard-cut at the next surah's opener anchor (15:1 for the 14-span, 37:1 for the
+  36-span) so no next-surah text leaks in; 5 short/grouped ayahs (36:1, 36:2, 36:21,
+  36:56, 36:78) carry the merged-segment flag, never guessed. Imami totals 641 ->
+  725; total KB 1,954 -> 2,038; verify.py G1-G6 PASS. Training layer NOT regenerated
+  yet for the new units: SFT rows embed per-verse positions (compile path queued)
+  and DPO rejected sides require real on-policy generation — both follow the same
+  documented policy as the al-Jinn bullet (SFT grew there; DPO stayed generation-gated).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

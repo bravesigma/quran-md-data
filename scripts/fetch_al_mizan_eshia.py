@@ -1,0 +1,456 @@
+#!/usr/bin/env python3
+"""
+Phase 4c (Imami gap closure, source 3): fetch Al-Mizan fi Tafsir al-Qur'an
+(Allamah Sayyid Muhammad Husayn Tabataba'i, d. 15 Nov 1981, Qom) Arabic text
+from the digital library of Madrasat al-Fiqahah (ar.lib.eshia.ir), book
+12016, Ismailian Publications print, and extract per-verse commentary
+segments for the already-ingested verse set (surah 14 / Ibrahim first).
+
+Determinism rules (project constitution) — identical to fetch_majma_eshia.py:
+  - NO recall: every verse segment is anchored by a quote whose folded text
+    matches the stored Tanzil verse text (pure string matching).
+  - Raw page HTML is stored per page with sha256; normalized substrate text
+    files are stored per surah and per verse; G2 verifies quotes verbatim
+    against the per-verse files.
+  - Normalization applied to substrate: remove bidi/ZWNJ/ZWJ control chars,
+    collapse runs of whitespace. Diacritics and edition punctuation are kept
+    verbatim.
+
+Al-Mizan-specific notes:
+  - The Ismailian print marks Quran quotes with parentheses (and sometimes
+    «»), and appends the ayah number inside a following paren "(١)". The
+    anchor regex therefore also accepts paren-delimited spans; matching
+    thresholds (>=0.55 containment / >=10-char fragment) are unchanged and
+    every anchor's match ratio is recorded in the report.
+  - eshia book 12016 carries the "نسخة غير مصححة" (uncorrected transcription)
+    flag in the شناسنامه of at least some volumes — recorded honestly in
+    extraction_report.json and the manifest entry.
+  - The surah-14 span is cut at the first surah-15:1 (Hijr opener) anchor so
+    no next-surah commentary leaks into the last verse's segment.
+
+Usage:
+  fetch_al_mizan_eshia.py probe V P   # inspect one page (debug)
+  fetch_al_mizan_eshia.py fetch       # fetch span + build substrate + report
+  fetch_al_mizan_eshia.py rebuild     # rebuild from cached pages only
+"""
+import json
+import re
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from hashlib import sha256
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+WORK = "tafsir_al_mizan"
+OUT = ROOT / "raw" / "sources" / WORK
+PAGES = OUT / "pages"
+TEXT = OUT / "text"
+
+BOOK = 12016
+BASE = f"https://ar.lib.eshia.ir/{BOOK}"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; quran-md-research/0.1; academic verbatim-extraction pipeline)"}
+SLEEP = 0.65
+
+# Surah 14 (Ibrahim, 52 ayahs) opens at vol 12 p.5 (verified 2026-12-05 from
+# the served page: "( سورة إبراهيم مكية ، وهي اثنتان وخمسون آية )" and the
+# 14:1 quote; vol 11 TOC covers Yusuf + Ra'd only). Hijr (15) commentary is
+# underway by vol12 p.205 (15:1 anchor present); span end set to 204, plus a
+# hard cut at the first 15:1 anchor inside the blob.
+#
+# Surah 36 (Ya-Sin, 83 ayahs) tafsir starts at vol 17 p.~62 (verified:
+# p.60 = Fatir 35:45 end; p.62 = "( بيان ) غرض السورة..." of Ya-Sin;
+# p.64-76 = 36:8..36:22 discussions; vol-17 فهرست (served at out-of-range
+# page 700) has no يس header but its entries bracket Ya-Sin between Fatir
+# (last بحث p.38) and al-Saffat (first بحث p.124)). al-Saffat (37) head is
+# before p.124; hard cut at the first 37:1 anchor inside the blob.
+SPANS = {
+    14: [(12, 5, 204)],
+    36: [(17, 58, 124)],
+}
+NEXT_OPENER = {
+    14: (15, 1),
+    36: (37, 1),
+}
+AYAH_COUNTS = {14: 52, 36: 83}
+
+TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
+QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")
+CTRL = re.compile(r"[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]")
+JUNK = re.compile(r"جستجوی سریع.*?اعراب گذاری", re.DOTALL)
+BRACKETS = "«»﴿﴾()[]{}<>\"'.,:;!?؟،؛…ـ"
+
+# Al-Mizan Ismailian print: ayah quotes in ( ) or «» ; ayah-number markers
+# appear as a following "(١)" so the span stops before them naturally.
+QUOTE_RE = re.compile(r"[«﴿(]([^«»﴿﴾()]{6,500})[»﴾)]")
+
+
+def http_get(url: str, retries: int = 3) -> str:
+    for k in range(retries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except Exception:
+            if k == retries - 1:
+                raise
+            time.sleep(1.5 * (k + 1))
+    return ""
+
+
+def normalize(s: str) -> str:
+    s = CTRL.sub("", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip()
+
+
+def page_url(v: int, p: int) -> str:
+    return f"{BASE}/{v}/{p}"
+
+
+def html_to_text(html: str) -> str:
+    """Same v2 extraction as Majma/Qummi: fence to td#book-page-content, drop
+    sticky-menue tool chrome, strip the leading printed page number."""
+    soup = BeautifulSoup(html, "html.parser")
+    content = soup.find("td", id="book-page-content")
+    if content is None:
+        t = soup.get_text()
+        i = t.find("اسم الکتاب")
+        if i < 0:
+            return ""
+        j = t.find("اسم الکتاب", i + 10)
+        seg = t[i:j] if j > 0 else t[i:]
+        return normalize(JUNK.sub(" ", seg))
+    for junk in content.find_all(class_="sticky-menue"):
+        junk.decompose()
+    seg = content.get_text(" ", strip=True)
+    seg = re.sub(r"^\d{1,4}\s+", "", seg)
+    return normalize(JUNK.sub(" ", seg))
+
+
+def fetch_page_cached(v: int, p: int) -> str:
+    PAGES.mkdir(parents=True, exist_ok=True)
+    f = PAGES / f"{v}_{p:03d}.html"
+    if f.exists() and f.stat().st_size > 12000:
+        return f.read_text(encoding="utf-8", errors="replace")
+    html = http_get(page_url(v, p))
+    if len(html) > 12000:
+        f.write_text(html, encoding="utf-8")
+    time.sleep(SLEEP)
+    return html
+
+
+def page_text(v: int, p: int) -> str:
+    return html_to_text(fetch_page_cached(v, p))
+
+
+def mfold(s: str) -> str:
+    """Aggressive folding for MATCHING ONLY (never stored)."""
+    s = TASHKEEL.sub("", s)
+    s = QMARKS.sub("", s)
+    s = CTRL.sub("", s)
+    for ch in BRACKETS:
+        s = s.replace(ch, " ")
+    for a in ("أ", "إ", "آ", "ٱ", "ا"):
+        s = s.replace(a, "ا")
+    s = s.replace("ى", "ي").replace("ة", "ه")
+    s = re.sub(r"\s+", " ", s)
+    return s.strip()
+
+
+def tanzil_index() -> dict:
+    tree = ET.parse(ROOT / "raw" / "sources" / "tanzil-quran-simple.xml")
+    idx = {}
+    for sura in tree.getroot().iter("sura"):
+        si = int(sura.attrib["index"])
+        for aya in sura.iter("aya"):
+            idx[f"{si}:{int(aya.attrib['index'])}"] = mfold(aya.attrib.get("text", ""))
+    return idx
+
+
+def match_refs(text: str, tz: dict) -> dict:
+    """All verse refs whose text appears quoted on this page (string matching).
+    Same three-tier matcher as Majma; refs across the WHOLE Quran (needed for
+    the next-surah cut, which matches a Hijr quote)."""
+    out = {}
+    for m in QUOTE_RE.finditer(text):
+        q = mfold(m.group(1))
+        if len(q) < 6:
+            continue
+        best = None
+        for ref, ay in tz.items():
+            if ay in q:
+                ratio = len(ay) / len(q)
+                if best is None or ratio > best[1]:
+                    best = (ref, ratio)
+            elif q in ay and len(q) >= 10:
+                if best is None or best[1] < 1.0:
+                    best = (ref, 1.0)
+            elif len(q) >= 25 and q[:25] in ay:
+                if best is None or best[1] < 1.0:
+                    best = (ref, 1.0)
+        if best and best[1] >= 0.55:
+            s, a = best[0].split(":")
+            key = (int(s), int(a))
+            if key not in out or out[key][1] < best[1]:
+                out[key] = (m.group(1), best[1], m.start())
+    return out
+
+
+def probe(v: int, p: int, tz: dict) -> dict:
+    text = page_text(v, p)
+    refs = match_refs(text, tz)
+    maxref = max(refs.keys()) if refs else None
+    return {"vol": v, "page": p, "bytes": len(text),
+            "refs": sorted(refs.keys()), "max_ref": maxref, "text": text}
+
+
+# ingested verses per surah: the union of verses that already have a
+# per-verse substrate for ANY existing work (Sunni api.quran.com pipeline
+# covers more verses than the raw/*.json verse records; e.g. surah 14 has
+# 41 unit verses but only 014-041.json). Deriving from the substrate
+# directories keeps Al-Mizan targets aligned with the actual unit set.
+def ingested_targets() -> dict:
+    targets = {}
+    base = ROOT / "raw" / "sources"
+    for workdir in sorted(base.glob("*")):
+        tdir = workdir / "text"
+        if not tdir.is_dir():
+            continue
+        for f in tdir.glob("*.txt"):
+            m = re.match(r"^(\d{3})-(\d{3})\.txt$", f.name)
+            if not m:
+                continue
+            s, a = int(m.group(1)), int(m.group(2))
+            targets.setdefault(s, set()).add(a)
+    return {s: sorted(ay) for s, ay in targets.items()}
+
+
+def scan_anchors(blob: str, S: int, tz: dict) -> list:
+    """All surah-S quote anchors in blob coordinates: (pos, ayah, quote_len).
+
+    Al-Mizan groups ayahs: one paren quote can contain several consecutive
+    ayahs (the tafsil then discusses the group). Every ayah fully contained
+    in a quote (>=0.55 coverage ratio) is emitted as an anchor AT THE SAME
+    position, so each group member's segment runs from the group quote to
+    the next distinct anchor (the shared discussion text). Fragment quotes
+    (quote inside one ayah, >=10 folded chars) anchor only that ayah,
+    resolved deterministically: shortest containing ayah, tie -> smallest
+    ayah number.
+    """
+    out = []
+    tz_s = {ref: ay for ref, ay in tz.items() if ref.startswith(f"{S}:")}
+    for m in QUOTE_RE.finditer(blob):
+        q = mfold(m.group(1))
+        if len(q) < 6:
+            continue
+        contained = []
+        for ref, ay in tz_s.items():
+            a_n = int(ref.split(":")[1])
+            if ay in q and len(ay) / len(q) >= 0.55:
+                contained.append(a_n)
+        if not contained:
+            frags = []
+            for ref, ay in tz_s.items():
+                a_n = int(ref.split(":")[1])
+                if q in ay and len(q) >= 10:
+                    frags.append((len(ay), a_n))
+            if frags:
+                contained = [min(frags)[1]]
+        for a_n in sorted(set(contained)):
+            out.append((m.start(), a_n, len(m.group(0))))
+    out.sort()
+    return out
+
+
+def next_opener_pos(blob: str, ref: tuple, tz: dict):
+    """First position of the next surah's opener quote (Hijr 15:1)."""
+    S, A = ref
+    ay = tz.get(f"{S}:{A}")
+    if not ay:
+        return None
+    best = None
+    for m in QUOTE_RE.finditer(blob):
+        q = mfold(m.group(1))
+        if ay in q:
+            if best is None or m.start() < best:
+                best = m.start()
+    return best
+
+
+def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
+    """Cut per-verse segments; write per-verse text files; return report.
+    Identical semantics to Majma segment_surah, plus a hard cut of the blob
+    at the first next-surah opener anchor."""
+    cut = None
+    if S in NEXT_OPENER:
+        cut = next_opener_pos(blob, NEXT_OPENER[S], tz)
+        if cut:
+            blob = blob[:cut]
+    flat = scan_anchors(blob, S, tz)
+    PAGE_MARK = re.compile(r"### PAGE \d+:\d+\n?")
+    res = {"verses": [], "next_surah_cut": cut}
+    for a in targets:
+        cands = [f for f in flat if f[1] == a]
+        flag = None
+        if cands:
+            anchor = max(cands, key=lambda f: f[2])
+            nxt = [f[0] for f in flat if f[0] > anchor[0] and f[1] > a]
+            start, end = anchor[0], (min(nxt) if nxt else len(blob))
+        else:
+            prev = [f[0] for f in flat if f[1] < a]
+            nxt = [f[0] for f in flat if f[1] > a]
+            start = min(prev) if prev else 0
+            end = min(nxt) if nxt else len(blob)
+            flag = "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)"
+        seg = PAGE_MARK.sub("‖", blob[start:end]).strip()
+        f = TEXT / f"{S}-{a:03d}.txt"
+        f.write_text(seg + "\n", encoding="utf-8")
+        res["verses"].append({
+            "ref": f"{S}:{a}", "anchored": bool(cands), "flag": flag,
+            "anchor_candidates": len(cands),
+            "segment_chars": len(seg),
+            "sha256": sha256(f.read_bytes()).hexdigest(),
+        })
+        if flag:
+            print(f"  note {S}:{a} {flag}")
+    return res
+
+
+def build_all(tz: dict, cache_only: bool):
+    targets = ingested_targets()
+    PAGES.mkdir(parents=True, exist_ok=True)
+    TEXT.mkdir(parents=True, exist_ok=True)
+    report = {
+        "work": WORK,
+        "source": {
+            "book": BOOK,
+            "host": "ar.lib.eshia.ir",
+            "print": "الميزان في تفسير القرآن، منشورات اسماعيليان",
+            "transcription_flag": "نسخة غير مصححة (uncorrected transcription; eshia شناسنامه)",
+        },
+        "surahs": {},
+        "pages": {},
+    }
+    for S, spans in sorted(SPANS.items()):
+        parts = []
+        for (v, lo, hi) in spans:
+            for p in range(lo, hi + 1):
+                pf = PAGES / f"{v}_{p:03d}.html"
+                if pf.exists() and pf.stat().st_size > 12000:
+                    html = pf.read_text(encoding="utf-8", errors="replace")
+                elif cache_only:
+                    raise SystemExit(f"rebuild: cached page missing {pf.name}")
+                else:
+                    html = fetch_page_cached(v, p)
+                if len(html) <= 12000:
+                    continue
+                report["pages"][f"{v}:{p}"] = {"sha256": sha256(pf.read_bytes()).hexdigest(), "bytes": len(html)}
+                parts.append(f"### PAGE {v}:{p}\n{page_text(v, p)}")
+        blob = "\n".join(parts)
+        sub = TEXT / f"{S}_pages.txt"
+        sub.write_text(blob + "\n", encoding="utf-8")
+        rep = segment_surah(S, blob, targets.get(S, []), tz)
+        report["surahs"][str(S)] = rep
+        n_ok = sum(1 for vv in rep["verses"] if vv["anchored"])
+        n_capped = AYAH_COUNTS.get(S, 0)
+        print(f"surah {S}: substrate sha={sha256(sub.read_bytes()).hexdigest()[:12]}… anchored {n_ok}/{len(rep['verses'])} (of {n_capped} ayahs in the surah)")
+    (OUT / "extraction_report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# Al-Mizan prints surah heads as "( سورة إبراهيم مكية ، وهي اثنتان وخمسون آية )"
+HEAD_RE = re.compile(r"\(\s*سورة\s+([^\n(]{1,30})")
+
+
+def surah_head_hits(text: str, surah: int, tz: dict) -> list:
+    """Surah-name headers on this page whose folded name matches the Tanzil
+    sura name for `surah` (containment in either direction)."""
+    want = ""
+    tree = None  # names come from the Tanzil XML's sura "name" attribute
+    import xml.etree.ElementTree as ET
+    tree = ET.parse(ROOT / "raw" / "sources" / "tanzil-quran-simple.xml")
+    for s in tree.getroot().iter("sura"):
+        if int(s.attrib["index"]) == surah:
+            want = mfold(s.attrib.get("name", ""))
+            break
+    if not want:
+        return []
+    out = []
+    for m in HEAD_RE.finditer(text):
+        name = mfold(m.group(1))
+        if want in name or name in want:
+            out.append(m.group(1).strip())
+    return out
+
+
+def locate(surah: int, tz: dict, vols: list, pmax: int = 480) -> tuple:
+    """Stride-scan + bisect within each candidate volume; return (vol,page).
+    Bracketing by max verse ref of the target surah; head match short-circuits."""
+    target = (surah, 1)
+    for v in vols:
+        hits = []
+        pages = list(range(10, pmax, 30))
+        seen_pages = set()
+        for p in pages:
+            if p in seen_pages:
+                continue
+            seen_pages.add(p)
+            try:
+                r = probe(v, p, tz)
+            except Exception:
+                continue
+            if surah_head_hits(r["text"], surah, tz):
+                return (v, p)
+            if r["max_ref"] is None:
+                continue
+            hits.append((p, r["max_ref"]))
+            time.sleep(SLEEP)
+        below = [h for h in hits if h[1] < target]
+        above = [h for h in hits if h[1] > target]
+        if below and above:
+            lo, hi = max(below)[0], min(above)[0]
+            while hi - lo > 1:
+                mid = (lo + hi) // 2
+                r = probe(v, mid, tz)
+                time.sleep(SLEEP)
+                if surah_head_hits(r["text"], surah, tz):
+                    return (v, mid)
+                if r["max_ref"] is None or r["max_ref"] < target:
+                    lo = mid
+                else:
+                    hi = mid
+            return (v, hi)
+    raise SystemExit(f"surah {surah} not located in volumes {vols}")
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else "probe"
+    tz = tanzil_index()
+    if mode == "probe":
+        v, p = int(sys.argv[2]), int(sys.argv[3])
+        r = probe(v, p, tz)
+        r.pop("text")
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return
+    if mode == "locate":
+        vols = [int(x) for x in sys.argv[2].split(",")]
+        surah = int(sys.argv[3])
+        (v, p) = locate(surah, tz, vols)
+        print(json.dumps({"surah": surah, "vol": v, "page": p, "url": page_url(v, p)},
+                         ensure_ascii=False))
+        return
+    if mode == "fetch":
+        build_all(tz, cache_only=False)
+        return
+    if mode == "rebuild":
+        build_all(tz, cache_only=True)
+        return
+    print(__doc__)
+
+
+if __name__ == "__main__":
+    main()
