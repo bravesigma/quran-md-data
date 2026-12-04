@@ -304,6 +304,13 @@ def split_batch_result(gid, content):
     ids = gid.split("|")
     parsed = extract_json(content)
     out = []
+    if not (isinstance(parsed, dict) and isinstance(parsed.get("rows"), dict)):
+        # keep the raw response for diagnosis instead of discarding it
+        try:
+            with (WORK / "batch_parse_failures.log").open("a", encoding="utf-8") as f:
+                f.write(f"==== {gid} ====\n{content}\n")
+        except Exception:
+            pass
     if isinstance(parsed, dict) and isinstance(parsed.get("rows"), dict):
         for vid in ids:
             row = parsed["rows"].get(vid)

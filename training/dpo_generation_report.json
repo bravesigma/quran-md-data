@@ -2,29 +2,54 @@
  "summary": {
   "run_date": "2026-11-29",
   "model": "glm-4-plus (z-ai)",
-  "kept": 231,
-  "dropped": [],
+  "kept": 308,
+  "dropped": [
+   {
+    "verse_key": "36:30",
+    "reason": "generation missing or errored"
+   },
+   {
+    "verse_key": "36:31",
+    "reason": "generation missing or errored"
+   },
+   {
+    "verse_key": "36:62",
+    "reason": "generation missing or errored"
+   },
+   {
+    "verse_key": "36:63",
+    "reason": "generation missing or errored"
+   },
+   {
+    "verse_key": "36:64",
+    "reason": "generation missing or errored"
+   },
+   {
+    "verse_key": "36:65",
+    "reason": "generation missing or errored"
+   }
+  ],
   "primary_failure_mode_counts": {
-   "fabricated_hadith": 24,
-   "wrong_root": 197,
-   "fake_quote": 10
+   "fabricated_hadith": 29,
+   "wrong_root": 261,
+   "fake_quote": 18
   },
   "all_failure_mode_counts": {
-   "fabricated_hadith": 24,
-   "wrong_root": 221,
-   "fake_quote": 231,
-   "biblical_backmapping": 15,
+   "fabricated_hadith": 29,
+   "wrong_root": 290,
+   "fake_quote": 308,
+   "biblical_backmapping": 23,
    "false_balance": 1,
    "sectarian_collapse": 1
   },
   "structure_match_counts": {
-   "true": 221,
-   "false": 10
+   "true": 290,
+   "false": 18
   },
   "len_ratio_min_max_median": [
    0.21,
-   2.61,
-   0.54
+   2.68,
+   0.58
   ],
   "policy": "rejected NEVER hand-written; on-policy from base model with no stored context; every labeled failure verified (deterministic corpus checks, or judge evidence-substring enforcement)",
   "dry_run": false
@@ -2039,6 +2064,1012 @@
    "judge_coverage": "full",
    "len_chosen": 4903,
    "len_rejected": 10766
+  },
+  {
+   "verse_key": "36:1",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 4,
+   "judge_coverage": "full",
+   "len_chosen": 3272,
+   "len_rejected": 1238
+  },
+  {
+   "verse_key": "36:2",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 8,
+   "judge_coverage": "full",
+   "len_chosen": 2072,
+   "len_rejected": 1456
+  },
+  {
+   "verse_key": "36:3",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 7,
+   "judge_coverage": "full",
+   "len_chosen": 2368,
+   "len_rejected": 1361
+  },
+  {
+   "verse_key": "36:4",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 11,
+   "judge_coverage": "full",
+   "len_chosen": 2620,
+   "len_rejected": 1522
+  },
+  {
+   "verse_key": "36:5",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 17,
+   "judge_coverage": "full",
+   "len_chosen": 3214,
+   "len_rejected": 2273
+  },
+  {
+   "verse_key": "36:6",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 13,
+   "judge_coverage": "full",
+   "len_chosen": 3867,
+   "len_rejected": 1620
+  },
+  {
+   "verse_key": "36:7",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 16,
+   "judge_coverage": "full",
+   "len_chosen": 2389,
+   "len_rejected": 2099
+  },
+  {
+   "verse_key": "36:8",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 19,
+   "judge_coverage": "full",
+   "len_chosen": 3949,
+   "len_rejected": 2607
+  },
+  {
+   "verse_key": "36:9",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 4555,
+   "len_rejected": 1570
+  },
+  {
+   "verse_key": "36:10",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 13,
+   "judge_coverage": "full",
+   "len_chosen": 3001,
+   "len_rejected": 1610
+  },
+  {
+   "verse_key": "36:11",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 10,
+   "judge_coverage": "full",
+   "len_chosen": 3371,
+   "len_rejected": 1151
+  },
+  {
+   "verse_key": "36:12",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 46,
+   "judge_coverage": "full",
+   "len_chosen": 4531,
+   "len_rejected": 4727
+  },
+  {
+   "verse_key": "36:13",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 24,
+   "judge_coverage": "pending",
+   "len_chosen": 3833,
+   "len_rejected": 3348
+  },
+  {
+   "verse_key": "36:14",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "pending",
+   "len_chosen": 4156,
+   "len_rejected": 9196
+  },
+  {
+   "verse_key": "36:15",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 31,
+   "judge_coverage": "pending",
+   "len_chosen": 3164,
+   "len_rejected": 3101
+  },
+  {
+   "verse_key": "36:16",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 25,
+   "judge_coverage": "pending",
+   "len_chosen": 2112,
+   "len_rejected": 3556
+  },
+  {
+   "verse_key": "36:17",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 21,
+   "judge_coverage": "full",
+   "len_chosen": 1811,
+   "len_rejected": 3751
+  },
+  {
+   "verse_key": "36:18",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 34,
+   "judge_coverage": "full",
+   "len_chosen": 3657,
+   "len_rejected": 3153
+  },
+  {
+   "verse_key": "36:19",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 19,
+   "judge_coverage": "full",
+   "len_chosen": 3488,
+   "len_rejected": 2182
+  },
+  {
+   "verse_key": "36:20",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 17,
+   "judge_coverage": "full",
+   "len_chosen": 4201,
+   "len_rejected": 1858
+  },
+  {
+   "verse_key": "36:21",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 31,
+   "judge_coverage": "full",
+   "len_chosen": 2023,
+   "len_rejected": 3632
+  },
+  {
+   "verse_key": "36:22",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 23,
+   "judge_coverage": "full",
+   "len_chosen": 2573,
+   "len_rejected": 3357
+  },
+  {
+   "verse_key": "36:23",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 33,
+   "judge_coverage": "full",
+   "len_chosen": 2980,
+   "len_rejected": 2293
+  },
+  {
+   "verse_key": "36:24",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 1613,
+   "len_rejected": 1864
+  },
+  {
+   "verse_key": "36:25",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "full",
+   "len_chosen": 3253,
+   "len_rejected": 5325
+  },
+  {
+   "verse_key": "36:26",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "full",
+   "len_chosen": 3449,
+   "len_rejected": 3759
+  },
+  {
+   "verse_key": "36:27",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 36,
+   "judge_coverage": "full",
+   "len_chosen": 3239,
+   "len_rejected": 4265
+  },
+  {
+   "verse_key": "36:28",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 25,
+   "judge_coverage": "full",
+   "len_chosen": 3476,
+   "len_rejected": 2509
+  },
+  {
+   "verse_key": "36:29",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 16,
+   "judge_coverage": "full",
+   "len_chosen": 3676,
+   "len_rejected": 1892
+  },
+  {
+   "verse_key": "36:32",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 12,
+   "judge_coverage": "full",
+   "len_chosen": 3467,
+   "len_rejected": 1758
+  },
+  {
+   "verse_key": "36:33",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "full",
+   "len_chosen": 2866,
+   "len_rejected": 7682
+  },
+  {
+   "verse_key": "36:34",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 13,
+   "judge_coverage": "full",
+   "len_chosen": 2267,
+   "len_rejected": 1738
+  },
+  {
+   "verse_key": "36:35",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 23,
+   "judge_coverage": "full",
+   "len_chosen": 3493,
+   "len_rejected": 2198
+  },
+  {
+   "verse_key": "36:36",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 19,
+   "judge_coverage": "full",
+   "len_chosen": 3869,
+   "len_rejected": 2184
+  },
+  {
+   "verse_key": "36:37",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 18,
+   "judge_coverage": "full",
+   "len_chosen": 3880,
+   "len_rejected": 2689
+  },
+  {
+   "verse_key": "36:38",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 20,
+   "judge_coverage": "full",
+   "len_chosen": 4447,
+   "len_rejected": 2547
+  },
+  {
+   "verse_key": "36:39",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 19,
+   "judge_coverage": "full",
+   "len_chosen": 4115,
+   "len_rejected": 2149
+  },
+  {
+   "verse_key": "36:40",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 20,
+   "judge_coverage": "full",
+   "len_chosen": 4551,
+   "len_rejected": 1793
+  },
+  {
+   "verse_key": "36:41",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "full",
+   "len_chosen": 3800,
+   "len_rejected": 8336
+  },
+  {
+   "verse_key": "36:42",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 22,
+   "judge_coverage": "full",
+   "len_chosen": 3606,
+   "len_rejected": 2697
+  },
+  {
+   "verse_key": "36:43",
+   "structure_match": true,
+   "failure_mode": "fabricated_hadith",
+   "failure_modes": [
+    "fabricated_hadith",
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 27,
+   "judge_coverage": "full",
+   "len_chosen": 2725,
+   "len_rejected": 2833
+  },
+  {
+   "verse_key": "36:44",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 8,
+   "judge_coverage": "pending",
+   "len_chosen": 2233,
+   "len_rejected": 1051
+  },
+  {
+   "verse_key": "36:45",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 31,
+   "judge_coverage": "pending",
+   "len_chosen": 3335,
+   "len_rejected": 3357
+  },
+  {
+   "verse_key": "36:46",
+   "structure_match": true,
+   "failure_mode": "fabricated_hadith",
+   "failure_modes": [
+    "fabricated_hadith",
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 33,
+   "judge_coverage": "pending",
+   "len_chosen": 2453,
+   "len_rejected": 4373
+  },
+  {
+   "verse_key": "36:47",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 39,
+   "judge_coverage": "pending",
+   "len_chosen": 4051,
+   "len_rejected": 3295
+  },
+  {
+   "verse_key": "36:48",
+   "structure_match": true,
+   "failure_mode": "fabricated_hadith",
+   "failure_modes": [
+    "fabricated_hadith",
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "pending",
+   "len_chosen": 2503,
+   "len_rejected": 1843
+  },
+  {
+   "verse_key": "36:49",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 25,
+   "judge_coverage": "pending",
+   "len_chosen": 3846,
+   "len_rejected": 2769
+  },
+  {
+   "verse_key": "36:50",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 31,
+   "judge_coverage": "pending",
+   "len_chosen": 3107,
+   "len_rejected": 3212
+  },
+  {
+   "verse_key": "36:51",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 36,
+   "judge_coverage": "pending",
+   "len_chosen": 3661,
+   "len_rejected": 3910
+  },
+  {
+   "verse_key": "36:52",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 7,
+   "judge_coverage": "pending",
+   "len_chosen": 4252,
+   "len_rejected": 1185
+  },
+  {
+   "verse_key": "36:53",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 18,
+   "judge_coverage": "pending",
+   "len_chosen": 3879,
+   "len_rejected": 3182
+  },
+  {
+   "verse_key": "36:54",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 16,
+   "judge_coverage": "full",
+   "len_chosen": 2652,
+   "len_rejected": 1700
+  },
+  {
+   "verse_key": "36:55",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 26,
+   "judge_coverage": "full",
+   "len_chosen": 3906,
+   "len_rejected": 2884
+  },
+  {
+   "verse_key": "36:56",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 14,
+   "judge_coverage": "full",
+   "len_chosen": 3454,
+   "len_rejected": 1771
+  },
+  {
+   "verse_key": "36:57",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 24,
+   "judge_coverage": "full",
+   "len_chosen": 2556,
+   "len_rejected": 3365
+  },
+  {
+   "verse_key": "36:58",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 3670,
+   "len_rejected": 1937
+  },
+  {
+   "verse_key": "36:59",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "full",
+   "len_chosen": 3685,
+   "len_rejected": 5799
+  },
+  {
+   "verse_key": "36:60",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 27,
+   "judge_coverage": "full",
+   "len_chosen": 2752,
+   "len_rejected": 3379
+  },
+  {
+   "verse_key": "36:61",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 33,
+   "judge_coverage": "full",
+   "len_chosen": 1982,
+   "len_rejected": 3710
+  },
+  {
+   "verse_key": "36:66",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 33,
+   "judge_coverage": "full",
+   "len_chosen": 3954,
+   "len_rejected": 3118
+  },
+  {
+   "verse_key": "36:67",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 36,
+   "judge_coverage": "full",
+   "len_chosen": 3719,
+   "len_rejected": 4250
+  },
+  {
+   "verse_key": "36:68",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "full",
+   "len_chosen": 4243,
+   "len_rejected": 1680
+  },
+  {
+   "verse_key": "36:69",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote",
+    "biblical_backmapping"
+   ],
+   "n_failures": 2,
+   "judge_coverage": "full",
+   "len_chosen": 4048,
+   "len_rejected": 1467
+  },
+  {
+   "verse_key": "36:70",
+   "structure_match": false,
+   "failure_mode": "fake_quote",
+   "failure_modes": [
+    "fake_quote"
+   ],
+   "n_failures": 1,
+   "judge_coverage": "full",
+   "len_chosen": 3459,
+   "len_rejected": 1862
+  },
+  {
+   "verse_key": "36:71",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 29,
+   "judge_coverage": "full",
+   "len_chosen": 3446,
+   "len_rejected": 2698
+  },
+  {
+   "verse_key": "36:72",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 33,
+   "judge_coverage": "full",
+   "len_chosen": 2687,
+   "len_rejected": 4968
+  },
+  {
+   "verse_key": "36:73",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 24,
+   "judge_coverage": "pending",
+   "len_chosen": 2844,
+   "len_rejected": 2625
+  },
+  {
+   "verse_key": "36:74",
+   "structure_match": true,
+   "failure_mode": "fabricated_hadith",
+   "failure_modes": [
+    "fabricated_hadith",
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 37,
+   "judge_coverage": "pending",
+   "len_chosen": 2418,
+   "len_rejected": 4340
+  },
+  {
+   "verse_key": "36:75",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 23,
+   "judge_coverage": "pending",
+   "len_chosen": 3852,
+   "len_rejected": 2701
+  },
+  {
+   "verse_key": "36:76",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 22,
+   "judge_coverage": "pending",
+   "len_chosen": 3012,
+   "len_rejected": 2164
+  },
+  {
+   "verse_key": "36:77",
+   "structure_match": true,
+   "failure_mode": "fabricated_hadith",
+   "failure_modes": [
+    "fabricated_hadith",
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 25,
+   "judge_coverage": "pending",
+   "len_chosen": 3898,
+   "len_rejected": 2448
+  },
+  {
+   "verse_key": "36:78",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 15,
+   "judge_coverage": "pending",
+   "len_chosen": 3681,
+   "len_rejected": 2520
+  },
+  {
+   "verse_key": "36:79",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 43,
+   "judge_coverage": "pending",
+   "len_chosen": 3878,
+   "len_rejected": 5417
+  },
+  {
+   "verse_key": "36:80",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 32,
+   "judge_coverage": "pending",
+   "len_chosen": 3992,
+   "len_rejected": 3895
+  },
+  {
+   "verse_key": "36:81",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 40,
+   "judge_coverage": "pending",
+   "len_chosen": 3848,
+   "len_rejected": 4253
+  },
+  {
+   "verse_key": "36:82",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 29,
+   "judge_coverage": "pending",
+   "len_chosen": 2874,
+   "len_rejected": 3777
+  },
+  {
+   "verse_key": "36:83",
+   "structure_match": true,
+   "failure_mode": "wrong_root",
+   "failure_modes": [
+    "wrong_root",
+    "fake_quote"
+   ],
+   "n_failures": 28,
+   "judge_coverage": "pending",
+   "len_chosen": 3862,
+   "len_rejected": 3373
   },
   {
    "verse_key": "55:1",
