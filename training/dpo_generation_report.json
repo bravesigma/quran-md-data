@@ -3,32 +3,7 @@
   "run_date": "2026-11-29",
   "model": "glm-4-plus (z-ai)",
   "kept": 308,
-  "dropped": [
-   {
-    "verse_key": "36:30",
-    "reason": "generation missing or errored"
-   },
-   {
-    "verse_key": "36:31",
-    "reason": "generation missing or errored"
-   },
-   {
-    "verse_key": "36:62",
-    "reason": "generation missing or errored"
-   },
-   {
-    "verse_key": "36:63",
-    "reason": "generation missing or errored"
-   },
-   {
-    "verse_key": "36:64",
-    "reason": "generation missing or errored"
-   },
-   {
-    "verse_key": "36:65",
-    "reason": "generation missing or errored"
-   }
-  ],
+  "dropped": [],
   "primary_failure_mode_counts": {
    "fabricated_hadith": 29,
    "wrong_root": 261,
@@ -2231,7 +2206,7 @@
     "fake_quote"
    ],
    "n_failures": 24,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3833,
    "len_rejected": 3348
   },
@@ -2243,7 +2218,7 @@
     "fake_quote"
    ],
    "n_failures": 1,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 4156,
    "len_rejected": 9196
   },
@@ -2256,7 +2231,7 @@
     "fake_quote"
    ],
    "n_failures": 31,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3164,
    "len_rejected": 3101
   },
@@ -2269,7 +2244,7 @@
     "fake_quote"
    ],
    "n_failures": 25,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 2112,
    "len_rejected": 3556
   },
@@ -2608,7 +2583,7 @@
     "fake_quote"
    ],
    "n_failures": 8,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 2233,
    "len_rejected": 1051
   },
@@ -2621,7 +2596,7 @@
     "fake_quote"
    ],
    "n_failures": 31,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3335,
    "len_rejected": 3357
   },
@@ -2635,7 +2610,7 @@
     "fake_quote"
    ],
    "n_failures": 33,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 2453,
    "len_rejected": 4373
   },
@@ -2648,7 +2623,7 @@
     "fake_quote"
    ],
    "n_failures": 39,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 4051,
    "len_rejected": 3295
   },
@@ -2662,7 +2637,7 @@
     "fake_quote"
    ],
    "n_failures": 15,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 2503,
    "len_rejected": 1843
   },
@@ -2675,7 +2650,7 @@
     "fake_quote"
    ],
    "n_failures": 25,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3846,
    "len_rejected": 2769
   },
@@ -2688,7 +2663,7 @@
     "fake_quote"
    ],
    "n_failures": 31,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3107,
    "len_rejected": 3212
   },
@@ -2701,7 +2676,7 @@
     "fake_quote"
    ],
    "n_failures": 36,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3661,
    "len_rejected": 3910
   },
@@ -2714,7 +2689,7 @@
     "fake_quote"
    ],
    "n_failures": 7,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 4252,
    "len_rejected": 1185
   },
@@ -2727,7 +2702,7 @@
     "fake_quote"
    ],
    "n_failures": 18,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3879,
    "len_rejected": 3182
   },
@@ -2935,7 +2910,7 @@
     "fake_quote"
    ],
    "n_failures": 24,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 2844,
    "len_rejected": 2625
   },
@@ -2949,7 +2924,7 @@
     "fake_quote"
    ],
    "n_failures": 37,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 2418,
    "len_rejected": 4340
   },
@@ -2962,7 +2937,7 @@
     "fake_quote"
    ],
    "n_failures": 23,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3852,
    "len_rejected": 2701
   },
@@ -2975,7 +2950,7 @@
     "fake_quote"
    ],
    "n_failures": 22,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3012,
    "len_rejected": 2164
   },
@@ -2989,7 +2964,7 @@
     "fake_quote"
    ],
    "n_failures": 25,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3898,
    "len_rejected": 2448
   },
@@ -3002,7 +2977,7 @@
     "fake_quote"
    ],
    "n_failures": 15,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3681,
    "len_rejected": 2520
   },
@@ -3015,7 +2990,7 @@
     "fake_quote"
    ],
    "n_failures": 43,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3878,
    "len_rejected": 5417
   },
@@ -3028,7 +3003,7 @@
     "fake_quote"
    ],
    "n_failures": 32,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3992,
    "len_rejected": 3895
   },
@@ -3041,7 +3016,7 @@
     "fake_quote"
    ],
    "n_failures": 40,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3848,
    "len_rejected": 4253
   },
@@ -3054,7 +3029,7 @@
     "fake_quote"
    ],
    "n_failures": 29,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 2874,
    "len_rejected": 3777
   },
@@ -3067,7 +3042,7 @@
     "fake_quote"
    ],
    "n_failures": 28,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 3862,
    "len_rejected": 3373
   },
