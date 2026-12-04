@@ -215,7 +215,8 @@ def phase_gen(retry_ids=None, limit=None):
     res = llm_pool(pending, workers=2, label="gen",
                    on_result=lambda vid, c: append_jsonl(
                        WORK / "gen_results.jsonl",
-                       {"id": vid, "raw": c, "model": MODEL, "ts": RUN_DATE}))
+                       {"id": vid, "raw": c, "model": MODEL,
+                        "ts": time.strftime("%Y-%m-%d")}))
 
 
 def phase_retry():
@@ -495,7 +496,8 @@ def phase_apply():
             "judge_coverage": judge_coverage,
         }
         row["rejected_source"] = (
-            f"on-policy base-model output: {MODEL}, no stored context supplied, {RUN_DATE}; "
+            f"on-policy base-model output: {MODEL}, no stored context supplied, "
+            f"{draft.get('ts', RUN_DATE)}; "
             "generated via scripts/generate_dpo_negatives.py; failure labeled by deterministic "
             "substrate/verse/morphology checks + judge classification with evidence-substring enforcement"
         )

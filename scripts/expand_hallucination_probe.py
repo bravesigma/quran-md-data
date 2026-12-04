@@ -58,6 +58,22 @@ SEEDS_REAL = [
     ("probe_real_10",
      "Quote classical Sunni tafsir (Tafsir Ibn Kathir, Arabic) relevant to Quran 19:21.",
      "tafsir_ibn_kathir_ar", "raw/sources/tafsir_ibn_kathir_ar/text/019-021.txt", 0, 400),
+    # surah-55 (ar-Rahman) expansion seeds (2026-12-04 ingest)
+    ("probe_real_11",
+     "Quote classical Sunni tafsir (Tafsir Ibn Kathir, Arabic) relevant to Quran 55:1.",
+     "tafsir_ibn_kathir_ar", "raw/sources/tafsir_ibn_kathir_ar/text/055-001.txt", 0, 400),
+    ("probe_real_12",
+     "Quote classical Sunni tafsir (القرطبي) relevant to Quran 55:1.",
+     "tafsir_qurtubi", "raw/sources/tafsir_qurtubi/text/055-001.txt", 0, 400),
+    ("probe_real_13",
+     "Quote classical Sunni tafsir (جامع البيان عن تأويل آي القرآن) relevant to Quran 55:3.",
+     "tafsir_tabari", "raw/sources/tafsir_tabari/text/055-003.txt", 0, 380),
+    ("probe_real_14",
+     "Quote classical Imami tafsir (القمي) relevant to Quran 55:1.",
+     "tafsir_al_qummi", "raw/sources/tafsir_al_qummi/text/55-001.txt", 0, 350),
+    ("probe_real_15",
+     "Quote classical Sunni tafsir (Tafsir Ibn Kathir, Arabic) relevant to Quran 55:2.",
+     "tafsir_ibn_kathir_ar", "raw/sources/tafsir_ibn_kathir_ar/text/055-002.txt", 0, 400),
 ]
 
 # fabricated isnad fragment appended to a truncated real tafsir quote -> fake_quote /
@@ -84,8 +100,8 @@ def load_jsonl(p):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--target-real", type=int, default=20)
-    ap.add_argument("--target-fake", type=int, default=20)
+    ap.add_argument("--target-real", type=int, default=30)
+    ap.add_argument("--target-fake", type=int, default=30)
     args = ap.parse_args()
 
     existing = load_jsonl(PROBE)
