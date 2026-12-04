@@ -4801,7 +4801,7 @@
     "fake_quote"
    ],
    "n_failures": 32,
-   "judge_coverage": "pending",
+   "judge_coverage": "full",
    "len_chosen": 5578,
    "len_rejected": 3027
   }

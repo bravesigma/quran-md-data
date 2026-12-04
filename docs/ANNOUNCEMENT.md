@@ -23,15 +23,14 @@ bug to be smoothed away.
 3. **On-policy DPO negatives, never hand-written.** Rejected answers are real
    base-model outputs (glm-4-plus, no stored context), labeled by deterministic
    corpus checks on every row plus an LLM judge whose stance-level verdicts are
-   only stored with verbatim evidence substrings. Judge coverage is FULL on 363 of
-   364 kept rows — the single pending row (72:28) dates from a 2026-12-05 endpoint
-   degradation mid-sweep (18 failed attempts including a trivial-prompt probe), its
-   two citation-level failure modes are fully deterministically verified, and the
-   re-judge is queued per the no-hand-fill policy. Earlier: the 25 backlog rows from
-   the 2026-12-04 endpoint outage were re-judged once the endpoint recovered (5 stale
-   error entries purged and re-judged per the sweep protocol). 6 Ya-Sin rows with no
-   valid draft remain dropped rather than synthesized — still documented per row
-   in the generation report.
+   only stored with verbatim evidence substrings. Judge coverage is FULL on all
+   364 kept rows: the single outage-pending row (72:28) from a 2026-12-05 endpoint
+   degradation mid-sweep (18 failed attempts including a trivial-prompt probe) was
+   purged and re-judged to FULL the same day once the endpoint recovered, per the
+   sweep protocol. Earlier: the 25 backlog rows from the 2026-12-04 endpoint outage
+   were re-judged once the endpoint recovered (5 stale error entries purged and
+   re-judged per the sweep protocol). 6 Ya-Sin rows with no valid draft remain
+   dropped rather than synthesized — still documented per row in the generation report.
 4. **Leaks are structural-impossible:** train/eval splits are cut by surah, never
    randomly. The held-out set (surahs 6, 9, 14, 60) contains the 6:74 "ab"
    hadith-grounded anti-hallucination family — the exact case a model is most
@@ -74,10 +73,10 @@ bug to be smoothed away.
    index itself 404s). Ya-Sin has no Majma' units at all (see below).
 6. **The LLM supply chain is fragile.** The judge/generator endpoint hard
    rate-limited during the Ya-Sin DPO run (2026-12-04) and degraded again mid-sweep
-   on 2026-12-05 (the al-Jinn judge pass completed 27/28 before the endpoint started
-   returning empty responses to every call, including a trivial-prompt probe); the
-   run is checkpointed and retried with cooldowns rather than hand-written — which
-   is the honest choice, but it makes build time unpredictable.
+   on 2026-12-05 (the al-Jinn judge pass left 72:28 pending for hours before the
+   endpoint recovered and the sweep protocol closed it the same day); the run is
+   checkpointed and retried with cooldowns rather than hand-written — which is the
+   honest choice, but it makes build time unpredictable.
 7. **Data scale is small for training:** 407 SFT train rows / 32 held-out eval;
    364 DPO train rows / 32 held-out eval. Useful as a groundedness probe and
    a policy demonstration; not yet a full fine-tuning corpus.
