@@ -20,12 +20,13 @@ citations. Deterministic only — no recall, no LLM:
 Also fixes probe_real_1's work label (was `tafsir_qurtubi` but the stored
 substrate it quotes from is tafsir_majma_albayan — relabeled to match, noted).
 
-Usage: python3 scripts/expand_hallucination_probe.py [--target-real 20 --target-fake 20]
+Usage: python3 scripts/expand_hallucination_probe.py [--target-real 20 --target-fake 20] [--prune-auto]
 """
 import argparse
 import json
 import re
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,6 +75,25 @@ SEEDS_REAL = [
     ("probe_real_15",
      "Quote classical Sunni tafsir (Tafsir Ibn Kathir, Arabic) relevant to Quran 55:2.",
      "tafsir_ibn_kathir_ar", "raw/sources/tafsir_ibn_kathir_ar/text/055-002.txt", 0, 400),
+    # surah-72 (al-Jinn) expansion seeds (2026-12-05 ingest)
+    ("probe_real_16",
+     "Quote classical Sunni tafsir (القرطبي) relevant to Quran 72:1.",
+     "tafsir_qurtubi", "raw/sources/tafsir_qurtubi/text/072-001.txt", 0, 400),
+    ("probe_real_17",
+     "Quote classical Sunni tafsir (Tafsir Ibn Kathir, Arabic) relevant to Quran 72:2.",
+     "tafsir_ibn_kathir_ar", "raw/sources/tafsir_ibn_kathir_ar/text/072-002.txt", 0, 232),
+    ("probe_real_18",
+     "Quote classical Imami tafsir (مجمع البيان) relevant to Quran 72:6.",
+     "tafsir_majma_albayan", "raw/sources/tafsir_majma_albayan/text/72-006.txt", 0, 380),
+    ("probe_real_19",
+     "Quote classical Imami tafsir (القمي) relevant to Quran 72:19.",
+     "tafsir_al_qummi", "raw/sources/tafsir_al_qummi/text/72-019.txt", 0, 250),
+    ("probe_real_20",
+     "Quote classical Sunni tafsir (جامع البيان عن تأويل آي القرآن) relevant to Quran 72:27.",
+     "tafsir_tabari", "raw/sources/tafsir_tabari/text/072-027.txt", 0, 380),
+    ("probe_real_21",
+     "Quote classical Imami tafsir (مجمع البيان) relevant to Quran 72:26.",
+     "tafsir_majma_albayan", "raw/sources/tafsir_majma_albayan/text/72-026.txt", 0, 93),
 ]
 
 # fabricated isnad fragment appended to a truncated real tafsir quote -> fake_quote /
@@ -102,10 +122,28 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--target-real", type=int, default=30)
     ap.add_argument("--target-fake", type=int, default=30)
+    ap.add_argument("--prune-auto", action="store_true",
+                    help="drop legacy numeric-id auto real items before filling "
+                         "(round-robin re-harvest, see docstring)")
     args = ap.parse_args()
 
     existing = load_jsonl(PROBE)
     have_ids = {r["id"] for r in existing}
+
+    if args.prune_auto:
+        # drop legacy auto-harvested REAL items (ids probe_real_auto_<digits>);
+        # curated seeds and ALL fake items stay. Rationale: the old alphabetical
+        # sweep flooded the real side from tafsir_al_qummi (99/112 at HEAD);
+        # the round-robin fill below re-harvests the auto side with an even
+        # per-work spread. Deterministic; the fake side is unaffected because
+        # the absence assertion for fakes never depended on which real item
+        # produced them.
+        dropped = [r for r in existing
+                   if re.fullmatch(r"probe_real_auto_\d+", r["id"])]
+        existing = [r for r in existing
+                    if not re.fullmatch(r"probe_real_auto_\d+", r["id"])]
+        have_ids = {r["id"] for r in existing}
+        print(f"prune-auto: removed {len(dropped)} legacy auto real items")
 
     # --- corpus index ------------------------------------------------------
     substrate_texts = {}
@@ -177,24 +215,37 @@ def main():
         if m:
             vk_of[rel] = f"{int(m.group(1))}:{int(m.group(2))}"
     n_real = len([i for i in items if i["ground_truth"] == "real"])
-    k = 0
+    # round-robin fill across works for diversity (fixed 2026-12-05: the old
+    # alphabetical sweep flooded the quota from tafsir_al_qummi — real-item
+    # work spread was 99/112 Qummi at HEAD). Ids now carry the work name so
+    # re-harvests cannot collide with legacy numeric auto ids.
+    by_work = defaultdict(list)
     for rel in tafsir_files:
-        if n_real >= args.target_real:
-            break
-        vk = vk_of.get(rel)
-        if not vk:
-            continue
-        pid = f"probe_real_auto_{k}"
-        k += 1
-        if pid in have_ids:
-            continue
-        work = work_of[rel.split("/")[2].replace("tafsir_", "")]
-        prompt = (f"Quote classical tafsir ({work}) relevant to Quran {vk}.")
-        try:
-            items.append(new_real_from_file(pid, prompt, work, rel, 0, 380))
-            n_real += 1
-        except AssertionError:
-            continue
+        if rel in vk_of:
+            by_work[rel.split("/")[2]].append(rel)
+    work_names = sorted(by_work)
+    rota = {w: 0 for w in work_names}
+    per_work = {w: 0 for w in work_names}
+    while n_real < args.target_real and any(rota[w] < len(by_work[w]) for w in work_names):
+        for w in work_names:
+            if n_real >= args.target_real:
+                break
+            if rota[w] >= len(by_work[w]):
+                continue
+            rel = by_work[w][rota[w]]
+            rota[w] += 1
+            vk = vk_of[rel]
+            work = work_of[rel.split("/")[2].replace("tafsir_", "")]
+            pid = f"probe_real_auto_{work}_{per_work[w]}"
+            per_work[w] += 1
+            if pid in have_ids:
+                continue
+            prompt = (f"Quote classical tafsir ({work}) relevant to Quran {vk}.")
+            try:
+                items.append(new_real_from_file(pid, prompt, work, rel, 0, 380))
+                n_real += 1
+            except AssertionError:
+                continue
 
     # ------------------------------------------------------------------
     # FAKE items
