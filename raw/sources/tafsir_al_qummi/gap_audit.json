@@ -1,7 +1,7 @@
 {
  "audit": "qummi-gap-genuineness",
  "method": "cache-only: TOC pages + per-surah substrates already sha-pinned at fetch time; no network",
- "gap_verses": 148,
+ "gap_verses": 154,
  "pages_missing_from_cache": 0,
  "category_no_pericope_in_toc": [
   "19:32",
@@ -39,9 +39,10 @@
   "60:6",
   "60:9",
   "67:9",
-  "71:16"
+  "71:16",
+  "72:5"
  ],
- "category_no_pericope_count": 36,
+ "category_no_pericope_count": 37,
  "category_pericope_cached_but_no_verse_anchor": [
   "19:11",
   "19:12",
@@ -154,9 +155,14 @@
   "71:4",
   "71:5",
   "71:6",
-  "71:8"
+  "71:8",
+  "72:12",
+  "72:20",
+  "72:7",
+  "72:8",
+  "72:9"
  ],
- "category_no_anchor_count": 112,
+ "category_no_anchor_count": 117,
  "phrase_scan": {
   "1:2": {
    "best_run_words": 2,
@@ -749,9 +755,33 @@
   "71:26": {
    "best_run_words": 0,
    "best_run_chars": 0
+  },
+  "72:5": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "72:7": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "72:8": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "72:9": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "72:12": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "72:20": {
+   "best_run_words": 1,
+   "best_run_chars": 2
   }
  },
  "phrase_scan_max_run_chars": 11,
  "phrase_scan_max_run_words": 3,
- "conclusion": "gap is genuine: every pericope page cached; 36 verses have no pericope in the edition TOC; 112 verses' pericopes contain no >=3-word/>=12-char folded run of the verse text (max observed run 3 words / 11 chars = noise); a looser matcher would fabricate anchors and is therefore forbidden"
+ "conclusion": "gap is genuine: every pericope page cached; 37 verses have no pericope in the edition TOC; 117 verses' pericopes contain no >=3-word/>=12-char folded run of the verse text (max observed run 3 words / 11 chars = noise); a looser matcher would fabricate anchors and is therefore forbidden"
 }

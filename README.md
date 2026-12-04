@@ -86,11 +86,11 @@ training splits).
 | `data/commentary_units.jsonl` | tafsir commentary units (verbatim `quote_ar`, span, ayah citations, provenance) |
 | `data/xref_edges.jsonl` | cross-reference graph: lexical (IDF-weighted shared root/lemma), exegetical (mufassir-cited), parallel-phrase; `relation` from a closed set; `review_status` exposed |
 | `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
-| `training/sft.jsonl` | grounded SFT train — 379 rows, split BY SURAH: surah 1 (7), 2 (55), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28). Never split randomly. |
+| `training/sft.jsonl` | grounded SFT train — 407 rows, split BY SURAH: surah 1 (7), 2 (55), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28). Never split randomly. |
 | `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
-| `training/dpo.jsonl` | DPO train — 336 rows (surah 2: 55, 19: 98, 36: 77, 55: 78, 71: 28), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage FULL on all 336 rows as of 2026-12-05: the 25 surah-36 backlog rows from the 2026-12-04 endpoint 429 outage were re-judged after endpoint recovery, with 5 stale `__ERROR__` batch entries purged and re-judged per the sweep protocol; the outage history stays documented in `training/dpo_generation_report.json`, never hand-filled); 6 Ya-Sin rows were dropped because no valid draft could be generated (same 429 outage, dropped with reason in the report — not synthesized); generation dates per row in `rejected_source`; see `training/dpo_generation_report.json` |
-| `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated pool (374 rows generated to date) |
-| `training/eval/hallucination_probe.jsonl` | 225 items (112 real / 113 labeled-fake): real citations verbatim-grounded in stored substrates; fakes are deterministic mutations (invented-tail, isnad cross-splice, wrong-root) asserted absent from every substrate; covers all 8 failure modes |
+| `training/dpo.jsonl` | DPO train — 364 rows (surah 2: 55, 19: 98, 36: 77, 55: 78, 71: 28, 72: 28), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage FULL on 363 of 364: the single pending row 72:28 dates from the 2026-12-05 endpoint degradation mid-sweep (18 failed attempts incl. a trivial-prompt probe), its two citation-level failure modes are fully deterministically verified, re-judge queued on endpoint recovery per the no-hand-fill policy; the 25 surah-36 backlog rows from the 2026-12-04 endpoint 429 outage were re-judged after endpoint recovery, with 5 stale `__ERROR__` batch entries purged and re-judged per the sweep protocol; the outage history stays documented in `training/dpo_generation_report.json`, never hand-filled); 6 Ya-Sin rows were dropped because no valid draft could be generated (same 429 outage, dropped with reason in the report — not synthesized); generation dates per row in `rejected_source`; see `training/dpo_generation_report.json` |
+| `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated pool (402 rows generated to date) |
+| `training/eval/hallucination_probe.jsonl` | 228 items (115 real / 113 labeled-fake): real citations verbatim-grounded in stored substrates with an even per-work spread (round-robin fill fixed the old alphabetical sweep that gave 99/112 to Qummi); fakes are deterministic mutations (invented-tail, isnad cross-splice, wrong-root) asserted absent from every substrate; covers all 8 failure modes |
 | `training/flat/*.jsonl` | derived flat variants (prompt/response as strings, JSON-stringified objects) for trainers that expect strings; regenerate with `scripts/flatten_training.py` |
 | `schema/*.json` | JSON Schema v2.0.0 (verse, word, commentary_unit, xref_edge, hadith, narrator, audit, sources) |
 | `sources/manifest.json` | 28-source license/access audit — license-unknown sources are excluded from published data |
@@ -146,8 +146,8 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 1,821 commentary units = 1,230 Sunni (Tabari 408 +
-  Ibn Kathir 411 + Qurtubi 411) + 591 Imami (328 Majma' + 263 Qummi).
+  removal pledged). Total KB: 1,954 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 641 Imami (356 Majma' + 285 Qummi).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -191,6 +191,26 @@ training splits).
   all 300 Majma' units (imami 550 -> 263); restored via `ingest_majma.py` from the
   stored substrates (replace-per-work semantics) and the restore order
   (commentary -> majma -> qummi) is now documented as the enforced run order.
+- Sura 72 (al-Jinn) full-surah expansion (2026-12-05): 28 verses ingested through the
+  same pipeline (api.quran.com Sunni tafsir pages; the API's own 404 on a hypothetical
+  72:29 confirmed the Kufan 28-ayah count BEFORE scaffolding — the pipeline refuses
+  to invent a verse). Unit coverage per verse: Tabari 27/28 (72:2 unavailable upstream,
+  the by_ayah index 404s — recorded, never worked around), Ibn Kathir 28/28, Qurtubi
+  28/28, Majma' 28/28 (vol 10 pp. 550-564; span pinned by dense probe walk — 72 head
+  at p550 with the edition's own line "الجن مكية و آياتها ثمان و عشرو" = 28 ayat
+  matching Tanzil, last verse-text refs 72:27/72:28 on pp. 562-563, 73 head at p565;
+  5 short/unmatchable ayahs merged with neighboring-verse discussion, flag carried per
+  unit), Qummi 22/28 (TOC pericopes cover 27/28 — 72:5 has NO pericope in the edition
+  TOC; 5 further verses have no matchable anchor — honest gap). SFT train grew
+  379 -> 407; DPO: 28 on-policy rows kept (primary modes wrong_root 24 / fake_quote 3 /
+  fabricated_hadith 1), judge stance sweep 363/364 — 72:28 pending the 2026-12-05
+  endpoint degradation (deterministic verification complete on both its citation-level
+  modes; re-judge queued).
+- Probe real-side diversity fix (2026-12-05): the auto-harvest sweep walked tafsir
+  files alphabetically and had given 99/112 real items to Qummi; replaced with a
+  deterministic round-robin fill across the 5 works (`--prune-auto` re-harvests the
+  auto side; curated seeds and the fake side untouched). Probe now 228 items
+  (115 real / 113 fake) with 19-25 real items per work.
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two
@@ -201,19 +221,22 @@ training splits).
   ('فيَمسخُ اللهُ أباهُ ضَبعًا' / 'صُورةِ ضِبعانَ') + the lexical note 'ذَكرُ الضِّباعِ';
   the Ghaffari footnote[8] remark traced to Majlisi's own words. al-Khoei's Mu'jam
   Rijal al-Hadith remains manifest-blocked (in-copyright).
-- DPO coverage is per-verse only (336 kept verse-analysis prompts); rejected drafts that
+- DPO coverage is per-verse only (364 kept verse-analysis prompts); rejected drafts that
   showed NO verifiable failure mode would be re-sampled once and dropped if still clean
   (see `training/dpo_generation_report.json` → `dropped`) rather than hand-written — in
   the current run zero rows were dropped: every on-policy draft had at least one verified
   failure. Judge classification of stance-level failure modes (biblical_backmapping,
   secular_reductionist_as_fact, sectarian_collapse, false_balance, ghayb_adjudication)
-  is COMPLETE on every kept row — judge coverage FULL on 336 of 336 (2026-12-05:
-  the 25 surah-36 rows that carried deterministic labels only after the 2026-12-04
-  endpoint 429 outage were re-judged once the endpoint recovered; 5 stale `__ERROR__`
-  batch entries purged and re-judged per the sweep protocol; the outage history stays
-  in `training/dpo_generation_report.json`, never hand-filled);
+  is COMPLETE on 363 of 364 kept rows — judge coverage FULL except the single
+  documented pending row 72:28 (2026-12-05 endpoint degradation mid-sweep; deterministic
+  verification of its citation-level modes complete; re-judge queued on recovery).
+  Earlier sweep history: the 25 surah-36 rows that carried deterministic labels only
+  after the 2026-12-04 endpoint 429 outage were re-judged once the endpoint recovered;
+  5 stale `__ERROR__` batch entries purged and re-judged per the sweep protocol; the
+  outage history stays in `training/dpo_generation_report.json`, never hand-filled;
   surah-36 rows added 2026-12-04 (77 kept of 83 staged, 6 dropped for missing drafts);
   surah-71 rows added 2026-12-05 (28 kept of 28 staged);
+  surah-72 rows added 2026-12-05 (28 kept of 28 staged);
   merged judge modes are evidence-substring enforced (a mode is stored only with a
   verbatim substring of the rejected text as evidence);
   citation-level modes (fabricated_hadith, wrong_root, fake_quote) are deterministically
