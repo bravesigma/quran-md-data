@@ -378,19 +378,28 @@ def fetch_page_cached(v: int, p: int) -> str:
     return html
 
 
-def build_all(tz: dict, cache_only: bool, plan_override: dict = None):
+def build_all(tz: dict, cache_only: bool, plan_override: dict = None,
+              content_extended: set = None):
     targets = ingested_targets()
     if plan_override is not None:
         plan = plan_override
     else:
         pericopes = load_pericopes(cache_only=cache_only)
         plan = compute_plan(pericopes, targets)
+    # persist the content-extended surah set so every later fetch/rebuild
+    # re-applies it automatically. Footgun this closes: `fetch 36` once
+    # re-planned surah 67 WITHOUT its extension and silently shrank the
+    # verified substrate (12 -> 8 anchored al-Mulk units) until the next
+    # explicit `rebuild 55 67`. The extension decision itself stays
+    # content-grounded per page (compute_plan re-derives it every run).
+    plan["_content_extended"] = sorted(content_extended or [])
     (OUT / "fetch_plan.json").write_text(
         json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     PAGES.mkdir(parents=True, exist_ok=True)
     TEXT.mkdir(parents=True, exist_ok=True)
     report = {"surahs": {}, "pages": {}, "uncovered_verses": {}}
-    for S, sp in sorted(plan.items()):
+    plan_items = sorted((k, v) for k, v in plan.items() if isinstance(k, int))
+    for S, sp in plan_items:
         if sp["vol"] is None:
             report["uncovered_verses"][str(S)] = sp["missing_verses"]
             print(f"surah {S}: NOT COVERED by Qummi per TOC ({len(sp['missing_verses'])} verses) - no units")
@@ -636,12 +645,27 @@ def main():
         return
     if mode in ("fetch", "rebuild"):
         # optional positional surahs: content-grounded span extension, opt-in
-        # (see compute_plan docstring). No args -> TOC-only spans, unchanged.
+        # (see compute_plan docstring). The PERSISTED extend set from the last
+        # build (_content_extended in fetch_plan.json) is always re-applied,
+        # so a later `fetch <new_surah>` can no longer silently shrink an
+        # already-verified span (surah-67 regression, fixed 2026-12-04).
+        # No args and no prior build -> TOC-only spans.
         extend = set(int(x) for x in sys.argv[2:]) if len(sys.argv) > 2 else set()
+        prior_pf = OUT / "fetch_plan.json"
+        if prior_pf.exists():
+            try:
+                prior = json.loads(prior_pf.read_text(encoding="utf-8")).get(
+                    "_content_extended", [])
+                extend |= set(int(x) for x in prior)
+                if extend:
+                    print(f"content-extend set (persisted + args): {sorted(extend)}")
+            except Exception as e:
+                print(f"[warn] could not read prior fetch_plan.json: {e}")
         tz = tanzil_index()
         pericopes = load_pericopes(cache_only=(mode == "rebuild"))
         plan = compute_plan(pericopes, ingested_targets(), tz, extend)
-        build_all(tz, cache_only=(mode == "rebuild"), plan_override=plan)
+        build_all(tz, cache_only=(mode == "rebuild"), plan_override=plan,
+                  content_extended=extend)
         return
     print(__doc__)
 
