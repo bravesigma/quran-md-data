@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:20": {
+    "id": 5467
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">هذا قول ثالث ،<span class=\"blue\"> وهو مروي عن ابن عباس ومجاهد وسعيد بن جبير وقول ابن زيد واختيار ابن جرير وهو الأظهر لقوله بعده :</span> <span class=\"arabic qpc-hafs\">( قل إنما أدعو ربي ولا أشرك به أحدا )</span> أي : قال لهم الرسول - لما آذوه وخالفوه وكذبوه وتظاهروا عليه ،<span class=\"blue\"> ليبطلوا ما جاء به من الحق واجتمعوا على عداوته :</span> <span class=\"arabic qpc-hafs\">( إنما أدعو ربي )</span> أي : إنما أعبد ربي وحده لا شريك له ، وأستجير به وأتوكل عليه ، <span class=\"arabic qpc-hafs\">( ولا أشرك به أحدا )</span></p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:24": {
+    "id": 5471
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">(حَتَّى إِذَا رَأَوْا مَا يُوعَدُونَ )</span> يقول تعالى ذكره: إذا عاينوا ما يعدهم ربهم من العذاب وقيام الساعة <span class=\"arabic qpc-hafs green\">(فَسَيَعْلَمُونَ مَنْ أَضْعَفُ نَاصِرًا وَأَقَلُّ عَدَدًا )</span> أجند الله الذي أشركوا به، أم هؤلاء المشركون به.</p>"
+ }
+}

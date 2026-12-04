@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:14": {
+    "id": 5461
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وأنا منا المسلمون ومنا القاسطون )</span> أي : منا المسلم ومنا القاسط ،<span class=\"blue\"> وهو :</span> الجائر عن الحق الناكب عنه ، بخلاف المقسط فإنه العادل ، <span class=\"arabic qpc-hafs\">( فمن أسلم فأولئك تحروا رشدا )</span> أي : طلبوا لأنفسهم النجاة ،</p>"
+ }
+}

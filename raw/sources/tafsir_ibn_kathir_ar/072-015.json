@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:15": {
+    "id": 5462
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( وأما القاسطون فكانوا لجهنم حطبا )</span> أي : وقودا تسعر بهم .</p>"
+ }
+}

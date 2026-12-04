@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:22": {
+    "id": 5469
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم أخبر عن نفسه أيضا أنه لا يجيره من الله أحد ،<span class=\"blue\"> أي :</span> لو عصيته فإنه لا يقدر أحد على إنقاذي من عذابه ، <span class=\"arabic qpc-hafs\">( ولن أجد من دونه ملتحدا )</span> قال مجاهد وقتادة والسدي : لا ملجأ .<span class=\"blue\"> وقال قتادة أيضا :</span> <span class=\"arabic qpc-hafs\">( قل إني لن يجيرني من الله أحد ولن أجد من دونه ملتحدا )</span> أي : لا نصير ولا ملجأ .<span class=\"blue\"> وفي رواية :</span> لا ولي ولا موئل .</p>"
+ }
+}

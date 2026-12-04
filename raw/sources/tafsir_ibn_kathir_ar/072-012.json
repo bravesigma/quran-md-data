@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:12": {
+    "id": 5459
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وأنا ظننا أن لن نعجز الله في الأرض ولن نعجزه هربا )</span> أي : نعلم أن قدرة الله حاكمة علينا وأنا لا نعجزه في الأرض ، ولو أمعنا في الهرب ، فإنه علينا قادر لا يعجزه أحد منا .</p>"
+ }
+}

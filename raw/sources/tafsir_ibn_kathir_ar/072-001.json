@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:1": {
+    "id": 5448
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>تفسير سورة الجن وهي مكية .</p><p lang=\"ar\" class=\"ar \">يقول تعالى آمرا رسوله صلى الله عليه وسلم أن يخبر قومه : أن الجن استمعوا القرآن فآمنوا به وصدقوه وانقادوا له ،<span class=\"blue\"> فقال تعالى :</span> ( قل أوحي إلي أنه استمع نفر من الجن فقالوا إنا سمعنا قرآنا عجبا</p>"
+ }
+}

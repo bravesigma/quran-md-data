@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:21": {
+    "id": 5468
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( قل إني لا أملك لكم ضرا ولا رشدا )</span> أي : إنما أنا بشر مثلكم يوحى إلي ، وعبد من عباد الله ليس إلي من الأمر شيء في هدايتكم ولا غوايتكم ، بل المرجع في ذلك كله إلى الله عز وجل .</p>"
+ }
+}

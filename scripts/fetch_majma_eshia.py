@@ -52,6 +52,7 @@ TARGETS = {
     19: {"vol_guess": [9, 10], "name": "مريم"},
     60: {"vol_guess": [10], "name": "المجادلة"},
     71: {"vol_guess": [10], "name": "نوح"},
+    72: {"vol_guess": [10], "name": "الجن"},
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
@@ -287,6 +288,11 @@ SPANS = {
     60: [(9, 405, 419)],
     67: [(10, 486, 491)],
     71: [(10, 540, 549)],
+    # 72 added 2026-12-05 via dense probe walk (scripts evidence in commit
+    # message): 72 head at vol10 p550 (edition TOC line itself says
+    # "الجن مكية و آياتها ثمان و عشرو" = 28 ayat, matching Tanzil), last
+    # verse-text refs on p562-563 (72:27, 72:28), 73 head at vol10 p565
+    72: [(10, 550, 564)],
 }
 
 

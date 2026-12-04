@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:23": {
+    "id": 5470
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله تعالى : <span class=\"arabic qpc-hafs\">( إلا بلاغا من الله ورسالاته )</span> قال بعضهم : هو مستثنى من قوله : <span class=\"arabic qpc-hafs\">( لا أملك لكم ضرا ولا رشدا )</span> <span class=\"arabic qpc-hafs\">( إلا بلاغا )</span> ويحتمل أن يكون استثناء من قوله : <span class=\"arabic qpc-hafs\">( لن يجيرني من الله أحد )</span> أي : لا يجيرني منه ويخلصني إلا إبلاغي الرسالة التي أوجب أداءها علي ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( يا أيها الرسول بلغ ما أنزل إليك من ربك وإن لم تفعل فما بلغت رسالته والله يعصمك من الناس )</span> <span class=\"reference brown\">[ المائدة : 67 ]</span></p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ومن يعص الله ورسوله فإن له نار جهنم خالدين فيها أبدا )</span> أي : أنما أبلغكم رسالة الله ، فمن يعص بعد ذلك فله جزاء على ذلك نار جهنم خالدين فيها أبدا ، أي لا محيد لهم عنها ، ولا خروج لهم منها .</p>"
+ }
+}

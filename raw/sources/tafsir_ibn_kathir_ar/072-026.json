@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:26": {
+    "id": 5473
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( عالم الغيب فلا يظهر على غيبه أحدا إلا من ارتضى من رسول )</span> هذه كقوله تعالى : <span class=\"arabic qpc-hafs\">( ولا يحيطون بشيء من علمه إلا بما شاء )</span> <span class=\"reference brown\">[ البقرة : 255 ]</span> وهكذا قال هاهنا : إنه يعلم الغيب والشهادة ،<span class=\"blue\"> وإنه لا يطلع أحد من خلقه على شيء من علمه إلا مما أطلعه تعالى عليه ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( فلا يظهر على غيبه أحدا )</span></p>"
+ }
+}

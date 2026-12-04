@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:2": {
+    "id": 5449
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"red\">\"يهدي إلى الرشد\"</span> أي : إلى السداد والنجاح ، <span class=\"arabic qpc-hafs\">( فآمنا به ولن نشرك بربنا أحدا )</span> وهذا المقام شبيه بقوله تعالى : <span class=\"arabic qpc-hafs\">( وإذ صرفنا إليك نفرا من الجن يستمعون القرآن )</span> <span class=\"reference brown\">[ الأحقاف : 29 ]</span> وقد قدمنا الأحاديث الواردة في ذلك بما أغنى عن إعادته هاهنا .</p>"
+ }
+}

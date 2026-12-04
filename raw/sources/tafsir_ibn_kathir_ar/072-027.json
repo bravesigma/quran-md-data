@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:27": {
+    "id": 5474
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>إلا من ارتضى من رسول ) وهذا يعم الرسول الملكي والبشري .</p><p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( فإنه يسلك من بين يديه ومن خلفه رصدا )</span> أي : يختصه بمزيد معقبات من الملائكة يحفظونه من أمر الله ،<span class=\"blue\"> ويساوقونه على ما معه من وحي الله ; ولهذا قال :</span></p>"
+ }
+}

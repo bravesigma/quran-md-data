@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:13": {
+    "id": 5460
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( وأنا لما سمعنا الهدى آمنا به )</span> يفتخرون بذلك ، وهو مفخر لهم ، وشرف رفيع وصفة حسنة .</p><p lang=\"ar\" class=\"ar \">وقولهم : <span class=\"arabic qpc-hafs\">( فمن يؤمن بربه فلا يخاف بخسا ولا رهقا )</span> قال ابن عباس وقتادة وغيرهما : فلا يخاف أن ينقص من حسناته أو يحمل عليه غير سيئاته ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( فلا يخاف ظلما ولا هضما )</span> <span class=\"reference brown\">[ طه : 112 ]</span></p>"
+ }
+}

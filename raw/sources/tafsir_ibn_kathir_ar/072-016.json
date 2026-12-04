@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "72:16": {
+    "id": 5463
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وأن لو استقاموا على الطريقة لأسقيناهم ماء غدقا لنفتنهم فيه )</span> اختلف المفسرون في معنى هذا على قولين :</p><p lang=\"ar\" class=\"ar \">أحدهما : وأن لو استقام القاسطون على طريقة الإسلام وعدلوا إليها واستمروا عليها ، <span class=\"arabic qpc-hafs\">( لأسقيناهم ماء غدقا )</span> أي : كثيرا . والمراد بذلك سعة الرزق .<span class=\"blue\"> كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( ولو أنهم أقاموا التوراة والإنجيل وما أنزل إليهم من ربهم لأكلوا من فوقهم ومن تحت أرجلهم )</span> <span class=\"reference brown\">[ المائدة : 66 ]</span> وكقوله : <span class=\"arabic qpc-hafs\">( ولو أن أهل القرى آمنوا واتقوا لفتحنا عليهم بركات من السماء والأرض )</span> <span class=\"reference brown\">[ الأعراف : 96 ]</span></p>"
+ }
+}
