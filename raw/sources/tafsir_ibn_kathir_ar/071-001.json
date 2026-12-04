@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:1": {
+    "id": 5420
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>تفسير سورة نوح وهي مكية .</p><p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عن نوح عليه السلام ، أنه أرسله إلى قومه آمرا له أن ينذرهم بأس الله قبل حلوله بهم ،<span class=\"blue\"> فإن تابوا وأنابوا رفع عنهم ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( أن أنذر قومك من قبل أن يأتيهم عذاب أليم )</span></p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:20": {
+    "id": 5439
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "لتسلكوا منها سبلا فجاجا السبل : الطرق . والفجاج جمع فج ، وهو الطريق الواسعة ; قاله الفراء . وقيل : الفج المسلك بين الجبلين . وقد مضى في سورة \" الأنبياء \" و \" الحج \" ."
+ }
+}

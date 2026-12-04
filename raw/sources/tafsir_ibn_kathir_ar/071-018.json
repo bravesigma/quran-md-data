@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:18": {
+    "id": 5437
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ثم يعيدكم فيها )</span> أي : إذا متم ) ويخرجكم إخراجا ) أي : يوم القيامة يعيدكم كما بدأكم أول مرة .</p>"
+ }
+}

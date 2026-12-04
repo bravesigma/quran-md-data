@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:6": {
+    "id": 5425
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">(فَلَمْ يَزِدْهُمْ دُعَائِي إِلا فِرَارًا )</span> يقول: فلم يزدهم دعائي إياهم إلى ما دعوتهم إليه من الحقّ الذي أرسلتني به لهم <span class=\"arabic qpc-hafs green\">(إِلا فِرَارًا )</span> يقول: إلا إدبارا عنه وهربا منه وإعراضا عنه.</p><p lang=\"ar\" class=\"ar \">وقد حدثنا محمد بن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا محمد بن ثور، عن معمر، عن قتادة،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">(فَلَمْ يَزِدْهُمْ دُعَائِي إِلا فِرَارًا )</span> قال: بلغنا أنهم كانوا يذهب الرجل بابنه إلى نوح،<span class=\"blue\"> فيقول لابنه:</span> احذر هذا لا يغوينك، فأراني قد ذهب بي أبي إليه وأنا مثلك، فحذرني كما حذّرتك.</p>"
+ }
+}

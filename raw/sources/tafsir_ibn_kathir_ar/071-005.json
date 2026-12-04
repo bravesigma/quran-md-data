@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:5": {
+    "id": 5424
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عن عبده ورسوله نوح عليه السلام ، أنه اشتكى إلى ربه ، عز وجل ، ما لقي من قومه ، وما صبر عليهم في تلك المدة الطويلة التي هي ألف سنة إلا خمسين عاما ، وما بين لقومه ووضح لهم ودعاهم إلى الرشد والسبيل الأقوم ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( رب إني دعوت قومي ليلا ونهارا )</span> أي : لم أترك دعاءهم في ليل ولا نهار ، امتثالا لأمرك وابتغاء لطاعتك</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:2": {
+    "id": 5421
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">(قَالَ يَا قَوْمِ إِنِّي لَكُمْ نَذِيرٌ مُبِينٌ )</span> يقول تعالى ذكره: قال نوح لقومه: يا قوم إني لكم نذير مبين، أنذركم عذاب الله فاحذروه أن ينـزل بكم على كفركم به <span class=\"arabic qpc-hafs green\">(مُبِينٌ )</span> يقول: قد أبنت لكم إنذاري إياكم.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:14": {
+    "id": 5433
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وقد خلقكم أطوارا )</span> قيل : معناه من نطفة ، ثم من علقة ، ثم من مضغة . قاله ابن عباس ، وعكرمة ، وقتادة ، ويحيى بن رافع ، والسدي ، وابن زيد .</p>"
+ }
+}

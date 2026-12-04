@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:10": {
+    "id": 5429
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">(فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا)</span> يقول: فقلت لهم: سلوا ربكم غفران ذنوبكم، وتوبوا إليه من كفركم، وعبادة ما سواه من الآلهة ووحدوه، وأخلصوا له العبادة، يغفر لكم، إنه كان غفارًا لذنوب من أناب إليه، وتاب إليه من ذنوبه.</p>"
+ }
+}

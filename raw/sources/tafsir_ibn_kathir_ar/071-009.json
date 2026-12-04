@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:9": {
+    "id": 5428
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ثم إني أعلنت لهم )</span> أي : كلاما ظاهرا بصوت عال ، <span class=\"arabic qpc-hafs\">( وأسررت لهم إسرارا )</span> أي : فيما بيني وبينهم ، عليهم الدعوة لتكون أنجع فيهم .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:25": {
+    "id": 5444
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : <span class=\"arabic qpc-hafs\">( مما خطاياهم )</span> وقرئ : <span class=\"arabic qpc-hafs\">( خطيئاتهم )</span> ) أغرقوا ) أي : من كثرة ذنوبهم وعتوهم وإصرارهم على كفرهم ومخالفتهم رسولهم <span class=\"arabic qpc-hafs\">( أغرقوا فأدخلوا نارا )</span> أي : نقلوا من تيار البحار إلى حرارة النار ، <span class=\"arabic qpc-hafs\">( فلم يجدوا لهم من دون الله أنصارا )</span> أي : لم يكن لهم معين ولا مغيث ولا مجير ينقذهم من عذاب الله كقوله : <span class=\"arabic qpc-hafs\">( قال لا عاصم اليوم من أمر الله إلا من رحم )</span> <span class=\"reference brown\">[ هود : 43 ]</span> .</p>"
+ }
+}

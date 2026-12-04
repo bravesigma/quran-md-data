@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:8": {
+    "id": 5427
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( ثم إني دعوتهم جهارا )</span> أي : جهرة بين الناس .</p>"
+ }
+}

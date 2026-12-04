@@ -51,6 +51,7 @@ TARGETS = {
     14: {"vol_guess": [8, 9], "name": "إبراهيم"},
     19: {"vol_guess": [9, 10], "name": "مريم"},
     60: {"vol_guess": [10], "name": "المجادلة"},
+    71: {"vol_guess": [10], "name": "نوح"},
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
@@ -272,7 +273,9 @@ def ingested_targets() -> dict:
 
 
 # walk spans resolved by the locate scans (2026-11-27; 67 added 2026-12-04
-# via scripts/locate_majma_67.py: bisect by max_ref, walk-forward evidence)
+# via scripts/locate_majma_67.py; 71 added 2026-12-05 via
+# scripts/locate_majma_71.py: stride-walk from the Mulk span end, walk-forward
+# evidence = 71 head at vol10 p540, 72 head at vol10 p550)
 SPANS = {
     1: [(1, 87, 110)],
     2: [(1, 111, 210), (1, 380, 416)],
@@ -283,6 +286,7 @@ SPANS = {
     55: [(9, 296, 320)],
     60: [(9, 405, 419)],
     67: [(10, 486, 491)],
+    71: [(10, 540, 549)],
 }
 
 

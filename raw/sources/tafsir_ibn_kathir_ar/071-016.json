@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:16": {
+    "id": 5435
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وجعل القمر فيهن نورا وجعل الشمس سراجا )</span> أي : فاوت بينهما في الاستنارة فجعل كلا منهما أنموذجا على حدة ، ليعرف الليل والنهار بمطلع الشمس ومغيبها ، وقدر القمر منازل وبروجا ، وفاوت نوره ، فتارة يزداد حتى يتناهى ثم يشرع في النقص حتى يستسر ، ليدل على مضي الشهور والأعوام ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( هو الذي جعل الشمس ضياء والقمر نورا وقدره منازل لتعلموا عدد السنين والحساب ما خلق الله ذلك إلا بالحق يفصل الآيات لقوم يعلمون )</span> <span class=\"reference brown\">[ يونس : 5 ]</span> .</p>"
+ }
+}

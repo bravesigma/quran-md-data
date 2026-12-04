@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:13": {
+    "id": 5432
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">هذا مقام الدعوة بالترغيب ،<span class=\"blue\"> ثم عدل بهم إلى دعوتهم بالترهيب فقال :</span> <span class=\"arabic qpc-hafs\">( ما لكم لا ترجون لله وقارا )</span> أي : عظمة ،<span class=\"blue\"> قال ابن عباس ومجاهد والضحاك وقال ابن عباس :</span> لا تعظمون الله حق عظمته ،<span class=\"blue\"> أي :</span> لا تخافون من بأسه ونقمته .</p>"
+ }
+}

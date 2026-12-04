@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:3": {
+    "id": 5422
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أن اعبدوا الله واتقوه و \" أن \" المفسرة على ما تقدم في \" أن أنذر \" . اعبدوا أي وحدوا . واتقوا : خافوا .وأطيعون أي فيما آمركم به ، فإني رسول الله إليكم ."
+ }
+}

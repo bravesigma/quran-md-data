@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "71:17": {
+    "id": 5436
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">(وَاللَّهُ أَنْبَتَكُمْ مِنَ الأرْضِ نَبَاتًا )</span> يقول: والله أنشأكم من تراب الأرض، فخلقكم منه إنشاء.</p>"
+ }
+}
