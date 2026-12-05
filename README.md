@@ -148,8 +148,14 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 2,222 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 909 Imami (356 Majma' + 285 Qummi + 268 Al-Mizan
+  removal pledged). 2026-12-05 (Phase 4c): 117 of the anchor-failure ayat were
+  RECOVERED via merged pericope-bounded segments (`scripts/recover_qummi_merged.py`,
+  the fetch_al_mizan_eshia merged-segment precedent applied to Qummi) — eligibility
+  is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
+  carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
+  honest gaps; Qummi units 285 -> 402.
+  Total KB: 2,339 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 1,026 Imami (356 Majma' + 402 Qummi + 268 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) — see the Al-Mizan bullets below).
@@ -357,6 +363,26 @@ training splits).
   honest gap, Al-Mizan 78/78). Imami totals 831 -> 909 (Al-Mizan 190 -> 268);
   total KB 2,144 -> 2,222; verify.py G1-G6 PASS; QA battery ALL PASS. Training
   layer deliberately NOT regenerated (same documented policy).
+- phase4c-qummi-recovery (2026-12-05): the 154-verse Qummi gap on ingested ayat was
+  decomposed against the edition's own TOC: 117 ayat have TOC pericopes whose segments
+  the text-anchor matcher could not bound (short ayat quoted only in unbracketed group
+  blocks or 2-word fragments — e.g. 55:2-4 "علم القرآن/خلق الانسان/علمه البيان" all sit
+  in one unbracketed block before the Hadir hadith) and were recovered as MERGED
+  pericope-bounded segments (window cut at the nearest anchored-ayah boundaries,
+  start refined to the verse's own folded occurrence when printable; deterministic,
+  string-matching only, no recall); 37 ayat have NO pericope in the edition TOC and
+  remain honest gaps (1:[2,5], 2:[5,7,21,22,24,139,141], 6:[85,86,87]..., full list in
+  raw/sources/tafsir_al_qummi/extraction_report.json uncovered_verses). Imami totals
+  909 -> 1,026 (Qummi 285 -> 402); total KB 2,222 -> 2,339; verify.py G1-G6 PASS;
+  QA battery ALL PASS; tests/test_imami_qummi.py 14/14. Training layer deliberately
+  NOT regenerated (same documented policy). Cross-check sources surveyed for the
+  37 no-pericope ayat (قران نور ecosystem): noorlib.ir book 1446 carries the SAME
+  Jazayeri-edition transcription with an explicit rights statement (نشر غير مجاز
+  المحتوى — bulk extraction excluded, mirrors almizan.org posture); quran.inoor.ir
+  (پایگاه جامع قرآنی) is RCIS-authored per-ayah content (same rights posture);
+  eshia book 94787 is an IMAGE-only scan (no text layer, unusable for verbatim
+  extraction); archive.org OCR copies are unreliable for G1 verbatim gates — all
+  recorded in docs/SOURCE_FINDINGS_2026-12-05.md.
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

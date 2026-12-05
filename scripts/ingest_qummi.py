@@ -53,6 +53,10 @@ METHOD_FLAG = {
     "short_run": ("multi-word short-run anchor: 11+ folded chars, >=3 verse "
                   "words, single occurrence in the surah substrate; quote "
                   "verbatim from substrate"),
+    "merged": ("short/unmatchable ayah; segment merged with neighboring verse "
+               "discussion (detection limit); attribution rides on the "
+               "edition's own TOC pericope apparatus (deterministic, "
+               "string-matching only); quote verbatim from substrate"),
 }
 
 

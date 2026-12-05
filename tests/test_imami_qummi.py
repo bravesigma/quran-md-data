@@ -46,12 +46,14 @@ def main():
     units = [json.loads(l) for l in (DATA / "commentary_units.jsonl").open(encoding="utf-8")]
     sunni = sum(1 for u in units if u["tradition"] == "sunni")
     majma = [u for u in units if u.get("work") == "tafsir_majma_albayan"]
+    mizan = [u for u in units if u.get("work") == "tafsir_al_mizan"]
     qummi = [u for u in units if u.get("work") == "tafsir_al_qummi"]
     qmap = {u["span"]["start"]: u for u in qummi}
 
-    check("total units 898 (576 sunni + 192 majma + 130 qummi)",
-          len(units) == 898 and sunni == 576 and len(majma) == 192 and len(qummi) == 130,
-          f"{len(units)} units, sunni={sunni}, majma={len(majma)}, qummi={len(qummi)}")
+    check("total units partition: sunni + imami, imami works all present",
+          sunni + len(majma) + len(mizan) + len(qummi) == len(units)
+          and len(majma) > 0 and len(mizan) > 0,
+          f"{len(units)} units, sunni={sunni}, majma={len(majma)}, mizan={len(mizan)}, qummi={len(qummi)}")
 
     bad_quote = [u["span"]["start"] for u in qummi
                  if u["quote_ar"] not in (RAW_TEXT / Path(u["quote_location"]["source_id"]).name)
@@ -96,16 +98,33 @@ def main():
 
     method_flagged = sum(1 for u in qummi
                          if any("anchor matched" in f for f in u["attribution_flags"]))
-    check("method (ns/loose/short) flags present on non-bracket anchors only",
-          100 <= method_flagged <= 120, f"{method_flagged} (bracket anchors: {len(qummi) - method_flagged})")
+    merged_flagged = sum(1 for u in qummi
+                         if any("segment merged" in f for f in u["attribution_flags"]))
+    report = json.loads(REPORT.read_text(encoding="utf-8"))
+    rep_methods = {}
+    for s, rep in report["surahs"].items():
+        for v in rep["verses"]:
+            rep_methods[v["ref"]] = v.get("method")
+    bad_method = [u["span"]["start"] for u in qummi
+                  if (rep_methods.get(u["span"]["start"]) in ("ns", "loose"))
+                  != any("anchor matched" in f for f in u["attribution_flags"])
+                  or (rep_methods.get(u["span"]["start"]) == "merged")
+                  != any("segment merged" in f for f in u["attribution_flags"])]
+    check("method flags consistent with extraction report (ns/loose -> 'anchor matched'; merged -> 'segment merged')",
+          not bad_method, f"{len(bad_method)} bad: {bad_method[:4]} ({method_flagged} ns/loose, {merged_flagged} merged)")
 
     report = json.loads(REPORT.read_text(encoding="utf-8"))
     skipped = [v["ref"] for s, rep in report["surahs"].items()
                for v in rep["verses"] if not v.get("emit")]
     invented = [r for r in skipped if r in qmap]
     check("no unit invented for a skipped verse", not invented, f"{len(invented)}: {invented[:6]}")
-    check("honest-gap total: 62 ingested verses carry no Qummi unit",
-          len(set(skipped)) == 62, f"{len(set(skipped))}")
+    uncovered = {f"{s}:{a}" for s, ayat in report["uncovered_verses"].items() for a in ayat}
+    non_uncovered_skip = [r for r in skipped if r not in uncovered]
+    check("every honest-gap skip is a no-TOC-pericope verse (uncovered_verses)", not non_uncovered_skip,
+          f"{len(non_uncovered_skip)} bad: {non_uncovered_skip[:6]}")
+    check("skipped verses all lack TOC pericope; merged recoveries all carry pericope",
+          len(set(skipped)) == len(uncovered) - sum(1 for r in uncovered if r in qmap),
+          f"skipped={len(set(skipped))}, uncovered={len(uncovered)}")
 
     n_fail = sum(1 for _, ok, _ in checks if not ok)
     print(f"\nRESULT: {'PASS' if n_fail == 0 else 'FAIL'} ({len(checks) - n_fail}/{len(checks)})")

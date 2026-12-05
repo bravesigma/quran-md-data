@@ -144,47 +144,47 @@
     {
      "ref": "2:9",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 342,
+     "sha256": "dbfffc06503927004e1f404f6378633b838222884b04f204820035d5d1724086"
     },
     {
      "ref": "2:10",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 342,
+     "sha256": "dbfffc06503927004e1f404f6378633b838222884b04f204820035d5d1724086"
     },
     {
      "ref": "2:11",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 342,
+     "sha256": "dbfffc06503927004e1f404f6378633b838222884b04f204820035d5d1724086"
     },
     {
      "ref": "2:12",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 342,
+     "sha256": "dbfffc06503927004e1f404f6378633b838222884b04f204820035d5d1724086"
     },
     {
      "ref": "2:13",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 342,
+     "sha256": "dbfffc06503927004e1f404f6378633b838222884b04f204820035d5d1724086"
     },
     {
      "ref": "2:14",
@@ -225,11 +225,11 @@
     {
      "ref": "2:18",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 213,
+     "sha256": "fa85c1a4e08b2646411d0f53bf6a36c910df4113f92e796f3dbc3201269f69ac"
     },
     {
      "ref": "2:19",
@@ -243,11 +243,11 @@
     {
      "ref": "2:20",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 175,
+     "sha256": "764a744d84f3fe1472ea356b42e70eedd28621e6a649805c9408adeff465d09e"
     },
     {
      "ref": "2:21",
@@ -324,11 +324,11 @@
     {
      "ref": "2:29",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 755,
+     "sha256": "3930ca67b0775e69fa3121dafc4b8d846a74d9762b21dc1867329c3f29a4a985"
     },
     {
      "ref": "2:30",
@@ -459,47 +459,47 @@
     {
      "ref": "2:130",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 198,
+     "sha256": "e0301c5d1618e46156e8f96e2586113893844964c0d674d08ec309ac1c121495"
     },
     {
      "ref": "2:131",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 198,
+     "sha256": "e0301c5d1618e46156e8f96e2586113893844964c0d674d08ec309ac1c121495"
     },
     {
      "ref": "2:132",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 198,
+     "sha256": "e0301c5d1618e46156e8f96e2586113893844964c0d674d08ec309ac1c121495"
     },
     {
      "ref": "2:133",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 198,
+     "sha256": "e0301c5d1618e46156e8f96e2586113893844964c0d674d08ec309ac1c121495"
     },
     {
      "ref": "2:134",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 198,
+     "sha256": "e0301c5d1618e46156e8f96e2586113893844964c0d674d08ec309ac1c121495"
     },
     {
      "ref": "2:135",
@@ -513,11 +513,11 @@
     {
      "ref": "2:136",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 644,
+     "sha256": "f4dea6f6abce9b291db641e52cace0b17ca31654cd54b7557bc4d089c62685ab"
     },
     {
      "ref": "2:137",
@@ -844,47 +844,47 @@
     {
      "ref": "19:11",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 193,
+     "sha256": "616d2cc03c80642d75a07e9cdd924a55bb247df06f9b623839da1d3dfee6b485"
     },
     {
      "ref": "19:12",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 193,
+     "sha256": "616d2cc03c80642d75a07e9cdd924a55bb247df06f9b623839da1d3dfee6b485"
     },
     {
      "ref": "19:13",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 193,
+     "sha256": "616d2cc03c80642d75a07e9cdd924a55bb247df06f9b623839da1d3dfee6b485"
     },
     {
      "ref": "19:14",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 193,
+     "sha256": "616d2cc03c80642d75a07e9cdd924a55bb247df06f9b623839da1d3dfee6b485"
     },
     {
      "ref": "19:15",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 193,
+     "sha256": "616d2cc03c80642d75a07e9cdd924a55bb247df06f9b623839da1d3dfee6b485"
     },
     {
      "ref": "19:16",
@@ -943,11 +943,11 @@
     {
      "ref": "19:22",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 1016,
+     "sha256": "2a515c35cbeab5e2cba717705d4b2790a2f7e8b1b957c6bcf8ad16944c3eeafe"
     },
     {
      "ref": "19:23",
@@ -1132,47 +1132,47 @@
     {
      "ref": "19:43",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 92,
+     "sha256": "b2149e546ec4ba1ae75b84264a270525bea93ea416b30f2d6d65e09de3f18b42"
     },
     {
      "ref": "19:44",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 92,
+     "sha256": "b2149e546ec4ba1ae75b84264a270525bea93ea416b30f2d6d65e09de3f18b42"
     },
     {
      "ref": "19:45",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 92,
+     "sha256": "b2149e546ec4ba1ae75b84264a270525bea93ea416b30f2d6d65e09de3f18b42"
     },
     {
      "ref": "19:46",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 92,
+     "sha256": "b2149e546ec4ba1ae75b84264a270525bea93ea416b30f2d6d65e09de3f18b42"
     },
     {
      "ref": "19:47",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 92,
+     "sha256": "b2149e546ec4ba1ae75b84264a270525bea93ea416b30f2d6d65e09de3f18b42"
     },
     {
      "ref": "19:48",
@@ -1213,20 +1213,20 @@
     {
      "ref": "19:52",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 3696,
+     "sha256": "3fd0cb5eea4a1355c56aff7799edb2b8d0f291aba29441170da374563feb713a"
     },
     {
      "ref": "19:53",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 3696,
+     "sha256": "3fd0cb5eea4a1355c56aff7799edb2b8d0f291aba29441170da374563feb713a"
     },
     {
      "ref": "19:54",
@@ -1294,11 +1294,11 @@
     {
      "ref": "19:61",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 111,
+     "sha256": "cc33d5a6264d52355d99e10906976b3d489114b2eda7bf55421f1e004317d56a"
     },
     {
      "ref": "19:62",
@@ -1357,29 +1357,29 @@
     {
      "ref": "19:68",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 105,
+     "sha256": "4f9275b0d484e84733c548a06298acff3f775ab1132f0e0de1765b8d5b1727de"
     },
     {
      "ref": "19:69",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 105,
+     "sha256": "4f9275b0d484e84733c548a06298acff3f775ab1132f0e0de1765b8d5b1727de"
     },
     {
      "ref": "19:70",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 105,
+     "sha256": "4f9275b0d484e84733c548a06298acff3f775ab1132f0e0de1765b8d5b1727de"
     },
     {
      "ref": "19:71",
@@ -1402,11 +1402,11 @@
     {
      "ref": "19:73",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 648,
+     "sha256": "42fcc15325e53ad2cc03ff0708badcc353bb733743c58fc57fedea24c9eb4624"
     },
     {
      "ref": "19:74",
@@ -1456,20 +1456,20 @@
     {
      "ref": "19:79",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 517,
+     "sha256": "1a7cddccb0991103aa5122f8cab7168651ace66d5b2e016a7e5c1255585aaca0"
     },
     {
      "ref": "19:80",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 517,
+     "sha256": "1a7cddccb0991103aa5122f8cab7168651ace66d5b2e016a7e5c1255585aaca0"
     },
     {
      "ref": "19:81",
@@ -1537,11 +1537,11 @@
     {
      "ref": "19:88",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 556,
+     "sha256": "d6aea51a2f38e06985a005ab4fc87187c096bf1c18f90434b0b06a9bb56e57bf"
     },
     {
      "ref": "19:89",
@@ -1555,29 +1555,29 @@
     {
      "ref": "19:90",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 391,
+     "sha256": "bf28ff074081d15a0d972a85516cacc3fc25ba5596c6e16d18264d2e8fb30556"
     },
     {
      "ref": "19:91",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 391,
+     "sha256": "bf28ff074081d15a0d972a85516cacc3fc25ba5596c6e16d18264d2e8fb30556"
     },
     {
      "ref": "19:92",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 391,
+     "sha256": "bf28ff074081d15a0d972a85516cacc3fc25ba5596c6e16d18264d2e8fb30556"
     },
     {
      "ref": "19:93",
@@ -1591,20 +1591,20 @@
     {
      "ref": "19:94",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 1524,
+     "sha256": "d493b630b740c9da8e6228a76c4077792c7eda10f4e431eaf5e3d1556ae652a6"
     },
     {
      "ref": "19:95",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 1524,
+     "sha256": "d493b630b740c9da8e6228a76c4077792c7eda10f4e431eaf5e3d1556ae652a6"
     },
     {
      "ref": "19:96",
@@ -1730,11 +1730,11 @@
     {
      "ref": "36:11",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 85,
+     "sha256": "ee6d58bb522e5c7d46dfaa0acb4da37f11ad46f886fc03ef4aeb1547a8f21c26"
     },
     {
      "ref": "36:12",
@@ -1766,29 +1766,29 @@
     {
      "ref": "36:15",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 4907,
+     "sha256": "f97435650325c1972e10da6dc93d72066a861c64ddd1c9df85665c9d475dc9f2"
     },
     {
      "ref": "36:16",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 4907,
+     "sha256": "f97435650325c1972e10da6dc93d72066a861c64ddd1c9df85665c9d475dc9f2"
     },
     {
      "ref": "36:17",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 4907,
+     "sha256": "f97435650325c1972e10da6dc93d72066a861c64ddd1c9df85665c9d475dc9f2"
     },
     {
      "ref": "36:18",
@@ -1802,11 +1802,11 @@
     {
      "ref": "36:19",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 95,
+     "sha256": "695fe2f4642fefcd52b58c77fed946d4f89db4c68b0fa46a31192c560dc509e9"
     },
     {
      "ref": "36:20",
@@ -1820,56 +1820,56 @@
     {
      "ref": "36:21",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 73,
+     "sha256": "e60c772c612ebdaa7e98dd5636bf2a2aa930d3392a98195a35b1928b78ec14f9"
     },
     {
      "ref": "36:22",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 73,
+     "sha256": "e60c772c612ebdaa7e98dd5636bf2a2aa930d3392a98195a35b1928b78ec14f9"
     },
     {
      "ref": "36:23",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 73,
+     "sha256": "e60c772c612ebdaa7e98dd5636bf2a2aa930d3392a98195a35b1928b78ec14f9"
     },
     {
      "ref": "36:24",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 73,
+     "sha256": "e60c772c612ebdaa7e98dd5636bf2a2aa930d3392a98195a35b1928b78ec14f9"
     },
     {
      "ref": "36:25",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 73,
+     "sha256": "e60c772c612ebdaa7e98dd5636bf2a2aa930d3392a98195a35b1928b78ec14f9"
     },
     {
      "ref": "36:26",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 73,
+     "sha256": "e60c772c612ebdaa7e98dd5636bf2a2aa930d3392a98195a35b1928b78ec14f9"
     },
     {
      "ref": "36:27",
@@ -1883,11 +1883,11 @@
     {
      "ref": "36:28",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 163,
+     "sha256": "777eb6bc07afef14825399317a03f6bd8ec2549b44839caf41de79227ef8b4f1"
     },
     {
      "ref": "36:29",
@@ -1901,20 +1901,20 @@
     {
      "ref": "36:30",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 123,
+     "sha256": "6446e2f06510b00475659e762e2eb8b4a39dfed7ee834b3c75b09f2e5619d734"
     },
     {
      "ref": "36:31",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 123,
+     "sha256": "6446e2f06510b00475659e762e2eb8b4a39dfed7ee834b3c75b09f2e5619d734"
     },
     {
      "ref": "36:32",
@@ -1928,29 +1928,29 @@
     {
      "ref": "36:33",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 224,
+     "sha256": "04009fd0653eecae308db7e8a390a415f827e140db659ca66b1b5c86f90e188a"
     },
     {
      "ref": "36:34",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 224,
+     "sha256": "04009fd0653eecae308db7e8a390a415f827e140db659ca66b1b5c86f90e188a"
     },
     {
      "ref": "36:35",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 224,
+     "sha256": "04009fd0653eecae308db7e8a390a415f827e140db659ca66b1b5c86f90e188a"
     },
     {
      "ref": "36:36",
@@ -2117,11 +2117,11 @@
     {
      "ref": "36:54",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 3048,
+     "sha256": "1a7784d9e88afc90141a3eb3bf456c3e5b2d1fa956599c2c6afb875e087686a6"
     },
     {
      "ref": "36:55",
@@ -2279,11 +2279,11 @@
     {
      "ref": "36:72",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 172,
+     "sha256": "564937b672c5c4da34d036ef0860dba9563bdf78bab034165ed7a901734a91f6"
     },
     {
      "ref": "36:73",
@@ -2369,11 +2369,11 @@
     {
      "ref": "36:82",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 109,
+     "sha256": "bcc50a8de775c261bcc86fb580cc655a735c24d1d87e71c966fd3865b7babf45"
     },
     {
      "ref": "36:83",
@@ -2400,29 +2400,29 @@
     {
      "ref": "55:2",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 400,
+     "sha256": "055da2f30c92298b41b64c315819e072dc9ac83e8d166f3a2d8827c07ac9f431"
     },
     {
      "ref": "55:3",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 381,
+     "sha256": "382e4159b189d08fa3a3394401a09d394c29da1f53aca16bef17a15e9b0b62e1"
     },
     {
      "ref": "55:4",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 362,
+     "sha256": "d4da5cd3c648cc0b5eed7917d28d3997075a343dee358a24096d05302e1e9353"
     },
     {
      "ref": "55:5",
@@ -2697,11 +2697,11 @@
     {
      "ref": "55:35",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:36",
@@ -2715,11 +2715,11 @@
     {
      "ref": "55:37",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:38",
@@ -2751,11 +2751,11 @@
     {
      "ref": "55:41",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:42",
@@ -2796,11 +2796,11 @@
     {
      "ref": "55:46",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:47",
@@ -2814,11 +2814,11 @@
     {
      "ref": "55:48",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:49",
@@ -2832,11 +2832,11 @@
     {
      "ref": "55:50",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:51",
@@ -2850,11 +2850,11 @@
     {
      "ref": "55:52",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:53",
@@ -2868,11 +2868,11 @@
     {
      "ref": "55:54",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:55",
@@ -2886,11 +2886,11 @@
     {
      "ref": "55:56",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:57",
@@ -2904,11 +2904,11 @@
     {
      "ref": "55:58",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:59",
@@ -2958,11 +2958,11 @@
     {
      "ref": "55:64",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:65",
@@ -2976,11 +2976,11 @@
     {
      "ref": "55:66",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:67",
@@ -2994,11 +2994,11 @@
     {
      "ref": "55:68",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:69",
@@ -3012,11 +3012,11 @@
     {
      "ref": "55:70",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:71",
@@ -3030,11 +3030,11 @@
     {
      "ref": "55:72",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:73",
@@ -3048,11 +3048,11 @@
     {
      "ref": "55:74",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:75",
@@ -3066,11 +3066,11 @@
     {
      "ref": "55:76",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 378,
+     "sha256": "504afaebfa0d839570888816ccc6d8b0267b353a3a5d51182bb178b1965ef26e"
     },
     {
      "ref": "55:77",
@@ -3084,11 +3084,11 @@
     {
      "ref": "55:78",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 3980,
+     "sha256": "bc0e03d8645ede2b46b907b31a94e5982939044b928bf975b3ed499cd2766a42"
     }
    ]
   },
@@ -3263,11 +3263,11 @@
     {
      "ref": "67:6",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 80,
+     "sha256": "6a9f01b19dc115b93fcd434a7ea30ed17be3f9be8e77555c6cd8e2a8589eea62"
     },
     {
      "ref": "67:7",
@@ -3317,29 +3317,29 @@
     {
      "ref": "67:12",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 67,
+     "sha256": "7a613cb1545307555b27a8e229c1b3d9fefdfee21af2423f07882a51613a30ac"
     },
     {
      "ref": "67:13",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 67,
+     "sha256": "7a613cb1545307555b27a8e229c1b3d9fefdfee21af2423f07882a51613a30ac"
     },
     {
      "ref": "67:14",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 67,
+     "sha256": "7a613cb1545307555b27a8e229c1b3d9fefdfee21af2423f07882a51613a30ac"
     },
     {
      "ref": "67:15",
@@ -3353,101 +3353,101 @@
     {
      "ref": "67:16",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:17",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:18",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:19",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:20",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:21",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:22",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:23",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:24",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:25",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:26",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 116,
+     "sha256": "04147edc34aa10e99630aaf1b7bf1ca76cc186dedbec358d9c908ab74d04b034"
     },
     {
      "ref": "67:27",
@@ -3461,20 +3461,20 @@
     {
      "ref": "67:28",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 462,
+     "sha256": "a7b2812a79b527a6d3e64b713a021aa5a4b47487c884137a3b20970da990897c"
     },
     {
      "ref": "67:29",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 462,
+     "sha256": "a7b2812a79b527a6d3e64b713a021aa5a4b47487c884137a3b20970da990897c"
     },
     {
      "ref": "67:30",
@@ -3501,47 +3501,47 @@
     {
      "ref": "71:2",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 107,
+     "sha256": "8ec70b86e6ad9c3ec66ef7571284a473cef3bd2c811944dc3e0be85e2328a6a7"
     },
     {
      "ref": "71:3",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 107,
+     "sha256": "8ec70b86e6ad9c3ec66ef7571284a473cef3bd2c811944dc3e0be85e2328a6a7"
     },
     {
      "ref": "71:4",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 107,
+     "sha256": "8ec70b86e6ad9c3ec66ef7571284a473cef3bd2c811944dc3e0be85e2328a6a7"
     },
     {
      "ref": "71:5",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 107,
+     "sha256": "8ec70b86e6ad9c3ec66ef7571284a473cef3bd2c811944dc3e0be85e2328a6a7"
     },
     {
      "ref": "71:6",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 107,
+     "sha256": "8ec70b86e6ad9c3ec66ef7571284a473cef3bd2c811944dc3e0be85e2328a6a7"
     },
     {
      "ref": "71:7",
@@ -3555,11 +3555,11 @@
     {
      "ref": "71:8",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 238,
+     "sha256": "a8bf57638e0bb38b466858a5036c5795815aaec4ad36eecc755add27303b457b"
     },
     {
      "ref": "71:9",
@@ -3573,29 +3573,29 @@
     {
      "ref": "71:10",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 172,
+     "sha256": "d2db0feddd93ba9cacd6b7a1f13304e77c8f183e9a82ef5d585deb6760ac7256"
     },
     {
      "ref": "71:11",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 172,
+     "sha256": "d2db0feddd93ba9cacd6b7a1f13304e77c8f183e9a82ef5d585deb6760ac7256"
     },
     {
      "ref": "71:12",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 172,
+     "sha256": "d2db0feddd93ba9cacd6b7a1f13304e77c8f183e9a82ef5d585deb6760ac7256"
     },
     {
      "ref": "71:13",
@@ -3645,29 +3645,29 @@
     {
      "ref": "71:18",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 112,
+     "sha256": "b8786ef6c44a9ef52f26f0e99dbb868bbf0e81ce229598aab1190a69cbe0421c"
     },
     {
      "ref": "71:19",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 112,
+     "sha256": "b8786ef6c44a9ef52f26f0e99dbb868bbf0e81ce229598aab1190a69cbe0421c"
     },
     {
      "ref": "71:20",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 112,
+     "sha256": "b8786ef6c44a9ef52f26f0e99dbb868bbf0e81ce229598aab1190a69cbe0421c"
     },
     {
      "ref": "71:21",
@@ -3708,20 +3708,20 @@
     {
      "ref": "71:25",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 115,
+     "sha256": "455b2a6c8c1a87835118af94bff26f7d981fc6468c18c9c1de85312d735d7d1f"
     },
     {
      "ref": "71:26",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 115,
+     "sha256": "455b2a6c8c1a87835118af94bff26f7d981fc6468c18c9c1de85312d735d7d1f"
     },
     {
      "ref": "71:27",
@@ -3802,29 +3802,29 @@
     {
      "ref": "72:7",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 613,
+     "sha256": "f15754a5684bdc2f77e816b0302ed685f3981e3964b97aa343b0913614de9b8d"
     },
     {
      "ref": "72:8",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 613,
+     "sha256": "f15754a5684bdc2f77e816b0302ed685f3981e3964b97aa343b0913614de9b8d"
     },
     {
      "ref": "72:9",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 613,
+     "sha256": "f15754a5684bdc2f77e816b0302ed685f3981e3964b97aa343b0913614de9b8d"
     },
     {
      "ref": "72:10",
@@ -3847,11 +3847,11 @@
     {
      "ref": "72:12",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 340,
+     "sha256": "700fa75338d5382bbd226a0182f1fa37143ca7509589221d29cccac3ba0c8866"
     },
     {
      "ref": "72:13",
@@ -3919,11 +3919,11 @@
     {
      "ref": "72:20",
      "anchored": false,
-     "emit": false,
-     "method": null,
-     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
-     "segment_chars": 0,
-     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+     "emit": true,
+     "method": "merged",
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit); attribution rides on the edition's own TOC pericope apparatus (deterministic, string-matching only); quote verbatim from substrate",
+     "segment_chars": 249,
+     "sha256": "839c707157aa7e41f3af578da0a5daff3aa2ecf1e2f30a31ad09b437ce0ae65e"
     },
     {
      "ref": "72:21",

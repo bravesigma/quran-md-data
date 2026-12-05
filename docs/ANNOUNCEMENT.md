@@ -28,7 +28,10 @@ bug to be smoothed away.
    flag on 72:20, plus new deterministic head/end blob cuts) re-verified all
    2,144 units: PASS. The ar-Rahman extension (+78 units — the largest surah
    since Ya-Sin; 74/78 anchored, 4 honest merged flags on short ayahs)
-   re-verified all 2,222 units: PASS.
+   re-verified all 2,222 units: PASS. The Phase 4c Qummi recovery (+117 merged
+   pericope-bounded units — the 154-verse gap decomposed against the edition's own
+   TOC: 117 recoverable, 37 genuine work gaps) re-verified all 2,339 units: PASS,
+   with the QA battery ALL PASS and tests/test_imami_qummi.py 14/14.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
