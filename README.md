@@ -148,10 +148,10 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 2,088 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 775 Imami (356 Majma' + 285 Qummi + 134 Al-Mizan
+  removal pledged). Total KB: 2,116 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 803 Imami (356 Majma' + 285 Qummi + 162 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 1 Fatihah (7) + surah 60 Mumtahinah (13)
-  + surah 67 al-Mulk (30) — see the Al-Mizan bullets below).
+  + surah 67 al-Mulk (30) + surah 71 Nuh (28) — see the Al-Mizan bullets below).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -292,6 +292,21 @@ training splits).
   Majma' 30/30, Qummi 12/30 honest gap, Al-Mizan 30/30). Imami totals 745 -> 775
   (Al-Mizan 104 -> 134); total KB 2,058 -> 2,088; verify.py G1-G6 PASS; QA battery
   ALL PASS. Training layer deliberately NOT regenerated (same documented policy).
+- Al-Mizan extended to Nuh (2026-12-05): 28 more units — surah 71 becomes the FIFTH
+  fully-anchored Al-Mizan surah: 28/28 ayahs bracketed-anchored, zero merged-segment
+  flags. Span: eshia book 12016 vol 20 pp. 25-36; the served head
+  "( سورة نوح مكية وهي ثمان وعشرون آية )" verified at the TOP of p.25 (the opening
+  paren quote carries بسم الله + 71:1 as a group block, so the group-quote containment
+  threshold keeps 71:1 from anchoring as its own quote on the head page — 71:1 still
+  anchored later in the span, per-verse page walk 20/25 head -> 20/26 (71,1) -> 20/36
+  (71,28)); p.36 is still Nuh 71:28 (( بيان ) هلاك القوم + « إلخ » المراد بمن دخل
+  بيته مؤمنا); the al-Jinn head "( سورة الجن مكية ، وهي ثمان وعشرون آية )" sits at
+  char 345 of p.37 (whose tail runs into 72:11) — span ends at 36, hard cut at the
+  first 72:1 anchor kept as belt-and-suspenders (does not fire — the Jinn opener sits
+  outside the blob). Nuh is now a six-work surah (Tabari 28/28, Ibn Kathir 28/28,
+  Qurtubi 28/28, Majma' 28/28, Qummi 13/28 honest gap, Al-Mizan 28/28). Imami totals
+  775 -> 803 (Al-Mizan 134 -> 162); total KB 2,088 -> 2,116; verify.py G1-G6 PASS.
+  Training layer deliberately NOT regenerated (same documented policy).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

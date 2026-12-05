@@ -104,14 +104,27 @@ SPANS = {
     # verified manually via served head lines + max_ref bracket walk
     # 19/340 (66,4) -> 19/347 head -> 19/366 (68 head).
     67: [(19, 347, 365)],
+    # Surah 71 (Nuh, 28 ayahs): head "( سورة نوح مكية وهي ثمان وعشرون آية )"
+    # verified at the TOP of vol 20 p.25 (2026-12-05; the opening paren quote
+    # carries بسم الله + the 71:1 text, so 71:1 may not anchor as its own quote
+    # and falls back to the merged-segment path like Fatihah 1:1). p.36 is
+    # still Nuh 71:28 (( بيان ) هلاك القوم + « إلخ » المراد بمن دخل بيته);
+    # the al-Jinn head "( سورة الجن مكية ، وهي ثمان وعشرون آية )" sits at
+    # char 345 of the SAME-vol p.37, whose tail runs into 72:11 — span ends
+    # at 36, plus a hard cut at the first 72:1 anchor (may not fire if the
+    # Jinn opener is unbracketed; belt-and-suspenders either way). Bracketed
+    # by max_ref walk 20/23 (70,39) -> 20/25 (head) -> 20/26 (71,1) ->
+    # 20/36 (71,28) -> 20/38 (72,1).
+    71: [(20, 25, 36)],
 }
 NEXT_OPENER = {
     14: (15, 1),
     36: (37, 1),
     60: (61, 1),
     67: (68, 1),
+    71: (72, 1),
 }
-AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30}
+AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28}
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")
