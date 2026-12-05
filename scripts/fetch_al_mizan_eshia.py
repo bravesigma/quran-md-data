@@ -116,6 +116,24 @@ SPANS = {
     # by max_ref walk 20/23 (70,39) -> 20/25 (head) -> 20/26 (71,1) ->
     # 20/36 (71,28) -> 20/38 (72,1).
     71: [(20, 25, 36)],
+    # Surah 72 (al-Jinn, 28 ayahs): head "( سورة الجن مكية وهي ثمان وعشرون آية )"
+    # verified at char 343 of vol 20 p.37 (2026-12-05; the p.37 head portion is
+    # Nuh 71:28 tail — « ولا تزد الظالمين إلا تبارا » — hence HEAD_CUT). The
+    # opener group block ( بسم الله الرحمن الرحيم قل أوحي إلي ... عجبا (١) is
+    # structurally uncapturable by QUOTE_RE (every potential close point is the
+    # "(" of the next (N) marker, and the regex requires ")" to close), so 72:1
+    # may anchor only via a later « » re-quote; the HEAD_CUT guarantees its
+    # fallback window starts at the section head either way. End: p.58 is still
+    # Jinn 72:18 discussion (عصمة الأنبياء); the al-Muzzammil head
+    # "( سورة المزمل ..." sits at char 375 of p.59, whose head portion is Jinn
+    # 72:26-28 tail (الْغَيْبِ فَلا يُظْهِرُ عَلى غَيْبِهِ أَحَداً) — span ends
+    # at 59 with END_CUT at the Muzzammil head so the 72:26-28 tail is KEPT and
+    # no Muzzammil text leaks; hard cut at the first 73:1 anchor kept as
+    # belt-and-suspenders (does not fire — the Muzzammil opener is outside the
+    # END_CUT blob). Bracketed by max_ref walk 20/40 (72,16) -> 20/55 (72,28)
+    # -> 20/58 (72,18 tail region) -> 20/59 (Muzzammil head, no matchable
+    # quotes on the whole page) -> 20/60 (73,1).
+    72: [(20, 37, 59)],
 }
 NEXT_OPENER = {
     14: (15, 1),
@@ -124,7 +142,30 @@ NEXT_OPENER = {
     67: (68, 1),
     71: (72, 1),
 }
-AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28}
+AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28}
+
+# Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
+# anchor scanning; never guessed — each needle is verified on the served page
+# before being registered here):
+#   HEAD_CUT: first occurrence of the target surah's own head line — used when
+#     the span's FIRST page still carries the PREVIOUS surah's tail (al-Jinn's
+#     head sits at char 343 of vol-20 p.37, whose head portion is Nuh tail).
+#     The cut keeps the head onward, so ayah-1 fallback windows start at the
+#     section head, not in another surah's discussion.
+#   END_CUT: first occurrence of the NEXT surah's head line — used when the
+#     span's LAST page carries target-surah tail content BEFORE the next
+#     surah's head (al-Muzzammil's head sits at char 375 of vol-20 p.59, whose
+#     head portion is Jinn 72:26-28 tail). The cut keeps everything before it,
+#     so no target-surah content is lost and no next-surah text leaks.
+HEAD_CUT = {
+    72: "( سورة الجن مكية",
+}
+END_CUT = {
+    # NOTE: this print drops the space after "(" on this head — verified on the
+    # served page 2026-12-05: "(سورة المزمل مكية وهي عشرون آية)" (the print's
+    # own Muzzammil ayah count: 20 — the Kufan variant; irrelevant to Jinn).
+    72: "(سورة المزمل",
+}
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")
@@ -459,9 +500,23 @@ def build_all(tz: dict, cache_only: bool):
                 report["pages"][f"{v}:{p}"] = {"sha256": sha256(pf.read_bytes()).hexdigest(), "bytes": len(html)}
                 parts.append(f"### PAGE {v}:{p}\n{page_text(v, p)}")
         blob = "\n".join(parts)
+        cuts = {}
+        if S in HEAD_CUT:
+            idx = blob.find(HEAD_CUT[S])
+            if idx > 0:
+                blob = blob[idx:]
+                cuts["head_cut_at"] = HEAD_CUT[S]
+        if S in END_CUT:
+            idx = blob.find(END_CUT[S])
+            if idx > 0:
+                blob = blob[:idx]
+                cuts["end_cut_at"] = END_CUT[S]
         sub = TEXT / f"{S}_pages.txt"
         sub.write_text(blob + "\n", encoding="utf-8")
         rep = segment_surah(S, blob, targets.get(S, []), tz)
+        if cuts:
+            rep.update(cuts)
+            print(f"  surah {S} cuts: {cuts}")
         report["surahs"][str(S)] = rep
         n_ok = sum(1 for vv in rep["verses"] if vv["anchored"])
         n_capped = AYAH_COUNTS.get(S, 0)

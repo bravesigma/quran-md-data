@@ -148,10 +148,11 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 2,116 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 803 Imami (356 Majma' + 285 Qummi + 162 Al-Mizan
+  removal pledged). Total KB: 2,144 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 831 Imami (356 Majma' + 285 Qummi + 190 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 1 Fatihah (7) + surah 60 Mumtahinah (13)
-  + surah 67 al-Mulk (30) + surah 71 Nuh (28) — see the Al-Mizan bullets below).
+  + surah 67 al-Mulk (30) + surah 71 Nuh (28) + surah 72 al-Jinn (28) — see the
+  Al-Mizan bullets below).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -307,6 +308,33 @@ training splits).
   Qurtubi 28/28, Majma' 28/28, Qummi 13/28 honest gap, Al-Mizan 28/28). Imami totals
   775 -> 803 (Al-Mizan 134 -> 162); total KB 2,088 -> 2,116; verify.py G1-G6 PASS.
   Training layer deliberately NOT regenerated (same documented policy).
+- Al-Mizan extended to al-Jinn (2026-12-05): 28 more units — surah 72 becomes the
+  SIXTH fully-anchored Al-Mizan surah: 27/28 ayahs bracketed-anchored, ONE honest
+  merged-segment flag (72:20, whose text is never re-quoted in « » style inside the
+  span — same documented limitation as Fatihah 1:3/1:4). Span: eshia book 12016
+  vol 20 pp. 37-59; the served head "( سورة الجن مكية وهي ثمان وعشرون آية )"
+  verified at char 343 of p.37 (whose head portion is Nuh 71:28 tail) and the
+  al-Muzzammil head "(سورة المزمل مكية وهي عشرون آية)" at char 375 of p.59 (whose
+  head portion is Jinn 72:26-28 tail). Two new deterministic opt-in blob cuts were
+  added to the fetcher for this span (pure string finds on verified head needles,
+  reported into extraction_report.json per surah): HEAD_CUT trims the previous
+  surah's tail on the first page (keeps the head onward, so ayah-1 fallback windows
+  start at the section head), END_CUT trims the next surah's head on the last page
+  (keeps the Jinn 72:26-28 tail that sits BEFORE the Muzzammil head — without it,
+  the 72:28 segment would have swallowed the Muzzammil head + 73:1-17 group block).
+  Structural discovery recorded: this print's opening group blocks are UNCAPTURABLE
+  by the paren-quote regex — every potential close point is the "(" of the next
+  (N) ayah marker and the regex requires ")" to close — so opener ayahs (72:1 here,
+  71:1 on the Nuh head page) anchor only via later « » re-quotes or fall to the
+  flagged merged path; the Jinn tafsil body re-quotes 27 of 28 ayahs in « » style.
+  Second gotcha documented: the Muzzammil head is printed WITHOUT the space after
+  "(" — "(سورة المزمل" — so the END_CUT needle was verified against the served
+  page before registration (the print's own Muzzammil ayah count is 20, the Kufan
+  variant — noted, irrelevant to Jinn). al-Jinn is now a six-work surah (Tabari
+  28/28, Ibn Kathir 28/28, Qurtubi 28/28, Majma' 28/28, Qummi 22/28 honest gap,
+  Al-Mizan 28/28). Imami totals 803 -> 831 (Al-Mizan 162 -> 190); total KB
+  2,116 -> 2,144; verify.py G1-G6 PASS. Training layer deliberately NOT
+  regenerated (same documented policy).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

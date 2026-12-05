@@ -1332,6 +1332,237 @@
     }
    ],
    "next_surah_cut": null
+  },
+  "72": {
+   "verses": [
+    {
+     "ref": "72:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1363,
+     "sha256": "0c91828999337701d0ddbfdb88208baac1017edc1b677efae5af84a95df45ec5"
+    },
+    {
+     "ref": "72:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 1937,
+     "sha256": "df09254d9cb960e5521f659b122f7e07c692ec07102ed343d7359ebc37f30553"
+    },
+    {
+     "ref": "72:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 286,
+     "sha256": "30fd9650b819c2ace61c6d1a10e0c338cc0b5b851ae334e4bc8845fde496c9cd"
+    },
+    {
+     "ref": "72:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 356,
+     "sha256": "15cf4353b5194f123e4bc3c9406cc02ac0ffc99d25a801ce4d6c709ef0c1f81d"
+    },
+    {
+     "ref": "72:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 350,
+     "sha256": "7a6424d82c1ed64147116c90b908b19c73e1380217a42c222f887114b9f4cab9"
+    },
+    {
+     "ref": "72:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 216,
+     "sha256": "10488ee2cac69fa5970e9ee86db888cc6e54936686518e4c91e65c19ff862d83"
+    },
+    {
+     "ref": "72:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 481,
+     "sha256": "852c9cce97a8d8145284ae24321249cc2ee69ebf616912eea983563577e7deac"
+    },
+    {
+     "ref": "72:8",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 283,
+     "sha256": "5d6f71dc6781be91b3b1754e0423d3f3a04aabc0115fbad3624e644af2e4097a"
+    },
+    {
+     "ref": "72:9",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1995,
+     "sha256": "cba923fb8b222889a7d1b0f620a3409846b7e1435526ec29a432878252b56715"
+    },
+    {
+     "ref": "72:10",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 622,
+     "sha256": "38fc24482736f8b40e8ac2383d9877cec789cefa903fb58a26576e572f8ee1c8"
+    },
+    {
+     "ref": "72:11",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 1135,
+     "sha256": "ed739d366d9648216832b0f6089a30ae5fa3b6e30fe5507d6e47f059d26ba0fd"
+    },
+    {
+     "ref": "72:12",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 559,
+     "sha256": "3544d809e78fba7233fe33be7a543773e2e9ea64679eb4adb78413dc20145053"
+    },
+    {
+     "ref": "72:13",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 596,
+     "sha256": "fcb81e38f5fbe07896e3e5ff09319aaad6c97b9ff3b2b8638c880e0e26abb13b"
+    },
+    {
+     "ref": "72:14",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 577,
+     "sha256": "8e82d620bd585fb5d4fb9d09c475a0330e06728f2d8ff24072d0be31482e6289"
+    },
+    {
+     "ref": "72:15",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 376,
+     "sha256": "726801370bcd8b3f87402db0759b3ba36a1e044ad70746fbaeb71ad88b5233ec"
+    },
+    {
+     "ref": "72:16",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 378,
+     "sha256": "829e3b909c64630343592d1685c442ce6b0d947c14ed2ea28ce3dc6a6366f6dc"
+    },
+    {
+     "ref": "72:17",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 5182,
+     "sha256": "c27805d270fb03cdaa8b3b1dc4703d49b95fceaf3b857858c577d64df98624d6"
+    },
+    {
+     "ref": "72:18",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 6,
+     "segment_chars": 1580,
+     "sha256": "48cc71917574cecc1ac98e6731db7f6747b75dca5d0848fd60e8f1a96179faa6"
+    },
+    {
+     "ref": "72:19",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1448,
+     "sha256": "a052dab44e5adf8e921ec246d07aeb1fd51f5fe6910e9a764d4453337fc8c659"
+    },
+    {
+     "ref": "72:20",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 22795,
+     "sha256": "299d58b41048c51e3e6ba4d58f9210d6b7a41a57a159f0d48bcc740e93197c23"
+    },
+    {
+     "ref": "72:21",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 947,
+     "sha256": "3a116120179e53b3079c15afcddcf5def5377ce8eaa8005daa1c148b3cc340a2"
+    },
+    {
+     "ref": "72:22",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1310,
+     "sha256": "24185a4a4dde47b7f2389746f4bd859c9becc181398a22a112cc6f5ecb96cdbf"
+    },
+    {
+     "ref": "72:23",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 854,
+     "sha256": "9a3f4fc52f072c3a6539e5b3bf2323d9d4192805a5042ce20e7e91b9c3a64690"
+    },
+    {
+     "ref": "72:24",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 616,
+     "sha256": "2489938ced85845087e6d96e59d29d5d203afdc5858263311b6cb79ac59dce06"
+    },
+    {
+     "ref": "72:25",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 250,
+     "sha256": "42e6b81727dc91790ab3f0031b11c5e88f1ddddd9825aed9bbefcb8d3b2a555d"
+    },
+    {
+     "ref": "72:26",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 598,
+     "sha256": "fc16282f378145620c4073857981d7fb140d2f52f5b380f5831a101f0e7991b1"
+    },
+    {
+     "ref": "72:27",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 7,
+     "segment_chars": 538,
+     "sha256": "d2c540c7ff3e267925ad34fe127e80dddd97f62448d69f617dcd5405e26271f1"
+    },
+    {
+     "ref": "72:28",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 9,
+     "segment_chars": 9371,
+     "sha256": "9d179aaf95551a4d97429ecf403801383a46350a95a7a06de95e1ebdaf7d15d0"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الجن مكية",
+   "end_cut_at": "(سورة المزمل"
   }
  },
  "pages": {
@@ -2697,15 +2928,15 @@
   },
   "20:29": {
    "sha256": "b120b8621313ebf0859b163274128828f49dce6b4a5836562cf4426366baf8c8",
-   "bytes": 40063
+   "bytes": 39383
   },
   "20:30": {
    "sha256": "dc996e533a93b2780ec4b4e43a13e30515d5b6803fab2be0c78ebbd7a33a48b7",
-   "bytes": 39820
+   "bytes": 39140
   },
   "20:31": {
    "sha256": "4b5681bb7d454e53f75c8a09679d727bd745175fbe79757af8c8a306c37f6c35",
-   "bytes": 39534
+   "bytes": 38854
   },
   "20:32": {
    "sha256": "87563a2c3c9c6e1dcb7586b2f454d5d3171de14591bc76f334a345cf331d75c6",
@@ -2717,15 +2948,107 @@
   },
   "20:34": {
    "sha256": "350d6087f7ccf557a60eb10d685929cdd653b101a77b0a98ee0bcdec96118108",
-   "bytes": 39670
+   "bytes": 38990
   },
   "20:35": {
    "sha256": "48e38eb26b33d955620a3a037bc92232646824b73e893ccd750541c4f832ac75",
-   "bytes": 39323
+   "bytes": 38643
   },
   "20:36": {
    "sha256": "9b1a42cfefd2c46d1c89272470a0fb6fbb95d5adfe4dc9017bd85a033620ee63",
    "bytes": 39064
+  },
+  "20:37": {
+   "sha256": "4eae74de40f0da710cbccc9ebbab7618156b763395327fad70c51625f4f69182",
+   "bytes": 38396
+  },
+  "20:38": {
+   "sha256": "f861565ee1065a6138915d3c2f52819f6bac4fd34ddd46a6e69e7484ae07642e",
+   "bytes": 38889
+  },
+  "20:39": {
+   "sha256": "3a5ddeaf97ed0db30cef59f84977081dd92cc14ba8a0f8e1d68aee10e15de96a",
+   "bytes": 39323
+  },
+  "20:40": {
+   "sha256": "4d4790fd3465b5cedc665b29b21a1088070fee2be253bac0861c4675b39cfdcd",
+   "bytes": 39224
+  },
+  "20:41": {
+   "sha256": "1598e1231cc089c5417027cd81736029c17f4693d05ed609f1b072138d469145",
+   "bytes": 39016
+  },
+  "20:42": {
+   "sha256": "a6fb1a63730b34f0b71b0a73a0aa87f44f5d850e2b61f5e9c5cca6fce4e4e4b2",
+   "bytes": 39028
+  },
+  "20:43": {
+   "sha256": "379a01c08b54db5842cb70e64748da7bfe7c82dda4b8d7be667b9a6470cc5054",
+   "bytes": 38941
+  },
+  "20:44": {
+   "sha256": "5625ae3dbd97aa97887d00f34451c38f1c4b09526739c76f52762e2d00495803",
+   "bytes": 38900
+  },
+  "20:45": {
+   "sha256": "b284df108016785f3500fcfce64fb6f536c2f423ece8475219b99a8bcc447483",
+   "bytes": 39054
+  },
+  "20:46": {
+   "sha256": "8767c244fe96b2d0459108db0d1f6f706015cf960fff43c0b03a4998129c6814",
+   "bytes": 39210
+  },
+  "20:47": {
+   "sha256": "65f45ddd0420edaae320f108ab2d40c900506bc951283e2ca3d582c9d3b0f8c4",
+   "bytes": 39351
+  },
+  "20:48": {
+   "sha256": "27b3e1cc186c3488aca0b26bbbb4aa5465a85ae13932aa3f8725c883c2fbc106",
+   "bytes": 38834
+  },
+  "20:49": {
+   "sha256": "76d8f3fc3d93db53486c3a9940959d54d60887734b35105a1c667fa16fd8259c",
+   "bytes": 38696
+  },
+  "20:50": {
+   "sha256": "48e2fded755e511320a4a73503b196d0b6883e25f65625f4feb1d288524529f0",
+   "bytes": 39145
+  },
+  "20:51": {
+   "sha256": "24b90d90bb4621fc03625d51fbdd4aa0e7a7824c7c7684fc7393684fd70f14e9",
+   "bytes": 39012
+  },
+  "20:52": {
+   "sha256": "5c33f59f829915cc552519458d79ad15ebc22e94f51ac586a7dffe3782c67011",
+   "bytes": 39374
+  },
+  "20:53": {
+   "sha256": "fd0dfb3d23a134a69be51a3f992653ed92488e9c39b52f3f918129f85d5ae637",
+   "bytes": 39512
+  },
+  "20:54": {
+   "sha256": "e82d09dc08e24b2075e810337e57c9716e5a5c693246c116810a067cf6a22551",
+   "bytes": 39381
+  },
+  "20:55": {
+   "sha256": "b58d11973d7dac5ffe0e82bd304b65f4a06fb0df00c0bf1f898e332f112c728a",
+   "bytes": 38918
+  },
+  "20:56": {
+   "sha256": "0ccda73ebe27192f2a4d1bce12888573f3ddfb2888c0cfe4e0ea9e538c6c0cfe",
+   "bytes": 39442
+  },
+  "20:57": {
+   "sha256": "b683d453af2e6d5b12402f382b7729e7c6f2bac72ef801f0fdcfed0f41261b4f",
+   "bytes": 39041
+  },
+  "20:58": {
+   "sha256": "3bb8f5b532296d739d4a82f5f53ae78d50d272404e71bccc4e733d90ed049256",
+   "bytes": 39099
+  },
+  "20:59": {
+   "sha256": "243c79b7a0c63f3aadb529504b4afefb3f3a1dbd62647567a5d92eb72844f946",
+   "bytes": 38581
   }
  }
 }
