@@ -91,13 +91,27 @@ SPANS = {
     14: [(12, 5, 204)],
     36: [(17, 58, 124)],
     60: [(19, 225, 246)],
+    # Surah 67 (al-Mulk, 30 ayahs): head "( سورة الملك مكية ، وهي ثلاثون آية )"
+    # verified on the served page at vol 19 p.347 TAIL (2026-12-05; followed
+    # immediately by بسم الله + the تَبارَكَ 67:1 quote; the preceding text on
+    # p.347 is at-Tahrim 66:12 discussion). al-Qalam head
+    # "( سورة القلم مكية ، وهي اثنتان وخمسون آية )" sits at the very TOP of
+    # p.366; p.365 is still al-Mulk 67:27-30 discussion (كنتم تسألونه) —
+    # span ends at 365, plus a hard cut at the first 68:1 anchor (does not
+    # fire: the Qalam opener is outside the blob, kept as belt-and-suspenders,
+    # same as the sura-60 span). Locator caveat applies (surah_head_hits
+    # matched a cross-reference at vol19 p.70 = an-Najm commentary): boundaries
+    # verified manually via served head lines + max_ref bracket walk
+    # 19/340 (66,4) -> 19/347 head -> 19/366 (68 head).
+    67: [(19, 347, 365)],
 }
 NEXT_OPENER = {
     14: (15, 1),
     36: (37, 1),
     60: (61, 1),
+    67: (68, 1),
 }
-AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13}
+AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30}
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")

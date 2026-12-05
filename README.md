@@ -148,10 +148,10 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 2,058 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 745 Imami (356 Majma' + 285 Qummi + 104 Al-Mizan
+  removal pledged). Total KB: 2,088 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 775 Imami (356 Majma' + 285 Qummi + 134 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 1 Fatihah (7) + surah 60 Mumtahinah (13)
-  — see the Al-Mizan bullets below).
+  + surah 67 al-Mulk (30) — see the Al-Mizan bullets below).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -272,6 +272,26 @@ training splits).
   walk (54→55→56→57→58→59→60→61 across vol 19 pp.80-275) — never trusted from the
   locator alone. Imami totals 732 -> 745; total KB 2,045 -> 2,058; verify.py G1-G6
   PASS. Training layer deliberately NOT regenerated (same documented policy).
+- Al-Mizan extended to al-Mulk (2026-12-05): 30 more units — surah 67 becomes the
+  FOURTH fully-anchored Al-Mizan surah: 30/30 ayahs bracketed-anchored, zero
+  merged-segment flags (cleanest Al-Mizan extraction so far — 36 was 78/83, Fatihah
+  3/7). Span: eshia book 12016 vol 19 pp. 347-365; the served head
+  "( سورة الملك مكية ، وهي ثلاثون آية )" verified at the TAIL of p.347 (followed
+  immediately by بسم الله + the تَبارَكَ 67:1 quote; the p.347 head portion is
+  at-Tahrim 66:12 discussion, which the 67:1 anchor cleanly excludes from the
+  segment); the al-Qalam head "( سورة القلم مكية ، وهي اثنتان وخمسون آية )" sits at
+  the very TOP of p.366 and p.365 is still 67:27-30 discussion (كنتم تسألونه) —
+  span ends at 365, plus a hard cut at the first 68:1 anchor as belt-and-suspenders
+  (does not fire — the Qalam opener is outside the blob). Locator false-positive
+  documented again: `surah_head_hits` returned vol-19 p.70 for "الملك" which is
+  an-Najm 54 commentary (verified: no 67:1 quote on the page, refs cluster around
+  54:16-20); the real span was bracketed by max_ref walk 19/340 (66,4) -> 19/347
+  (head) -> 19/351 (67,5) -> 19/366 (Qalam head) and verified manually. Per-verse
+  pages 19:347-19:365 all in the extraction report; segment sizes 338-832+ chars.
+  Al-Mulk is now a six-work surah (Tabari 30/30, Ibn Kathir 30/30, Qurtubi 30/30,
+  Majma' 30/30, Qummi 12/30 honest gap, Al-Mizan 30/30). Imami totals 745 -> 775
+  (Al-Mizan 104 -> 134); total KB 2,058 -> 2,088; verify.py G1-G6 PASS; QA battery
+  ALL PASS. Training layer deliberately NOT regenerated (same documented policy).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

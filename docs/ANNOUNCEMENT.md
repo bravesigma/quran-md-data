@@ -19,7 +19,10 @@ bug to be smoothed away.
    The Al-Mizan expansion (+84 units, third Imami witness) re-verified all 2,038
    units: PASS. The Al-Mizan Fatihah extension (+7 units — the Ismailian print
    titles the section سورة الحمد) and Mumtahanah extension (+13 units, all 13
-   bracketed-anchored) re-verified all 2,058 units: PASS.
+   bracketed-anchored) re-verified all 2,058 units: PASS. The al-Mulk extension
+   (+30 units, 30/30 bracketed-anchored, zero merged flags — the cleanest
+   Al-Mizan extraction so far) re-verified all 2,088 units: PASS, plus the
+   independent QA battery: ALL PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -59,7 +62,9 @@ bug to be smoothed away.
    `docs/REPRODUCIBILITY.md`; the only non-deterministic steps are the two declared
    LLM phases (DPO generation, judge), which are checkpointed and policy-gated.
 9. **Al-Mizan joined as a third Imami witness — with an evidence-chained license
-   analysis, not vibes.** 84 units via ar.lib.eshia.ir book 12016; Ya-Sin's
+   analysis, not vibes.** 134 units via ar.lib.eshia.ir book 12016 across four
+   surahs (Ya-Sin 83, al-Mulk 30 — every one of the 30 ayahs bracketed-anchored,
+   Fatihah 7, Mumtahanah 13); Ya-Sin's
    30-verse Imami hole is closed (Majma' upstream is stub-redirected for
    surahs 3-4/20-40; Al-Mizan now supplies the Imami side for all 83 ingested
    Ya-Sin verses). The license call is jurisdiction-limited and sourced: author
