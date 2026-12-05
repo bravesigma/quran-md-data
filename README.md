@@ -148,11 +148,11 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 2,144 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 831 Imami (356 Majma' + 285 Qummi + 190 Al-Mizan
-  = 14:41 + surah 36 Ya-Sin (83) + surah 1 Fatihah (7) + surah 60 Mumtahinah (13)
-  + surah 67 al-Mulk (30) + surah 71 Nuh (28) + surah 72 al-Jinn (28) — see the
-  Al-Mizan bullets below).
+  removal pledged). Total KB: 2,222 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 909 Imami (356 Majma' + 285 Qummi + 268 Al-Mizan
+  = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
+  + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
+  Mumtahinah (13) — see the Al-Mizan bullets below).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -335,6 +335,28 @@ training splits).
   Al-Mizan 28/28). Imami totals 803 -> 831 (Al-Mizan 162 -> 190); total KB
   2,116 -> 2,144; verify.py G1-G6 PASS. Training layer deliberately NOT
   regenerated (same documented policy).
+- Al-Mizan extended to ar-Rahman (2026-12-05): 78 more units — surah 55 becomes
+  the SEVENTH fully-anchored Al-Mizan surah and the largest since Ya-Sin: 74/78
+  ayahs bracketed-anchored, 4 honest merged-segment flags on short ayahs (55:3
+  خلق الانسان, 55:8, 55:39, 55:44 — never re-quoted in « » style in-span, same
+  documented limitation as Fatihah 1:3/1:4). Span: eshia book 12016 vol 19
+  pp. 92-114; the served head "( سورة الرحمن مكية ، أو مدنية وهي ثمان وسبعون آية )"
+  verified at char 744 of p.92 (the print itself HEDGES the Madani/Makki call —
+  recorded as printed; the head portion of p.92 is still an-Najm tail + بحث
+  apparatus); pp.92-93 are the opener (N)-style group blocks (uncapturable by the
+  paren-quote regex — documented in the al-Jinn bullet); the al-Waqi'ah head
+  "( سورة الواقعة مكية ، وهي ست وتسعون آية )" sits mid-p.114 whose head portion is
+  still Rahman 55:70-area discussion — HEAD_CUT trims the an-Najm tail on p.92 and
+  END_CUT trims the Waqi'ah head on p.114 (both needles verified on served pages;
+  the deterministic cuts machinery introduced for al-Jinn is reused opt-in).
+  Locator caveat fired again as documented: p.94 contains "سورة الرحمن" as a
+  CROSS-REFERENCE inside 55:1 tafsil, not a head — boundaries verified manually by
+  max_ref walk 19/89 (54,48) -> 19/92 (head) -> 19/93 (55,13) -> 19/111 (55,78
+  بحث) -> 19/114 (Waqi'ah head) -> 19/115 (56,3). ar-Rahman is now a six-work
+  surah (Tabari 78/78, Ibn Kathir 78/78, Qurtubi 78/78, Majma' 78/78, Qummi 55/78
+  honest gap, Al-Mizan 78/78). Imami totals 831 -> 909 (Al-Mizan 190 -> 268);
+  total KB 2,144 -> 2,222; verify.py G1-G6 PASS; QA battery ALL PASS. Training
+  layer deliberately NOT regenerated (same documented policy).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

@@ -134,6 +134,22 @@ SPANS = {
     # -> 20/58 (72,18 tail region) -> 20/59 (Muzzammil head, no matchable
     # quotes on the whole page) -> 20/60 (73,1).
     72: [(20, 37, 59)],
+    # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
+    # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
+    # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
+    # an-Najm tail + بحث apparatus, hence HEAD_CUT; pp.92-93 are the opener
+    # (N)-style group blocks, structurally uncapturable by QUOTE_RE — 55:1-4
+    # anchor later via « » re-quotes). p.114's head portion is still Rahman
+    # 55:70-area discussion (انطباق الآية ... إبهام) and the al-Waqi'ah head
+    # "( سورة الواقعة مكية ، وهي ست وتسعون آية )" sits mid-page — span ends at
+    # 114 with END_CUT at the Waqi'ah head so the Rahman tail is KEPT and no
+    # Waqi'ah text leaks; hard cut at the first 56:1 anchor as
+    # belt-and-suspenders. Locator caveat fired here as documented: p.94
+    # contains "سورة الرحمن" as a CROSS-REFERENCE inside 55:1 tafsil (not a
+    # head); bracketed by max_ref walk 19/89 (54,48) -> 19/92 (head, no
+    # matchable quotes) -> 19/93 (55,13) -> 19/111 (55,78 بحث) -> 19/114
+    # (Waqi'ah head) -> 19/115 (56,3).
+    55: [(19, 92, 114)],
 }
 NEXT_OPENER = {
     14: (15, 1),
@@ -141,8 +157,10 @@ NEXT_OPENER = {
     60: (61, 1),
     67: (68, 1),
     71: (72, 1),
+    72: (73, 1),
+    55: (56, 1),
 }
-AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28}
+AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -159,12 +177,14 @@ AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28}
 #     so no target-surah content is lost and no next-surah text leaks.
 HEAD_CUT = {
     72: "( سورة الجن مكية",
+    55: "( سورة الرحمن",
 }
 END_CUT = {
     # NOTE: this print drops the space after "(" on this head — verified on the
     # served page 2026-12-05: "(سورة المزمل مكية وهي عشرون آية)" (the print's
     # own Muzzammil ayah count: 20 — the Kufan variant; irrelevant to Jinn).
     72: "(سورة المزمل",
+    55: "( سورة الواقعة",
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
