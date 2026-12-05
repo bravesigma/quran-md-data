@@ -990,7 +990,7 @@
    "name_ar": "الممتحنة",
    "name_en": "Al-Mumtahanah",
    "units_per_work": {
-    "tafsir_al_mizan": 0,
+    "tafsir_al_mizan": 13,
     "tafsir_al_qummi": 9,
     "tafsir_ibn_kathir_ar": 13,
     "tafsir_majma_albayan": 13,
@@ -998,21 +998,6 @@
     "tafsir_tabari": 13
    },
    "verses_without_unit": {
-    "tafsir_al_mizan": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13
-    ],
     "tafsir_al_qummi": [
      2,
      5,

@@ -148,9 +148,10 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 2,045 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 732 Imami (356 Majma' + 285 Qummi + 91 Al-Mizan
-  = 14:41 + surah 36 (83) + surah 1 Fatihah (7) — see the Al-Mizan bullets below).
+  removal pledged). Total KB: 2,058 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 745 Imami (356 Majma' + 285 Qummi + 104 Al-Mizan
+  = 14:41 + surah 36 Ya-Sin (83) + surah 1 Fatihah (7) + surah 60 Mumtahinah (13)
+  — see the Al-Mizan bullets below).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -257,6 +258,20 @@ training splits).
   6-char matcher minimum, so the p.42 span end enforces the cut structurally. Imami
   totals 725 -> 732; total KB 2,038 -> 2,045; verify.py G1-G6 PASS. Training layer
   deliberately NOT regenerated (same documented policy as the surah-36 Al-Mizan bullet).
+- Al-Mizan extended to Al-Mumtahanah (2026-12-05): 13 more units, ALL 13 ayahs
+  bracketed-anchored (13/13 — no merged flags needed). Span: eshia book 12016
+  vol 19 pp. 225-246; the served head "( سورة الممتحنة مدنية ، وهي ثلاث عشرة آية )"
+  verified on p.225; the as-Saff head "* * * ( سورة الصف مدنية ، وهي أربع عشرة آية )"
+  at p.247 pins the end (p.246 still 60:12 عصم الكوافر discussion), plus a hard cut
+  at the first 61:1 anchor as belt-and-suspenders (does not fire — no Saff text inside
+  the span, verified on the 60:13 segment tail). Locator caveat documented in the
+  script: `surah_head_hits` also matches parenthesized cross-references to the surah
+  name inside other surahs' tafsir (the vol-19 locator first returned vol-18 p.130,
+  which is ad-Dukhan 44 commentary QUOTING "( سورة الممتحنة ـ … )"), so span
+  boundaries are verified manually against the served head line + a linear max_ref
+  walk (54→55→56→57→58→59→60→61 across vol 19 pp.80-275) — never trusted from the
+  locator alone. Imami totals 732 -> 745; total KB 2,045 -> 2,058; verify.py G1-G6
+  PASS. Training layer deliberately NOT regenerated (same documented policy).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

@@ -76,16 +76,28 @@ SLEEP = 0.65
 # next-opener hard cut: the Baqarah opener "الم" (3 folded chars) is below
 # QUOTE_RE's 6-char minimum, so the cut is enforced structurally by the span
 # end instead.
+# Surah 60 (Al-Mumtahanah, 13 ayahs): head "( سورة الممتحنة مدنية ، وهي ثلاث
+# عشرة آية )" verified on the served page at vol 19 p.225 (2026-12-05); the
+# as-Saff head "* * * ( سورة الصف مدنية ، وهي أربع عشرة آية )" sits at p.247,
+# p.246 is still 60:12 discussion (عصم الكوافر) — span ends at 246, plus a
+# hard cut at the first 61:1 anchor inside the blob. Locator caveat learned
+# here: surah_head_hits also matches parenthesized CROSS-REFERENCES to the
+# surah name inside other surahs' tafsir (it returned vol18 p.130 which is
+# ad-Dukhan 44 commentary quoting "( سورة الممتحنة ـ … )"), so every span
+# boundary is verified manually against the served head line + linear
+# max_ref walk, never trusted from the locator alone.
 SPANS = {
     1: [(1, 15, 42)],
     14: [(12, 5, 204)],
     36: [(17, 58, 124)],
+    60: [(19, 225, 246)],
 }
 NEXT_OPENER = {
     14: (15, 1),
     36: (37, 1),
+    60: (61, 1),
 }
-AYAH_COUNTS = {1: 7, 14: 52, 36: 83}
+AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13}
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")
