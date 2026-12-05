@@ -35,7 +35,8 @@ RAW = ROOT / "raw"
 UNITS = ROOT / "data/commentary_units.jsonl"
 
 WORKS = ["tafsir_tabari", "tafsir_ibn_kathir_ar", "tafsir_qurtubi",
-         "tafsir_majma_albayan", "tafsir_al_qummi", "tafsir_al_mizan"]
+         "tafsir_majma_albayan", "tafsir_al_qummi", "tafsir_al_mizan",
+         "tafsir_kenz_al_daqaiq"]
 
 UPSTREAM_GAPS = {
     "55": ["tafsir_tabari 55:36, 55:51, 55:53: unavailable upstream "
