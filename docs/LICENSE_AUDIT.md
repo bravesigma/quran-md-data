@@ -447,3 +447,34 @@ Findings chain (all quoted at audit time):
 Honest limits recorded: not PD in Iran until 2031; Germany caveat not cleared; transcription
 uncorrected; removal pledged if any finding is challenged.
 
+<!-- kenz-addendum-2026-12-05 -->
+
+## Addendum 2026-12-05 — Tafsir Kenz al-Daqa'iq (Imami riwayat) acquisition
+
+- Work: Tafsir Kenz al-Daqa'iq wa-Bahr al-Ghara'ib, by Mirza Muhammad ibn Muhammad Rida al-Mashhadi
+  al-Qummi (d. 1125 AH / 1713 CE). The classical Arabic original is public domain by duration
+  everywhere (author dead nearly three centuries). Source identified through the Quran Noor portal
+  (quran.inoor.ir), whose verse-commentary entries carry noorlib.ir book/page anchors for this work;
+  the same work is hosted on the already-classified eshia library as book 12022.
+- Acquisition channel: ar.lib.eshia.ir book 12022 (Qom: Mu'assasat al-Nashr al-Islami, 1407 AH print,
+  ed. Haj Aqa Mojtaba al-Iraqi), free-access library — same host already use_with_notice for Majma'
+  al-Bayan and Tafsir al-Qummi. Pages inspected 2026-12-05: no terms forbidding scholarly extraction,
+  no explicit license granted. Classification: use_with_notice; permission letter drafted; removal
+  pledge recorded.
+- Host coverage: the 1407 print's first two volumes only (vol 1: Fatiha + Baqarah; vol 2: Ali-Imran +
+  An-Nisa) — surahs 1-4 of the Quran. The ingested set touches surahs 1 and 2; later Kenz volumes are
+  not hosted (honest scope note, never guessed).
+- Text integrity: per-page HTML stored with sha256; substrate = normalized page text (bidi/ZWNJ
+  removed, whitespace collapsed; diacritics kept); every commentary quote must be a verbatim substring
+  of its stored per-verse file (G2). The host's AI widgets were not used.
+- Span location (no recall): eshia serves NO out-of-range TOC for this book, so surah spans were
+  located by a full linear probe walk over all 1,404 pages recording verse-text refs per page
+  (coverage_walk.json), then verified against served surah-head markers ([سورة الفاتحة] vol1 p23,
+  [سورة البقرة] vol1 p71, 'سورة آل عمران' vol2 p8). The edition's editor introduction (vol1 pp.1-22)
+  is excluded from all spans.
+- Anchoring: longest consecutive word-run under a nospace fold; windows cut at page grain (anchor
+  page end caps the window; progressive min-window fallback); the print quotes verses with straight
+  double quotes so the bracketed-quote pass is inert here. Twin-text pairs (2:134/2:141, identical
+  folded text) carry an explicit ambiguity flag. Verses with no anchor are NOT ingested.
+- Coverage outcome on the ingested verse set: 62/62 anchored units (Fatiha 7/7, Baqarah 55/55 for the
+  ingested verse set) — full coverage, no honest gaps on these surahs for this work.

@@ -1,0 +1,19 @@
+{
+ "1": [
+  [
+   "1",
+   23,
+   "1",
+   70
+  ]
+ ],
+ "2": [
+  [
+   "1",
+   71,
+   "1",
+   701
+  ]
+ ],
+ "_basis": "surah-head markers verified in served page text (same evidence class as the Al-Mizan served-head rule): vol1 p23 carries '[سورة الفاتحة]' followed by Majma-riwayat compilation text; vol1 p71 carries '[سورة البقرة]' naming discussion ('أي سورة تذكر فيها قصة البقرة'); vol2 p8 carries 'سورة آل عمران' (vol2 = Ali-Imran + An-Nisa of the 1407 AH 2-vol print), so Baqarah runs vol1 p71-701 whole. Fatiha span starts at the surah head p23: pages 1-22 are the edition's front matter + editor introduction (editor's voice 'وقد كنت فيما...' verified on p20), not the author's verse commentary. Boundaries located empirically via the full linear probe walk (coverage_walk.json, 1404 pages probed) + head-marker checks; pages are sha-pinned at build time."
+}

@@ -31,7 +31,10 @@ bug to be smoothed away.
    re-verified all 2,222 units: PASS. The Phase 4c Qummi recovery (+117 merged
    pericope-bounded units — the 154-verse gap decomposed against the edition's own
    TOC: 117 recoverable, 37 genuine work gaps) re-verified all 2,339 units: PASS,
-   with the QA battery ALL PASS and tests/test_imami_qummi.py 14/14.
+   with the QA battery ALL PASS and tests/test_imami_qummi.py 14/14. The Kenz
+   al-Daqa'iq expansion (+62 units, 7th work, second riwayat-class Imami witness,
+   located via the Quran Noor portal lead and ingested from eshia book 12022)
+   re-verified all 2,401 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.

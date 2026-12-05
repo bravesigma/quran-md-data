@@ -154,11 +154,12 @@ training splits).
   is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
   carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
   honest gaps; Qummi units 285 -> 402.
-  Total KB: 2,339 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 1,026 Imami (356 Majma' + 402 Qummi + 268 Al-Mizan
+  Total KB: 2,401 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 1,088 Imami (356 Majma' + 402 Qummi + 268 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
-  Mumtahinah (13) — see the Al-Mizan bullets below).
+  Mumtahinah (13) — see the Al-Mizan bullets below — + 62 Kenz al-Daqa'iq, see the
+  Kenz bullet).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -385,6 +386,29 @@ training splits).
   recorded in docs/SOURCE_FINDINGS_2026-12-05.md.
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
+- 7th work, Tafsir Kenz al-Daqa'iq wa-Bahr al-Ghara'ib (2026-12-05): Mirza Muhammad
+  al-Mashhadi al-Qummi (d. 1125 AH / 1713 CE), the second hadith-based (riwayat-class)
+  Imami witness beside Tafsir al-Qummi. 62 units = Fatiha 7/7 + Baqarah 55/55 for the
+  ingested verse set — FULL coverage, zero honest gaps on these surahs. Source located
+  through the Quran Noor portal lead (quran.inoor.ir verse-commentary entries carry
+  noorlib.ir book/page anchors for this work — consistent with
+  docs/SOURCE_FINDINGS_2026-12-05.md: Noor ecosystem stays excluded for bulk extraction,
+  so the work was ingested from the already-classified eshia host, book 12022, Qom:
+  Mu'assasat al-Nashr al-Islami 1407 AH print, ed. Haj Aqa Mojtaba al-Iraqi). eshia
+  serves NO out-of-range TOC for this book, so surah spans were located by a full
+  linear probe walk over all 1,404 pages (coverage_walk.json) verified against served
+  surah-head markers ('[سورة الفاتحة]' vol1 p23, '[سورة البقرة]' vol1 p71, 'سورة آل
+  عمران' vol2 p8); the edition's editor introduction (vol1 pp.1-22) is excluded from
+  all spans. The 1407 print's hosted volumes cover only surahs 1-4 (later Kenz volumes
+  are not hosted — honest scope note). Anchoring: longest consecutive word-run under
+  the nospace fold (the print quotes verses with straight double quotes, so the
+  bracketed-quote pass is inert); windows are page-grain cut with a progressive
+  min-window fallback; twin-text pairs (2:134/2:141, identical folded text) carry an
+  explicit ambiguity flag. Author PD worldwide by duration; transcription
+  use-with-notice (same host class as Majma/Qummi); LICENSE_AUDIT addendum +
+  permission letter appended. Imami totals 1,026 -> 1,088; total KB 2,339 -> 2,401;
+  verify.py G1-G6 PASS; QA battery ALL PASS incl. the new 2f Kenz integrity block.
+  Training layer deliberately NOT regenerated (same documented policy).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two
   6:74-linked hadiths — Fath al-Bari (Ibn Hajar d. 852 AH, shamela.ws book 1673,
   windows j6 386-391 + j8 499-503) and Mir'at al-'Uqul (al-Majlisi d. 1110 AH,

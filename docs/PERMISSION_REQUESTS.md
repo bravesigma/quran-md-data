@@ -112,3 +112,25 @@ of your text (verbatim storage only).
   an explicit blessing; until then the US no-restoration PD analysis (see LICENSE_AUDIT
   al-mizan addendum) carries the use, and removal is pledged on a verified claim.
 
+<!-- kenz-permission-2026-12-05 -->
+
+### ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah) — Tafsir Kenz al-Daqa'iq, Qom: Mu'assasat al-Nashr al-Islami 1407 AH edition (book 12022)
+
+To: the Madrasat al-Fiqahah library team (contact via eshia.ir) — extends the request above to a
+third work hosted in the same library.
+
+We (the quran.md project) have stored per-page Arabic text of Tafsir Kenz al-Daqa'iq wa-Bahr
+al-Ghara'ib (Mirza Muhammad al-Mashhadi al-Qummi, d. 1125 AH / 1713 CE), Qom: Mu'assasat al-Nashr
+al-Islami 1407 AH edition, as served by your library at ar.lib.eshia.ir/12022, for a non-profit
+scholarly dataset whose every quote is verified verbatim against the stored substrate and attributed
+to your library in every record (source field `retrieval_url`).
+
+The underlying work is a public-domain classical text (author dead 1713). We found no terms on your
+site forbidding such extraction, but since no explicit license is stated either, we are asking for
+your explicit permission to keep and redistribute this transcription within an openly licensed
+research dataset. We commit to remove it promptly on your request and to keep your attribution
+regardless.
+
+Fetch profile: 1,404 pages on 2026-12-05 (both hosted volumes, full linear probe walk for span
+location), 0.65 s between requests, generic research user-agent, no account/key bypass, no
+AI-derived paraphrase of your text (verbatim storage only).
