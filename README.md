@@ -117,7 +117,9 @@ training splits).
 
 ## Known gaps (see LICENSE_AUDIT.md §5)
 
-- Al-Mizan Arabic: license-blocked (`exclude_until_resolved`). Majma' al-Bayan: INGESTED —
+- Al-Mizan Arabic: INGESTED as a third Imami witness under a jurisdiction-limited
+  public-domain analysis (`use_with_notice` — see the Al-Mizan bullet below; the
+  English translation stays excluded). Majma' al-Bayan: INGESTED —
   328 Imami commentary units (Dar al-Ma'rifa edition via
   ar.lib.eshia.ir, v2 `td#book-page-content` extraction; inline edition footnotes kept and
   flagged; underlying text public domain, transcription use-with-notice, permission
@@ -146,8 +148,9 @@ training splits).
   dual-address citation), flagged `short_run` per unit; any looser matcher would
   fabricate anchors, which the no-recall rule forbids;
   underlying text public domain, transcription use-with-notice, permission pending,
-  removal pledged). Total KB: 2,038 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 725 Imami (356 Majma' + 285 Qummi + 84 Al-Mizan).
+  removal pledged). Total KB: 2,045 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 732 Imami (356 Majma' + 285 Qummi + 91 Al-Mizan
+  = 14:41 + surah 36 (83) + surah 1 Fatihah (7) — see the Al-Mizan bullets below).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -234,6 +237,26 @@ training splits).
   yet for the new units: SFT rows embed per-verse positions (compile path queued)
   and DPO rejected sides require real on-policy generation — both follow the same
   documented policy as the al-Jinn bullet (SFT grew there; DPO stayed generation-gated).
+- Al-Mizan extended to Al-Fatihah (2026-12-05): 7 more units — the Ismailian print
+  titles the Fatiha section "سورة الحمد" (not سورة الفاتحة), which is why a سورة-head
+  scan misses it; section located at vol 1 pp. 15-42 (head verified on the served page:
+  "سورة الحمد وهي سبع آيات"; Baqarah head "سورة البقرة وهي مأتان وست وثمانون آية" on
+  p.43 pins the span end; pp. 40-42 are the Fatiha صلاة/جري بحثs — all inside the span).
+  Anchoring: only 3/7 ayahs carry bracketed quotes (1:2, 1:5, 1:7); ayahs 1, 3, 4, 6 are
+  printed UNBRACKETED in this print and take the merged-segment flag, never guessed.
+  Two extraction-machinery fixes were forced by this surah and are documented in the
+  script: (a) the unanchored-ayah fallback assumed commentary walks ayahs in order —
+  this print's Fatiha بحثs quote ayahs out of sequence (the 1:5 quote precedes the 1:2
+  quote), producing inverted windows and 0-char segments; an inversion guard now takes
+  the next anchor position in blob order; (b) merged windows refine their start to the
+  ayah's own folded-text occurrence (pure string matching with a per-char fold + prefix
+  index, first occurrence inside the window; ayah 1 keeps the section head + ayah list),
+  so every merged quote still CONTAINS its ayah verbatim (1:3 starts "الرحمن الرحيم…",
+  1:4 starts "مالك يوم الدين اه…", 1:6 starts "اهدنا الصراط المستقيم…"). No hard
+  next-opener cut for this span: the Baqarah opener "الم" (3 folded chars) is below the
+  6-char matcher minimum, so the p.42 span end enforces the cut structurally. Imami
+  totals 725 -> 732; total KB 2,038 -> 2,045; verify.py G1-G6 PASS. Training layer
+  deliberately NOT regenerated (same documented policy as the surah-36 Al-Mizan bullet).
 - Kutub al-Sittah / Kutub al-Arba'a base texts pending sanctioned ingestion (only
   individual hadith pages + targeted commentary windows are stored, per-license-route).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two

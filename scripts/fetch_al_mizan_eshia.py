@@ -67,7 +67,17 @@ SLEEP = 0.65
 # page 700) has no يس header but its entries bracket Ya-Sin between Fatir
 # (last بحث p.38) and al-Saffat (first بحث p.124)). al-Saffat (37) head is
 # before p.124; hard cut at the first 37:1 anchor inside the blob.
+# Surah 1 (Al-Fatihah, 7 ayahs): in the Ismailian print the Fatiha section is
+# titled "سورة الحمد" (NOT سورة الفاتحة) — the served head reads
+# "ـ سورة الحمد وهي سبع آيات بسم الله الرحمن الرحيم ـ ١. ..." at vol1 p.15
+# (verified 2026-12-05; p.14 = 503-byte intro-essay tail). The Baqarah head
+# "( سورة البقرة وهي مأتان وست وثمانون آية )" is at vol1 p.43, so the span
+# ends at 42; pages 40-42 are the Fatiha صلاة/جري بحثs (verified). No
+# next-opener hard cut: the Baqarah opener "الم" (3 folded chars) is below
+# QUOTE_RE's 6-char minimum, so the cut is enforced structurally by the span
+# end instead.
 SPANS = {
+    1: [(1, 15, 42)],
     14: [(12, 5, 204)],
     36: [(17, 58, 124)],
 }
@@ -75,7 +85,7 @@ NEXT_OPENER = {
     14: (15, 1),
     36: (37, 1),
 }
-AYAH_COUNTS = {14: 52, 36: 83}
+AYAH_COUNTS = {1: 7, 14: 52, 36: 83}
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")
@@ -281,10 +291,61 @@ def next_opener_pos(blob: str, ref: tuple, tz: dict):
     return best
 
 
+def find_folded_start(raw: str, needle: str):
+    """First raw index i such that folded(raw[i:]) starts matching folded
+    `needle` (>=10 folded chars). Pure string matching (no recall): the
+    per-char fold of `raw` is precomputed with a cumulative index array so a
+    folded-space match maps back to an exact raw offset. Returns None when
+    the needle does not occur.
+    """
+    n = mfold(needle)
+    if len(n) < 10 or not raw:
+        return None
+    # per-char fold without whitespace collapse (raw is already
+    # whitespace-normalized at page level), with folded-length prefix sums
+    folded = []
+    cum = [0]
+    for ch in raw:
+        c = ch
+        if TASHKEEL.match(ch) or QMARKS.match(ch) or CTRL.match(ch):
+            cum.append(cum[-1])
+            continue
+        if c in BRACKETS:
+            c = " "
+        if c in ("أ", "إ", "آ", "ٱ", "ا"):
+            c = "ا"
+        elif c == "ى":
+            c = "ي"
+        elif c == "ة":
+            c = "ه"
+        folded.append(c)
+        cum.append(cum[-1] + 1)
+    fc = "".join(folded)
+    k = fc.find(n)
+    if k < 0:
+        return None
+    # map folded offset k back to raw offset: cum[j] counts folded chars in
+    # raw[0..j), so the k-th folded char (0-based) is produced by the first
+    # raw index j with cum[j+1] == k+1, i.e. bisect_left(cum, k+1) - 1
+    import bisect as _b
+    return _b.bisect_left(cum, k + 1) - 1
+
+
 def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
     """Cut per-verse segments; write per-verse text files; return report.
     Identical semantics to Majma segment_surah, plus a hard cut of the blob
-    at the first next-surah opener anchor."""
+    at the first next-surah opener anchor.
+
+    Unanchored-ayah fallback (merged segments): brackets the ayah by
+    nearest-anchor positions in AYAH-NUMBER order; when the print discusses
+    ayahs out of sequence the bracketed window can invert (end <= start —
+    observed for Fatiha 1:3/1:4 where the 1:5 quote precedes the 1:2 quote);
+    the guard then takes the next anchor position in blob order. The start is
+    refined to the ayah's own folded-text occurrence inside the window when
+    one exists (string matching only), so the merged quote still contains the
+    ayah itself wherever the print prints it unbracketed. Ayah 1 keeps the
+    section head + ayah list as its window start.
+    """
     cut = None
     if S in NEXT_OPENER:
         cut = next_opener_pos(blob, NEXT_OPENER[S], tz)
@@ -306,6 +367,14 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
             start = min(prev) if prev else 0
             end = min(nxt) if nxt else len(blob)
             flag = "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)"
+            if end <= start:
+                later = [f[0] for f in flat if f[0] > start]
+                end = min(later) if later else len(blob)
+            if a > 1:
+                ay_folded = mfold(tz.get(f"{S}:{a}", ""))
+                occ = find_folded_start(blob[start:end], ay_folded) if len(ay_folded) >= 10 else None
+                if occ is not None:
+                    start = start + occ
         seg = PAGE_MARK.sub("‖", blob[start:end]).strip()
         f = TEXT / f"{S}-{a:03d}.txt"
         f.write_text(seg + "\n", encoding="utf-8")

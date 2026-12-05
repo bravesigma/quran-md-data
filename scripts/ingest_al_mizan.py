@@ -91,6 +91,7 @@ def main():
             "so tafsil sections may discuss several consecutive ayahs under one quote"
         )
         pages = surah_page_keys(s_i, report)
+        vols = sorted({v for (v, _lo, _hi) in SPANS[s_i]})
         unit = {
             "id": unit_id,
             "work": WORK,
@@ -102,7 +103,7 @@ def main():
             "section_type": "general_exegesis",
             "quote_ar": quote,
             "quote_location": {
-                "volume": "12/17 (Isma'iliyan print via ar.lib.eshia.ir book 12016)",
+                "volume": f"{'/'.join(str(v) for v in vols)} (Isma'iliyan print via ar.lib.eshia.ir book 12016)",
                 "page": "; ".join(pages),
                 "char_start": 0,
                 "char_end": min(QUOTE_MAX, len(plain)),

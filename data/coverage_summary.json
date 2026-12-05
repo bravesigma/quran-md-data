@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-05",
  "surahs": {
   "1": {
    "ayahs": [
@@ -17,7 +17,7 @@
    "name_ar": "الفاتحة",
    "name_en": "Al-Fatihah",
    "units_per_work": {
-    "tafsir_al_mizan": 0,
+    "tafsir_al_mizan": 7,
     "tafsir_al_qummi": 5,
     "tafsir_ibn_kathir_ar": 7,
     "tafsir_majma_albayan": 7,
@@ -25,15 +25,6 @@
     "tafsir_tabari": 7
    },
    "verses_without_unit": {
-    "tafsir_al_mizan": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7
-    ],
     "tafsir_al_qummi": [
      2,
      5

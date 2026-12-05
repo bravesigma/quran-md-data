@@ -17,7 +17,8 @@ bug to be smoothed away.
    claims must match the Quranic Arabic Corpus; the build refuses to pass on any
    violation. This session re-verified all 1,954 units after the al-Jinn expansion: PASS.
    The Al-Mizan expansion (+84 units, third Imami witness) re-verified all 2,038
-   units: PASS.
+   units: PASS. The Al-Mizan Fatihah extension (+7 units — the Ismailian print
+   titles the section سورة الحمد) re-verified all 2,045 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
