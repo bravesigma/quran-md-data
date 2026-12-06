@@ -1,0 +1,43 @@
+{
+ "1": [
+  [
+   "1",
+   19,
+   "1",
+   24
+  ]
+ ],
+ "2": [
+  [
+   "1",
+   25,
+   "1",
+   161
+  ]
+ ],
+ "6": [
+  [
+   "1",
+   353,
+   "1",
+   388
+  ]
+ ],
+ "9": [
+  [
+   "2",
+   73,
+   "2",
+   118
+  ]
+ ],
+ "14": [
+  [
+   "2",
+   222,
+   "2",
+   238
+  ]
+ ],
+ "_basis": "surah-head markers verified in served page text (print page numbers = served digital page ids for this book, cross-checked: index (14) -> p222 = served 2:222 carrying the head): 1:19 \"(1) من سورة أم الكتاب\"; 1:25 \"(2) من سورة البقرة\"; 1:162 \"(3) من سورة آل عمران\" (bounds Baqarah); 1:353 \"(6) من سورة الأنعام\"; 1:389 starts الفهرست (bounds An-am; 1:385-388 are the section closing hadiths 129-143, kept pericope-whole); 2:2 opens \"الجزء الثاني ... من سورة الأعراف\" (A-raf head — An-am has NO vol2 tail; 2:8 is a blank print page, served verbatim \"این صفحه در کتاب اصلی بدون متن است\"); 2:73 \"من سورة البراءة\"; 2:119 \"(10) من سورة يونس\" (bounds Baraa); 2:222 \"(14) من سورة إبراهيم\"; 2:239 \"(15) من سورة الحجر\" (bounds Ibrahim). Front matter vol1 pp.1-18 (مقدمات + في فضل القرآن + الناسخ والمنسوخ chapters, per فهرست) excluded from all spans; vol2 p1 is the شناسنامه header page, excluded. WORK SCOPE: the Rasuli Mahallati edition (Tehran, al-Matbaa al-Ilmiyya, 1380 AH) is INCOMPLETE — its own closing statement (vol2 p354): \"إلى هنا تمّ الجزء الثاني ... و به تمّ ما ظفرنا عليه من هذا الكتاب\" — the print covers surahs 1-18 only; surahs 19-114 are not extant in this edition, recorded as genuine work gaps (surahs 19/36/55/60/67/71/72 of the ingested set). Vol2 closing page count 369 (last content 2:354, فهرس 2:355-369). Full linear probe walk (coverage_walk.json, 773 pages) + head checks performed 2026-12-06; pages sha-pinned at build time."
+}

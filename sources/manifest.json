@@ -1683,6 +1683,78 @@
     "twin-text verse pairs (e.g. 2:134/2:141 identical folded text) cannot be disambiguated by text alone; units carry the ambiguity flag",
     "citations of short ayahs (< 12 folded chars) are undetectable in plain text (same documented detection limit as the other works)"
    ]
+  },
+  {
+   "id": "tafsir_al_ayyashi",
+   "category": "tafsir",
+   "traditions": [
+    "imami"
+   ],
+   "title_ar": "تفسير العياشي",
+   "title_en": "Tafsir al-Ayyashi",
+   "author": "Muhammad ibn Mas'ud al-Ayyashi al-Sulami al-Samarqandi (d. ~320 AH)",
+   "author_death": "~320 AH / ~932 CE",
+   "work_class": "classical",
+   "license": {
+    "value": "public_domain_underlying_text_transcription_hosted",
+    "verified": "legal_analysis",
+    "evidence_urls": [
+     "https://ar.lib.eshia.ir/12013/0/1",
+     "https://fa.wikishia.net/view/تفسیر_عیاشی",
+     "https://lib.eshia.ir/12013/1/19"
+    ],
+    "summary": "Underlying classical text is public domain by duration everywhere (author d. ~320 AH / ~932 CE — over ten centuries old; one of the two extant early Imami hadith-tafsirs). Digital transcription acquired from ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah, book 12013: Tehran, al-Matba'a al-Ilmiyya, 1380 AH print, ed. Sayyid Hashim Rasuli Mahallati), a free-access Islamic digital library already classified use_with_notice for the three works previously acquired from it (Majma' al-Bayan, Tafsir al-Qummi, Kenz al-Daqa'iq). Pages inspected 2026-12-06 show NO terms forbidding scholarly extraction, but no explicit license is granted either, so the modern digital transcription is taken as use_with_notice with attribution, a permission request (docs/PERMISSION_REQUESTS.md) and a removal pledge. The host's AI-assist features (auto-i'rab, translation widgets) were NOT used; only the page text itself was stored. The edition's editor footnotes are not quoted as the author's words (attribution_flags on every unit)."
+   },
+   "redistribution": {
+    "huggingface": "allowed_with_attribution",
+    "basis": "Public-domain classical Arabic text (author d. ~320 AH) as transcribed on ar.lib.eshia.ir; host credited in every unit's provenance and in DATASET_CARD; removal on rights-holder request."
+   },
+   "access": {
+    "method": "programmatic_page_fetch",
+    "urls": [
+     "https://ar.lib.eshia.ir/12013/1/19",
+     "https://ar.lib.eshia.ir/12013/1/25",
+     "https://ar.lib.eshia.ir/12013/1/353",
+     "https://ar.lib.eshia.ir/12013/2/222"
+    ],
+    "terms_verified": false,
+    "rate_or_key": "0.65 s per page, UA quran-md-research/0.1, no key required",
+    "notes": "The 1380 AH print on eshia spans 2 volumes (vol 1: 404 pages = front matter + surahs 1-6; vol 2: 369 pages = surahs 7-18 + فهرس) — and the print is INCOMPLETE: the editor's own closing statement (vol2 p354, signed Rasuli Mahallati 5 Jumada I 1381) says 'به تمّ ما ظفرنا عليه من هذا الكتاب' (with it ends what we were able to obtain of this book); the received text of al-Ayyashi is extant for surahs 1-18, and surahs 19-114 of the ingested set (19/36/55/60/67/71/72) are genuine WORK gaps, never guessed. Surah spans were located by a full linear probe walk over all 773 pages (raw/sources/tafsir_al_ayyashi/coverage_walk.json) plus surah-head-marker checks ('(1) من سورة أم الكتاب' vol1 p19, '(2) من سورة البقرة' vol1 p25, '(3) من سورة آل عمران' vol1 p162, '(6) من سورة الأنعام' vol1 p353, 'من سورة البراءة' vol2 p73, '(10) من سورة يونس' vol2 p119, '(14) من سورة إبراهيم' vol2 p222, '(15) من سورة الحجر' vol2 p239; the edition's front matter (مقدمات + في فضل القرآن + الناسخ والمنسوخ chapters) occupies vol1 pp.1-18 and is excluded; vol2 p1 is the شناسنامه header page, excluded; print page numbers = served digital page ids (verified: index (14) -> p222 = served 2:222). Pages stored per page with sha256 (extraction_report.json). Substrate normalization: bidi/ZWNJ control chars removed, whitespace collapsed; diacritics kept verbatim. Anchoring: longest consecutive word-run under a nospace fold ladder; windows are page-grain cut (anchor page end caps the window) with a progressive min-window fallback; twin-text verses (identical folded text) carry an explicit ambiguity flag. Verses with no anchor are NOT ingested (honest gap). Source identified via web search for the work on the already-classified eshia host family; noorlib/hodaalquran candidates were screened and deferred/rejected per docs/SOURCE_FINDINGS_2026-12-05.md."
+   },
+   "format": "Tehran: al-Matba'a al-Ilmiyya, 1380 AH (digital transcription on eshia), 2 vols (surahs 1-6 / surahs 7-18, incomplete print); per-page HTML files + per-surah/per-verse substrates",
+   "provenance_plan": {
+    "recorded_fields": [
+     "source_id",
+     "edition",
+     "volume",
+     "page",
+     "sha256",
+     "char_offsets",
+     "retrieval_url",
+     "retrieval_date"
+    ],
+    "retrieval_url": "https://ar.lib.eshia.ir/12013",
+    "retrieval_date": "2026-12-06",
+    "sha256": "a25ba0378ce7616b9f22616155248a8f1f35311b6a1e361e37f8ed140673ebd1"
+   },
+   "planned_use": [
+    "second hadith-based (riwayat-class) Imami tafsir beside Tafsir al-Qummi — the tradition's riwayat layer gains a 12th-century-AH compiler witness",
+    "compare_traditions plugin output",
+    "exegetical xref edges with citing_mufassir=tafsir_al_ayyashi"
+   ],
+   "flags": [
+    "use_with_notice: host (ar.lib.eshia.ir) grants no explicit license; permission requested, removal pledged (NOTICE.md 3b)",
+    "the author compiles riwayat from prior tafsirs and companions' narrations — quotes inside Ayyashi are the work's own compilation text, attributed to al-Ayyashi, never re-attributed to the inner source",
+    "editor footnote text/markers of the 1380 AH Rasuli edition are not separable in the eshia HTML; they remain in flagged segments (attribution_flags on every unit) and are never presented as the author's words",
+    "coverage limited to what the edition itself contains (the print covers surahs 1-18 only, incomplete by the editor's own statement; ingested set touches surahs 1, 2, 6, 9, 14)"
+   ],
+   "proposed_state": "use_with_notice",
+   "blocking_issues": [
+    "eshia explicit permission pending (letter drafted in docs/PERMISSION_REQUESTS.md)",
+    "editor footnotes not separable in the eshia HTML; flagged per commentary unit (attribution_flags)",
+    "twin-text verse pairs (e.g. 2:134/2:141 identical folded text) cannot be disambiguated by text alone; units carry the ambiguity flag",
+    "citations of short ayahs (< 12 folded chars) are undetectable in plain text (same documented detection limit as the other works); the Ayyashi print often discusses verse RANGES without reproducing the verse text, so several target verses have no anchor (honest gaps)"
+   ]
   }
  ],
  "digital_platforms_not_ingested": {
@@ -1740,9 +1812,9 @@
   ]
  },
  "summary_counts": {
-  "total_sources": 29,
+  "total_sources": 30,
   "proposed_use": 18,
-  "proposed_use_with_notice": 9,
+  "proposed_use_with_notice": 10,
   "exclude_until_resolved": 1,
   "exclude_entirely": 1,
   "note": "proposed_use counts plain 'use' only; 'use_with_notice' is counted separately (see per-source proposed_state)"

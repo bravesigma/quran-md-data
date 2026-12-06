@@ -478,3 +478,32 @@ uncorrected; removal pledged if any finding is challenged.
   folded text) carry an explicit ambiguity flag. Verses with no anchor are NOT ingested.
 - Coverage outcome on the ingested verse set: 62/62 anchored units (Fatiha 7/7, Baqarah 55/55 for the
   ingested verse set) — full coverage, no honest gaps on these surahs for this work.
+<!-- ayyashi-addendum-2026-12-06 -->
+
+## Addendum 2026-12-06 — Tafsir al-Ayyashi (early Imami riwayat) acquisition
+
+- Work: Tafsir al-Ayyashi, by Muhammad ibn Mas'ud al-Ayyashi al-Sulami al-Samarqandi (d. ~320 AH /
+  ~932 CE). The classical Arabic original is public domain by duration everywhere (author dead over
+  ten centuries); one of the two extant early Imami hadith-tafsirs (the other being al-Qummi), the
+  earliest hadith-based witness class in this dataset so far.
+- Acquisition channel: ar.lib.eshia.ir book 12013 (Tehran: al-Matba'a al-Ilmiyya, 1380 AH print, ed.
+  Sayyid Hashim Rasuli Mahallati), free-access library — same host already use_with_notice for
+  Majma' al-Bayan, Tafsir al-Qummi and Kenz al-Daqa'iq. Pages inspected 2026-12-06: no terms
+  forbidding scholarly extraction, no explicit license granted. Classification: use_with_notice;
+  permission letter drafted; removal pledge recorded.
+- Host coverage: the complete 2-volume print (vol 1: 404 pages = front matter + surahs 1-6; vol 2:
+  369 pages = surahs 7-18 + فهرس). The print is INCOMPLETE by the editor's own closing statement
+  (vol2 p354): 'به تمّ ما ظفرنا عليه من هذا الكتاب' — the received text is extant for surahs 1-18;
+  surahs 19-114 of the ingested set (19/36/55/60/67/71/72) are genuine WORK gaps, never guessed.
+- Text integrity: per-page HTML stored with sha256; substrate = normalized page text (bidi/ZWNJ
+  removed, whitespace collapsed; diacritics kept); every commentary quote must be a verbatim substring
+  of its stored per-verse file (G2). The host's AI widgets were not used.
+- Span location (no recall): full linear probe walk over all 773 pages (coverage_walk.json) + served
+  surah-head markers; print page numbers = served digital page ids (verified: index (14) -> p222 =
+  served 2:222 carrying the head). Front matter vol1 pp.1-18 and the vol2 شناسنامه header page p1
+  excluded from all spans.
+- Anchoring: longest consecutive word-run under a nospace fold ladder; windows cut at page grain
+  (anchor page end caps the window; progressive min-window fallback). Twin-text pairs carry an
+  explicit ambiguity flag. Verses with no anchor are NOT ingested.
+- Coverage outcome on the ingested verse set: 46 anchored units (Fatiha 7/7; Baqarah range 26/55;
+  al-An'am 74-90 11/17; al-Tawba 9:114 1/1; Ibrahim 14:41 1/1); 242 pages sha-pinned.

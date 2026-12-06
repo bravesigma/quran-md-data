@@ -51,9 +51,13 @@ def main():
     qmap = {u["span"]["start"]: u for u in qummi}
 
     check("total units partition: sunni + imami, imami works all present",
-          sunni + len(majma) + len(mizan) + len(qummi) == len(units)
+          sunni + len(majma) + len(mizan) + len(qummi)
+          + sum(1 for u in units if u.get("work") == "tafsir_kenz_al_daqaiq")
+          + sum(1 for u in units if u.get("work") == "tafsir_al_ayyashi") == len(units)
           and len(majma) > 0 and len(mizan) > 0,
-          f"{len(units)} units, sunni={sunni}, majma={len(majma)}, mizan={len(mizan)}, qummi={len(qummi)}")
+          f"{len(units)} units, sunni={sunni}, majma={len(majma)}, mizan={len(mizan)}, qummi={len(qummi)}, "
+          f"kenz={sum(1 for u in units if u.get('work') == 'tafsir_kenz_al_daqaiq')}, "
+          f"ayyashi={sum(1 for u in units if u.get('work') == 'tafsir_al_ayyashi')}")
 
     bad_quote = [u["span"]["start"] for u in qummi
                  if u["quote_ar"] not in (RAW_TEXT / Path(u["quote_location"]["source_id"]).name)

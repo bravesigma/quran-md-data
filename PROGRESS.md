@@ -10,8 +10,8 @@ is not), [docs/SOURCE_FINDINGS_2026-12-05.md](docs/SOURCE_FINDINGS_2026-12-05.md
 - **Where to find this report:**
   - GitHub: `https://github.com/bravesigma/quran-md-data/blob/main/PROGRESS.md`
   - Hugging Face dataset page: `https://huggingface.co/datasets/bravesigma/quran-md-data`
-- **Report date:** 2026-12-07 (session 9)
-- **Data repo head:** `a607c7b` + PROGRESS commit
+- **Report date:** 2026-12-07 (session 9, updated mid-session after the phase4e Ayyashi expansion)
+- **Data repo head:** Ayyashi phase4e commit (see session log)
 - **Plugin repo head:** `424ef1a`
 
 ---
@@ -36,11 +36,11 @@ All numbers below come from the committed artifacts themselves
 | --- | --- |
 | Surahs ingested (partial per-surah scopes) | 12 — 1, 2, 6, 9, 14, 19, 36, 55, 60, 67, 71, 72 |
 | Verses covered | **439** |
-| Commentary units (all works) | **2,401** |
+| Commentary units (all works) | **2,447** |
 | — Sunni works | **1,313** (Tabari 435, Qurtubi 439, Ibn Kathir 439) |
-| — Imami works | **1,088** (Qummi 402, Majma' al-Bayan 356, Al-Mizan 268, Kenz al-Daqa'iq 62) |
-| Works (7) | 3 Sunni + 4 Imami |
-| Registered sources | **29** (license-classed; Al-Mizan resolved as jurisdiction-limited PD `public_domain_us_no_restoration_origin_iran_protected_in_iran_until_2031`) |
+| — Imami works | **1,134** (Qummi 402, Majma' al-Bayan 356, Al-Mizan 268, Kenz al-Daqa'iq 62, al-Ayyashi 46) |
+| Works (8) | 3 Sunni + 5 Imami |
+| Registered sources | **30** (license-classed; Al-Mizan resolved as jurisdiction-limited PD `public_domain_us_no_restoration_origin_iran_protected_in_iran_until_2031`) |
 | Raw pinned source files | 439 verified substrates, 77,429 word records |
 
 ### Verification (must be green before every push)
@@ -108,16 +108,18 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
   the design (+117 units).
 - **noorlib.ir book 143433** = second Qummi edition (Al-A'lami print) —
   candidate for a future second-witness cross-check, not bulk extraction.
-- Next expansion candidates (recorded, not ingested): **Tafsir al-Ayyashi**
-  (early Imami hadith tafsir, classical PD — license-clean), **Noor
-  al-Thaqalayn** (needs license pass), **Tafsir al-Sadi / Fath al-Rahman**
+- Expansion candidates: ~~Tafsir al-Ayyashi~~ **DONE 2026-12-06 (phase4e)** — 46 units
+  from eshia book 12013 (Tehran 1380 AH print, ed. Rasuli Mahallati); the print is
+  INCOMPLETE by its own closing statement (vol2 p354): surahs 1-18 only, so ingested
+  surahs 19/36/55/60/67/71/72 are genuine work gaps for this witness. Remaining:
+  **Noor al-Thaqalayn** (needs license pass), **Tafsir al-Sadi / Fath al-Rahman**
   (Sunni-side fills).
 
 ## 5. Session log (recent, newest first)
 
 | Date | Session | Result |
 | --- | --- | --- |
-| 2026-12-07 | 9 | Tokens re-persisted (2 locations, chmod 600, untracked + gitignored in workspace repo, both project repos verified token-free in history); PROGRESS.md created and pushed; gates re-verified green |
+| 2026-12-07 | 9 | Tokens re-persisted + validated (HF trailing-pipe artifact fixed — 37-char token confirmed valid); PROGRESS.md created and pushed (GitHub + HF mirror); workspace repo secrets untracked + gitignored; **phase4e: Tafsir al-Ayyashi ingested as 8th work (+46 units, eshia 12013, earliest Imami riwayat witness, incomplete-print scope honestly recorded)**; total 2,447 units; verify.py G1-G6 PASS, QA battery ALL PASS incl. 2g block, plugin 9/9 |
 | 2026-12-06 | 8 | Kenz al-Daqa'iq phase4d (+62 units, 7th work, located via Quran Noor portal lead); manifest validator enum fix; SOURCE_FINDINGS addendum; 2,401 units green |
 | 2026-12-06 | 7 | Phase 4c Qummi recovery (+117 merged pericope units); 37 work gaps honestly recorded |
 | 2026-12-05 | 6 | ar-Rahman +78; al-Jinn +28; DPO judge outage re-judged to FULL |
@@ -126,9 +128,9 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
 
 ## 6. Next steps (queue)
 
-1. Tafsir al-Ayyashi license-clean ingestion (8th work) — fills early-Imami
-   hadith-tafsir witness class.
-2. Al-Mizan surah-2/6/9/19 range fill from the registered eshia source.
-3. Majma' al-Bayan surah 36 ingestion.
+1. Al-Mizan surah-2/6/9/19 range fill from the registered eshia source.
+2. Majma' al-Bayan surah 36 ingestion.
+3. Ayyashi Baqarah-range gap fill (29 verses whose text the print discusses
+   without reproducing the verse text — anchor-match ceiling, honest).
 4. Kenz surahs 3–4 (hosted print covers them; out of current scope).
 5. Second-witness cross-check on noorlib 143433 (rights request first).

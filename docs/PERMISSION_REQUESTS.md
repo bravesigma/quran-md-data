@@ -134,3 +134,25 @@ regardless.
 Fetch profile: 1,404 pages on 2026-12-05 (both hosted volumes, full linear probe walk for span
 location), 0.65 s between requests, generic research user-agent, no account/key bypass, no
 AI-derived paraphrase of your text (verbatim storage only).
+<!-- ayyashi-permission-2026-12-06 -->
+
+### ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah) — Tafsir al-Ayyashi, Tehran: al-Matba'a al-Ilmiyya 1380 AH edition (book 12013)
+
+To: the Madrasat al-Fiqahah library team (contact via eshia.ir) — extends the request above to a
+fourth work hosted in the same library.
+
+We (the quran.md project) have stored per-page Arabic text of Tafsir al-Ayyashi (Muhammad ibn Mas'ud
+al-Ayyashi, d. ~320 AH / ~932 CE), Tehran: al-Matba'a al-Ilmiyya 1380 AH edition (ed. Sayyid Hashim
+Rasuli Mahallati), as served by your library at ar.lib.eshia.ir/12013, for a non-profit scholarly
+dataset whose every quote is verified verbatim against the stored substrate and attributed to your
+library in every record (source field `retrieval_url`).
+
+The underlying work is a public-domain classical text (author dead over ten centuries). We found no
+terms on your site forbidding such extraction, but since no explicit license is stated either, we
+are asking for your explicit permission to keep and redistribute this transcription within an openly
+licensed research dataset. We commit to remove it promptly on your request and to keep your
+attribution regardless.
+
+Fetch profile: 773 pages on 2026-12-06 (both volumes, full linear probe walk for span location),
+0.65 s between requests, generic research user-agent, no account/key bypass, no AI-derived
+paraphrase of your text (verbatim storage only).

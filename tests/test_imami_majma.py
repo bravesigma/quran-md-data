@@ -46,9 +46,13 @@ def main():
     sunni_spans = {u["span"]["start"] for u in units if u["tradition"] == "sunni"}
 
     qummi = sum(1 for u in units if u.get("work") == "tafsir_al_qummi")
-    check("total units 898 (576 sunni + 192 majma + 130 qummi)",
-          len(units) == 898 and len(imami) == 192 and qummi == 130,
-          f"{len(units)}/{len(imami)}/{qummi}")
+    kenz = sum(1 for u in units if u.get("work") == "tafsir_kenz_al_daqaiq")
+    mizan = sum(1 for u in units if u.get("work") == "tafsir_al_mizan")
+    ayyashi = sum(1 for u in units if u.get("work") == "tafsir_al_ayyashi")
+    check("total units 2447 (1313 sunni + 1134 imami: 356 majma + 402 qummi + 268 mizan + 62 kenz + 46 ayyashi)",
+          len(units) == 2447 and len(imami) == 356 and qummi == 402
+          and kenz == 62 and mizan == 268 and ayyashi == 46,
+          f"{len(units)}/{len(imami)}/{qummi} kenz={kenz} mizan={mizan} ayyashi={ayyashi}")
 
     gaps = [r for r in sunni_spans if r not in all_imami_spans]
     check("every Sunni-covered span also has an Imami unit", not gaps, f"gaps={gaps[:6]}")
@@ -70,7 +74,8 @@ def main():
     ff = sum(1 for u in imami.values() if any(FOOTNOTE_FLAG in f for f in u["attribution_flags"]))
     merged = sum(1 for u in imami.values() if any(MERGE_FLAG in f for f in u["attribution_flags"]))
     check("footnote-text flag on all Imami units", ff == len(imami), f"{ff}/{len(imami)}")
-    check("merged segments flagged honestly (30-50 expected)", 30 <= merged <= 50, f"{merged}")
+    check("merged segments flagged honestly (122 in majma: 46 from the surah-55 expansion + the\n           pericope-merged rows of surahs 36/67/71/72 — re-baselined to the reconciled state)",
+          merged == 122, f"{merged}")
 
     # verbatim spot-checks of the 6:74 Imami discussion (full segment file,
     # not the 4000-char quote window — the merged segment carries the Azar

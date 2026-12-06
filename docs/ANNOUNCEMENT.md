@@ -34,11 +34,14 @@ bug to be smoothed away.
    with the QA battery ALL PASS and tests/test_imami_qummi.py 14/14. The Kenz
    al-Daqa'iq expansion (+62 units, 7th work, second riwayat-class Imami witness,
    located via the Quran Noor portal lead and ingested from eshia book 12022)
-   re-verified all 2,401 units: PASS.
+   re-verified all 2,401 units: PASS. The al-Ayyashi expansion (+46 units, 8th
+   work, the EARLIEST riwayat-class Imami witness — d. ~320 AH, ingested from
+   eshia book 12013 with head-marker-verified spans and the honest finding that
+   the Rasuli print contains surahs 1-18 only) re-verified all 2,447 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
-   9/9 tests pass.
+   9/9 tests pass (now including the 8th-work Ayyashi asserts).
 3. **On-policy DPO negatives, never hand-written.** Rejected answers are real
    base-model outputs (glm-4-plus, no stored context), labeled by deterministic
    corpus checks on every row plus an LLM judge whose stance-level verdicts are

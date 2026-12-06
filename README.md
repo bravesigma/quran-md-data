@@ -154,12 +154,12 @@ training splits).
   is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
   carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
   honest gaps; Qummi units 285 -> 402.
-  Total KB: 2,401 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 1,088 Imami (356 Majma' + 402 Qummi + 268 Al-Mizan
+  Total KB: 2,447 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 1,134 Imami (356 Majma' + 402 Qummi + 268 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) — see the Al-Mizan bullets below — + 62 Kenz al-Daqa'iq, see the
-  Kenz bullet).
+  Kenz bullet + 46 al-Ayyashi, see the Ayyashi bullet).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379
@@ -408,6 +408,30 @@ training splits).
   use-with-notice (same host class as Majma/Qummi); LICENSE_AUDIT addendum +
   permission letter appended. Imami totals 1,026 -> 1,088; total KB 2,339 -> 2,401;
   verify.py G1-G6 PASS; QA battery ALL PASS incl. the new 2f Kenz integrity block.
+  Training layer deliberately NOT regenerated (same documented policy).
+- 8th work, Tafsir al-Ayyashi (2026-12-06, phase4e): Muhammad ibn Mas'ud al-Ayyashi
+  al-Sulami al-Samarqandi (d. ~320 AH / ~932 CE) — the EARLIEST hadith-based
+  (riwayat-class) Imami witness in the dataset, one of only two extant early Imami
+  hadith-tafsirs (with al-Qummi). 46 units = Fatihah 7/7 + Baqarah range 26/55 +
+  al-An'am 74-90 11/17 + al-Tawba 9:114 1/1 + Ibrahim 14:41 1/1; 242 pages sha-pinned
+  (extraction_report.json). Source: ar.lib.eshia.ir book 12013 (Tehran: al-Matba'a
+  al-Ilmiyya, 1380 AH print, ed. Sayyid Hashim Rasuli Mahallati), same already-classified
+  host as Majma/Qummi/Kenz — located by web search, noorlib/hodaalquran candidates
+  screened per SOURCE_FINDINGS. Surah spans located by a full linear probe walk over
+  all 773 pages (coverage_walk.json) verified against served surah-head markers
+  ('(1) من سورة أم الكتاب' vol1 p19, '(2) من سورة البقرة' vol1 p25, '(3) من سورة آل
+  عمران' vol1 p162, '(6) من سورة الأنعام' vol1 p353, 'من سورة البراءة' vol2 p73,
+  '(10) من سورة يونس' vol2 p119, '(14) من سورة إبراهيم' vol2 p222, '(15) من سورة
+  الحجر' vol2 p239); front matter vol1 pp.1-18 and the شناسنامه header pages excluded.
+  HONEST WORK SCOPE: the Rasuli print is INCOMPLETE by its own closing statement
+  (vol2 p354, signed 5 Jumada I 1381): it contains surahs 1-18 only, so the ingested
+  surahs 19/36/55/60/67/71/72 are genuine WORK gaps for this witness (never guessed).
+  Anchoring: longest consecutive word-run under the nospace fold ladder; page-grain
+  window cuts with progressive min-window fallback. Author PD worldwide by duration;
+  transcription use-with-notice (same host class); LICENSE_AUDIT addendum + permission
+  letter appended; manifest now 30 sources (use 18 / use_with_notice 10). Imami totals
+  1,088 -> 1,134; total KB 2,401 -> 2,447; verify.py G1-G6 PASS; QA battery ALL PASS
+  incl. the new 2g Ayyashi integrity block; plugin tests 9/9 (new 8th-work asserts).
   Training layer deliberately NOT regenerated (same documented policy).
 - phase5-takhrij (2026-11-29): hadith-specific classical takhrij STORED for the two
   6:74-linked hadiths — Fath al-Bari (Ibn Hajar d. 852 AH, shamela.ws book 1673,
