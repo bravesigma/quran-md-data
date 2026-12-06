@@ -1,0 +1,134 @@
+# PROGRESS.md — quran.md project status report
+
+**This file is the persistent progress report.** Until 2026-12-07 all status
+reports were delivered only in chat replies; this page is now the canonical,
+versioned record. It is committed with every push. Companion pages:
+[docs/ANNOUNCEMENT.md](docs/ANNOUNCEMENT.md) (what is verified-great and what
+is not), [docs/SOURCE_FINDINGS_2026-12-05.md](docs/SOURCE_FINDINGS_2026-12-05.md)
+(source research ledger), [docs/LICENSE_AUDIT.md](docs/LICENSE_AUDIT.md).
+
+- **Where to find this report:**
+  - GitHub: `https://github.com/bravesigma/quran-md-data/blob/main/PROGRESS.md`
+  - Hugging Face dataset page: `https://huggingface.co/datasets/bravesigma/quran-md-data`
+- **Report date:** 2026-12-07 (session 9)
+- **Data repo head:** `a607c7b` + PROGRESS commit
+- **Plugin repo head:** `424ef1a`
+
+---
+
+## 1. One-line project statement
+
+A canonical, cross-sectarian Quranic knowledge base (Sunni + Twelver Imami
+tafsir stored side by side as `positions[]`, never merged, never adjudicated),
+built under a **no-recall / extraction-only rule**: every Arabic quote is a
+verbatim, offset-checked substring of a sha256-pinned source file, enforced by
+gates G1–G6 on every build.
+
+## 2. Verified state at this report date
+
+All numbers below come from the committed artifacts themselves
+(`data/coverage_summary.json`, `sources/manifest.json`, `training/*.jsonl`,
+`verify.py`, project QA battery) — not from memory.
+
+### Corpus
+
+| Metric | Value |
+| --- | --- |
+| Surahs ingested (partial per-surah scopes) | 12 — 1, 2, 6, 9, 14, 19, 36, 55, 60, 67, 71, 72 |
+| Verses covered | **439** |
+| Commentary units (all works) | **2,401** |
+| — Sunni works | **1,313** (Tabari 435, Qurtubi 439, Ibn Kathir 439) |
+| — Imami works | **1,088** (Qummi 402, Majma' al-Bayan 356, Al-Mizan 268, Kenz al-Daqa'iq 62) |
+| Works (7) | 3 Sunni + 4 Imami |
+| Registered sources | **29** (license-classed; Al-Mizan resolved as jurisdiction-limited PD `public_domain_us_no_restoration_origin_iran_protected_in_iran_until_2031`) |
+| Raw pinned source files | 439 verified substrates, 77,429 word records |
+
+### Verification (must be green before every push)
+
+| Gate / suite | Status at this report |
+| --- | --- |
+| `scripts/verify.py` G1–G6 (verbatim substring + sha256 offsets, morphology, manifest) | **PASS — all gates green** |
+| Project QA battery (`scripts/qa_full_battery.py`, 8 sections) | **ALL CHECKS PASS** |
+| Plugin test suite (`coverage.test.mjs`, `mcp_smoke.test.mjs`, `plugin.test.mjs`) | **9/9 PASS** |
+| `tests/test_imami_qummi.py`, `test_imami_majma.py`, `test_6_74.py` | committed, green |
+
+### Training datasets
+
+| Dataset | Train | Eval | Notes |
+| --- | --- | --- | --- |
+| SFT | 407 | 32 | surah-wise split: train = 1, 2, 19, 36, 55, 67, 71, 72; eval = 6, 9, 14, 60 — **zero surah leakage** |
+| DPO | 364 | 32 | on-policy negatives (real base-model outputs, never hand-written); judge coverage **364/364 FULL**; failure modes: wrong_root 312, fabricated_hadith 30, fake_quote 22 |
+| Hallucination probe | 228 | — | real/fake quote discrimination; every fake carries its failure mode + note |
+| Flat variants | 4 | — | `sft_flat`, `sft_eval_flat`, `dpo_flat`, `dpo_eval_flat` — verbatim-identical to canonical (QA-asserted) |
+
+### HF dataset
+
+9 indexed configs (`sft`, `sft_eval`, `dpo`, `dpo_eval`, `hallucination_probe`,
+`sft_flat`, `sft_eval_flat`, `dpo_flat`, `dpo_eval_flat`) — all render in the
+HF viewer (CastError fixed in an earlier session).
+
+### Plugin
+
+v0.3.0, MCP server exposing the verbatim contract as a live API:
+`verify_quote` re-checks any citation (verbatim substring + sha256 stamp
+match) with the same gates as the build.
+
+## 3. Honest gaps (nothing hidden)
+
+1. **Per-work gaps remain** (from `data/coverage_summary.json`
+   `verses_without_unit`, asserted as honest):
+   - Al-Mizan: surah-2 ingested range verses 1–141, 6:74–90, 9:114, all of 19
+   - Kenz al-Daqa'iq: everything except Fatihah + Baqarah range (the hosted
+     1407 print volumes cover only surahs 1–4)
+   - Majma' al-Bayan: surah 36 not yet ingested
+   - Tabari: 55:36, 55:51, 55:53, 72:2
+   - Qummi: 37 genuine **work** gaps (no pericope in the canonical print) +
+     small residuals (1:2, 1:5, 2:5/7/21/22/24/139/141, 55:14/15, 60:2/5/6/9,
+     67:9, 71:16, 72:5)
+2. **Coverage is still small**: 12 surahs of 114. Every expansion is gated by
+   real source access + license classification, so scale grows slowly by
+   design.
+3. **Quran Noor ecosystem (قران نور)**: researched and mapped
+   (`quran.inoor.ir` = Noor CRCIS hub; noormags / noorlib / noor hadith / wiki
+   noor). **Bulk extraction excluded** — rights posture documented in
+   SOURCE_FINDINGS; value = locator metadata (this lead located Kenz al-Daqa'iq,
+   eshia book 12022, in phase4d).
+4. **Image-only scans rejected**: hodaalquran.com Qummi PDFs and eshia 94787
+   have no text layer — OCR can never pass G1/G2 under the no-recall rule.
+5. DPO judge depends on an external LLM endpoint; two past outages were
+   handled by the documented purge-and-re-judge protocol (all rows now FULL).
+
+## 4. Research ledger highlights (قران نور + specific sites)
+
+Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
+
+- TOC-page **drift** root cause diagnosed with concrete evidence for the
+  original Qummi gap; drift-aware span tool retained
+  (`scripts/fetch_qummi_gap2.py`); phase4c merged-pericope recovery superseded
+  the design (+117 units).
+- **noorlib.ir book 143433** = second Qummi edition (Al-A'lami print) —
+  candidate for a future second-witness cross-check, not bulk extraction.
+- Next expansion candidates (recorded, not ingested): **Tafsir al-Ayyashi**
+  (early Imami hadith tafsir, classical PD — license-clean), **Noor
+  al-Thaqalayn** (needs license pass), **Tafsir al-Sadi / Fath al-Rahman**
+  (Sunni-side fills).
+
+## 5. Session log (recent, newest first)
+
+| Date | Session | Result |
+| --- | --- | --- |
+| 2026-12-07 | 9 | Tokens re-persisted (2 locations, chmod 600, untracked + gitignored in workspace repo, both project repos verified token-free in history); PROGRESS.md created and pushed; gates re-verified green |
+| 2026-12-06 | 8 | Kenz al-Daqa'iq phase4d (+62 units, 7th work, located via Quran Noor portal lead); manifest validator enum fix; SOURCE_FINDINGS addendum; 2,401 units green |
+| 2026-12-06 | 7 | Phase 4c Qummi recovery (+117 merged pericope units); 37 work gaps honestly recorded |
+| 2026-12-05 | 6 | ar-Rahman +78; al-Jinn +28; DPO judge outage re-judged to FULL |
+| 2026-12-05 | 5 | Al-Mizan expansions (Fatihah, Mumtahanah, al-Mulk, Nuh) — jurisdiction-limited PD resolution |
+| earlier | 1–4 | Core pipeline, SFT/DPO/probe build, HF 9-config publish, plugin v0.3.0, QA battery, zip package |
+
+## 6. Next steps (queue)
+
+1. Tafsir al-Ayyashi license-clean ingestion (8th work) — fills early-Imami
+   hadith-tafsir witness class.
+2. Al-Mizan surah-2/6/9/19 range fill from the registered eshia source.
+3. Majma' al-Bayan surah 36 ingestion.
+4. Kenz surahs 3–4 (hosted print covers them; out of current scope).
+5. Second-witness cross-check on noorlib 143433 (rights request first).
