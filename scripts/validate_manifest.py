@@ -21,6 +21,7 @@ WORK_CLASSES = {"classical", "modern", "translation", "infrastructure"}
 LICENSE_VALUES = {
     "public_domain", "public_domain_base_text", "public_domain_full_text_only",
     "public_domain_underlying_text_transcription_hosted",
+    "public_domain_us_no_restoration_origin_iran_protected_in_iran_until_2031",
     "custom_verbatim_attribution", "custom_verbatim_attribution_labeled_GPL",
     "mit_code_cc_by_4_data", "in_copyright", "in_copyright_rights_holder_forbids_ai_database_use",
     "unknown",

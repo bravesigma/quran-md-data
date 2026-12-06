@@ -53,3 +53,37 @@ eshia book 12015) be recovered from a DIFFERENT online edition or portal?
   ("با عرض پوزش مشکلی در سرور پیش آمده"); the plain `/book/view/{id}` form works.
 - quran.inoor.ir is a Nuxt SPA: naive `/fa/ay/{s}/{a}` paths 404; text needs
   the JS bundle's API routes (out of scope for a static pipeline).
+
+## Addendum 2026-12-06 (drift diagnosis + second-witness round)
+
+- **ROOT CAUSE of the original Qummi gap is TOC-page DRIFT, not edition-genuine
+  absence for the pages missed:** eshia book 12015's DIGITAL page ids diverge from
+  the Najaf PRINT page numbers the edition TOC cites, growing through vol 2
+  (cached `pages/2_378.html` carries at-Tahrim 66:12 tail while the TOC puts
+  al-Mulk 67:1-8 at print 378; cached `pages/2_387.html` opens with Qalam 68:32
+  while the TOC puts Nuh 71:1-14 at print 387). TOC-planned spans therefore
+  fetched wrong/insufficient pages and the anchor scanner never saw the
+  commentary. `scripts/fetch_qummi_gap2.py` (this session) formalizes the fix:
+  estimate windows [TOC_lo-3, TOC_hi+8], tightened content-groundedly to pages
+  whose OWN text carries a surah anchor by the segmenter's exact machinery — a
+  match_refs-based tightening (25-char floor) was tried first and REGRESSED five
+  surahs because Qummi quotes verses as short glossed fragments below that floor;
+  the segmenter's scan_anchors (12-char ns-runs) is mandatory for page relevance.
+  The phase4c recovery (superseding design, `recover_qummi_merged.py`) reached 402
+  units with ayah-aware windows on the TOC-planned spans; drift-aware spans are
+  the retained tool for any future full re-extraction.
+- **hodaalquran.com Tafsir Qummi PDFs (vol 2 tested, 11.7 MB):** image-only scan
+  ("Adobe Acrobat Image Conversion Plug-in", zero text layer via pdftotext).
+  REJECTED for quote extraction — OCR text can never satisfy G1/G2 verbatim
+  anchoring under the no-recall rule; also same class as the already-rejected
+  eshia 94787 image scan.
+- **noorlib.ir book 143433** = a SECOND noorlib-hosted Qummi edition (Al-A'lami
+  Foundation editorial-committee print, لجنة التحقيق والتصحيح في المؤسسة
+  العلمية للمطبوعات) alongside book 1446 (same Jazayeri Najaf print we ingest
+  from eshia). HTML view is a JS-loaded viewer (no static text) — candidate for
+  a future rights-request / second-witness cross-check, not bulk extraction.
+- **quran.inoor.ir (the قران نور portal, Noor CRCIS)** confirmed as the hub of
+  the Noor ecosystem (noormags/noorlib/noor hadith/ wiki noor); its per-verse
+  commentary entries carry noorlib book/page anchors — exactly the lead that
+  located Kenz al-Daqa'iq (book 12022) in phase4d. Bulk extraction stays
+  excluded (rights posture documented above); value = locator metadata only.
