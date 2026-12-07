@@ -10,8 +10,8 @@ is not), [docs/SOURCE_FINDINGS_2026-12-05.md](docs/SOURCE_FINDINGS_2026-12-05.md
 - **Where to find this report:**
   - GitHub: `https://github.com/bravesigma/quran-md-data/blob/main/PROGRESS.md`
   - Hugging Face dataset page: `https://huggingface.co/datasets/bravesigma/quran-md-data`
-- **Report date:** 2026-12-08 (session 11, after the al-Tawba 9:114 Al-Mizan fill)
-- **Data repo head:** al-Tawba 9:114 Al-Mizan fill commit (see session log)
+- **Report date:** 2026-12-08 (session 12, after the Maryam 98/98 Al-Mizan fill)
+- **Data repo head:** Maryam Al-Mizan fill commit (see session log)
 - **Plugin repo head:** surah-6 coverage asserts commit
 
 ---
@@ -36,9 +36,9 @@ All numbers below come from the committed artifacts themselves
 | --- | --- |
 | Surahs ingested (partial per-surah scopes) | 12 — 1, 2, 6, 9, 14, 19, 36, 55, 60, 67, 71, 72 |
 | Verses covered | **439** |
-| Commentary units (all works) | **2,465** |
+| Commentary units (all works) | **2,563** |
 | — Sunni works | **1,313** (Tabari 435, Qurtubi 439, Ibn Kathir 439) |
-| — Imami works | **1,152** (Qummi 402, Majma' al-Bayan 356, Al-Mizan 286, Kenz al-Daqa'iq 62, al-Ayyashi 46) |
+| — Imami works | **1,250** (Qummi 402, Majma' al-Bayan 356, Al-Mizan 384, Kenz al-Daqa'iq 62, al-Ayyashi 46) |
 | Works (8) | 3 Sunni + 5 Imami |
 | Registered sources | **30** (license-classed; Al-Mizan resolved as jurisdiction-limited PD `public_domain_us_no_restoration_origin_iran_protected_in_iran_until_2031`) |
 | Raw pinned source files | 439 verified substrates, 77,429 word records |
@@ -77,10 +77,13 @@ match) with the same gates as the build.
 
 1. **Per-work gaps remain** (from `data/coverage_summary.json`
    `verses_without_unit`, asserted as honest):
-   - Al-Mizan: surah-2 (the ingested Baqarah range 2:1-141), all of 19
+   - Al-Mizan: surah-2 (the ingested Baqarah range 2:1-141)
      — 9:114 was FILLED 2026-12-08 (1/1 bracketed-anchored, vol 9 pp.146-414
      of eshia 12016, zero merged flags); surah-6 range 74-90 was FILLED
-     2026-12-07 (17/17, vol 7 pp.165-267, zero merged flags)
+     2026-12-07 (17/17, vol 7 pp.165-267, zero merged flags); **surah 19
+     Maryam was FILLED 2026-12-08 (98/98 units — 92 bracketed-anchored + 6
+     honest merged flags, vol 14 pp.5-117, the largest single-surah
+     Al-Mizan fill to date)**
    - Kenz al-Daqa'iq: everything except Fatihah + Baqarah range (the hosted
      1407 print volumes cover only surahs 1–4)
    - Majma' al-Bayan: surah 36 not yet ingested
@@ -122,6 +125,7 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
 
 | Date | Session | Result |
 | --- | --- | --- |
+| 2026-12-08 | 12 | **Al-Mizan Maryam fill (queue item 1 continued): surah 19 ingested — 98/98 units, the largest single-surah Al-Mizan fill to date (92/98 bracketed-anchored + 6 honest merged flags: 19:1 opener group block, 19:27/48/92/94/95 unquoted-in-span).** Volume located by content walk (stride-locator returned vol13 p.190 = cross-quote false positive with NO 'مريم' on the page — ref-order bisect on quotes like Abasa 80:20, the documented caveat class; v13 = Isra+Kahf, v14 opens with Maryam). Head «( سورة مريم مكية وهي ثمان وتسعون آية )» verified at the top of vol 14 p.5 (print's count 98 = Tanzil); p.6 بيان غرض; 19:65 discussion p.85; Taha head «( سورة طه مكية وهي مائة وخمس وثلاثون آية )» (135 = Kufan) at p.118 pins the end — span (14,5,117). NEW machine lesson, root-caused and documented in SPANS[19]: the degenerate NEXT_OPENER 20:1 cut (single word 'طه') fired on p.14:91's Dahr 76:22 cross-quote «شراباً طهوراً» at blob char 151631, chopping pp.91-117 (anchored dropped to 73/98); removed — the cut is enforced STRUCTURALLY by the span end (Fatihah precedent); rebuild → 92/98. Chain: fetch (113 pages cached) → ingest (+98: 2,465 → 2,563, imami 1,152 → 1,250, Al-Mizan 286 → 384) → verify.py G1-G6 PASS (439 raw files) → coverage_summary refreshed (surah-19 al_mizan 98/98 gapless, qummi 89 with honest gap [32,33,35-38,58,63,64], ayyashi/kenz 0 = genuine work-scope gaps) → QA battery ALL PASS → plugin surah-19 asserts added, 9/9 → README + ANNOUNCEMENT + PROGRESS refreshed; training layer deliberately not regenerated (documented policy — surah 19 is a TRAIN-side surah; eval-side tooling does not apply) |
 | 2026-12-08 | 11 | **Al-Mizan al-Tawba 9:114 fill (queue item 1 continued): 1 unit, bracketed-anchored, zero merged flags.** Span located against the print's own apparatus: the vol-9 فهرست (served at out-of-range p.700) places the Tawbah بحثs; the SECTION itself opens at vol 9 p.146 with the print's بيان opener («سموها سورة التوبة أو سورة البراءة»); content ends p.414 (9:129 through p.414), فهرست page at p.415, Yunus opens vol 10; the vol7/vol8 9-anchor islands were the documented cross-reference false-positive class (locator returned vol7 p.40 = inside al-An'am — discarded). HEAD_CUT = the بيان opener needle (fired on rebuild); NEXT_OPENER (10,1) belt-and-suspenders; AYAH_COUNTS[9]=129. Chain: fetch (269-page span, cache persisted) → ingest (+1 unit: 2,464 → 2,465, imami 1,151 → 1,152, Al-Mizan 285 → 286) → verify.py G1-G6 PASS → refresh_sft_eval_surah 9 (1 eval row + md re-rendered) → flatten_training flats rebuilt → coverage_summary refreshed (surah-9 al_mizan 1, honest Kenz work-scope gap only) → QA battery ALL PASS → plugin 9/9. Session-11 infrastructure: both tokens re-persisted + validated in a fresh outside-repo config store (GitHub PAT push-capable on both repos; HF token valid only with the documented trailing-pipe trimmed — 37 chars); git credential store configured mode-600; scratch-workspace git history SCRUBBED (a .secrets file with the PAT sat in 2 never-pushed commits — purged, tokens live only in the two outside-repo stores); both repos fast-forwarded to the GitHub heads (sessions that recycled after pushing had left local stale); HF mirror verified CURRENT at the session-10 snapshot (487c84e, PROGRESS.md live on the HF page); data/xref_edges.jsonl gitignored (regenerated-from-shards QA artifact; canonical tree carries the 3 shards) and sync_hf_mirror.sh hardened (--ignore-unmatch) |
 | 2026-12-07 | 10 | **Al-Mizan al-An'am range fill (queue item 1): 6:74-90 ingested — 17 units, ALL bracketed-anchored, zero merged flags.** Volume-identification work: vol 6 of eshia 12016 proven = Baqarah 2:120-242 (host-text identification via deterministic Tanzil grep; the earlier locator's vol-6 hit was a cross-reference false positive — bisect boundary, not a head); al-An'am located in vol 7 by anchor walk (6:2@p.10 … 6:74 first hit p.165 … 6:91 first hits p.268); span vol7 pp.165-267 wired into the fetcher with the documented evidence chain. Ingest → KB 2,447 → 2,464 (imami 1,151, Al-Mizan 285). NEW TOOL scripts/refresh_sft_eval_surah.py: surah-6 SFT eval rows (17) re-rendered from the enriched KB via compile_v2 composers (eval side was untouched by the expand tool), md pages rewritten, flat variants rebuilt. Plugin tests re-baselined to the phase4c+ coverage state (stale qummi asserts for 71/72/55) + surah-6 al-mizan/ayyashi/kenz asserts added; 9/9 PASS. verify.py G1-G6 PASS, QA battery ALL PASS |
 | 2026-12-07 | 9 | Tokens re-persisted + validated (HF trailing-pipe artifact fixed — 37-char token confirmed valid); PROGRESS.md created and pushed (GitHub + HF mirror); workspace repo secrets untracked + gitignored; **phase4e: Tafsir al-Ayyashi ingested as 8th work (+46 units, eshia 12013, earliest Imami riwayat witness, incomplete-print scope honestly recorded)**; total 2,447 units; verify.py G1-G6 PASS, QA battery ALL PASS incl. 2g block, plugin 9/9 |
@@ -133,8 +137,11 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
 
 ## 6. Next steps (queue)
 
-1. Al-Mizan surah-2/19 range fill from the registered eshia source
-   (surah-6 74-90 done 2026-12-07 session 10; 9:114 done 2026-12-08 session 11).
+1. Al-Mizan surah-2 range fill from the registered eshia source
+   (surah-6 74-90 done 2026-12-07 session 10; 9:114 done 2026-12-08 session 11;
+   **Maryam 98/98 done 2026-12-08 session 12** — Baqarah 2:1-141 is the last
+   Al-Mizan range gap; spans vols 1-6 of book 12016, vol 6 proven =
+   Baqarah 2:120-242, vol 1 Baqarah head at p.43).
 2. Majma' al-Bayan surah 36 ingestion.
 3. Ayyashi Baqarah-range gap fill (29 verses whose text the print discusses
    without reproducing the verse text — anchor-match ceiling, honest).

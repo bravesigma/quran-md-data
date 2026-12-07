@@ -185,6 +185,33 @@ SPANS = {
     # 9:114 — anchor-number-ordered bracketing handles the inversion) ->
     # p.412-414 (129).
     9: [(9, 146, 414)],
+    # Surah 19 (Maryam, 98 ayahs): head "( سورة مريم مكية وهي ثمان وتسعون آية )"
+    # verified at the TOP of vol 14 p.5 (2026-12-08; the print's own ayah count
+    # 98 matches Tanzil). The opener group block ( بسم الله الرحمن الرحيم.
+    # كهيعص ... ١٥) is the documented unbracketable-by-QUOTE_RE class (every
+    # close point is the '(' of the next (N) marker), so 19:1-15 anchor only
+    # via later « » re-quotes or the flagged merged path; ( بيان ) غرض السورة
+    # at p.6, كهيعص discussion p.7, 19:65 discussion p.85 (probe). End: p.117
+    # is the last Maryam page (19:96/97 discussion; refs walk 115 (19,91) ->
+    # 116 (19,96) -> 117 (19,97)); p.118 carries the Taha head
+    # "( سورة طه مكية وهي مائة وخمس وثلاثون آية )" (135 = Kufan count, print
+    # verified) so the span ends at 117 with the Taha head page OUTSIDE —
+    # no END_CUT needed. NO NEXT_OPENER hard cut: 20:1 is the single word
+    # 'طه' (2 folded chars) and next_opener_pos tests `ay in q` on EVERY
+    # matched quote — the first quote containing any ط→ه letter sequence
+    # fires it (observed 2026-12-08: p.14:91's Dahr 76:22 cross-quote
+    # "شَراباً طَهُوراً" fired the cut at blob char 151631, chopping pages
+    # 91-117 and turning 19:76-98 into merged flags; root-caused and
+    # removed). The cut is enforced STRUCTURALLY by the span end, same as
+    # Fatihah's Baqarah opener. Volume map: vol 13 = Isra (17)
+    # + Kahf (18) ending 18:110-area p.405; vol 14 opens with Maryam.
+    # Locator caveat fired (documented class): the stride locator returned
+    # vol13 p.190 = a philosophical discussion quoting A'raf 7:58 / An'am
+    # 6:19 / Rum 30:30 / Abasa 80:20 with NO 'مريم' on the page — ref-order
+    # bisect false positive on cross-quotes, discarded; volume identified
+    # instead by content walk (v14 p.85 = 19:65 رب السماوات discussion,
+    # v14 p.165 = Taha 20:63).
+    19: [(14, 5, 117)],
 }
 NEXT_OPENER = {
     14: (15, 1),
@@ -196,9 +223,10 @@ NEXT_OPENER = {
     72: (73, 1),
     55: (56, 1),
     9: (10, 1),
+    # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
-               6: 165, 9: 129}
+               6: 165, 9: 129, 19: 98}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page

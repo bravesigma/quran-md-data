@@ -46,7 +46,14 @@ bug to be smoothed away.
    located against the print's own apparatus: the volume فهرست places the
    Tawbah بحثs, the section opens at p.146 with the print's بيان opener, and
    content ends at p.414 before the فهرست page; 9:114 bracketed-anchored, zero
-   merged flags) re-verified all 2,465 units: PASS.
+   merged flags) re-verified all 2,465 units: PASS. The Maryam Al-Mizan fill
+   (+98 units, 2026-12-08 — vol 14 pp.5-117 of book 12016, head «سورة مريم
+   مكية وهي ثمان وتسعون آية» verified at the top of p.5 and the Taha head at
+   p.118 pinning the end; 92/98 bracketed-anchored + 6 honest merged flags;
+   a degenerate NEXT_OPENER cut for 20:1 — the single word 'طه' matching any
+   quote with a ط→ه letter sequence, e.g. «شراباً طهوراً» on p.91 — was
+   root-caused and removed in favor of structural span-end enforcement)
+   re-verified all 2,563 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -86,8 +93,10 @@ bug to be smoothed away.
    `docs/REPRODUCIBILITY.md`; the only non-deterministic steps are the two declared
    LLM phases (DPO generation, judge), which are checkpointed and policy-gated.
 9. **Al-Mizan joined as a third Imami witness — with an evidence-chained license
-   analysis, not vibes.** 286 units via ar.lib.eshia.ir book 12016 across nine
-   surah regions (Ya-Sin 83, ar-Rahman 78, al-Mulk 30 — every one of the 30 ayahs
+   analysis, not vibes.** 384 units via ar.lib.eshia.ir book 12016 across ten
+   surah regions (Ya-Sin 83, ar-Rahman 78, Maryam 98 — 92 bracketed-anchored + 6
+   honest merged flags, the largest single-surah Al-Mizan ingested to date,
+   al-Mulk 30 — every one of the 30 ayahs
    bracketed-anchored, Nuh 28 — all 28 anchored, al-Jinn 28 — 27 anchored + 1
    honest merged flag, Fatihah 7, Mumtahanah 13, al-An'am 74-90 — 17, all
    anchored, al-Tawba 9:114 — 1, anchored); Ya-Sin's
