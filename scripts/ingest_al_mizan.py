@@ -72,6 +72,8 @@ def main():
     added = 0
     for ref in sorted(by_ref, key=lambda r: (int(r.split(":")[0]), int(r.split(":")[1]))):
         info = by_ref[ref]
+        if info.get("skipped"):
+            continue
         s, a = ref.split(":")
         s_i = int(s)
         unit_id = f"cu_{WORK}_{s}_{a}"

@@ -53,7 +53,16 @@ bug to be smoothed away.
    a degenerate NEXT_OPENER cut for 20:1 — the single word 'طه' matching any
    quote with a ط→ه letter sequence, e.g. «شراباً طهوراً» on p.91 — was
    root-caused and removed in favor of structural span-end enforcement)
-   re-verified all 2,563 units: PASS.
+   re-verified all 2,563 units: PASS. The al-Baqarah Al-Mizan fill (+41/55 of
+   the 2:1-141 target set, 2026-12-08 — vol 1 pp.43-314 of book 12016, head at
+   the top of p.43 and the 2:142 needle at p.315 pinning the end; 20
+   bracketed-anchored + 21 merged-with-ayah, 14 honest gaps) came with an
+   extraction hardening: locus-based merged bracketing plus the CONTAINMENT
+   CONTRACT — every produced unit now provably contains its own ayah verbatim,
+   and segments that cannot (the print splits them with inline apparatus) are
+   SKIPPED as honest gaps rather than shipped with a wrong window; 6
+   previously-shipped merged units failed the contract and were withdrawn
+   honestly (19:48, 36:21/56/78, 55:39, 72:20). Re-verified all 2,598 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -93,8 +102,8 @@ bug to be smoothed away.
    `docs/REPRODUCIBILITY.md`; the only non-deterministic steps are the two declared
    LLM phases (DPO generation, judge), which are checkpointed and policy-gated.
 9. **Al-Mizan joined as a third Imami witness — with an evidence-chained license
-   analysis, not vibes.** 384 units via ar.lib.eshia.ir book 12016 across ten
-   surah regions (Ya-Sin 83, ar-Rahman 78, Maryam 98 — 92 bracketed-anchored + 6
+   analysis, not vibes.** 419 units via ar.lib.eshia.ir book 12016 across eleven
+   surah regions (incl. al-Baqarah 41/55 of the 2:1-141 target set — 2026-12-08) (Ya-Sin 83, ar-Rahman 78, Maryam 98 — 92 bracketed-anchored + 6
    honest merged flags, the largest single-surah Al-Mizan ingested to date,
    al-Mulk 30 — every one of the 30 ayahs
    bracketed-anchored, Nuh 28 — all 28 anchored, al-Jinn 28 — 27 anchored + 1

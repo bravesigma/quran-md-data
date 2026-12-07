@@ -212,6 +212,31 @@ SPANS = {
     # instead by content walk (v14 p.85 = 19:65 رب السماوات discussion,
     # v14 p.165 = Taha 20:63).
     19: [(14, 5, 117)],
+    # Surah 2 (Baqarah) TARGET-RANGE span 2:1-141 (55 ingested-target verses):
+    # located 2026-12-08 (session 13). Volume map CORRECTED: vols 1-2 of eshia
+    # 12016 carry Baqarah (vol 1 = 2:1-~182, vol 2 = 2:183-286: v2 p.5 = the
+    # 2:183-185 fasting discussion, v2 p.305 = 2:264, v2 p.405 = 2:269-273;
+    # vols 3-6 = Aal-Imran/Nisa/Ma'idah/Ma'idah-tail by content probes). The
+    # session-10 side-note "vol 6 = Baqarah 2:120-242" was a misread of
+    # cross-quote-dense Ma'idah pages (the 2:126-129 prayers quoted there are
+    # cross-references) — the al-An'am fill itself (vol 7, verified 17/17) is
+    # unaffected; v6's fitra/Jafar-sermon pages are Ma'idah commentary.
+    # Span: head "( سورة البقرة وهي مأتان وست وثمانون آية )" verified at the
+    # TOP of vol 1 p.43 (2026-12-05, Fatihah session; Fatihah بحثs end on
+    # p.42, so no HEAD_CUT needed). Ayah walk (2026-12-08): 2:134/2:141
+    # needles @ p.298, 2:130-134 @ p.299, بيان 2:130 @ p.300, 2:131 @
+    # pp.302-303, 2:132 @ p.305, 2:133-141 group block @ p.309, 2:135 @
+    # p.310, 2:136 @ p.311, 2:137-138 @ p.312, 2:139-140 @ p.313, 2:141 tail
+    # @ p.314; 2:142 ("سيقول السفهاء") FIRST needle hit @ p.315 — span ends
+    # at 314 with the qibla discussion starting mid-volume, no END_CUT
+    # needed. NO NEXT_OPENER hard cut: 3:1 is 'الم' (3 folded chars) — the
+    # degenerate-opener class (see SPANS[19]: 20:1 'طه' fired on a Dahr
+    # cross-quote; ay-in-q matches any quote containing the letters in
+    # sequence); cut enforced STRUCTURALLY by the span end (Fatihah
+    # precedent). The 2:1-5 opener group block ( بسم الله الرحمن الرحيم الم
+    # ... ) is the documented unbracketable-by-QUOTE_RE class, so 2:1-5
+    # anchor only via later « » re-quotes or the flagged merged path.
+    2: [(1, 43, 314)],
 }
 NEXT_OPENER = {
     14: (15, 1),
@@ -226,7 +251,7 @@ NEXT_OPENER = {
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
-               6: 165, 9: 129, 19: 98}
+               6: 165, 9: 129, 19: 98, 2: 286}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -531,10 +556,84 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
             nxt = [f[0] for f in flat if f[0] > anchor[0] and f[1] > a]
             start, end = anchor[0], (min(nxt) if nxt else len(blob))
         else:
-            prev = [f[0] for f in flat if f[1] < a]
-            nxt = [f[0] for f in flat if f[1] > a]
-            start = min(prev) if prev else 0
-            end = min(nxt) if nxt else len(blob)
+            if a == 1:
+                # Ayah 1 keeps the section head + ayah list as its window
+                # start (documented Fatihah precedent — the opener group
+                # block + head contain the verse itself).
+                prev = [f[0] for f in flat if f[1] < a]
+                nxt = [f[0] for f in flat if f[1] > a]
+                start = min(prev) if prev else 0
+                end = min(nxt) if nxt else len(blob)
+                flag = "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)"
+                if end <= start:
+                    later = [f[0] for f in flat if f[0] > start]
+                    end = min(later) if later else len(blob)
+                ay_folded = mfold(tz.get(f"{S}:{a}", ""))
+                occ = find_folded_start(blob[start:end], ay_folded) if len(ay_folded) >= 10 else None
+                if occ is not None:
+                    start = start + occ
+                if ay_folded not in mfold(blob[start:end]):
+                    res["verses"].append({
+                        "ref": f"{S}:{a}", "anchored": False, "skipped": True,
+                        "flag": "no printable occurrence of the ayah in-span; "
+                                "unit not produced (honest work gap, no locus)",
+                        "anchor_candidates": 0, "segment_chars": 0, "sha256": None,
+                    })
+                    print(f"  skip {S}:{a} no printable occurrence of the ayah in-span (honest gap)")
+                    continue
+                seg = PAGE_MARK.sub("‖", blob[start:end]).strip()
+                f = TEXT / f"{S}-{a:03d}.txt"
+                f.write_text(seg + "\n", encoding="utf-8")
+                res["verses"].append({
+                    "ref": f"{S}:{a}", "anchored": False, "flag": flag,
+                    "anchor_candidates": 0, "segment_chars": len(seg),
+                    "sha256": sha256(f.read_bytes()).hexdigest(),
+                })
+                continue
+            # Locus-based merged path (2026-12-08, Baqarah lesson): the
+            # ayah-number-order bracketing (min-position of lower-ayah /
+            # higher-ayah anchors) is wrong on cross-quote-dense surahs —
+            # Baqarah's بحثs quote other Baqarah ayat everywhere, so
+            # min(prev) landed on the 2:2 quote (p.43) and min(nxt) on the
+            # 2:258 cross-ref, giving merged tail-cluster units (2:126 etc.)
+            # windows about DIFFERENT verses. Fix, pure string matching only:
+            # locate the ayah's own longest printable run in the blob (lead
+            # ladder words[:n] full->2, then trailing ladder words[-n:]; the
+            # print often quotes an ayah inline after 'قوله تعالى :' starting
+            # at its beginning, or splits it with apparatus), require >= 2
+            # words / >= 10 folded chars (Qummi-audit ceiling), pin P at the
+            # occurrence and bracket by BLOB-ORDER anchor neighbors. STRONG
+            # CONTRACT: the segment is kept only if the FULL folded ayah is
+            # verbatim inside it; verses with no run or no containment are
+            # honest gaps: SKIPPED (no file, no unit) rather than given a
+            # wrong window.
+            ay_folded = mfold(tz.get(f"{S}:{a}", ""))
+            words = ay_folded.split()
+            P = None
+            used = None
+            for ladder in (lambda n: " ".join(words[:n]), lambda n: " ".join(words[-n:])):
+                for n in range(len(words), 1, -1):
+                    needle = ladder(n)
+                    if len(needle) >= 10:
+                        occ = find_folded_start(blob, needle)
+                        if occ is not None:
+                            P, used = occ, n
+                            break
+                if P is not None:
+                    break
+            if P is None:
+                res["verses"].append({
+                    "ref": f"{S}:{a}", "anchored": False, "skipped": True,
+                    "flag": "no >=2-word run of the ayah printable in-span; "
+                            "unit not produced (honest work gap, no locus)",
+                    "anchor_candidates": 0, "segment_chars": 0, "sha256": None,
+                })
+                print(f"  skip {S}:{a} no >=2-word printable run of the ayah in-span (honest gap)")
+                continue
+            before = [f[0] for f in flat if f[0] <= P]
+            after = [f[0] for f in flat if f[0] > P]
+            start = max(before) if before else 0
+            end = min(after) if after else len(blob)
             flag = "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)"
             if end <= start:
                 later = [f[0] for f in flat if f[0] > start]
@@ -544,6 +643,23 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
                 occ = find_folded_start(blob[start:end], ay_folded) if len(ay_folded) >= 10 else None
                 if occ is not None:
                     start = start + occ
+                elif used is not None:
+                    occ2 = find_folded_start(blob[start:end], " ".join(words[:used]))
+                    if occ2 is None and used is not None:
+                        occ2 = find_folded_start(blob[start:end], " ".join(words[-used:]))
+                    if occ2 is not None:
+                        start = start + occ2
+            if ay_folded not in mfold(blob[start:end]):
+                # STRONG CONTRACT: no unit without its own ayah verbatim.
+                res["verses"].append({
+                    "ref": f"{S}:{a}", "anchored": False, "skipped": True,
+                    "flag": "ayah run located but full ayah text not printable "
+                            "contiguously in-span (print splits it with apparatus); "
+                            "unit not produced (honest work gap)",
+                    "anchor_candidates": 0, "segment_chars": 0, "sha256": None,
+                })
+                print(f"  skip {S}:{a} ayah split by apparatus in-span (honest gap)")
+                continue
         seg = PAGE_MARK.sub("‖", blob[start:end]).strip()
         f = TEXT / f"{S}-{a:03d}.txt"
         f.write_text(seg + "\n", encoding="utf-8")

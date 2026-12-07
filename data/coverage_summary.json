@@ -173,7 +173,7 @@
    "name_en": "Maryam",
    "units_per_work": {
     "tafsir_al_ayyashi": 0,
-    "tafsir_al_mizan": 98,
+    "tafsir_al_mizan": 97,
     "tafsir_al_qummi": 89,
     "tafsir_ibn_kathir_ar": 98,
     "tafsir_kenz_al_daqaiq": 0,
@@ -281,6 +281,9 @@
      96,
      97,
      98
+    ],
+    "tafsir_al_mizan": [
+     48
     ],
     "tafsir_al_qummi": [
      32,
@@ -467,7 +470,7 @@
    "name_en": "Al-Baqarah",
    "units_per_work": {
     "tafsir_al_ayyashi": 26,
-    "tafsir_al_mizan": 0,
+    "tafsir_al_mizan": 41,
     "tafsir_al_qummi": 48,
     "tafsir_ibn_kathir_ar": 55,
     "tafsir_kenz_al_daqaiq": 55,
@@ -508,61 +511,20 @@
      141
     ],
     "tafsir_al_mizan": [
-     1,
-     2,
-     3,
-     4,
      5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
      13,
      14,
-     15,
      16,
-     17,
-     18,
-     19,
      20,
-     21,
-     22,
-     23,
-     24,
-     25,
-     26,
      27,
-     28,
-     29,
-     30,
-     31,
-     32,
      33,
-     34,
-     35,
-     36,
-     37,
-     124,
      125,
      126,
      127,
-     128,
      129,
-     130,
-     131,
-     132,
      133,
-     134,
      135,
-     136,
-     137,
-     138,
-     139,
-     140,
-     141
+     140
     ],
     "tafsir_al_qummi": [
      5,
@@ -673,7 +635,7 @@
    "name_en": "Ya-Sin",
    "units_per_work": {
     "tafsir_al_ayyashi": 0,
-    "tafsir_al_mizan": 83,
+    "tafsir_al_mizan": 80,
     "tafsir_al_qummi": 73,
     "tafsir_ibn_kathir_ar": 83,
     "tafsir_kenz_al_daqaiq": 0,
@@ -766,6 +728,11 @@
      81,
      82,
      83
+    ],
+    "tafsir_al_mizan": [
+     21,
+     56,
+     78
     ],
     "tafsir_al_qummi": [
      43,
@@ -1045,7 +1012,7 @@
    "name_en": "Ar-Rahman",
    "units_per_work": {
     "tafsir_al_ayyashi": 0,
-    "tafsir_al_mizan": 78,
+    "tafsir_al_mizan": 77,
     "tafsir_al_qummi": 76,
     "tafsir_ibn_kathir_ar": 78,
     "tafsir_kenz_al_daqaiq": 0,
@@ -1133,6 +1100,9 @@
      76,
      77,
      78
+    ],
+    "tafsir_al_mizan": [
+     39
     ],
     "tafsir_al_qummi": [
      14,
@@ -1636,7 +1606,7 @@
    "name_en": "Al-Jinn",
    "units_per_work": {
     "tafsir_al_ayyashi": 0,
-    "tafsir_al_mizan": 28,
+    "tafsir_al_mizan": 27,
     "tafsir_al_qummi": 27,
     "tafsir_ibn_kathir_ar": 28,
     "tafsir_kenz_al_daqaiq": 0,
@@ -1674,6 +1644,9 @@
      26,
      27,
      28
+    ],
+    "tafsir_al_mizan": [
+     20
     ],
     "tafsir_al_qummi": [
      5
