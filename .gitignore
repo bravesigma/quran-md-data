@@ -1,3 +1,9 @@
 __pycache__/
 *.pyc
 training/.dpo_work/
+
+# data/xref_edges.jsonl (19 MiB single file): the canonical tree carries the
+# deterministic shards data/xref_edges_00/01/02.jsonl; this single file is
+# regenerated locally from the shards for QA and must never be committed
+# (also unblocks the HF mirror orphan checkout).
+data/xref_edges.jsonl
