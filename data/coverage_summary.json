@@ -1824,7 +1824,7 @@
    "name_en": "At-Tawbah",
    "units_per_work": {
     "tafsir_al_ayyashi": 1,
-    "tafsir_al_mizan": 0,
+    "tafsir_al_mizan": 1,
     "tafsir_al_qummi": 1,
     "tafsir_ibn_kathir_ar": 1,
     "tafsir_kenz_al_daqaiq": 0,
@@ -1833,9 +1833,6 @@
     "tafsir_tabari": 1
    },
    "verses_without_unit": {
-    "tafsir_al_mizan": [
-     114
-    ],
     "tafsir_kenz_al_daqaiq": [
      114
     ]

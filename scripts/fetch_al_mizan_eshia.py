@@ -166,6 +166,25 @@ SPANS = {
     # produce an ayah segment; no HEAD_CUT needed, no END_CUT needed (p.267
     # still inside the 6:90 بحث per the anchor map).
     6: [(7, 165, 267)],
+    # Surah 9 (At-Tawbah/Bara'a, 129 ayahs; dataset target = 9:114 only):
+    # located 2026-12-08 against the print's own apparatus. The vol-9 فهرست
+    # (served at out-of-range page 700/9999) lists "سورة التوبة ... 184" بحث
+    # entries and the Anfal martyrs list at 34 — but the SECTION ITSELF opens
+    # earlier: vol 9 p.146 carries the section opener "( بيان ) الآيات مفتتح
+    # قبيل من الآيات سموها سورة التوبة أو سورة البراءة" with max8=0 on that
+    # page (Anfal commentary ends by p.145; p.100-141 max8 44-73 with Tawbah
+    # cross-ref quotes — the locator's earlier vol7/vol8 9-anchor islands were
+    # the documented cross-reference false-positive class). Span end: content
+    # ends at p.414 (max9=129 — 9:129 discussion through p.414); p.415 is the
+    # volume's فهرست page ("٤ فهرس أسماء شهداء بدر تاريخي وروائي ٣٤ سورة التوبة
+    # ١ ـ ١٦ ..."); Yunus opens vol 10 (its فهرست shows Hud بحثs), so no
+    # Yunus head sits inside the blob — hard cut at 10:1 kept as
+    # belt-and-suspenders. 9:114 anchor verified in the linear walk:
+    # p.396 (112) -> p.398 9:114 HIT (quote len 40) -> p.400 (118) ->
+    # p.404 (123) -> p.406 9:113 HIT (len 79, the print discusses 9:113 after
+    # 9:114 — anchor-number-ordered bracketing handles the inversion) ->
+    # p.412-414 (129).
+    9: [(9, 146, 414)],
 }
 NEXT_OPENER = {
     14: (15, 1),
@@ -176,9 +195,10 @@ NEXT_OPENER = {
     71: (72, 1),
     72: (73, 1),
     55: (56, 1),
+    9: (10, 1),
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
-               6: 165}
+               6: 165, 9: 129}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -196,6 +216,9 @@ AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
 HEAD_CUT = {
     72: "( سورة الجن مكية",
     55: "( سورة الرحمن",
+    # Tawbah section opener on vol9 p.146 (verified on the served page
+    # 2026-12-08; the print names the surah both ways in the opener itself).
+    9: "( بيان ) الآيات مفتتح قبيل من الآيات سموها سورة التوبة أو سورة البراءة",
 }
 END_CUT = {
     # NOTE: this print drops the space after "(" on this head — verified on the
