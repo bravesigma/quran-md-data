@@ -150,9 +150,26 @@ SPANS = {
     # matchable quotes) -> 19/93 (55,13) -> 19/111 (55,78 بحث) -> 19/114
     # (Waqi'ah head) -> 19/115 (56,3).
     55: [(19, 92, 114)],
+    # Surah 6 (al-An'am) TARGET-RANGE span 6:74-90 (17 ingested-target verses):
+    # al-An'am commentary runs through eshia vol 7 of book 12016 (vol 6 =
+    # Baqarah 2:120-242 region — verified: v6 pp.270-276 host text is the
+    # 2:126-129 prayer discussion; the Ma'idah quotes seen on v6 pp.36/50/
+    # 110/146 are CROSS-REFERENCES inside Baqarah discussions, Tanzil-grep
+    # identified). vol 7 anchor walk (2026-12-07): 6:2 hit p.10 -> 6:19-20
+    # p.40 -> 6:52-53 p.100 -> 6:60-62 p.130 -> 6:71 p.144 -> 6:74 FIRST hit
+    # p.165 (len 39; pp.164/166/167 probed) -> 6:75-76 p.172 -> 6:80 p.192
+    # (star/moon/sun story) -> 6:82-83 pp.200-204 (تِلْكَ حُجَّتُنا) -> بحث
+    # pages 208-232 -> 6:87 p.248 -> 6:87/89/90 p.256 -> 6:88/90 p.260 ->
+    # بحث p.264 -> 6:91/93 FIRST hits p.268 (lens 36/45/92) — span ends 267,
+    # one page before the 6:91 Jewish-request discussion. Targets are only
+    # 74-90 (ingested_targets), so the p.165 head portion (6:73 tail) cannot
+    # produce an ayah segment; no HEAD_CUT needed, no END_CUT needed (p.267
+    # still inside the 6:90 بحث per the anchor map).
+    6: [(7, 165, 267)],
 }
 NEXT_OPENER = {
     14: (15, 1),
+    6: (7, 1),
     36: (37, 1),
     60: (61, 1),
     67: (68, 1),
@@ -160,7 +177,8 @@ NEXT_OPENER = {
     72: (73, 1),
     55: (56, 1),
 }
-AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78}
+AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
+               6: 165}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page

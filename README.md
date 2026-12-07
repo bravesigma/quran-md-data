@@ -154,12 +154,14 @@ training splits).
   is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
   carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
   honest gaps; Qummi units 285 -> 402.
-  Total KB: 2,447 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 1,134 Imami (356 Majma' + 402 Qummi + 268 Al-Mizan
+  Total KB: 2,464 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 1,151 Imami (356 Majma' + 402 Qummi + 285 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
-  Mumtahinah (13) — see the Al-Mizan bullets below — + 62 Kenz al-Daqa'iq, see the
-  Kenz bullet + 46 al-Ayyashi, see the Ayyashi bullet).
+  Mumtahinah (13) + surah 6 al-An'am range 74-90 (17, 2026-12-07: vol 7 pp.165-267,
+  all 17 target verses bracketed-anchored, zero merged flags — see the Al-Mizan
+  bullets below — + 62 Kenz al-Daqa'iq, see the Kenz bullet + 46 al-Ayyashi, see
+  the Ayyashi bullet).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
   located by ref-bisect `scripts/locate_majma_67.py`; eshia Qummi vol 2 pp. 378-379

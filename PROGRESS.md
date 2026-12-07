@@ -10,9 +10,9 @@ is not), [docs/SOURCE_FINDINGS_2026-12-05.md](docs/SOURCE_FINDINGS_2026-12-05.md
 - **Where to find this report:**
   - GitHub: `https://github.com/bravesigma/quran-md-data/blob/main/PROGRESS.md`
   - Hugging Face dataset page: `https://huggingface.co/datasets/bravesigma/quran-md-data`
-- **Report date:** 2026-12-07 (session 9, updated mid-session after the phase4e Ayyashi expansion)
-- **Data repo head:** Ayyashi phase4e commit (see session log)
-- **Plugin repo head:** `424ef1a`
+- **Report date:** 2026-12-07 (session 10, after the al-An'am Al-Mizan range fill)
+- **Data repo head:** al-An'am Al-Mizan fill commit (see session log)
+- **Plugin repo head:** surah-6 coverage asserts commit
 
 ---
 
@@ -36,9 +36,9 @@ All numbers below come from the committed artifacts themselves
 | --- | --- |
 | Surahs ingested (partial per-surah scopes) | 12 — 1, 2, 6, 9, 14, 19, 36, 55, 60, 67, 71, 72 |
 | Verses covered | **439** |
-| Commentary units (all works) | **2,447** |
+| Commentary units (all works) | **2,464** |
 | — Sunni works | **1,313** (Tabari 435, Qurtubi 439, Ibn Kathir 439) |
-| — Imami works | **1,134** (Qummi 402, Majma' al-Bayan 356, Al-Mizan 268, Kenz al-Daqa'iq 62, al-Ayyashi 46) |
+| — Imami works | **1,151** (Qummi 402, Majma' al-Bayan 356, Al-Mizan 285, Kenz al-Daqa'iq 62, al-Ayyashi 46) |
 | Works (8) | 3 Sunni + 5 Imami |
 | Registered sources | **30** (license-classed; Al-Mizan resolved as jurisdiction-limited PD `public_domain_us_no_restoration_origin_iran_protected_in_iran_until_2031`) |
 | Raw pinned source files | 439 verified substrates, 77,429 word records |
@@ -77,7 +77,9 @@ match) with the same gates as the build.
 
 1. **Per-work gaps remain** (from `data/coverage_summary.json`
    `verses_without_unit`, asserted as honest):
-   - Al-Mizan: surah-2 ingested range verses 1–141, 6:74–90, 9:114, all of 19
+   - Al-Mizan: surah-2 (the ingested Baqarah range 2:1-141), 9:114, all of 19
+     — surah-6 range 74-90 was FILLED 2026-12-07 (17/17 bracketed-anchored,
+     vol 7 pp.165-267 of eshia 12016, zero merged flags)
    - Kenz al-Daqa'iq: everything except Fatihah + Baqarah range (the hosted
      1407 print volumes cover only surahs 1–4)
    - Majma' al-Bayan: surah 36 not yet ingested
@@ -119,6 +121,7 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
 
 | Date | Session | Result |
 | --- | --- | --- |
+| 2026-12-07 | 10 | **Al-Mizan al-An'am range fill (queue item 1): 6:74-90 ingested — 17 units, ALL bracketed-anchored, zero merged flags.** Volume-identification work: vol 6 of eshia 12016 proven = Baqarah 2:120-242 (host-text identification via deterministic Tanzil grep; the earlier locator's vol-6 hit was a cross-reference false positive — bisect boundary, not a head); al-An'am located in vol 7 by anchor walk (6:2@p.10 … 6:74 first hit p.165 … 6:91 first hits p.268); span vol7 pp.165-267 wired into the fetcher with the documented evidence chain. Ingest → KB 2,447 → 2,464 (imami 1,151, Al-Mizan 285). NEW TOOL scripts/refresh_sft_eval_surah.py: surah-6 SFT eval rows (17) re-rendered from the enriched KB via compile_v2 composers (eval side was untouched by the expand tool), md pages rewritten, flat variants rebuilt. Plugin tests re-baselined to the phase4c+ coverage state (stale qummi asserts for 71/72/55) + surah-6 al-mizan/ayyashi/kenz asserts added; 9/9 PASS. verify.py G1-G6 PASS, QA battery ALL PASS |
 | 2026-12-07 | 9 | Tokens re-persisted + validated (HF trailing-pipe artifact fixed — 37-char token confirmed valid); PROGRESS.md created and pushed (GitHub + HF mirror); workspace repo secrets untracked + gitignored; **phase4e: Tafsir al-Ayyashi ingested as 8th work (+46 units, eshia 12013, earliest Imami riwayat witness, incomplete-print scope honestly recorded)**; total 2,447 units; verify.py G1-G6 PASS, QA battery ALL PASS incl. 2g block, plugin 9/9 |
 | 2026-12-06 | 8 | Kenz al-Daqa'iq phase4d (+62 units, 7th work, located via Quran Noor portal lead); manifest validator enum fix; SOURCE_FINDINGS addendum; 2,401 units green |
 | 2026-12-06 | 7 | Phase 4c Qummi recovery (+117 merged pericope units); 37 work gaps honestly recorded |
@@ -128,7 +131,8 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
 
 ## 6. Next steps (queue)
 
-1. Al-Mizan surah-2/6/9/19 range fill from the registered eshia source.
+1. Al-Mizan surah-2/9/19 range fill from the registered eshia source
+   (surah-6 74-90 done 2026-12-07, session 10).
 2. Majma' al-Bayan surah 36 ingestion.
 3. Ayyashi Baqarah-range gap fill (29 verses whose text the print discusses
    without reproducing the verse text — anchor-match ceiling, honest).

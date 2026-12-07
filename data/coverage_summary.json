@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-06",
+ "generated_on": "2026-12-07",
  "surahs": {
   "1": {
    "ayahs": [
@@ -1354,7 +1354,7 @@
    "name_en": "Al-An'am",
    "units_per_work": {
     "tafsir_al_ayyashi": 11,
-    "tafsir_al_mizan": 0,
+    "tafsir_al_mizan": 17,
     "tafsir_al_qummi": 17,
     "tafsir_ibn_kathir_ar": 17,
     "tafsir_kenz_al_daqaiq": 0,
@@ -1370,25 +1370,6 @@
      86,
      87,
      88
-    ],
-    "tafsir_al_mizan": [
-     74,
-     75,
-     76,
-     77,
-     78,
-     79,
-     80,
-     81,
-     82,
-     83,
-     84,
-     85,
-     86,
-     87,
-     88,
-     89,
-     90
     ],
     "tafsir_kenz_al_daqaiq": [
      74,
