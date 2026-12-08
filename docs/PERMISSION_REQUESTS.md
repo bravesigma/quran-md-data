@@ -156,3 +156,30 @@ attribution regardless.
 Fetch profile: 773 pages on 2026-12-06 (both volumes, full linear probe walk for span location),
 0.65 s between requests, generic research user-agent, no account/key bypass, no AI-derived
 paraphrase of your text (verbatim storage only).
+
+<!-- noorlib-permission-2026-12-08 -->
+
+### noorlib.ir (Noor Creative & Research Int'l Services) — Tafsir al-Qummi, Al-A'lami Foundation editorial-committee print (book 143433)
+
+To: the noorlib.ir rights/contact desk (via the site's contact channel)
+
+Purpose: **SECOND-WITNESS CROSS-CHECK ONLY, not bulk extraction.** We request permission to
+consult the Al-A'lami Foundation editorial-committee print of Tafsir al-Qummi (noorlib book
+143433) in order to cross-check, per discrepancy, the commentary units the quran.md dataset
+already ingests from the Jazayeri Najaf print (Maktabat al-Huda 1387 AH, via ar.lib.eshia.ir
+book 12015) — specifically for verses where the Najaf print's orthography yields no matchable
+anchor (the honestly-recorded residual gaps: 1:2, 1:5, 2:5/7/21/22/24/139/141, 55:14/15,
+60:2/5/6/9, 67:9, 71:16, 72:5, and the 37 genuine work gaps with no pericope in the Najaf TOC).
+
+Commitments we make:
+
+- verbatim-only short quotes, each attributed with edition, volume and page;
+- no bulk download or scraping of viewer content (the HTML view is a JS-loaded viewer; we will
+  respect any technical access boundaries the site applies);
+- removal pledge on request; attribution of noorlib/Al-A'lami in every record that uses the
+  cross-check.
+
+If granted, the expected outcome is a per-verse discrepancy ledger (variant readings between
+the two prints, anchor feasibility per verse) — a data-quality improvement for the dataset,
+not a redistribution of noorlib's transcription. We note the companion noorlib book 1446 (the
+same Jazayeri Najaf print) exists on the same service; this request does not seek to copy it.
