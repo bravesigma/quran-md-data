@@ -87,6 +87,13 @@ def main():
         flags = ["citation_detection: short-ayah (letter-opener) citations undetectable in plain text"]
         if info.get("flag"):
             flags.append(info["flag"])
+        if info.get("locus_level") == "nospace":
+            flags.append(
+                "merged locus + containment proven under the whitespace-free fold: the "
+                "uncorrected transcription splits words with spacing divergence, so the "
+                "spaced matcher missed the ayah; the ayah text is verbatim in the "
+                "substrate and the stored quote is the raw substring (G2-checked)"
+            )
         flags.append(
             "Ismailian print transcription is marked نسخة غير مصححة (uncorrected) by the eshia "
             "شناسنامه; ayah quotes in this print use trailing (N) number markers and group blocks, "

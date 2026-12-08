@@ -102,8 +102,9 @@ bug to be smoothed away.
    `docs/REPRODUCIBILITY.md`; the only non-deterministic steps are the two declared
    LLM phases (DPO generation, judge), which are checkpointed and policy-gated.
 9. **Al-Mizan joined as a third Imami witness — with an evidence-chained license
-   analysis, not vibes.** 419 units via ar.lib.eshia.ir book 12016 across eleven
-   surah regions (incl. al-Baqarah 41/55 of the 2:1-141 target set — 2026-12-08) (Ya-Sin 83, ar-Rahman 78, Maryam 98 — 92 bracketed-anchored + 6
+   analysis, not vibes.** 420 units via ar.lib.eshia.ir book 12016 across eleven
+   surah regions (incl. al-Baqarah 42/55 of the 2:1-141 target set — 2026-12-08,
+   session 16 nospace-locus recovery of 2:135 from the p.309 group block) (Ya-Sin 83, ar-Rahman 78, Maryam 98 — 92 bracketed-anchored + 6
    honest merged flags, the largest single-surah Al-Mizan ingested to date,
    al-Mulk 30 — every one of the 30 ayahs
    bracketed-anchored, Nuh 28 — all 28 anchored, al-Jinn 28 — 27 anchored + 1

@@ -470,6 +470,77 @@ def scan_anchors(blob: str, S: int, tz: dict) -> list:
     return out
 
 
+def _fold_stream(raw: str, nospace: bool):
+    """Per-char fold identical to find_folded_start's fold class.
+    nospace=True additionally drops whitespace and digit chars from the
+    stream (2026-12-08 lesson: the Ismailian print's transcription inserts
+    spacing divergence inside words, e.g. 2:135 'تهتد وا', so the spaced
+    fold can miss a verse that IS verbatim in the substrate).
+    Returns (folded_string, raw_index_per_folded_char)."""
+    folded = []
+    ridx = []
+    for i, ch in enumerate(raw):
+        if TASHKEEL.match(ch) or QMARKS.match(ch) or CTRL.match(ch):
+            continue
+        if ch in BRACKETS:
+            ch = " "
+        if ch in ("أ", "إ", "آ", "ٱ"):
+            ch = "ا"
+        elif ch == "ى":
+            ch = "ي"
+        elif ch == "ة":
+            ch = "ه"
+        if nospace and (ch.isspace() or ch.isdigit()):
+            continue
+        folded.append(ch)
+        ridx.append(i)
+    return "".join(folded), ridx
+
+
+def find_folded_all(raw: str, needle: str) -> list:
+    """All raw start offsets of folded `needle` (>=10 folded chars), in raw
+    order. Same fold class as find_folded_start; pure string matching."""
+    n = mfold(needle)
+    if len(n) < 10 or not raw:
+        return []
+    fc, ridx = _fold_stream(raw, nospace=False)
+    out = []
+    k = fc.find(n)
+    while k >= 0:
+        out.append(ridx[k])
+        k = fc.find(n, k + 1)
+    return out
+
+
+def find_folded_all_ns(raw: str, needle: str) -> list:
+    """All raw start offsets of `needle` under the whitespace-free fold
+    (whitespace and digits dropped on both sides). Only consulted when no
+    spaced candidate passes containment; the containment contract itself is
+    unchanged (full folded ayah verbatim inside the window; the stored quote
+    stays a raw verbatim substring, G2-checked)."""
+    n = "".join(c for c in mfold(needle) if not c.isspace() and not c.isdigit())
+    if len(n) < 10 or not raw:
+        return []
+    fc, ridx = _fold_stream(raw, nospace=True)
+    out = []
+    k = fc.find(n)
+    while k >= 0:
+        out.append(ridx[k])
+        k = fc.find(n, k + 1)
+    return out
+
+
+def find_folded_start_ns(raw: str, needle_ns: str):
+    """First raw offset of the already-nospace-folded `needle_ns`."""
+    occs = find_folded_all_ns(raw, needle_ns)
+    return occs[0] if occs else None
+
+
+def ns_of(s: str) -> str:
+    """Whitespace-free fold of an already-mfold'd or raw string."""
+    return "".join(c for c in mfold(s) if not c.isspace() and not c.isdigit())
+
+
 def next_opener_pos(blob: str, ref: tuple, tz: dict):
     """First position of the next surah's opener quote (Hijr 15:1)."""
     S, A = ref
@@ -551,6 +622,7 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
     for a in targets:
         cands = [f for f in flat if f[1] == a]
         flag = None
+        locus_meta = None
         if cands:
             anchor = max(cands, key=lambda f: f[2])
             nxt = [f[0] for f in flat if f[0] > anchor[0] and f[1] > a]
@@ -608,49 +680,80 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
             # honest gaps: SKIPPED (no file, no unit) rather than given a
             # wrong window.
             ay_folded = mfold(tz.get(f"{S}:{a}", ""))
+            ay_ns = ns_of(ay_folded)
             words = ay_folded.split()
-            P = None
-            used = None
+            # Multi-occurrence candidate loci (2026-12-08 lesson): the
+            # single-first-occurrence policy anchored a cross-quote instead
+            # of the ayah's own discussion when a fragment occurs more than
+            # once (2:135's lead needle matched an earlier cross-quote page
+            # while the ayah's own text sits in the 2:133-141 group block,
+            # p.309). Iterate ALL occurrences of each needle length, in blob
+            # order; every candidate must pass the SAME containment contract
+            # (full folded ayah verbatim inside its window). Nospace
+            # fallback: when no spaced candidate passes, the needle search
+            # is repeated under the whitespace-free fold because this print's
+            # transcription splits words with spacing divergence; the
+            # contract itself never changes and the stored quote stays a raw
+            # verbatim substring (G2-checked).
+            found = None  # (start, end, level, occ_idx, used_n)
+            had_candidate = False
             for ladder in (lambda n: " ".join(words[:n]), lambda n: " ".join(words[-n:])):
+                if found:
+                    break
                 for n in range(len(words), 1, -1):
                     needle = ladder(n)
-                    if len(needle) >= 10:
-                        occ = find_folded_start(blob, needle)
-                        if occ is not None:
-                            P, used = occ, n
+                    nf_sp = mfold(needle)
+                    if len(nf_sp) < 10:
+                        continue
+                    occs = [(p, "spaced", i + 1)
+                            for i, p in enumerate(find_folded_all(blob, needle))]
+                    if len(ns_of(needle)) >= 10:
+                        occs += [(p, "nospace", i + 1)
+                                 for i, p in enumerate(find_folded_all_ns(blob, needle))]
+                    if not occs:
+                        continue
+                    occs.sort(key=lambda t: (t[0], 0 if t[1] == "spaced" else 1, t[2]))
+                    had_candidate = True
+                    for (P, lvl, idx) in occs:
+                        before = [f[0] for f in flat if f[0] <= P]
+                        after = [f[0] for f in flat if f[0] > P]
+                        start = max(before) if before else 0
+                        end = min(after) if after else len(blob)
+                        if end <= start:
+                            later = [f[0] for f in flat if f[0] > start]
+                            end = min(later) if later else len(blob)
+                        seg_raw = blob[start:end]
+                        if a > 1 and len(ay_folded) >= 10:
+                            occ = find_folded_start(seg_raw, ay_folded)
+                            if occ is None and len(ay_ns) >= 10:
+                                occ = find_folded_start_ns(seg_raw, ay_ns)
+                            if occ is None:
+                                for lead in (" ".join(words[:n]), " ".join(words[-n:])):
+                                    occ = find_folded_start(seg_raw, lead)
+                                    if occ is None and len(ns_of(lead)) >= 10:
+                                        occ = find_folded_start_ns(seg_raw, ns_of(lead))
+                                    if occ is not None:
+                                        break
+                            if occ is not None:
+                                start = start + occ
+                                seg_raw = blob[start:end]
+                        ok = ay_folded in mfold(seg_raw) or (
+                            len(ay_ns) >= 10 and ay_ns in ns_of(seg_raw))
+                        if ok:
+                            found = (start, end, lvl, idx, n)
                             break
-                if P is not None:
-                    break
-            if P is None:
-                res["verses"].append({
-                    "ref": f"{S}:{a}", "anchored": False, "skipped": True,
-                    "flag": "no >=2-word run of the ayah printable in-span; "
-                            "unit not produced (honest work gap, no locus)",
-                    "anchor_candidates": 0, "segment_chars": 0, "sha256": None,
-                })
-                print(f"  skip {S}:{a} no >=2-word printable run of the ayah in-span (honest gap)")
-                continue
-            before = [f[0] for f in flat if f[0] <= P]
-            after = [f[0] for f in flat if f[0] > P]
-            start = max(before) if before else 0
-            end = min(after) if after else len(blob)
-            flag = "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)"
-            if end <= start:
-                later = [f[0] for f in flat if f[0] > start]
-                end = min(later) if later else len(blob)
-            if a > 1:
-                ay_folded = mfold(tz.get(f"{S}:{a}", ""))
-                occ = find_folded_start(blob[start:end], ay_folded) if len(ay_folded) >= 10 else None
-                if occ is not None:
-                    start = start + occ
-                elif used is not None:
-                    occ2 = find_folded_start(blob[start:end], " ".join(words[:used]))
-                    if occ2 is None and used is not None:
-                        occ2 = find_folded_start(blob[start:end], " ".join(words[-used:]))
-                    if occ2 is not None:
-                        start = start + occ2
-            if ay_folded not in mfold(blob[start:end]):
-                # STRONG CONTRACT: no unit without its own ayah verbatim.
+                    if found:
+                        break
+            if not found:
+                if not had_candidate:
+                    res["verses"].append({
+                        "ref": f"{S}:{a}", "anchored": False, "skipped": True,
+                        "flag": "no >=2-word run of the ayah printable in-span; "
+                                "unit not produced (honest work gap, no locus)",
+                        "anchor_candidates": 0, "segment_chars": 0, "sha256": None,
+                    })
+                    print(f"  skip {S}:{a} no >=2-word printable run of the ayah in-span (honest gap)")
+                    continue
                 res["verses"].append({
                     "ref": f"{S}:{a}", "anchored": False, "skipped": True,
                     "flag": "ayah run located but full ayah text not printable "
@@ -660,15 +763,26 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
                 })
                 print(f"  skip {S}:{a} ayah split by apparatus in-span (honest gap)")
                 continue
+            start, end, lvl, idx, used = found
+            flag = "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)"
+            if lvl == "nospace":
+                flag += ("; locus + containment proven under the whitespace-free "
+                         "fold (print transcription spacing divergence splits "
+                         "words, e.g. 'تهتد وا'); ayah text verbatim in substrate")
+            locus_meta = {"locus_level": lvl, "locus_occurrence": idx,
+                          "locus_needle_words": used}
         seg = PAGE_MARK.sub("‖", blob[start:end]).strip()
         f = TEXT / f"{S}-{a:03d}.txt"
         f.write_text(seg + "\n", encoding="utf-8")
-        res["verses"].append({
+        entry = {
             "ref": f"{S}:{a}", "anchored": bool(cands), "flag": flag,
             "anchor_candidates": len(cands),
             "segment_chars": len(seg),
             "sha256": sha256(f.read_bytes()).hexdigest(),
-        })
+        }
+        if locus_meta:
+            entry.update(locus_meta)
+        res["verses"].append(entry)
         if flag:
             print(f"  note {S}:{a} {flag}")
     return res

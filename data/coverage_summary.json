@@ -470,7 +470,7 @@
    "name_en": "Al-Baqarah",
    "units_per_work": {
     "tafsir_al_ayyashi": 26,
-    "tafsir_al_mizan": 41,
+    "tafsir_al_mizan": 42,
     "tafsir_al_qummi": 48,
     "tafsir_ibn_kathir_ar": 55,
     "tafsir_kenz_al_daqaiq": 55,
@@ -523,7 +523,6 @@
      127,
      129,
      133,
-     135,
      140
     ],
     "tafsir_al_qummi": [
