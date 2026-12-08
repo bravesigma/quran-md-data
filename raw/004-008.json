@@ -1,0 +1,158 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:8",
+  "surah_number": 4,
+  "ayah_number": 8,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 78,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَإِذَا حَضَرَ ٱلْقِسْمَةَ أُو۟لُوا۟ ٱلْقُرْبَىٰ وَٱلْيَتَـٰمَىٰ وَٱلْمَسَـٰكِينُ فَٱرْزُقُوهُم مِّنْهُ وَقُولُوا۟ لَهُمْ قَوْلًا مَّعْرُوفًا",
+  "translations": {
+    "sahih_international": "And when [other] relatives and orphans and the needy are present at the [time of] division, then provide for them [something] out of it [i.e., the estate] and speak to them words of appropriate kindness.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "حَضَرَ",
+      "transliteration": "",
+      "root": "حضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَضَرَ",
+      "ref": "4:8:2"
+    },
+    {
+      "word_ar": "ٱلْ قِسْمَةَ",
+      "transliteration": "",
+      "root": "قسم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِسْمَة",
+      "ref": "4:8:3"
+    },
+    {
+      "word_ar": "أُو@لُوا@",
+      "transliteration": "",
+      "root": "اول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُولِى",
+      "ref": "4:8:4"
+    },
+    {
+      "word_ar": "ٱلْ قُرْبَىٰ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُرْبَىٰ",
+      "ref": "4:8:5"
+    },
+    {
+      "word_ar": "وَ ٱلْ يَتَٰمَىٰ",
+      "transliteration": "",
+      "root": "يتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتِيم",
+      "ref": "4:8:6"
+    },
+    {
+      "word_ar": "وَ ٱلْ مَسَٰكِينُ",
+      "transliteration": "",
+      "root": "سكن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِسْكِين",
+      "ref": "4:8:7"
+    },
+    {
+      "word_ar": "فَ ٱرْزُقُ و هُم",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَزَقَ",
+      "ref": "4:8:8"
+    },
+    {
+      "word_ar": "وَ قُولُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:8:10"
+    },
+    {
+      "word_ar": "مَّعْرُوفًا",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّعْرُوف",
+      "ref": "4:8:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:8:1",
+    "4:8:2",
+    "4:8:3",
+    "4:8:4",
+    "4:8:5",
+    "4:8:6",
+    "4:8:7",
+    "4:8:8",
+    "4:8:9",
+    "4:8:10",
+    "4:8:11",
+    "4:8:12",
+    "4:8:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

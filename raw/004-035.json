@@ -1,0 +1,207 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:35",
+  "surah_number": 4,
+  "ayah_number": 35,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 84,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَٱبْعَثُوا۟ حَكَمًا مِّنْ أَهْلِهِۦ وَحَكَمًا مِّنْ أَهْلِهَآ إِن يُرِيدَآ إِصْلَـٰحًا يُوَفِّقِ ٱللَّهُ بَيْنَهُمَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلِيمًا خَبِيرًا",
+  "translations": {
+    "sahih_international": "And if you fear dissension between the two, send an arbitrator from his people and an arbitrator from her people. If they both desire reconciliation, Allāh will cause it between them. Indeed, Allāh is ever Knowing and Aware.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "خِفْ تُمْ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "4:35:2"
+    },
+    {
+      "word_ar": "شِقَاقَ",
+      "transliteration": "",
+      "root": "شقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شِقَاق",
+      "ref": "4:35:3"
+    },
+    {
+      "word_ar": "بَيْنِ هِمَا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:35:4"
+    },
+    {
+      "word_ar": "فَ ٱبْعَثُ وا@",
+      "transliteration": "",
+      "root": "بعث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعَثَ",
+      "ref": "4:35:5"
+    },
+    {
+      "word_ar": "حَكَمًا",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكَم",
+      "ref": "4:35:6"
+    },
+    {
+      "word_ar": "أَهْلِ هِ.",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "4:35:8"
+    },
+    {
+      "word_ar": "يُرِيدَ ا^",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "4:35:13"
+    },
+    {
+      "word_ar": "إِصْلَٰحًا",
+      "transliteration": "",
+      "root": "صلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِصْلَٰح",
+      "ref": "4:35:14"
+    },
+    {
+      "word_ar": "يُوَفِّقِ",
+      "transliteration": "",
+      "root": "وفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُوَفِّقِ",
+      "ref": "4:35:15"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:35:16"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:35:20"
+    },
+    {
+      "word_ar": "عَلِيمًا",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "4:35:21"
+    },
+    {
+      "word_ar": "خَبِيرًا",
+      "transliteration": "",
+      "root": "خبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِير",
+      "ref": "4:35:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:35:1",
+    "4:35:2",
+    "4:35:3",
+    "4:35:4",
+    "4:35:5",
+    "4:35:6",
+    "4:35:7",
+    "4:35:8",
+    "4:35:9",
+    "4:35:10",
+    "4:35:11",
+    "4:35:12",
+    "4:35:13",
+    "4:35:14",
+    "4:35:15",
+    "4:35:16",
+    "4:35:17",
+    "4:35:18",
+    "4:35:19",
+    "4:35:20",
+    "4:35:21",
+    "4:35:22"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

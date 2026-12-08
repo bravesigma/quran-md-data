@@ -1,0 +1,195 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:103",
+  "surah_number": 4,
+  "ayah_number": 103,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 95,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "فَإِذَا قَضَيْتُمُ ٱلصَّلَوٰةَ فَٱذْكُرُوا۟ ٱللَّهَ قِيَـٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا ٱطْمَأْنَنتُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۚ إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ كِتَـٰبًا مَّوْقُوتًا",
+  "translations": {
+    "sahih_international": "And when you have completed the prayer, remember Allāh standing, sitting, or [lying] on your sides. But when you become secure, re-establish [regular] prayer. Indeed, prayer has been decreed upon the believers a decree of specified times.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَضَيْ تُمُ",
+      "transliteration": "",
+      "root": "قضي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَضَىٰ^",
+      "ref": "4:103:2"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةَ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "4:103:3"
+    },
+    {
+      "word_ar": "فَ ٱذْكُرُ وا@",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَرَ",
+      "ref": "4:103:4"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:103:5"
+    },
+    {
+      "word_ar": "قِيَٰمًا",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَا^ةِم",
+      "ref": "4:103:6"
+    },
+    {
+      "word_ar": "وَ قُعُودًا",
+      "transliteration": "",
+      "root": "قعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُعُود",
+      "ref": "4:103:7"
+    },
+    {
+      "word_ar": "جُنُوبِ كُمْ",
+      "transliteration": "",
+      "root": "جنب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنب",
+      "ref": "4:103:9"
+    },
+    {
+      "word_ar": "ٱطْمَأْنَن تُمْ",
+      "transliteration": "",
+      "root": "طمن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱطْمَأَنَّ",
+      "ref": "4:103:11"
+    },
+    {
+      "word_ar": "كَانَتْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:103:16"
+    },
+    {
+      "word_ar": "ٱلْ مُؤْمِنِينَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "4:103:18"
+    },
+    {
+      "word_ar": "كِتَٰبًا",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:103:19"
+    },
+    {
+      "word_ar": "مَّوْقُوتًا",
+      "transliteration": "",
+      "root": "وقت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوْقُوت",
+      "ref": "4:103:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:103:1",
+    "4:103:2",
+    "4:103:3",
+    "4:103:4",
+    "4:103:5",
+    "4:103:6",
+    "4:103:7",
+    "4:103:8",
+    "4:103:9",
+    "4:103:10",
+    "4:103:11",
+    "4:103:12",
+    "4:103:13",
+    "4:103:14",
+    "4:103:15",
+    "4:103:16",
+    "4:103:17",
+    "4:103:18",
+    "4:103:19",
+    "4:103:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:56",
+  "surah_number": 4,
+  "ayah_number": 56,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 87,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِنَا سَوْفَ نُصْلِيهِمْ نَارًا كُلَّمَا نَضِجَتْ جُلُودُهُم بَدَّلْنَـٰهُمْ جُلُودًا غَيْرَهَا لِيَذُوقُوا۟ ٱلْعَذَابَ ۗ إِنَّ ٱللَّهَ كَانَ عَزِيزًا حَكِيمًا",
+  "translations": {
+    "sahih_international": "Indeed, those who disbelieve in Our verses - We will drive them into a fire. Every time their skins are roasted through, We will replace them with other skins so they may taste the punishment. Indeed, Allāh is ever Exalted in Might and Wise.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:56:3"
+    },
+    {
+      "word_ar": "بِ _#َايَٰتِ نَا",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "4:56:4"
+    },
+    {
+      "word_ar": "نُصْلِي هِمْ",
+      "transliteration": "",
+      "root": "صلي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُصْلِي",
+      "ref": "4:56:6"
+    },
+    {
+      "word_ar": "نَارًا",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "4:56:7"
+    },
+    {
+      "word_ar": "كُلَّمَا",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلَّمَا",
+      "ref": "4:56:8"
+    },
+    {
+      "word_ar": "نَضِجَتْ",
+      "transliteration": "",
+      "root": "نضج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَضِجَتْ",
+      "ref": "4:56:9"
+    },
+    {
+      "word_ar": "جُلُودُ هُم",
+      "transliteration": "",
+      "root": "جلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُلُود",
+      "ref": "4:56:10"
+    },
+    {
+      "word_ar": "بَدَّلْ نَٰ هُمْ",
+      "transliteration": "",
+      "root": "بدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَدَّلَ",
+      "ref": "4:56:11"
+    },
+    {
+      "word_ar": "غَيْرَ هَا",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "4:56:13"
+    },
+    {
+      "word_ar": "لِ يَذُوقُ وا@",
+      "transliteration": "",
+      "root": "ذوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَاقُ",
+      "ref": "4:56:14"
+    },
+    {
+      "word_ar": "ٱلْ عَذَابَ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "4:56:15"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:56:17"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:56:18"
+    },
+    {
+      "word_ar": "عَزِيزًا",
+      "transliteration": "",
+      "root": "عزز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزِيز",
+      "ref": "4:56:19"
+    },
+    {
+      "word_ar": "حَكِيمًا",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكِيم",
+      "ref": "4:56:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:56:1",
+    "4:56:2",
+    "4:56:3",
+    "4:56:4",
+    "4:56:5",
+    "4:56:6",
+    "4:56:7",
+    "4:56:8",
+    "4:56:9",
+    "4:56:10",
+    "4:56:11",
+    "4:56:12",
+    "4:56:13",
+    "4:56:14",
+    "4:56:15",
+    "4:56:16",
+    "4:56:17",
+    "4:56:18",
+    "4:56:19",
+    "4:56:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

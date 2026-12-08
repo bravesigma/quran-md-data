@@ -1,0 +1,348 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:171",
+  "surah_number": 4,
+  "ayah_number": 171,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 105,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لَا تَغْلُوا۟ فِى دِينِكُمْ وَلَا تَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ ۚ إِنَّمَا ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ رَسُولُ ٱللَّهِ وَكَلِمَتُهُۥٓ أَلْقَىٰهَآ إِلَىٰ مَرْيَمَ وَرُوحٌ مِّنْهُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۖ وَلَا تَقُولُوا۟ ثَلَـٰثَةٌ ۚ ٱنتَهُوا۟ خَيْرًا لَّكُمْ ۚ إِنَّمَا ٱللَّهُ إِلَـٰهٌ وَٰحِدٌ ۖ سُبْحَـٰنَهُۥٓ أَن يَكُونَ لَهُۥ وَلَدٌ ۘ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَكَفَىٰ بِٱللَّهِ وَكِيلًا",
+  "translations": {
+    "sahih_international": "O People of the Scripture, do not commit excess in your religion<sup foot_note=196162>1</sup> or say about Allāh except the truth. The Messiah, Jesus the son of Mary, was but a messenger of Allāh and His word which He directed to Mary and a soul [created at a command] from Him. So believe in Allāh and His messengers. And do not say, \"Three\"; desist - it is better for you. Indeed, Allāh is but one God. Exalted is He above having a son. To Him belongs whatever is in the heavens and whatever is on the earth. And sufficient is Allāh as Disposer of affairs.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَٰ^ أَهْلَ",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "4:171:1"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:171:2"
+    },
+    {
+      "word_ar": "تَغْلُو ا@",
+      "transliteration": "",
+      "root": "غلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَغْلُو",
+      "ref": "4:171:4"
+    },
+    {
+      "word_ar": "دِينِ كُمْ",
+      "transliteration": "",
+      "root": "دين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دِين",
+      "ref": "4:171:6"
+    },
+    {
+      "word_ar": "تَقُولُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:171:8"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:171:10"
+    },
+    {
+      "word_ar": "ٱلْ حَقَّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "4:171:12"
+    },
+    {
+      "word_ar": "ٱبْنُ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْن",
+      "ref": "4:171:16"
+    },
+    {
+      "word_ar": "رَسُولُ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "4:171:18"
+    },
+    {
+      "word_ar": "وَ كَلِمَتُ هُ,^",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلِمَة",
+      "ref": "4:171:20"
+    },
+    {
+      "word_ar": "أَلْقَىٰ هَا^",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْقَىٰ^",
+      "ref": "4:171:21"
+    },
+    {
+      "word_ar": "وَ رُوحٍ",
+      "transliteration": "",
+      "root": "روح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رُوح",
+      "ref": "4:171:24"
+    },
+    {
+      "word_ar": "فَ _#َامِنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:171:26"
+    },
+    {
+      "word_ar": "ثَلَٰثَةٍ",
+      "transliteration": "",
+      "root": "ثلث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَلَٰثَة",
+      "ref": "4:171:31"
+    },
+    {
+      "word_ar": "ٱنتَهُ وا@",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنتَهَىٰ",
+      "ref": "4:171:32"
+    },
+    {
+      "word_ar": "خَيْرًا",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "4:171:33"
+    },
+    {
+      "word_ar": "وَٰحِدٍ",
+      "transliteration": "",
+      "root": "وحد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰحِد",
+      "ref": "4:171:38"
+    },
+    {
+      "word_ar": "سُبْحَٰنَ هُ,^",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُبْحَٰن",
+      "ref": "4:171:39"
+    },
+    {
+      "word_ar": "يَكُونَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:171:41"
+    },
+    {
+      "word_ar": "وَلَدٍ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلَد",
+      "ref": "4:171:43"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "4:171:47"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "4:171:50"
+    },
+    {
+      "word_ar": "وَ كَفَىٰ",
+      "transliteration": "",
+      "root": "كفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَىٰ",
+      "ref": "4:171:51"
+    },
+    {
+      "word_ar": "وَكِيلًا",
+      "transliteration": "",
+      "root": "وكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَكِيل",
+      "ref": "4:171:53"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:171:1",
+    "4:171:2",
+    "4:171:3",
+    "4:171:4",
+    "4:171:5",
+    "4:171:6",
+    "4:171:7",
+    "4:171:8",
+    "4:171:9",
+    "4:171:10",
+    "4:171:11",
+    "4:171:12",
+    "4:171:13",
+    "4:171:14",
+    "4:171:15",
+    "4:171:16",
+    "4:171:17",
+    "4:171:18",
+    "4:171:19",
+    "4:171:20",
+    "4:171:21",
+    "4:171:22",
+    "4:171:23",
+    "4:171:24",
+    "4:171:25",
+    "4:171:26",
+    "4:171:27",
+    "4:171:28",
+    "4:171:29",
+    "4:171:30",
+    "4:171:31",
+    "4:171:32",
+    "4:171:33",
+    "4:171:34",
+    "4:171:35",
+    "4:171:36",
+    "4:171:37",
+    "4:171:38",
+    "4:171:39",
+    "4:171:40",
+    "4:171:41",
+    "4:171:42",
+    "4:171:43",
+    "4:171:44",
+    "4:171:45",
+    "4:171:46",
+    "4:171:47",
+    "4:171:48",
+    "4:171:49",
+    "4:171:50",
+    "4:171:51",
+    "4:171:52",
+    "4:171:53"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

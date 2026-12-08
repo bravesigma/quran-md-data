@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:116",
+  "surah_number": 4,
+  "ayah_number": 116,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 97,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدْ ضَلَّ ضَلَـٰلًۢا بَعِيدًا",
+  "translations": {
+    "sahih_international": "Indeed, Allāh does not forgive association with Him, but He forgives what is less than that for whom He wills. And he who associates others with Allāh has certainly gone far astray.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:116:2"
+    },
+    {
+      "word_ar": "يَغْفِرُ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفَرَ",
+      "ref": "4:116:4"
+    },
+    {
+      "word_ar": "يُشْرَكَ",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْرَكَ",
+      "ref": "4:116:6"
+    },
+    {
+      "word_ar": "دُونَ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "4:116:10"
+    },
+    {
+      "word_ar": "يَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "4:116:13"
+    },
+    {
+      "word_ar": "ضَلَّ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَلَّ",
+      "ref": "4:116:18"
+    },
+    {
+      "word_ar": "بَعِيدًا",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعِيد",
+      "ref": "4:116:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:116:1",
+    "4:116:2",
+    "4:116:3",
+    "4:116:4",
+    "4:116:5",
+    "4:116:6",
+    "4:116:7",
+    "4:116:8",
+    "4:116:9",
+    "4:116:10",
+    "4:116:11",
+    "4:116:12",
+    "4:116:13",
+    "4:116:14",
+    "4:116:15",
+    "4:116:16",
+    "4:116:17",
+    "4:116:18",
+    "4:116:19",
+    "4:116:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

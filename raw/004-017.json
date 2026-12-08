@@ -1,0 +1,165 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:17",
+  "surah_number": 4,
+  "ayah_number": 17,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 80,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّمَا ٱلتَّوْبَةُ عَلَى ٱللَّهِ لِلَّذِينَ يَعْمَلُونَ ٱلسُّوٓءَ بِجَهَـٰلَةٍ ثُمَّ يَتُوبُونَ مِن قَرِيبٍ فَأُو۟لَـٰٓئِكَ يَتُوبُ ٱللَّهُ عَلَيْهِمْ ۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًا",
+  "translations": {
+    "sahih_international": "The repentance accepted by Allāh is only for those who do wrong in ignorance [or carelessness] and then repent soon [after].<sup foot_note=196098>1</sup> It is those to whom Allāh will turn in forgiveness, and Allāh is ever Knowing and Wise.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱل تَّوْبَةُ",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوْبَة",
+      "ref": "4:17:2"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:17:4"
+    },
+    {
+      "word_ar": "يَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "4:17:6"
+    },
+    {
+      "word_ar": "ٱل سُّو^اَ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُو^ا",
+      "ref": "4:17:7"
+    },
+    {
+      "word_ar": "بِ جَهَٰلَةٌ",
+      "transliteration": "",
+      "root": "جهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَهَٰلَة",
+      "ref": "4:17:8"
+    },
+    {
+      "word_ar": "قَرِيبٌ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَرِيب",
+      "ref": "4:17:12"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:17:17"
+    },
+    {
+      "word_ar": "عَلِيمًا",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "4:17:19"
+    },
+    {
+      "word_ar": "حَكِيمًا",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكِيم",
+      "ref": "4:17:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:17:1",
+    "4:17:2",
+    "4:17:3",
+    "4:17:4",
+    "4:17:5",
+    "4:17:6",
+    "4:17:7",
+    "4:17:8",
+    "4:17:9",
+    "4:17:10",
+    "4:17:11",
+    "4:17:12",
+    "4:17:13",
+    "4:17:14",
+    "4:17:15",
+    "4:17:16",
+    "4:17:17",
+    "4:17:18",
+    "4:17:19",
+    "4:17:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

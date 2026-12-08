@@ -1,0 +1,256 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:75",
+  "surah_number": 4,
+  "ayah_number": 75,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 90,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَمَا لَكُمْ لَا تُقَـٰتِلُونَ فِى سَبِيلِ ٱللَّهِ وَٱلْمُسْتَضْعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ ٱلَّذِينَ يَقُولُونَ رَبَّنَآ أَخْرِجْنَا مِنْ هَـٰذِهِ ٱلْقَرْيَةِ ٱلظَّالِمِ أَهْلُهَا وَٱجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّا وَٱجْعَل لَّنَا مِن لَّدُنكَ نَصِيرًا",
+  "translations": {
+    "sahih_international": "And what is [the matter] with you that you fight not in the cause of Allāh and [for] the oppressed among men, women, and children who say, \"Our Lord, take us out of this city of oppressive people and appoint for us from Yourself a protector and appoint for us from Yourself a helper\"?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تُقَٰتِلُ ونَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "4:75:4"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:75:6"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:75:7"
+    },
+    {
+      "word_ar": "وَ ٱلْ مُسْتَضْعَفِينَ",
+      "transliteration": "",
+      "root": "ضعف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسْتَضْعَفُون",
+      "ref": "4:75:8"
+    },
+    {
+      "word_ar": "ٱل رِّجَالِ",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجَال",
+      "ref": "4:75:10"
+    },
+    {
+      "word_ar": "وَ ٱل نِّسَا^اِ",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "4:75:11"
+    },
+    {
+      "word_ar": "وَ ٱلْ وِلْدَٰنِ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِيد",
+      "ref": "4:75:12"
+    },
+    {
+      "word_ar": "يَقُولُ ونَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:75:14"
+    },
+    {
+      "word_ar": "رَبَّ نَا^",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "4:75:15"
+    },
+    {
+      "word_ar": "أَخْرِجْ نَا",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "4:75:16"
+    },
+    {
+      "word_ar": "ٱلْ قَرْيَةِ",
+      "transliteration": "",
+      "root": "قري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَرْيَة",
+      "ref": "4:75:19"
+    },
+    {
+      "word_ar": "ٱل ظَّالِمِ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "4:75:20"
+    },
+    {
+      "word_ar": "أَهْلُ هَا",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "4:75:21"
+    },
+    {
+      "word_ar": "وَ ٱجْعَل",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "4:75:22"
+    },
+    {
+      "word_ar": "لَّدُن كَ",
+      "transliteration": "",
+      "root": "لدن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّدُن",
+      "ref": "4:75:25"
+    },
+    {
+      "word_ar": "وَلِيًّا",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "4:75:26"
+    },
+    {
+      "word_ar": "نَصِيرًا",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِير",
+      "ref": "4:75:31"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:75:1",
+    "4:75:2",
+    "4:75:3",
+    "4:75:4",
+    "4:75:5",
+    "4:75:6",
+    "4:75:7",
+    "4:75:8",
+    "4:75:9",
+    "4:75:10",
+    "4:75:11",
+    "4:75:12",
+    "4:75:13",
+    "4:75:14",
+    "4:75:15",
+    "4:75:16",
+    "4:75:17",
+    "4:75:18",
+    "4:75:19",
+    "4:75:20",
+    "4:75:21",
+    "4:75:22",
+    "4:75:23",
+    "4:75:24",
+    "4:75:25",
+    "4:75:26",
+    "4:75:27",
+    "4:75:28",
+    "4:75:29",
+    "4:75:30",
+    "4:75:31"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

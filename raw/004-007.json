@@ -1,0 +1,164 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:7",
+  "surah_number": 4,
+  "ayah_number": 7,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 78,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "لِّلرِّجَالِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ وَلِلنِّسَآءِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ ۚ نَصِيبًا مَّفْرُوضًا",
+  "translations": {
+    "sahih_international": "For men is a share of what the parents and close relatives leave, and for women is a share of what the parents and close relatives leave, be it little or much - an obligatory share.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "لِّ ل رِّجَالِ",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجَال",
+      "ref": "4:7:1"
+    },
+    {
+      "word_ar": "نَصِيبٍ",
+      "transliteration": "",
+      "root": "نصب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِيب",
+      "ref": "4:7:2"
+    },
+    {
+      "word_ar": "تَرَكَ",
+      "transliteration": "",
+      "root": "ترك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَرَكَ",
+      "ref": "4:7:4"
+    },
+    {
+      "word_ar": "ٱلْ وَٰلِدَانِ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَالِد",
+      "ref": "4:7:5"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَقْرَبُونَ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْرَب",
+      "ref": "4:7:6"
+    },
+    {
+      "word_ar": "وَ لِ ل نِّسَا^اِ",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "4:7:7"
+    },
+    {
+      "word_ar": "قَلَّ",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلَّ",
+      "ref": "4:7:14"
+    },
+    {
+      "word_ar": "كَثُرَ",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثُرَ",
+      "ref": "4:7:17"
+    },
+    {
+      "word_ar": "مَّفْرُوضًا",
+      "transliteration": "",
+      "root": "فرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّفْرُوض",
+      "ref": "4:7:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:7:1",
+    "4:7:2",
+    "4:7:3",
+    "4:7:4",
+    "4:7:5",
+    "4:7:6",
+    "4:7:7",
+    "4:7:8",
+    "4:7:9",
+    "4:7:10",
+    "4:7:11",
+    "4:7:12",
+    "4:7:13",
+    "4:7:14",
+    "4:7:15",
+    "4:7:16",
+    "4:7:17",
+    "4:7:18",
+    "4:7:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

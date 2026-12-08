@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:64",
+  "surah_number": 4,
+  "ayah_number": 64,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 88,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا لِيُطَاعَ بِإِذْنِ ٱللَّهِ ۚ وَلَوْ أَنَّهُمْ إِذ ظَّلَمُوٓا۟ أَنفُسَهُمْ جَآءُوكَ فَٱسْتَغْفَرُوا۟ ٱللَّهَ وَٱسْتَغْفَرَ لَهُمُ ٱلرَّسُولُ لَوَجَدُوا۟ ٱللَّهَ تَوَّابًا رَّحِيمًا",
+  "translations": {
+    "sahih_international": "And We did not send any messenger except to be obeyed by permission of Allāh. And if, when they wronged themselves, they had come to you, [O Muḥammad], and asked forgiveness of Allāh and the Messenger had asked forgiveness for them, they would have found Allāh Accepting of Repentance and Merciful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَرْسَلْ نَا",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْسَلَ",
+      "ref": "4:64:2"
+    },
+    {
+      "word_ar": "لِ يُطَاعَ",
+      "transliteration": "",
+      "root": "طوع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُطَاعُ",
+      "ref": "4:64:6"
+    },
+    {
+      "word_ar": "بِ إِذْنِ",
+      "transliteration": "",
+      "root": "اذن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِذْن",
+      "ref": "4:64:7"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:64:8"
+    },
+    {
+      "word_ar": "ظَّلَمُ و^ا@",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَلَمَ",
+      "ref": "4:64:12"
+    },
+    {
+      "word_ar": "أَنفُسَ هُمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:64:13"
+    },
+    {
+      "word_ar": "جَا^اُ و كَ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "4:64:14"
+    },
+    {
+      "word_ar": "فَ ٱسْتَغْفَرُ وا@",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَغْفَرَ",
+      "ref": "4:64:15"
+    },
+    {
+      "word_ar": "لَ وَجَدُ وا@",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:64:20"
+    },
+    {
+      "word_ar": "تَوَّابًا",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَّاب",
+      "ref": "4:64:22"
+    },
+    {
+      "word_ar": "رَّحِيمًا",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِيم",
+      "ref": "4:64:23"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:64:1",
+    "4:64:2",
+    "4:64:3",
+    "4:64:4",
+    "4:64:5",
+    "4:64:6",
+    "4:64:7",
+    "4:64:8",
+    "4:64:9",
+    "4:64:10",
+    "4:64:11",
+    "4:64:12",
+    "4:64:13",
+    "4:64:14",
+    "4:64:15",
+    "4:64:16",
+    "4:64:17",
+    "4:64:18",
+    "4:64:19",
+    "4:64:20",
+    "4:64:21",
+    "4:64:22",
+    "4:64:23"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

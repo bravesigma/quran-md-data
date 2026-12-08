@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:45",
+  "surah_number": 4,
+  "ayah_number": 45,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 86,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَٱللَّهُ أَعْلَمُ بِأَعْدَآئِكُمْ ۚ وَكَفَىٰ بِٱللَّهِ وَلِيًّا وَكَفَىٰ بِٱللَّهِ نَصِيرًا",
+  "translations": {
+    "sahih_international": "And Allāh is most knowing of your enemies; and sufficient is Allāh as an ally, and sufficient is Allāh as a helper.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:45:1"
+    },
+    {
+      "word_ar": "أَعْلَمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْلَم",
+      "ref": "4:45:2"
+    },
+    {
+      "word_ar": "بِ أَعْدَا^ةِ كُمْ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدُوّ",
+      "ref": "4:45:3"
+    },
+    {
+      "word_ar": "وَ كَفَىٰ",
+      "transliteration": "",
+      "root": "كفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَىٰ",
+      "ref": "4:45:4"
+    },
+    {
+      "word_ar": "وَلِيًّا",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "4:45:6"
+    },
+    {
+      "word_ar": "نَصِيرًا",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِير",
+      "ref": "4:45:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:45:1",
+    "4:45:2",
+    "4:45:3",
+    "4:45:4",
+    "4:45:5",
+    "4:45:6",
+    "4:45:7",
+    "4:45:8",
+    "4:45:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:142",
+  "surah_number": 4,
+  "ayah_number": 142,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 101,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّ ٱلْمُنَـٰفِقِينَ يُخَـٰدِعُونَ ٱللَّهَ وَهُوَ خَـٰدِعُهُمْ وَإِذَا قَامُوٓا۟ إِلَى ٱلصَّلَوٰةِ قَامُوا۟ كُسَالَىٰ يُرَآءُونَ ٱلنَّاسَ وَلَا يَذْكُرُونَ ٱللَّهَ إِلَّا قَلِيلًا",
+  "translations": {
+    "sahih_international": "Indeed, the hypocrites [think to] deceive Allāh, but He is deceiving them. And when they stand for prayer, they stand lazily, showing [themselves to] the people and not remembering Allāh except a little,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱلْ مُنَٰفِقِينَ",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُنَٰفِقُون",
+      "ref": "4:142:2"
+    },
+    {
+      "word_ar": "يُخَٰدِعُ ونَ",
+      "transliteration": "",
+      "root": "خدع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُخَٰدِعُ",
+      "ref": "4:142:3"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:142:4"
+    },
+    {
+      "word_ar": "قَامُ و^ا@",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَامَ",
+      "ref": "4:142:8"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةِ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "4:142:10"
+    },
+    {
+      "word_ar": "كُسَالَىٰ",
+      "transliteration": "",
+      "root": "كسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُسَالَىٰ",
+      "ref": "4:142:12"
+    },
+    {
+      "word_ar": "يُرَا^اُ ونَ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُرَا^اُ",
+      "ref": "4:142:13"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:142:14"
+    },
+    {
+      "word_ar": "يَذْكُرُ ونَ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَرَ",
+      "ref": "4:142:16"
+    },
+    {
+      "word_ar": "قَلِيلًا",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلِيل",
+      "ref": "4:142:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:142:1",
+    "4:142:2",
+    "4:142:3",
+    "4:142:4",
+    "4:142:5",
+    "4:142:6",
+    "4:142:7",
+    "4:142:8",
+    "4:142:9",
+    "4:142:10",
+    "4:142:11",
+    "4:142:12",
+    "4:142:13",
+    "4:142:14",
+    "4:142:15",
+    "4:142:16",
+    "4:142:17",
+    "4:142:18",
+    "4:142:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

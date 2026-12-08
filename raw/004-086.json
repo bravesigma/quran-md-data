@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:86",
+  "surah_number": 4,
+  "ayah_number": 86,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 91,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَإِذَا حُيِّيتُم بِتَحِيَّةٍ فَحَيُّوا۟ بِأَحْسَنَ مِنْهَآ أَوْ رُدُّوهَآ ۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَىْءٍ حَسِيبًا",
+  "translations": {
+    "sahih_international": "And when you are greeted with a greeting, greet [in return] with one better than it or [at least] return it [in a like manner]. Indeed Allāh is ever, over all things, an Accountant.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "حُيِّي تُم",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَيَّ",
+      "ref": "4:86:2"
+    },
+    {
+      "word_ar": "بِ أَحْسَنَ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْسَن",
+      "ref": "4:86:5"
+    },
+    {
+      "word_ar": "رُدُّ و هَا^",
+      "transliteration": "",
+      "root": "ردد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَدَّ",
+      "ref": "4:86:8"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:86:10"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:86:11"
+    },
+    {
+      "word_ar": "كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "4:86:13"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "4:86:14"
+    },
+    {
+      "word_ar": "حَسِيبًا",
+      "transliteration": "",
+      "root": "حسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسِيب",
+      "ref": "4:86:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:86:1",
+    "4:86:2",
+    "4:86:3",
+    "4:86:4",
+    "4:86:5",
+    "4:86:6",
+    "4:86:7",
+    "4:86:8",
+    "4:86:9",
+    "4:86:10",
+    "4:86:11",
+    "4:86:12",
+    "4:86:13",
+    "4:86:14",
+    "4:86:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

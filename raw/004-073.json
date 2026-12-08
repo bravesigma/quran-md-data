@@ -1,0 +1,163 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:73",
+  "surah_number": 4,
+  "ayah_number": 73,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 89,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَلَئِنْ أَصَـٰبَكُمْ فَضْلٌ مِّنَ ٱللَّهِ لَيَقُولَنَّ كَأَن لَّمْ تَكُنۢ بَيْنَكُمْ وَبَيْنَهُۥ مَوَدَّةٌ يَـٰلَيْتَنِى كُنتُ مَعَهُمْ فَأَفُوزَ فَوْزًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "But if bounty comes to you from Allāh, he will surely say, as if [i.e., showing that] there had never been between you and him any affection, \"Oh, I wish I had been with them so I could have attained a great attainment.\"<sup foot_note=196123>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَصَٰبَ كُمْ",
+      "transliteration": "",
+      "root": "صوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَابَ",
+      "ref": "4:73:2"
+    },
+    {
+      "word_ar": "فَضْلٍ",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "4:73:3"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:73:5"
+    },
+    {
+      "word_ar": "لَ يَقُولَ نَّ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:73:6"
+    },
+    {
+      "word_ar": "تَكُن[",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:73:9"
+    },
+    {
+      "word_ar": "بَيْنَ كُمْ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:73:10"
+    },
+    {
+      "word_ar": "مَوَدَّةٍ",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوَدَّة",
+      "ref": "4:73:12"
+    },
+    {
+      "word_ar": "فَ أَفُوزَ",
+      "transliteration": "",
+      "root": "فوز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَازَ",
+      "ref": "4:73:16"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:73:18"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:73:1",
+    "4:73:2",
+    "4:73:3",
+    "4:73:4",
+    "4:73:5",
+    "4:73:6",
+    "4:73:7",
+    "4:73:8",
+    "4:73:9",
+    "4:73:10",
+    "4:73:11",
+    "4:73:12",
+    "4:73:13",
+    "4:73:14",
+    "4:73:15",
+    "4:73:16",
+    "4:73:17",
+    "4:73:18"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

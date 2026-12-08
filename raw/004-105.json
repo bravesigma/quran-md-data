@@ -1,0 +1,180 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:105",
+  "surah_number": 4,
+  "ayah_number": 105,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 95,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّآ أَنزَلْنَآ إِلَيْكَ ٱلْكِتَـٰبَ بِٱلْحَقِّ لِتَحْكُمَ بَيْنَ ٱلنَّاسِ بِمَآ أَرَىٰكَ ٱللَّهُ ۚ وَلَا تَكُن لِّلْخَآئِنِينَ خَصِيمًا",
+  "translations": {
+    "sahih_international": "Indeed, We have revealed to you, [O Muḥammad], the Book in truth so you may judge between the people by that which Allāh has shown you. And do not be for the deceitful an advocate.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَنزَلْ نَا^",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "4:105:2"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبَ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:105:4"
+    },
+    {
+      "word_ar": "بِ ٱلْ حَقِّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "4:105:5"
+    },
+    {
+      "word_ar": "لِ تَحْكُمَ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكَمَ",
+      "ref": "4:105:6"
+    },
+    {
+      "word_ar": "بَيْنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:105:7"
+    },
+    {
+      "word_ar": "ٱل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:105:8"
+    },
+    {
+      "word_ar": "أَرَىٰ كَ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "4:105:10"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:105:11"
+    },
+    {
+      "word_ar": "تَكُن",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:105:13"
+    },
+    {
+      "word_ar": "لِّ لْ خَا^ةِنِينَ",
+      "transliteration": "",
+      "root": "خون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَا^ةِنِين",
+      "ref": "4:105:14"
+    },
+    {
+      "word_ar": "خَصِيمًا",
+      "transliteration": "",
+      "root": "خصم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَصِيم",
+      "ref": "4:105:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:105:1",
+    "4:105:2",
+    "4:105:3",
+    "4:105:4",
+    "4:105:5",
+    "4:105:6",
+    "4:105:7",
+    "4:105:8",
+    "4:105:9",
+    "4:105:10",
+    "4:105:11",
+    "4:105:12",
+    "4:105:13",
+    "4:105:14",
+    "4:105:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

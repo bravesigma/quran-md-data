@@ -1,0 +1,220 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:58",
+  "surah_number": 4,
+  "ayah_number": 58,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 87,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا۟ ٱلْأَمَـٰنَـٰتِ إِلَىٰٓ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ ٱلنَّاسِ أَن تَحْكُمُوا۟ بِٱلْعَدْلِ ۚ إِنَّ ٱللَّهَ نِعِمَّا يَعِظُكُم بِهِۦٓ ۗ إِنَّ ٱللَّهَ كَانَ سَمِيعًۢا بَصِيرًا",
+  "translations": {
+    "sahih_international": "Indeed, Allāh commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allāh instructs you. Indeed, Allāh is ever Hearing and Seeing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:58:2"
+    },
+    {
+      "word_ar": "يَأْمُرُ كُمْ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "4:58:3"
+    },
+    {
+      "word_ar": "تُؤَدُّ وا@",
+      "transliteration": "",
+      "root": "ادي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُؤَدِّ",
+      "ref": "4:58:5"
+    },
+    {
+      "word_ar": "ٱلْ أَمَٰنَٰتِ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَٰنَٰت",
+      "ref": "4:58:6"
+    },
+    {
+      "word_ar": "أَهْلِ هَا",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "4:58:8"
+    },
+    {
+      "word_ar": "حَكَمْ تُم",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكَمَ",
+      "ref": "4:58:10"
+    },
+    {
+      "word_ar": "بَيْنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:58:11"
+    },
+    {
+      "word_ar": "ٱل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:58:12"
+    },
+    {
+      "word_ar": "بِ ٱلْ عَدْلِ",
+      "transliteration": "",
+      "root": "عدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدْل",
+      "ref": "4:58:15"
+    },
+    {
+      "word_ar": "نِعِ مَّا",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَا",
+      "ref": "4:58:18"
+    },
+    {
+      "word_ar": "يَعِظُ كُم",
+      "transliteration": "",
+      "root": "وعظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَعَظْ",
+      "ref": "4:58:19"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:58:23"
+    },
+    {
+      "word_ar": "سَمِيعً[ا",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِيع",
+      "ref": "4:58:24"
+    },
+    {
+      "word_ar": "بَصِيرًا",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَصِير",
+      "ref": "4:58:25"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:58:1",
+    "4:58:2",
+    "4:58:3",
+    "4:58:4",
+    "4:58:5",
+    "4:58:6",
+    "4:58:7",
+    "4:58:8",
+    "4:58:9",
+    "4:58:10",
+    "4:58:11",
+    "4:58:12",
+    "4:58:13",
+    "4:58:14",
+    "4:58:15",
+    "4:58:16",
+    "4:58:17",
+    "4:58:18",
+    "4:58:19",
+    "4:58:20",
+    "4:58:21",
+    "4:58:22",
+    "4:58:23",
+    "4:58:24",
+    "4:58:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

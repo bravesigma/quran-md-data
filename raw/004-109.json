@@ -1,0 +1,153 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:109",
+  "surah_number": 4,
+  "ayah_number": 109,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 96,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "هَـٰٓأَنتُمْ هَـٰٓؤُلَآءِ جَـٰدَلْتُمْ عَنْهُمْ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا فَمَن يُجَـٰدِلُ ٱللَّهَ عَنْهُمْ يَوْمَ ٱلْقِيَـٰمَةِ أَم مَّن يَكُونُ عَلَيْهِمْ وَكِيلًا",
+  "translations": {
+    "sahih_international": "Here you are - those who argue on their behalf in [this] worldly life - but who will argue with Allāh for them on the Day of Resurrection, or who will [then] be their representative?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "جَٰدَلْ تُمْ",
+      "transliteration": "",
+      "root": "جدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَٰدَلُ",
+      "ref": "4:109:3"
+    },
+    {
+      "word_ar": "ٱلْ حَيَوٰةِ",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَيَوٰة",
+      "ref": "4:109:6"
+    },
+    {
+      "word_ar": "ٱل دُّنْيَا",
+      "transliteration": "",
+      "root": "دنو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُّنْيَا",
+      "ref": "4:109:7"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:109:10"
+    },
+    {
+      "word_ar": "يَوْمَ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "4:109:12"
+    },
+    {
+      "word_ar": "ٱلْ قِيَٰمَةِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِيَٰمَة",
+      "ref": "4:109:13"
+    },
+    {
+      "word_ar": "يَكُونُ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:109:16"
+    },
+    {
+      "word_ar": "وَكِيلًا",
+      "transliteration": "",
+      "root": "وكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَكِيل",
+      "ref": "4:109:18"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:109:1",
+    "4:109:2",
+    "4:109:3",
+    "4:109:4",
+    "4:109:5",
+    "4:109:6",
+    "4:109:7",
+    "4:109:8",
+    "4:109:9",
+    "4:109:10",
+    "4:109:11",
+    "4:109:12",
+    "4:109:13",
+    "4:109:14",
+    "4:109:15",
+    "4:109:16",
+    "4:109:17",
+    "4:109:18"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

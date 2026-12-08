@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:134",
+  "surah_number": 4,
+  "ayah_number": 134,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 99,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "مَّن كَانَ يُرِيدُ ثَوَابَ ٱلدُّنْيَا فَعِندَ ٱللَّهِ ثَوَابُ ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۚ وَكَانَ ٱللَّهُ سَمِيعًۢا بَصِيرًا",
+  "translations": {
+    "sahih_international": "Whoever desires the reward of this world - then with Allāh is the reward of this world and the Hereafter. And ever is Allāh Hearing and Seeing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:134:2"
+    },
+    {
+      "word_ar": "يُرِيدُ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "4:134:3"
+    },
+    {
+      "word_ar": "ثَوَابَ",
+      "transliteration": "",
+      "root": "ثوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَوَاب",
+      "ref": "4:134:4"
+    },
+    {
+      "word_ar": "ٱل دُّنْيَا",
+      "transliteration": "",
+      "root": "دنو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُّنْيَا",
+      "ref": "4:134:5"
+    },
+    {
+      "word_ar": "فَ عِندَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "4:134:6"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:134:7"
+    },
+    {
+      "word_ar": "وَ ٱلْ اَاخِرَةِ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خِر",
+      "ref": "4:134:10"
+    },
+    {
+      "word_ar": "سَمِيعً[ا",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِيع",
+      "ref": "4:134:13"
+    },
+    {
+      "word_ar": "بَصِيرًا",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَصِير",
+      "ref": "4:134:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:134:1",
+    "4:134:2",
+    "4:134:3",
+    "4:134:4",
+    "4:134:5",
+    "4:134:6",
+    "4:134:7",
+    "4:134:8",
+    "4:134:9",
+    "4:134:10",
+    "4:134:11",
+    "4:134:12",
+    "4:134:13",
+    "4:134:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

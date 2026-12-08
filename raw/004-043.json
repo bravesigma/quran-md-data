@@ -1,0 +1,393 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:43",
+  "surah_number": 4,
+  "ayah_number": 43,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 85,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْرَبُوا۟ ٱلصَّلَوٰةَ وَأَنتُمْ سُكَـٰرَىٰ حَتَّىٰ تَعْلَمُوا۟ مَا تَقُولُونَ وَلَا جُنُبًا إِلَّا عَابِرِى سَبِيلٍ حَتَّىٰ تَغْتَسِلُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَـٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءً فَتَيَمَّمُوا۟ صَعِيدًا طَيِّبًا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُمْ ۗ إِنَّ ٱللَّهَ كَانَ عَفُوًّا غَفُورًا",
+  "translations": {
+    "sahih_international": "O you who have believed, do not approach prayer while you are intoxicated until you know what you are saying<sup foot_note=196115>1</sup> or in a state of janābah,<sup foot_note=196114>2</sup> except those passing through [a place of prayer], until you have washed [your whole body]. And if you are ill or on a journey or one of you comes from the place of relieving himself or you have contacted women [i.e., had sexual intercourse] and find no water, then seek clean earth and wipe over your faces and your hands [with it]. Indeed, Allāh is ever Pardoning<sup foot_note=196113>3</sup> and Forgiving.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:43:3"
+    },
+    {
+      "word_ar": "تَقْرَبُ وا@",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَقْرَبُ",
+      "ref": "4:43:5"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةَ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "4:43:6"
+    },
+    {
+      "word_ar": "سُكَٰرَىٰ",
+      "transliteration": "",
+      "root": "سكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُكَٰرَىٰ",
+      "ref": "4:43:8"
+    },
+    {
+      "word_ar": "تَعْلَمُ وا@",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "4:43:10"
+    },
+    {
+      "word_ar": "تَقُولُ ونَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:43:12"
+    },
+    {
+      "word_ar": "جُنُبًا",
+      "transliteration": "",
+      "root": "جنب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُنُب",
+      "ref": "4:43:14"
+    },
+    {
+      "word_ar": "عَابِرِى",
+      "transliteration": "",
+      "root": "عبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَابِرِى",
+      "ref": "4:43:16"
+    },
+    {
+      "word_ar": "سَبِيلٌ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:43:17"
+    },
+    {
+      "word_ar": "تَغْتَسِلُ وا@",
+      "transliteration": "",
+      "root": "غسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَغْتَسِلُ",
+      "ref": "4:43:19"
+    },
+    {
+      "word_ar": "كُن تُم",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:43:21"
+    },
+    {
+      "word_ar": "مَّرْضَىٰ^",
+      "transliteration": "",
+      "root": "مرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّرِيض",
+      "ref": "4:43:22"
+    },
+    {
+      "word_ar": "سَفَرٌ",
+      "transliteration": "",
+      "root": "سفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَفَر",
+      "ref": "4:43:25"
+    },
+    {
+      "word_ar": "جَا^اَ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "4:43:27"
+    },
+    {
+      "word_ar": "أَحَدٍ",
+      "transliteration": "",
+      "root": "احد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحَد",
+      "ref": "4:43:28"
+    },
+    {
+      "word_ar": "ٱلْ غَا^ةِطِ",
+      "transliteration": "",
+      "root": "غوط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَا^ةِط",
+      "ref": "4:43:31"
+    },
+    {
+      "word_ar": "لَٰمَسْ تُمُ",
+      "transliteration": "",
+      "root": "لمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَمَسُ",
+      "ref": "4:43:33"
+    },
+    {
+      "word_ar": "ٱل نِّسَا^اَ",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "4:43:34"
+    },
+    {
+      "word_ar": "تَجِدُ وا@",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:43:36"
+    },
+    {
+      "word_ar": "مَا^اً",
+      "transliteration": "",
+      "root": "موه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَا^ا",
+      "ref": "4:43:37"
+    },
+    {
+      "word_ar": "فَ تَيَمَّمُ وا@",
+      "transliteration": "",
+      "root": "يمم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَيَمَّمُ",
+      "ref": "4:43:38"
+    },
+    {
+      "word_ar": "صَعِيدًا",
+      "transliteration": "",
+      "root": "صعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَعِيد",
+      "ref": "4:43:39"
+    },
+    {
+      "word_ar": "طَيِّبًا",
+      "transliteration": "",
+      "root": "طيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيِّب",
+      "ref": "4:43:40"
+    },
+    {
+      "word_ar": "فَ ٱمْسَحُ وا@",
+      "transliteration": "",
+      "root": "مسح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱمْسَحُ",
+      "ref": "4:43:41"
+    },
+    {
+      "word_ar": "بِ وُجُوهِ كُمْ",
+      "transliteration": "",
+      "root": "وجه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجْه",
+      "ref": "4:43:42"
+    },
+    {
+      "word_ar": "وَ أَيْدِي كُمْ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "4:43:43"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:43:45"
+    },
+    {
+      "word_ar": "عَفُوًّا",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفُوّ",
+      "ref": "4:43:47"
+    },
+    {
+      "word_ar": "غَفُورًا",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفُور",
+      "ref": "4:43:48"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:43:1",
+    "4:43:2",
+    "4:43:3",
+    "4:43:4",
+    "4:43:5",
+    "4:43:6",
+    "4:43:7",
+    "4:43:8",
+    "4:43:9",
+    "4:43:10",
+    "4:43:11",
+    "4:43:12",
+    "4:43:13",
+    "4:43:14",
+    "4:43:15",
+    "4:43:16",
+    "4:43:17",
+    "4:43:18",
+    "4:43:19",
+    "4:43:20",
+    "4:43:21",
+    "4:43:22",
+    "4:43:23",
+    "4:43:24",
+    "4:43:25",
+    "4:43:26",
+    "4:43:27",
+    "4:43:28",
+    "4:43:29",
+    "4:43:30",
+    "4:43:31",
+    "4:43:32",
+    "4:43:33",
+    "4:43:34",
+    "4:43:35",
+    "4:43:36",
+    "4:43:37",
+    "4:43:38",
+    "4:43:39",
+    "4:43:40",
+    "4:43:41",
+    "4:43:42",
+    "4:43:43",
+    "4:43:44",
+    "4:43:45",
+    "4:43:46",
+    "4:43:47",
+    "4:43:48"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

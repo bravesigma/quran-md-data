@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:155",
+  "surah_number": 4,
+  "ayah_number": 155,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 103,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "فَبِمَا نَقْضِهِم مِّيثَـٰقَهُمْ وَكُفْرِهِم بِـَٔايَـٰتِ ٱللَّهِ وَقَتْلِهِمُ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ وَقَوْلِهِمْ قُلُوبُنَا غُلْفٌۢ ۚ بَلْ طَبَعَ ٱللَّهُ عَلَيْهَا بِكُفْرِهِمْ فَلَا يُؤْمِنُونَ إِلَّا قَلِيلًا",
+  "translations": {
+    "sahih_international": "And [We cursed them]<sup foot_note=196157>1</sup> for their breaking of the covenant and their disbelief in the signs of Allāh and their killing of the prophets without right and their saying, \"Our hearts are wrapped\" [i.e., sealed against reception]. Rather, Allāh has sealed them because of their disbelief, so they believe not, except for a few.<sup foot_note=196156>2</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نَقْضِ هِم",
+      "transliteration": "",
+      "root": "نقض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَقْض",
+      "ref": "4:155:2"
+    },
+    {
+      "word_ar": "مِّيثَٰقَ هُمْ",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "4:155:3"
+    },
+    {
+      "word_ar": "وَ كُفْرِ هِم",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُفْر",
+      "ref": "4:155:4"
+    },
+    {
+      "word_ar": "بِ _#َايَٰتِ",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "4:155:5"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:155:6"
+    },
+    {
+      "word_ar": "وَ قَتْلِ هِمُ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتْل",
+      "ref": "4:155:7"
+    },
+    {
+      "word_ar": "ٱلْ أَن[بِيَا^اَ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "4:155:8"
+    },
+    {
+      "word_ar": "بِ غَيْرِ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "4:155:9"
+    },
+    {
+      "word_ar": "حَقٌّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "4:155:10"
+    },
+    {
+      "word_ar": "وَ قَوْلِ هِمْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "4:155:11"
+    },
+    {
+      "word_ar": "قُلُوبُ نَا",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "4:155:12"
+    },
+    {
+      "word_ar": "غُلْفٍ[",
+      "transliteration": "",
+      "root": "غلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غُلْف",
+      "ref": "4:155:13"
+    },
+    {
+      "word_ar": "طَبَعَ",
+      "transliteration": "",
+      "root": "طبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَبَعَ",
+      "ref": "4:155:15"
+    },
+    {
+      "word_ar": "يُؤْمِنُ ونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:155:20"
+    },
+    {
+      "word_ar": "قَلِيلًا",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلِيل",
+      "ref": "4:155:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:155:1",
+    "4:155:2",
+    "4:155:3",
+    "4:155:4",
+    "4:155:5",
+    "4:155:6",
+    "4:155:7",
+    "4:155:8",
+    "4:155:9",
+    "4:155:10",
+    "4:155:11",
+    "4:155:12",
+    "4:155:13",
+    "4:155:14",
+    "4:155:15",
+    "4:155:16",
+    "4:155:17",
+    "4:155:18",
+    "4:155:19",
+    "4:155:20",
+    "4:155:21",
+    "4:155:22"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

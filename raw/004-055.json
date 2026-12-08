@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:55",
+  "surah_number": 4,
+  "ayah_number": 55,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 87,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "فَمِنْهُم مَّنْ ءَامَنَ بِهِۦ وَمِنْهُم مَّن صَدَّ عَنْهُ ۚ وَكَفَىٰ بِجَهَنَّمَ سَعِيرًا",
+  "translations": {
+    "sahih_international": "And some among them believed in it,<sup foot_note=196120>1</sup> and some among them were averse to it. And sufficient is Hell as a blaze.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:55:3"
+    },
+    {
+      "word_ar": "صَدَّ",
+      "transliteration": "",
+      "root": "صدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدَّ",
+      "ref": "4:55:7"
+    },
+    {
+      "word_ar": "وَ كَفَىٰ",
+      "transliteration": "",
+      "root": "كفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَىٰ",
+      "ref": "4:55:9"
+    },
+    {
+      "word_ar": "سَعِيرًا",
+      "transliteration": "",
+      "root": "سعر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعِير",
+      "ref": "4:55:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:55:1",
+    "4:55:2",
+    "4:55:3",
+    "4:55:4",
+    "4:55:5",
+    "4:55:6",
+    "4:55:7",
+    "4:55:8",
+    "4:55:9",
+    "4:55:10",
+    "4:55:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

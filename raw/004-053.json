@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:53",
+  "surah_number": 4,
+  "ayah_number": 53,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 87,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "أَمْ لَهُمْ نَصِيبٌ مِّنَ ٱلْمُلْكِ فَإِذًا لَّا يُؤْتُونَ ٱلنَّاسَ نَقِيرًا",
+  "translations": {
+    "sahih_international": "Or have they a share of dominion? Then [if that were so], they would not give the people [even as much as] the speck on a date seed.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نَصِيبٍ",
+      "transliteration": "",
+      "root": "نصب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِيب",
+      "ref": "4:53:3"
+    },
+    {
+      "word_ar": "ٱلْ مُلْكِ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُلْك",
+      "ref": "4:53:5"
+    },
+    {
+      "word_ar": "يُؤْتُ ونَ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:53:8"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:53:9"
+    },
+    {
+      "word_ar": "نَقِيرًا",
+      "transliteration": "",
+      "root": "نقر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَقِير",
+      "ref": "4:53:10"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:53:1",
+    "4:53:2",
+    "4:53:3",
+    "4:53:4",
+    "4:53:5",
+    "4:53:6",
+    "4:53:7",
+    "4:53:8",
+    "4:53:9",
+    "4:53:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

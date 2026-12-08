@@ -1,0 +1,138 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:27",
+  "surah_number": 4,
+  "ayah_number": 27,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 83,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَٱللَّهُ يُرِيدُ أَن يَتُوبَ عَلَيْكُمْ وَيُرِيدُ ٱلَّذِينَ يَتَّبِعُونَ ٱلشَّهَوَٰتِ أَن تَمِيلُوا۟ مَيْلًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "Allāh wants to accept your repentance, but those who follow [their] passions want you to digress [into] a great deviation.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:27:1"
+    },
+    {
+      "word_ar": "يُرِيدُ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "4:27:2"
+    },
+    {
+      "word_ar": "يَتُوبَ",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَابَ",
+      "ref": "4:27:4"
+    },
+    {
+      "word_ar": "يَتَّبِعُ ونَ",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "4:27:8"
+    },
+    {
+      "word_ar": "ٱل شَّهَوَٰتِ",
+      "transliteration": "",
+      "root": "شهو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَّهَوَٰت",
+      "ref": "4:27:9"
+    },
+    {
+      "word_ar": "تَمِيلُ وا@",
+      "transliteration": "",
+      "root": "ميل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَمِيلُ",
+      "ref": "4:27:11"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:27:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:27:1",
+    "4:27:2",
+    "4:27:3",
+    "4:27:4",
+    "4:27:5",
+    "4:27:6",
+    "4:27:7",
+    "4:27:8",
+    "4:27:9",
+    "4:27:10",
+    "4:27:11",
+    "4:27:12",
+    "4:27:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

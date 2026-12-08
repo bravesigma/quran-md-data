@@ -1,0 +1,181 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:93",
+  "surah_number": 4,
+  "ayah_number": 93,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 93,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَمَن يَقْتُلْ مُؤْمِنًا مُّتَعَمِّدًا فَجَزَآؤُهُۥ جَهَنَّمُ خَـٰلِدًا فِيهَا وَغَضِبَ ٱللَّهُ عَلَيْهِ وَلَعَنَهُۥ وَأَعَدَّ لَهُۥ عَذَابًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allāh has become angry with him and has cursed him and has prepared for him a great punishment.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَقْتُلْ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "4:93:2"
+    },
+    {
+      "word_ar": "مُؤْمِنًا",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "4:93:3"
+    },
+    {
+      "word_ar": "مُّتَعَمِّدًا",
+      "transliteration": "",
+      "root": "عمد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّتَعَمِّد",
+      "ref": "4:93:4"
+    },
+    {
+      "word_ar": "فَ جَزَا^ؤُ هُ,",
+      "transliteration": "",
+      "root": "جزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَزَا^ا",
+      "ref": "4:93:5"
+    },
+    {
+      "word_ar": "خَٰلِدًا",
+      "transliteration": "",
+      "root": "خلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰلِد",
+      "ref": "4:93:7"
+    },
+    {
+      "word_ar": "وَ غَضِبَ",
+      "transliteration": "",
+      "root": "غضب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَضِبَ",
+      "ref": "4:93:9"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:93:10"
+    },
+    {
+      "word_ar": "وَ لَعَنَ هُ,",
+      "transliteration": "",
+      "root": "لعن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَعَنَ",
+      "ref": "4:93:12"
+    },
+    {
+      "word_ar": "وَ أَعَدَّ",
+      "transliteration": "",
+      "root": "عدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعَدَّ",
+      "ref": "4:93:13"
+    },
+    {
+      "word_ar": "عَذَابًا",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "4:93:15"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:93:16"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:93:1",
+    "4:93:2",
+    "4:93:3",
+    "4:93:4",
+    "4:93:5",
+    "4:93:6",
+    "4:93:7",
+    "4:93:8",
+    "4:93:9",
+    "4:93:10",
+    "4:93:11",
+    "4:93:12",
+    "4:93:13",
+    "4:93:14",
+    "4:93:15",
+    "4:93:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

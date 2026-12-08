@@ -1,0 +1,148 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:30",
+  "surah_number": 4,
+  "ayah_number": 30,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 83,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَمَن يَفْعَلْ ذَٰلِكَ عُدْوَٰنًا وَظُلْمًا فَسَوْفَ نُصْلِيهِ نَارًا ۚ وَكَانَ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرًا",
+  "translations": {
+    "sahih_international": "And whoever does that in aggression and injustice - then We will drive him into a Fire. And that, for Allāh, is [always] easy.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَفْعَلْ",
+      "transliteration": "",
+      "root": "فعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَعَلَ",
+      "ref": "4:30:2"
+    },
+    {
+      "word_ar": "عُدْوَٰنًا",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عُدْوَٰن",
+      "ref": "4:30:4"
+    },
+    {
+      "word_ar": "وَ ظُلْمًا",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظُلْم",
+      "ref": "4:30:5"
+    },
+    {
+      "word_ar": "نُصْلِي هِ",
+      "transliteration": "",
+      "root": "صلي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُصْلِي",
+      "ref": "4:30:7"
+    },
+    {
+      "word_ar": "نَارًا",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "4:30:8"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:30:9"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:30:12"
+    },
+    {
+      "word_ar": "يَسِيرًا",
+      "transliteration": "",
+      "root": "يسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَسِير",
+      "ref": "4:30:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:30:1",
+    "4:30:2",
+    "4:30:3",
+    "4:30:4",
+    "4:30:5",
+    "4:30:6",
+    "4:30:7",
+    "4:30:8",
+    "4:30:9",
+    "4:30:10",
+    "4:30:11",
+    "4:30:12",
+    "4:30:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

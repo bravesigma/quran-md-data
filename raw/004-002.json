@@ -1,0 +1,171 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:2",
+  "surah_number": 4,
+  "ayah_number": 2,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 77,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَءَاتُوا۟ ٱلْيَتَـٰمَىٰٓ أَمْوَٰلَهُمْ ۖ وَلَا تَتَبَدَّلُوا۟ ٱلْخَبِيثَ بِٱلطَّيِّبِ ۖ وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَهُمْ إِلَىٰٓ أَمْوَٰلِكُمْ ۚ إِنَّهُۥ كَانَ حُوبًا كَبِيرًا",
+  "translations": {
+    "sahih_international": "And give to the orphans their properties and do not substitute the defective [of your own] for the good [of theirs]. And do not consume their properties into your own. Indeed, that is ever a great sin.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ اَاتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:2:1"
+    },
+    {
+      "word_ar": "ٱلْ يَتَٰمَىٰ^",
+      "transliteration": "",
+      "root": "يتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتِيم",
+      "ref": "4:2:2"
+    },
+    {
+      "word_ar": "أَمْوَٰلَ هُمْ",
+      "transliteration": "",
+      "root": "مول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَال",
+      "ref": "4:2:3"
+    },
+    {
+      "word_ar": "تَتَبَدَّلُ وا@",
+      "transliteration": "",
+      "root": "بدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتَبَدَّلِ",
+      "ref": "4:2:5"
+    },
+    {
+      "word_ar": "ٱلْ خَبِيثَ",
+      "transliteration": "",
+      "root": "خبث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِيث",
+      "ref": "4:2:6"
+    },
+    {
+      "word_ar": "بِ ٱل طَّيِّبِ",
+      "transliteration": "",
+      "root": "طيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيِّب",
+      "ref": "4:2:7"
+    },
+    {
+      "word_ar": "تَأْكُلُ و^ا@",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكَلَ",
+      "ref": "4:2:9"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:2:14"
+    },
+    {
+      "word_ar": "حُوبًا",
+      "transliteration": "",
+      "root": "حوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حُوب",
+      "ref": "4:2:15"
+    },
+    {
+      "word_ar": "كَبِيرًا",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَبِير",
+      "ref": "4:2:16"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:2:1",
+    "4:2:2",
+    "4:2:3",
+    "4:2:4",
+    "4:2:5",
+    "4:2:6",
+    "4:2:7",
+    "4:2:8",
+    "4:2:9",
+    "4:2:10",
+    "4:2:11",
+    "4:2:12",
+    "4:2:13",
+    "4:2:14",
+    "4:2:15",
+    "4:2:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

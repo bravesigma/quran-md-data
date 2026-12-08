@@ -1,0 +1,251 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:90",
+  "surah_number": 4,
+  "ayah_number": 90,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 92,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِلَّا ٱلَّذِينَ يَصِلُونَ إِلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَـٰقٌ أَوْ جَآءُوكُمْ حَصِرَتْ صُدُورُهُمْ أَن يُقَـٰتِلُوكُمْ أَوْ يُقَـٰتِلُوا۟ قَوْمَهُمْ ۚ وَلَوْ شَآءَ ٱللَّهُ لَسَلَّطَهُمْ عَلَيْكُمْ فَلَقَـٰتَلُوكُمْ ۚ فَإِنِ ٱعْتَزَلُوكُمْ فَلَمْ يُقَـٰتِلُوكُمْ وَأَلْقَوْا۟ إِلَيْكُمُ ٱلسَّلَمَ فَمَا جَعَلَ ٱللَّهُ لَكُمْ عَلَيْهِمْ سَبِيلًا",
+  "translations": {
+    "sahih_international": "Except for those who take refuge with a people between yourselves and whom is a treaty or those who come to you, their hearts strained at [the prospect of] fighting you or fighting their own people. And if Allāh had willed, He could have given them power over you, and they would have fought you. So if they remove themselves from you and do not fight you and offer you peace, then Allāh has not made for you a cause [for fighting] against them.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَصِلُ ونَ",
+      "transliteration": "",
+      "root": "وصل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَصِلُ",
+      "ref": "4:90:3"
+    },
+    {
+      "word_ar": "قَوْمٌ]",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "4:90:5"
+    },
+    {
+      "word_ar": "بَيْنَ كُمْ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:90:6"
+    },
+    {
+      "word_ar": "مِّيثَٰقٍ",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "4:90:8"
+    },
+    {
+      "word_ar": "جَا^اُ و كُمْ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "4:90:10"
+    },
+    {
+      "word_ar": "حَصِرَتْ",
+      "transliteration": "",
+      "root": "حصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَصِرَتْ",
+      "ref": "4:90:11"
+    },
+    {
+      "word_ar": "صُدُورُ هُمْ",
+      "transliteration": "",
+      "root": "صدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدْر",
+      "ref": "4:90:12"
+    },
+    {
+      "word_ar": "يُقَٰتِلُ و كُمْ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "4:90:14"
+    },
+    {
+      "word_ar": "شَا^اَ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "4:90:19"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:90:20"
+    },
+    {
+      "word_ar": "لَ سَلَّطَ هُمْ",
+      "transliteration": "",
+      "root": "سلط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَّطَ",
+      "ref": "4:90:21"
+    },
+    {
+      "word_ar": "ٱعْتَزَلُ و كُمْ",
+      "transliteration": "",
+      "root": "عزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱعْتَزَلَ",
+      "ref": "4:90:25"
+    },
+    {
+      "word_ar": "وَ أَلْقَ وْا@",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْقَىٰ^",
+      "ref": "4:90:28"
+    },
+    {
+      "word_ar": "ٱل سَّلَمَ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَم",
+      "ref": "4:90:30"
+    },
+    {
+      "word_ar": "جَعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "4:90:32"
+    },
+    {
+      "word_ar": "سَبِيلًا",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:90:36"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:90:1",
+    "4:90:2",
+    "4:90:3",
+    "4:90:4",
+    "4:90:5",
+    "4:90:6",
+    "4:90:7",
+    "4:90:8",
+    "4:90:9",
+    "4:90:10",
+    "4:90:11",
+    "4:90:12",
+    "4:90:13",
+    "4:90:14",
+    "4:90:15",
+    "4:90:16",
+    "4:90:17",
+    "4:90:18",
+    "4:90:19",
+    "4:90:20",
+    "4:90:21",
+    "4:90:22",
+    "4:90:23",
+    "4:90:24",
+    "4:90:25",
+    "4:90:26",
+    "4:90:27",
+    "4:90:28",
+    "4:90:29",
+    "4:90:30",
+    "4:90:31",
+    "4:90:32",
+    "4:90:33",
+    "4:90:34",
+    "4:90:35",
+    "4:90:36"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:76",
+  "surah_number": 4,
+  "ayah_number": 76,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 90,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "ٱلَّذِينَ ءَامَنُوا۟ يُقَـٰتِلُونَ فِى سَبِيلِ ٱللَّهِ ۖ وَٱلَّذِينَ كَفَرُوا۟ يُقَـٰتِلُونَ فِى سَبِيلِ ٱلطَّـٰغُوتِ فَقَـٰتِلُوٓا۟ أَوْلِيَآءَ ٱلشَّيْطَـٰنِ ۖ إِنَّ كَيْدَ ٱلشَّيْطَـٰنِ كَانَ ضَعِيفًا",
+  "translations": {
+    "sahih_international": "Those who believe fight in the cause of Allāh, and those who disbelieve fight in the cause of ṭāghūt.<sup foot_note=196124>1</sup> So fight against the allies of Satan. Indeed, the plot of Satan has ever been weak.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:76:2"
+    },
+    {
+      "word_ar": "يُقَٰتِلُ ونَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "4:76:3"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:76:5"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:76:6"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:76:8"
+    },
+    {
+      "word_ar": "ٱل طَّٰغُوتِ",
+      "transliteration": "",
+      "root": "طغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَّٰغُوت",
+      "ref": "4:76:12"
+    },
+    {
+      "word_ar": "أَوْلِيَا^اَ",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "4:76:14"
+    },
+    {
+      "word_ar": "ٱل شَّيْطَٰنِ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "4:76:15"
+    },
+    {
+      "word_ar": "كَيْدَ",
+      "transliteration": "",
+      "root": "كيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَيْد",
+      "ref": "4:76:17"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:76:19"
+    },
+    {
+      "word_ar": "ضَعِيفًا",
+      "transliteration": "",
+      "root": "ضعف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَعِيف",
+      "ref": "4:76:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:76:1",
+    "4:76:2",
+    "4:76:3",
+    "4:76:4",
+    "4:76:5",
+    "4:76:6",
+    "4:76:7",
+    "4:76:8",
+    "4:76:9",
+    "4:76:10",
+    "4:76:11",
+    "4:76:12",
+    "4:76:13",
+    "4:76:14",
+    "4:76:15",
+    "4:76:16",
+    "4:76:17",
+    "4:76:18",
+    "4:76:19",
+    "4:76:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:36",
+  "surah_number": 4,
+  "ayah_number": 36,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 84,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَـٰنًا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَـٰمَىٰ وَٱلْمَسَـٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَـٰنُكُمْ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًا فَخُورًا",
+  "translations": {
+    "sahih_international": "Worship Allāh and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor, the neighbor farther away, the companion at your side,<sup foot_note=196112>1</sup> the traveler, and those whom your right hands possess. Indeed, Allāh does not like those who are self-deluding and boastful,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ ٱعْبُدُ وا@",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "4:36:1"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:36:2"
+    },
+    {
+      "word_ar": "تُشْرِكُ وا@",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْرَكَ",
+      "ref": "4:36:4"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "4:36:6"
+    },
+    {
+      "word_ar": "وَ بِ ٱلْ وَٰلِدَيْنِ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَالِد",
+      "ref": "4:36:7"
+    },
+    {
+      "word_ar": "إِحْسَٰنًا",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِحْسَٰن",
+      "ref": "4:36:8"
+    },
+    {
+      "word_ar": "ٱلْ قُرْبَىٰ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُرْبَىٰ",
+      "ref": "4:36:10"
+    },
+    {
+      "word_ar": "وَ ٱلْ يَتَٰمَىٰ",
+      "transliteration": "",
+      "root": "يتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتِيم",
+      "ref": "4:36:11"
+    },
+    {
+      "word_ar": "وَ ٱلْ مَسَٰكِينِ",
+      "transliteration": "",
+      "root": "سكن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِسْكِين",
+      "ref": "4:36:12"
+    },
+    {
+      "word_ar": "وَ ٱلْ جَارِ",
+      "transliteration": "",
+      "root": "جور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَار",
+      "ref": "4:36:13"
+    },
+    {
+      "word_ar": "ٱلْ جُنُبِ",
+      "transliteration": "",
+      "root": "جنب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُنُب",
+      "ref": "4:36:17"
+    },
+    {
+      "word_ar": "وَ ٱل صَّاحِبِ",
+      "transliteration": "",
+      "root": "صحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَاحِب",
+      "ref": "4:36:18"
+    },
+    {
+      "word_ar": "وَ ٱبْنِ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْن",
+      "ref": "4:36:20"
+    },
+    {
+      "word_ar": "ٱل سَّبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:36:21"
+    },
+    {
+      "word_ar": "مَلَكَتْ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَكَتْ",
+      "ref": "4:36:23"
+    },
+    {
+      "word_ar": "أَيْمَٰنُ كُمْ",
+      "transliteration": "",
+      "root": "يمن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَمِين",
+      "ref": "4:36:24"
+    },
+    {
+      "word_ar": "يُحِبُّ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "4:36:28"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:36:30"
+    },
+    {
+      "word_ar": "مُخْتَالًا",
+      "transliteration": "",
+      "root": "خيل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُخْتَال",
+      "ref": "4:36:31"
+    },
+    {
+      "word_ar": "فَخُورًا",
+      "transliteration": "",
+      "root": "فخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَخُور",
+      "ref": "4:36:32"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:36:1",
+    "4:36:2",
+    "4:36:3",
+    "4:36:4",
+    "4:36:5",
+    "4:36:6",
+    "4:36:7",
+    "4:36:8",
+    "4:36:9",
+    "4:36:10",
+    "4:36:11",
+    "4:36:12",
+    "4:36:13",
+    "4:36:14",
+    "4:36:15",
+    "4:36:16",
+    "4:36:17",
+    "4:36:18",
+    "4:36:19",
+    "4:36:20",
+    "4:36:21",
+    "4:36:22",
+    "4:36:23",
+    "4:36:24",
+    "4:36:25",
+    "4:36:26",
+    "4:36:27",
+    "4:36:28",
+    "4:36:29",
+    "4:36:30",
+    "4:36:31",
+    "4:36:32"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

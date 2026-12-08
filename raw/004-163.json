@@ -1,0 +1,140 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:163",
+  "surah_number": 4,
+  "ayah_number": 163,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 104,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍ وَٱلنَّبِيِّـۧنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَـٰرُونَ وَسُلَيْمَـٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًا",
+  "translations": {
+    "sahih_international": "Indeed, We have revealed to you, [O Muḥammad], as We revealed to Noah and the prophets after him. And We revealed to Abraham, Ishmael, Isaac, Jacob, the Descendants,<sup foot_note=196161>1</sup> Jesus, Job, Jonah, Aaron, and Solomon, and to David We gave the book [of Psalms].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَوْحَيْ نَا^",
+      "transliteration": "",
+      "root": "وحي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوْحَىٰ^",
+      "ref": "4:163:2"
+    },
+    {
+      "word_ar": "وَ ٱل نَّبِيِّ.نَ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "4:163:8"
+    },
+    {
+      "word_ar": "بَعْدِ هِ.",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "4:163:10"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَسْبَاطِ",
+      "transliteration": "",
+      "root": "سبط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسْبَاط",
+      "ref": "4:163:17"
+    },
+    {
+      "word_ar": "وَ اَاتَيْ نَا",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:163:23"
+    },
+    {
+      "word_ar": "زَبُورًا",
+      "transliteration": "",
+      "root": "زبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَبُور",
+      "ref": "4:163:25"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:163:1",
+    "4:163:2",
+    "4:163:3",
+    "4:163:4",
+    "4:163:5",
+    "4:163:6",
+    "4:163:7",
+    "4:163:8",
+    "4:163:9",
+    "4:163:10",
+    "4:163:11",
+    "4:163:12",
+    "4:163:13",
+    "4:163:14",
+    "4:163:15",
+    "4:163:16",
+    "4:163:17",
+    "4:163:18",
+    "4:163:19",
+    "4:163:20",
+    "4:163:21",
+    "4:163:22",
+    "4:163:23",
+    "4:163:24",
+    "4:163:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

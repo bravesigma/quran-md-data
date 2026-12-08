@@ -1,0 +1,297 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:91",
+  "surah_number": 4,
+  "ayah_number": 91,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 92,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "سَتَجِدُونَ ءَاخَرِينَ يُرِيدُونَ أَن يَأْمَنُوكُمْ وَيَأْمَنُوا۟ قَوْمَهُمْ كُلَّ مَا رُدُّوٓا۟ إِلَى ٱلْفِتْنَةِ أُرْكِسُوا۟ فِيهَا ۚ فَإِن لَّمْ يَعْتَزِلُوكُمْ وَيُلْقُوٓا۟ إِلَيْكُمُ ٱلسَّلَمَ وَيَكُفُّوٓا۟ أَيْدِيَهُمْ فَخُذُوهُمْ وَٱقْتُلُوهُمْ حَيْثُ ثَقِفْتُمُوهُمْ ۚ وَأُو۟لَـٰٓئِكُمْ جَعَلْنَا لَكُمْ عَلَيْهِمْ سُلْطَـٰنًا مُّبِينًا",
+  "translations": {
+    "sahih_international": "You will find others who wish to obtain security from you and [to] obtain security from their people. Every time they are returned to [the influence of] disbelief, they fall back into it. So if they do not withdraw from you or offer you peace or restrain their hands, then seize them and kill them wherever you overtake them. And those - We have made for you against them a clear authorization.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "سَ تَجِدُ ونَ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:91:1"
+    },
+    {
+      "word_ar": "اَاخَرِينَ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خَر",
+      "ref": "4:91:2"
+    },
+    {
+      "word_ar": "يُرِيدُ ونَ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "4:91:3"
+    },
+    {
+      "word_ar": "يَأْمَنُ و كُمْ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمِنَ",
+      "ref": "4:91:5"
+    },
+    {
+      "word_ar": "قَوْمَ هُمْ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "4:91:7"
+    },
+    {
+      "word_ar": "كُلَّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "4:91:8"
+    },
+    {
+      "word_ar": "رُدُّ و^ا@",
+      "transliteration": "",
+      "root": "ردد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَدَّ",
+      "ref": "4:91:10"
+    },
+    {
+      "word_ar": "ٱلْ فِتْنَةِ",
+      "transliteration": "",
+      "root": "فتن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فِتْنَة",
+      "ref": "4:91:12"
+    },
+    {
+      "word_ar": "أُرْكِسُ وا@",
+      "transliteration": "",
+      "root": "ركس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْكَسَ",
+      "ref": "4:91:13"
+    },
+    {
+      "word_ar": "يَعْتَزِلُ و كُمْ",
+      "transliteration": "",
+      "root": "عزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱعْتَزَلَ",
+      "ref": "4:91:17"
+    },
+    {
+      "word_ar": "وَ يُلْقُ و^ا@",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْقَىٰ^",
+      "ref": "4:91:18"
+    },
+    {
+      "word_ar": "ٱل سَّلَمَ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَم",
+      "ref": "4:91:20"
+    },
+    {
+      "word_ar": "وَ يَكُفُّ و^ا@",
+      "transliteration": "",
+      "root": "كفف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَّ",
+      "ref": "4:91:21"
+    },
+    {
+      "word_ar": "أَيْدِيَ هُمْ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "4:91:22"
+    },
+    {
+      "word_ar": "فَ خُذُ و هُمْ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "4:91:23"
+    },
+    {
+      "word_ar": "وَ ٱقْتُلُ و هُمْ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "4:91:24"
+    },
+    {
+      "word_ar": "حَيْثُ",
+      "transliteration": "",
+      "root": "حيث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَيْث",
+      "ref": "4:91:25"
+    },
+    {
+      "word_ar": "ثَقِفْ تُمُو هُمْ",
+      "transliteration": "",
+      "root": "ثقف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثُقِفُ",
+      "ref": "4:91:26"
+    },
+    {
+      "word_ar": "جَعَلْ نَا",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "4:91:28"
+    },
+    {
+      "word_ar": "سُلْطَٰنًا",
+      "transliteration": "",
+      "root": "سلط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُلْطَٰن",
+      "ref": "4:91:31"
+    },
+    {
+      "word_ar": "مُّبِينًا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "4:91:32"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:91:1",
+    "4:91:2",
+    "4:91:3",
+    "4:91:4",
+    "4:91:5",
+    "4:91:6",
+    "4:91:7",
+    "4:91:8",
+    "4:91:9",
+    "4:91:10",
+    "4:91:11",
+    "4:91:12",
+    "4:91:13",
+    "4:91:14",
+    "4:91:15",
+    "4:91:16",
+    "4:91:17",
+    "4:91:18",
+    "4:91:19",
+    "4:91:20",
+    "4:91:21",
+    "4:91:22",
+    "4:91:23",
+    "4:91:24",
+    "4:91:25",
+    "4:91:26",
+    "4:91:27",
+    "4:91:28",
+    "4:91:29",
+    "4:91:30",
+    "4:91:31",
+    "4:91:32"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

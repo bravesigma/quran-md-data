@@ -1,0 +1,173 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:54",
+  "surah_number": 4,
+  "ayah_number": 54,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 87,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "أَمْ يَحْسُدُونَ ٱلنَّاسَ عَلَىٰ مَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ ۖ فَقَدْ ءَاتَيْنَآ ءَالَ إِبْرَٰهِيمَ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَءَاتَيْنَـٰهُم مُّلْكًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "Or do they envy people for what Allāh has given them of His bounty? But We had already given the family of Abraham the Scripture and wisdom<sup foot_note=196119>1</sup> and conferred upon them a great kingdom.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَحْسُدُ ونَ",
+      "transliteration": "",
+      "root": "حسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسَدَ",
+      "ref": "4:54:2"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:54:3"
+    },
+    {
+      "word_ar": "اَاتَىٰ هُمُ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:54:6"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:54:7"
+    },
+    {
+      "word_ar": "فَضْلِ هِ.",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "4:54:9"
+    },
+    {
+      "word_ar": "اَالَ",
+      "transliteration": "",
+      "root": "اول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَال",
+      "ref": "4:54:12"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبَ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:54:14"
+    },
+    {
+      "word_ar": "وَ ٱلْ حِكْمَةَ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِكْمَة",
+      "ref": "4:54:15"
+    },
+    {
+      "word_ar": "مُّلْكًا",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُلْك",
+      "ref": "4:54:17"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:54:18"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:54:1",
+    "4:54:2",
+    "4:54:3",
+    "4:54:4",
+    "4:54:5",
+    "4:54:6",
+    "4:54:7",
+    "4:54:8",
+    "4:54:9",
+    "4:54:10",
+    "4:54:11",
+    "4:54:12",
+    "4:54:13",
+    "4:54:14",
+    "4:54:15",
+    "4:54:16",
+    "4:54:17",
+    "4:54:18"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

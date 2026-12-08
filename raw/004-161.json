@@ -1,0 +1,179 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:161",
+  "surah_number": 4,
+  "ayah_number": 161,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 103,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَأَخْذِهِمُ ٱلرِّبَوٰا۟ وَقَدْ نُهُوا۟ عَنْهُ وَأَكْلِهِمْ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَـٰطِلِ ۚ وَأَعْتَدْنَا لِلْكَـٰفِرِينَ مِنْهُمْ عَذَابًا أَلِيمًا",
+  "translations": {
+    "sahih_international": "And [for] their taking of usury while they had been forbidden from it, and their consuming of the people's wealth unjustly. And We have prepared for the disbelievers among them a painful punishment.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ أَخْذِ هِمُ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْذ",
+      "ref": "4:161:1"
+    },
+    {
+      "word_ar": "ٱل رِّبَوٰا@",
+      "transliteration": "",
+      "root": "ربو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِّبَوٰا",
+      "ref": "4:161:2"
+    },
+    {
+      "word_ar": "نُهُ وا@",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَىٰ",
+      "ref": "4:161:4"
+    },
+    {
+      "word_ar": "وَ أَكْلِ هِمْ",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْل",
+      "ref": "4:161:6"
+    },
+    {
+      "word_ar": "أَمْوَٰلَ",
+      "transliteration": "",
+      "root": "مول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَال",
+      "ref": "4:161:7"
+    },
+    {
+      "word_ar": "ٱل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:161:8"
+    },
+    {
+      "word_ar": "بِ ٱلْ بَٰطِلِ",
+      "transliteration": "",
+      "root": "بطل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَٰطِل",
+      "ref": "4:161:9"
+    },
+    {
+      "word_ar": "وَ أَعْتَدْ نَا",
+      "transliteration": "",
+      "root": "عتد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْتَدَتْ",
+      "ref": "4:161:10"
+    },
+    {
+      "word_ar": "لِ لْ كَٰفِرِينَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰفِرُون",
+      "ref": "4:161:11"
+    },
+    {
+      "word_ar": "عَذَابًا",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "4:161:13"
+    },
+    {
+      "word_ar": "أَلِيمًا",
+      "transliteration": "",
+      "root": "الم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلِيم",
+      "ref": "4:161:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:161:1",
+    "4:161:2",
+    "4:161:3",
+    "4:161:4",
+    "4:161:5",
+    "4:161:6",
+    "4:161:7",
+    "4:161:8",
+    "4:161:9",
+    "4:161:10",
+    "4:161:11",
+    "4:161:12",
+    "4:161:13",
+    "4:161:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:88",
+  "surah_number": 4,
+  "ayah_number": 88,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 92,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ فَمَا لَكُمْ فِى ٱلْمُنَـٰفِقِينَ فِئَتَيْنِ وَٱللَّهُ أَرْكَسَهُم بِمَا كَسَبُوٓا۟ ۚ أَتُرِيدُونَ أَن تَهْدُوا۟ مَنْ أَضَلَّ ٱللَّهُ ۖ وَمَن يُضْلِلِ ٱللَّهُ فَلَن تَجِدَ لَهُۥ سَبِيلًا",
+  "translations": {
+    "sahih_international": "What is [the matter] with you [that you are] two groups concerning the hypocrites,<sup foot_note=196134>1</sup> while Allāh has made them fall back [into error and disbelief] for what they earned.<sup foot_note=196133>2</sup> Do you wish to guide those whom Allāh has sent astray? And he whom Allāh sends astray - never will you find for him a way [of guidance].<sup foot_note=196132>3</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱلْ مُنَٰفِقِينَ",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُنَٰفِقُون",
+      "ref": "4:88:4"
+    },
+    {
+      "word_ar": "فِةَتَيْنِ",
+      "transliteration": "",
+      "root": "فاي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فِةَة",
+      "ref": "4:88:5"
+    },
+    {
+      "word_ar": "وَ ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:88:6"
+    },
+    {
+      "word_ar": "أَرْكَسَ هُم",
+      "transliteration": "",
+      "root": "ركس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْكَسَ",
+      "ref": "4:88:7"
+    },
+    {
+      "word_ar": "كَسَبُ و^ا@",
+      "transliteration": "",
+      "root": "كسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَسَبَ",
+      "ref": "4:88:9"
+    },
+    {
+      "word_ar": "أَ تُرِيدُ ونَ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "4:88:10"
+    },
+    {
+      "word_ar": "تَهْدُ وا@",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "4:88:12"
+    },
+    {
+      "word_ar": "أَضَلَّ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَلَّ",
+      "ref": "4:88:14"
+    },
+    {
+      "word_ar": "تَجِدَ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:88:20"
+    },
+    {
+      "word_ar": "سَبِيلًا",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:88:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:88:1",
+    "4:88:2",
+    "4:88:3",
+    "4:88:4",
+    "4:88:5",
+    "4:88:6",
+    "4:88:7",
+    "4:88:8",
+    "4:88:9",
+    "4:88:10",
+    "4:88:11",
+    "4:88:12",
+    "4:88:13",
+    "4:88:14",
+    "4:88:15",
+    "4:88:16",
+    "4:88:17",
+    "4:88:18",
+    "4:88:19",
+    "4:88:20",
+    "4:88:21",
+    "4:88:22"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:65",
+  "surah_number": 4,
+  "ayah_number": 65,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 88,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "فَلَا وَرَبِّكَ لَا يُؤْمِنُونَ حَتَّىٰ يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ ثُمَّ لَا يَجِدُوا۟ فِىٓ أَنفُسِهِمْ حَرَجًا مِّمَّا قَضَيْتَ وَيُسَلِّمُوا۟ تَسْلِيمًا",
+  "translations": {
+    "sahih_international": "But no, by your Lord, they will not [truly] believe until they make you, [O Muḥammad], judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in [full, willing] submission.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ رَبِّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "4:65:2"
+    },
+    {
+      "word_ar": "يُؤْمِنُ ونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:65:4"
+    },
+    {
+      "word_ar": "يُحَكِّمُ و كَ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُحَكِّمُ",
+      "ref": "4:65:6"
+    },
+    {
+      "word_ar": "شَجَرَ",
+      "transliteration": "",
+      "root": "شجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَجَرَ",
+      "ref": "4:65:8"
+    },
+    {
+      "word_ar": "بَيْنَ هُمْ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:65:9"
+    },
+    {
+      "word_ar": "يَجِدُ وا@",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:65:12"
+    },
+    {
+      "word_ar": "أَنفُسِ هِمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:65:14"
+    },
+    {
+      "word_ar": "حَرَجًا",
+      "transliteration": "",
+      "root": "حرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرَج",
+      "ref": "4:65:15"
+    },
+    {
+      "word_ar": "قَضَيْ تَ",
+      "transliteration": "",
+      "root": "قضي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَضَىٰ^",
+      "ref": "4:65:17"
+    },
+    {
+      "word_ar": "وَ يُسَلِّمُ وا@",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَّمَ",
+      "ref": "4:65:18"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:65:1",
+    "4:65:2",
+    "4:65:3",
+    "4:65:4",
+    "4:65:5",
+    "4:65:6",
+    "4:65:7",
+    "4:65:8",
+    "4:65:9",
+    "4:65:10",
+    "4:65:11",
+    "4:65:12",
+    "4:65:13",
+    "4:65:14",
+    "4:65:15",
+    "4:65:16",
+    "4:65:17",
+    "4:65:18",
+    "4:65:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:131",
+  "surah_number": 4,
+  "ayah_number": 131,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 99,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَلَقَدْ وَصَّيْنَا ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ مِن قَبْلِكُمْ وَإِيَّاكُمْ أَنِ ٱتَّقُوا۟ ٱللَّهَ ۚ وَإِن تَكْفُرُوا۟ فَإِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَكَانَ ٱللَّهُ غَنِيًّا حَمِيدًا",
+  "translations": {
+    "sahih_international": "And to Allāh belongs whatever is in the heavens and whatever is on the earth. And We have instructed those who were given the Scripture before you and yourselves to fear Allāh. But if you disbelieve - then to Allāh belongs whatever is in the heavens and whatever is on the earth. And ever is Allāh Free of need and Praiseworthy.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ لِ لَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:131:1"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "4:131:4"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "4:131:7"
+    },
+    {
+      "word_ar": "وَصَّيْ نَا",
+      "transliteration": "",
+      "root": "وصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَصَّىٰ",
+      "ref": "4:131:9"
+    },
+    {
+      "word_ar": "أُوتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:131:11"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبَ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:131:12"
+    },
+    {
+      "word_ar": "قَبْلِ كُمْ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "4:131:14"
+    },
+    {
+      "word_ar": "ٱتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "4:131:17"
+    },
+    {
+      "word_ar": "تَكْفُرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:131:20"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:131:29"
+    },
+    {
+      "word_ar": "غَنِيًّا",
+      "transliteration": "",
+      "root": "غني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَنِىّ",
+      "ref": "4:131:31"
+    },
+    {
+      "word_ar": "حَمِيدًا",
+      "transliteration": "",
+      "root": "حمد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَمِيد",
+      "ref": "4:131:32"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:131:1",
+    "4:131:2",
+    "4:131:3",
+    "4:131:4",
+    "4:131:5",
+    "4:131:6",
+    "4:131:7",
+    "4:131:8",
+    "4:131:9",
+    "4:131:10",
+    "4:131:11",
+    "4:131:12",
+    "4:131:13",
+    "4:131:14",
+    "4:131:15",
+    "4:131:16",
+    "4:131:17",
+    "4:131:18",
+    "4:131:19",
+    "4:131:20",
+    "4:131:21",
+    "4:131:22",
+    "4:131:23",
+    "4:131:24",
+    "4:131:25",
+    "4:131:26",
+    "4:131:27",
+    "4:131:28",
+    "4:131:29",
+    "4:131:30",
+    "4:131:31",
+    "4:131:32"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

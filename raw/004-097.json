@@ -1,0 +1,222 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:97",
+  "surah_number": 4,
+  "ayah_number": 97,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 94,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّ ٱلَّذِينَ تَوَفَّىٰهُمُ ٱلْمَلَـٰٓئِكَةُ ظَالِمِىٓ أَنفُسِهِمْ قَالُوا۟ فِيمَ كُنتُمْ ۖ قَالُوا۟ كُنَّا مُسْتَضْعَفِينَ فِى ٱلْأَرْضِ ۚ قَالُوٓا۟ أَلَمْ تَكُنْ أَرْضُ ٱللَّهِ وَٰسِعَةً فَتُهَاجِرُوا۟ فِيهَا ۚ فَأُو۟لَـٰٓئِكَ مَأْوَىٰهُمْ جَهَنَّمُ ۖ وَسَآءَتْ مَصِيرًا",
+  "translations": {
+    "sahih_international": "Indeed, those whom the angels take [in death] while wronging themselves<sup foot_note=196138>1</sup> - [the angels] will say, \"In what [condition] were you?\" They will say, \"We were oppressed in the land.\" They [the angels] will say, \"Was not the earth of Allāh spacious [enough] for you to emigrate therein?\" For those, their refuge is Hell - and evil it is as a destination.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَوَفَّىٰ هُمُ",
+      "transliteration": "",
+      "root": "وفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَفَّىٰ",
+      "ref": "4:97:3"
+    },
+    {
+      "word_ar": "ٱلْ مَلَٰ^ةِكَةُ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَك",
+      "ref": "4:97:4"
+    },
+    {
+      "word_ar": "ظَالِمِى^",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِمِى^",
+      "ref": "4:97:5"
+    },
+    {
+      "word_ar": "أَنفُسِ هِمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:97:6"
+    },
+    {
+      "word_ar": "قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:97:7"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:97:9"
+    },
+    {
+      "word_ar": "مُسْتَضْعَفِينَ",
+      "transliteration": "",
+      "root": "ضعف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسْتَضْعَفُون",
+      "ref": "4:97:12"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "4:97:14"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:97:19"
+    },
+    {
+      "word_ar": "وَٰسِعَةً",
+      "transliteration": "",
+      "root": "وسع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰسِعَة",
+      "ref": "4:97:20"
+    },
+    {
+      "word_ar": "فَ تُهَاجِرُ وا@",
+      "transliteration": "",
+      "root": "هجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَاجَرَ",
+      "ref": "4:97:21"
+    },
+    {
+      "word_ar": "مَأْوَىٰ هُمْ",
+      "transliteration": "",
+      "root": "اوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَأْوَىٰ",
+      "ref": "4:97:24"
+    },
+    {
+      "word_ar": "وَ سَا^اَتْ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَا^اَ",
+      "ref": "4:97:26"
+    },
+    {
+      "word_ar": "مَصِيرًا",
+      "transliteration": "",
+      "root": "صير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَصِير",
+      "ref": "4:97:27"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:97:1",
+    "4:97:2",
+    "4:97:3",
+    "4:97:4",
+    "4:97:5",
+    "4:97:6",
+    "4:97:7",
+    "4:97:8",
+    "4:97:9",
+    "4:97:10",
+    "4:97:11",
+    "4:97:12",
+    "4:97:13",
+    "4:97:14",
+    "4:97:15",
+    "4:97:16",
+    "4:97:17",
+    "4:97:18",
+    "4:97:19",
+    "4:97:20",
+    "4:97:21",
+    "4:97:22",
+    "4:97:23",
+    "4:97:24",
+    "4:97:25",
+    "4:97:26",
+    "4:97:27"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

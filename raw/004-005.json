@@ -1,0 +1,171 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:5",
+  "surah_number": 4,
+  "ayah_number": 5,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 77,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَلَا تُؤْتُوا۟ ٱلسُّفَهَآءَ أَمْوَٰلَكُمُ ٱلَّتِى جَعَلَ ٱللَّهُ لَكُمْ قِيَـٰمًا وَٱرْزُقُوهُمْ فِيهَا وَٱكْسُوهُمْ وَقُولُوا۟ لَهُمْ قَوْلًا مَّعْرُوفًا",
+  "translations": {
+    "sahih_international": "And do not give the weak-minded your property,<sup foot_note=196089>1</sup> which Allāh has made a means of sustenance for you, but provide for them with it and clothe them and speak to them words of appropriate kindness.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تُؤْتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:5:2"
+    },
+    {
+      "word_ar": "ٱل سُّفَهَا^اَ",
+      "transliteration": "",
+      "root": "سفه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَفِيه",
+      "ref": "4:5:3"
+    },
+    {
+      "word_ar": "أَمْوَٰلَ كُمُ",
+      "transliteration": "",
+      "root": "مول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَال",
+      "ref": "4:5:4"
+    },
+    {
+      "word_ar": "جَعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "4:5:6"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:5:7"
+    },
+    {
+      "word_ar": "قِيَٰمًا",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَا^ةِم",
+      "ref": "4:5:9"
+    },
+    {
+      "word_ar": "وَ ٱرْزُقُ و هُمْ",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَزَقَ",
+      "ref": "4:5:10"
+    },
+    {
+      "word_ar": "وَ ٱكْسُ و هُمْ",
+      "transliteration": "",
+      "root": "كسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَسَوْ",
+      "ref": "4:5:12"
+    },
+    {
+      "word_ar": "وَ قُولُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:5:13"
+    },
+    {
+      "word_ar": "مَّعْرُوفًا",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّعْرُوف",
+      "ref": "4:5:16"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:5:1",
+    "4:5:2",
+    "4:5:3",
+    "4:5:4",
+    "4:5:5",
+    "4:5:6",
+    "4:5:7",
+    "4:5:8",
+    "4:5:9",
+    "4:5:10",
+    "4:5:11",
+    "4:5:12",
+    "4:5:13",
+    "4:5:14",
+    "4:5:15",
+    "4:5:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

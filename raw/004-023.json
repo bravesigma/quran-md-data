@@ -1,0 +1,319 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:23",
+  "surah_number": 4,
+  "ayah_number": 23,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 81,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "حُرِّمَتْ عَلَيْكُمْ أُمَّهَـٰتُكُمْ وَبَنَاتُكُمْ وَأَخَوَٰتُكُمْ وَعَمَّـٰتُكُمْ وَخَـٰلَـٰتُكُمْ وَبَنَاتُ ٱلْأَخِ وَبَنَاتُ ٱلْأُخْتِ وَأُمَّهَـٰتُكُمُ ٱلَّـٰتِىٓ أَرْضَعْنَكُمْ وَأَخَوَٰتُكُم مِّنَ ٱلرَّضَـٰعَةِ وَأُمَّهَـٰتُ نِسَآئِكُمْ وَرَبَـٰٓئِبُكُمُ ٱلَّـٰتِى فِى حُجُورِكُم مِّن نِّسَآئِكُمُ ٱلَّـٰتِى دَخَلْتُم بِهِنَّ فَإِن لَّمْ تَكُونُوا۟ دَخَلْتُم بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَـٰٓئِلُ أَبْنَآئِكُمُ ٱلَّذِينَ مِنْ أَصْلَـٰبِكُمْ وَأَن تَجْمَعُوا۟ بَيْنَ ٱلْأُخْتَيْنِ إِلَّا مَا قَدْ سَلَفَ ۗ إِنَّ ٱللَّهَ كَانَ غَفُورًا رَّحِيمًا",
+  "translations": {
+    "sahih_international": "Prohibited to you [for marriage] are your mothers, your daughters, your sisters, your father's sisters, your mother's sisters, your brother's daughters, your sister's daughters, your [milk] mothers who nursed you, your sisters through nursing, your wives' mothers, and your step-daughters under your guardianship [born] of your wives unto whom you have gone in. But if you have not gone in unto them, there is no sin upon you. And [also prohibited are] the wives of your sons who are from your [own] loins, and that you take [in marriage] two sisters simultaneously, except for what has already occurred.<sup foot_note=196102>1</sup> Indeed, Allāh is ever Forgiving and Merciful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "حُرِّمَتْ",
+      "transliteration": "",
+      "root": "حرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرَّمَ",
+      "ref": "4:23:1"
+    },
+    {
+      "word_ar": "أُمَّهَٰتُ كُمْ",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُمّ",
+      "ref": "4:23:3"
+    },
+    {
+      "word_ar": "وَ بَنَاتُ كُمْ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَنَات",
+      "ref": "4:23:4"
+    },
+    {
+      "word_ar": "وَ أَخَوَٰتُ كُمْ",
+      "transliteration": "",
+      "root": "اخو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُخْت",
+      "ref": "4:23:5"
+    },
+    {
+      "word_ar": "وَ عَمَّٰتُ كُمْ",
+      "transliteration": "",
+      "root": "عمم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمَّٰت",
+      "ref": "4:23:6"
+    },
+    {
+      "word_ar": "وَ خَٰلَٰتُ كُمْ",
+      "transliteration": "",
+      "root": "خول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰلَٰت",
+      "ref": "4:23:7"
+    },
+    {
+      "word_ar": "أَرْضَعْ نَ كُمْ",
+      "transliteration": "",
+      "root": "رضع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْضَعَتْ",
+      "ref": "4:23:14"
+    },
+    {
+      "word_ar": "نِسَا^ةِ كُمْ",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "4:23:19"
+    },
+    {
+      "word_ar": "وَ رَبَٰ^ةِبُ كُمُ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبَٰ^ةِب",
+      "ref": "4:23:20"
+    },
+    {
+      "word_ar": "حُجُورِ كُم",
+      "transliteration": "",
+      "root": "حجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حُجُور",
+      "ref": "4:23:23"
+    },
+    {
+      "word_ar": "دَخَلْ تُم",
+      "transliteration": "",
+      "root": "دخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَخَلَ",
+      "ref": "4:23:27"
+    },
+    {
+      "word_ar": "تَكُونُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:23:31"
+    },
+    {
+      "word_ar": "جُنَاحَ",
+      "transliteration": "",
+      "root": "جنح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُنَاح",
+      "ref": "4:23:35"
+    },
+    {
+      "word_ar": "وَ حَلَٰ^ةِلُ",
+      "transliteration": "",
+      "root": "حلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَلَٰ^ةِل",
+      "ref": "4:23:37"
+    },
+    {
+      "word_ar": "أَصْلَٰبِ كُمْ",
+      "transliteration": "",
+      "root": "صلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صُّلْب",
+      "ref": "4:23:41"
+    },
+    {
+      "word_ar": "تَجْمَعُ وا@",
+      "transliteration": "",
+      "root": "جمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَمَعَ",
+      "ref": "4:23:43"
+    },
+    {
+      "word_ar": "بَيْنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:23:44"
+    },
+    {
+      "word_ar": "سَلَفَ",
+      "transliteration": "",
+      "root": "سلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَفَ",
+      "ref": "4:23:49"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:23:51"
+    },
+    {
+      "word_ar": "غَفُورًا",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفُور",
+      "ref": "4:23:53"
+    },
+    {
+      "word_ar": "رَّحِيمًا",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِيم",
+      "ref": "4:23:54"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:23:1",
+    "4:23:2",
+    "4:23:3",
+    "4:23:4",
+    "4:23:5",
+    "4:23:6",
+    "4:23:7",
+    "4:23:8",
+    "4:23:9",
+    "4:23:10",
+    "4:23:11",
+    "4:23:12",
+    "4:23:13",
+    "4:23:14",
+    "4:23:15",
+    "4:23:16",
+    "4:23:17",
+    "4:23:18",
+    "4:23:19",
+    "4:23:20",
+    "4:23:21",
+    "4:23:22",
+    "4:23:23",
+    "4:23:24",
+    "4:23:25",
+    "4:23:26",
+    "4:23:27",
+    "4:23:28",
+    "4:23:29",
+    "4:23:30",
+    "4:23:31",
+    "4:23:32",
+    "4:23:33",
+    "4:23:34",
+    "4:23:35",
+    "4:23:36",
+    "4:23:37",
+    "4:23:38",
+    "4:23:39",
+    "4:23:40",
+    "4:23:41",
+    "4:23:42",
+    "4:23:43",
+    "4:23:44",
+    "4:23:45",
+    "4:23:46",
+    "4:23:47",
+    "4:23:48",
+    "4:23:49",
+    "4:23:50",
+    "4:23:51",
+    "4:23:52",
+    "4:23:53",
+    "4:23:54"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

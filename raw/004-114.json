@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:114",
+  "surah_number": 4,
+  "ayah_number": 114,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 97,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ لَّا خَيْرَ فِى كَثِيرٍ مِّن نَّجْوَىٰهُمْ إِلَّا مَنْ أَمَرَ بِصَدَقَةٍ أَوْ مَعْرُوفٍ أَوْ إِصْلَـٰحٍۭ بَيْنَ ٱلنَّاسِ ۚ وَمَن يَفْعَلْ ذَٰلِكَ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "No good is there in much of their private conversation, except for those who enjoin charity or that which is right or conciliation between people. And whoever does that seeking means to the approval of Allāh - then We are going to give him a great reward.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "خَيْرَ",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "4:114:2"
+    },
+    {
+      "word_ar": "كَثِيرٌ",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "4:114:4"
+    },
+    {
+      "word_ar": "نَّجْوَىٰ هُمْ",
+      "transliteration": "",
+      "root": "نجو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَجْوَىٰ^",
+      "ref": "4:114:6"
+    },
+    {
+      "word_ar": "أَمَرَ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "4:114:9"
+    },
+    {
+      "word_ar": "بِ صَدَقَةٌ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدَقَة",
+      "ref": "4:114:10"
+    },
+    {
+      "word_ar": "مَعْرُوفٌ",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّعْرُوف",
+      "ref": "4:114:12"
+    },
+    {
+      "word_ar": "إِصْلَٰحٌ]",
+      "transliteration": "",
+      "root": "صلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِصْلَٰح",
+      "ref": "4:114:14"
+    },
+    {
+      "word_ar": "بَيْنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:114:15"
+    },
+    {
+      "word_ar": "ٱل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:114:16"
+    },
+    {
+      "word_ar": "يَفْعَلْ",
+      "transliteration": "",
+      "root": "فعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَعَلَ",
+      "ref": "4:114:18"
+    },
+    {
+      "word_ar": "ٱبْتِغَا^اَ",
+      "transliteration": "",
+      "root": "بغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْتِغَا^ا",
+      "ref": "4:114:20"
+    },
+    {
+      "word_ar": "مَرْضَاتِ",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَرْضَات",
+      "ref": "4:114:21"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:114:22"
+    },
+    {
+      "word_ar": "نُؤْتِي هِ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:114:24"
+    },
+    {
+      "word_ar": "أَجْرًا",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "4:114:25"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:114:26"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:114:1",
+    "4:114:2",
+    "4:114:3",
+    "4:114:4",
+    "4:114:5",
+    "4:114:6",
+    "4:114:7",
+    "4:114:8",
+    "4:114:9",
+    "4:114:10",
+    "4:114:11",
+    "4:114:12",
+    "4:114:13",
+    "4:114:14",
+    "4:114:15",
+    "4:114:16",
+    "4:114:17",
+    "4:114:18",
+    "4:114:19",
+    "4:114:20",
+    "4:114:21",
+    "4:114:22",
+    "4:114:23",
+    "4:114:24",
+    "4:114:25",
+    "4:114:26"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:128",
+  "surah_number": 4,
+  "ayah_number": 128,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 99,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَإِنِ ٱمْرَأَةٌ خَافَتْ مِنۢ بَعْلِهَا نُشُوزًا أَوْ إِعْرَاضًا فَلَا جُنَاحَ عَلَيْهِمَآ أَن يُصْلِحَا بَيْنَهُمَا صُلْحًا ۚ وَٱلصُّلْحُ خَيْرٌ ۗ وَأُحْضِرَتِ ٱلْأَنفُسُ ٱلشُّحَّ ۚ وَإِن تُحْسِنُوا۟ وَتَتَّقُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+  "translations": {
+    "sahih_international": "And if a woman fears from her husband contempt or evasion, there is no sin upon them if they make terms of settlement between them - and settlement is best. And present in [human] souls is stinginess.<sup foot_note=196146>1</sup> But if you do good and fear Allāh - then indeed Allāh is ever, of what you do, Aware.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱمْرَأَةٍ",
+      "transliteration": "",
+      "root": "مرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱمْرَأَت",
+      "ref": "4:128:2"
+    },
+    {
+      "word_ar": "خَافَتْ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "4:128:3"
+    },
+    {
+      "word_ar": "بَعْلِ هَا",
+      "transliteration": "",
+      "root": "بعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْل",
+      "ref": "4:128:5"
+    },
+    {
+      "word_ar": "نُشُوزًا",
+      "transliteration": "",
+      "root": "نشز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُشُوز",
+      "ref": "4:128:6"
+    },
+    {
+      "word_ar": "إِعْرَاضًا",
+      "transliteration": "",
+      "root": "عرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِعْرَاض",
+      "ref": "4:128:8"
+    },
+    {
+      "word_ar": "جُنَاحَ",
+      "transliteration": "",
+      "root": "جنح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُنَاح",
+      "ref": "4:128:10"
+    },
+    {
+      "word_ar": "يُصْلِحَ ا",
+      "transliteration": "",
+      "root": "صلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْلَحَ",
+      "ref": "4:128:13"
+    },
+    {
+      "word_ar": "بَيْنَ هُمَا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:128:14"
+    },
+    {
+      "word_ar": "خَيْرٍ",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "4:128:17"
+    },
+    {
+      "word_ar": "وَ أُحْضِرَتِ",
+      "transliteration": "",
+      "root": "حضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْضَرَتْ",
+      "ref": "4:128:18"
+    },
+    {
+      "word_ar": "ٱلْ أَنفُسُ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:128:19"
+    },
+    {
+      "word_ar": "ٱل شُّحَّ",
+      "transliteration": "",
+      "root": "شحح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شُحّ",
+      "ref": "4:128:20"
+    },
+    {
+      "word_ar": "تُحْسِنُ وا@",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْسَنَ",
+      "ref": "4:128:22"
+    },
+    {
+      "word_ar": "وَ تَتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "4:128:23"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:128:25"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:128:26"
+    },
+    {
+      "word_ar": "تَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "4:128:28"
+    },
+    {
+      "word_ar": "خَبِيرًا",
+      "transliteration": "",
+      "root": "خبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِير",
+      "ref": "4:128:29"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:128:1",
+    "4:128:2",
+    "4:128:3",
+    "4:128:4",
+    "4:128:5",
+    "4:128:6",
+    "4:128:7",
+    "4:128:8",
+    "4:128:9",
+    "4:128:10",
+    "4:128:11",
+    "4:128:12",
+    "4:128:13",
+    "4:128:14",
+    "4:128:15",
+    "4:128:16",
+    "4:128:17",
+    "4:128:18",
+    "4:128:19",
+    "4:128:20",
+    "4:128:21",
+    "4:128:22",
+    "4:128:23",
+    "4:128:24",
+    "4:128:25",
+    "4:128:26",
+    "4:128:27",
+    "4:128:28",
+    "4:128:29"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

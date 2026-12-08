@@ -1,0 +1,212 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:32",
+  "surah_number": 4,
+  "ayah_number": 32,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 83,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَلَا تَتَمَنَّوْا۟ مَا فَضَّلَ ٱللَّهُ بِهِۦ بَعْضَكُمْ عَلَىٰ بَعْضٍ ۚ لِّلرِّجَالِ نَصِيبٌ مِّمَّا ٱكْتَسَبُوا۟ ۖ وَلِلنِّسَآءِ نَصِيبٌ مِّمَّا ٱكْتَسَبْنَ ۚ وَسْـَٔلُوا۟ ٱللَّهَ مِن فَضْلِهِۦٓ ۗ إِنَّ ٱللَّهَ كَانَ بِكُلِّ شَىْءٍ عَلِيمًا",
+  "translations": {
+    "sahih_international": "And do not wish for that by which Allāh has made some of you exceed others. For men is a share of what they have earned, and for women is a share of<sup foot_note=196106>1</sup> what they have earned. And ask Allāh of His bounty. Indeed Allāh is ever, of all things, Knowing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَتَمَنَّ وْا@",
+      "transliteration": "",
+      "root": "مني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتَمَنَّ",
+      "ref": "4:32:2"
+    },
+    {
+      "word_ar": "فَضَّلَ",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضَّلَ",
+      "ref": "4:32:4"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:32:5"
+    },
+    {
+      "word_ar": "بَعْضَ كُمْ",
+      "transliteration": "",
+      "root": "بعض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْض",
+      "ref": "4:32:7"
+    },
+    {
+      "word_ar": "لِّ ل رِّجَالِ",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجَال",
+      "ref": "4:32:10"
+    },
+    {
+      "word_ar": "نَصِيبٍ",
+      "transliteration": "",
+      "root": "نصب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِيب",
+      "ref": "4:32:11"
+    },
+    {
+      "word_ar": "ٱكْتَسَبُ وا@",
+      "transliteration": "",
+      "root": "كسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱكْتَسَبَ",
+      "ref": "4:32:13"
+    },
+    {
+      "word_ar": "وَ لِ ل نِّسَا^اِ",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "4:32:14"
+    },
+    {
+      "word_ar": "وَ سْ_#َلُ وا@",
+      "transliteration": "",
+      "root": "سال",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَأَلَ",
+      "ref": "4:32:18"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:32:24"
+    },
+    {
+      "word_ar": "بِ كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "4:32:25"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "4:32:26"
+    },
+    {
+      "word_ar": "عَلِيمًا",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "4:32:27"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:32:1",
+    "4:32:2",
+    "4:32:3",
+    "4:32:4",
+    "4:32:5",
+    "4:32:6",
+    "4:32:7",
+    "4:32:8",
+    "4:32:9",
+    "4:32:10",
+    "4:32:11",
+    "4:32:12",
+    "4:32:13",
+    "4:32:14",
+    "4:32:15",
+    "4:32:16",
+    "4:32:17",
+    "4:32:18",
+    "4:32:19",
+    "4:32:20",
+    "4:32:21",
+    "4:32:22",
+    "4:32:23",
+    "4:32:24",
+    "4:32:25",
+    "4:32:26",
+    "4:32:27"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:51",
+  "surah_number": 4,
+  "ayah_number": 51,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 86,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ أُوتُوا۟ نَصِيبًا مِّنَ ٱلْكِتَـٰبِ يُؤْمِنُونَ بِٱلْجِبْتِ وَٱلطَّـٰغُوتِ وَيَقُولُونَ لِلَّذِينَ كَفَرُوا۟ هَـٰٓؤُلَآءِ أَهْدَىٰ مِنَ ٱلَّذِينَ ءَامَنُوا۟ سَبِيلًا",
+  "translations": {
+    "sahih_international": "Have you not seen those who were given a portion of the Scripture, who believe in jibt [superstition] and ṭāghūt [false objects of worship] and say about the disbelievers, \"These are better guided than the believers as to the way\"?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَرَ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "4:51:2"
+    },
+    {
+      "word_ar": "أُوتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:51:5"
+    },
+    {
+      "word_ar": "نَصِيبًا",
+      "transliteration": "",
+      "root": "نصب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِيب",
+      "ref": "4:51:6"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:51:8"
+    },
+    {
+      "word_ar": "يُؤْمِنُ ونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:51:9"
+    },
+    {
+      "word_ar": "بِ ٱلْ جِبْتِ",
+      "transliteration": "",
+      "root": "جبت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جِبْت",
+      "ref": "4:51:10"
+    },
+    {
+      "word_ar": "وَ ٱل طَّٰغُوتِ",
+      "transliteration": "",
+      "root": "طغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَّٰغُوت",
+      "ref": "4:51:11"
+    },
+    {
+      "word_ar": "وَ يَقُولُ ونَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:51:12"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:51:14"
+    },
+    {
+      "word_ar": "أَهْدَىٰ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْدَىٰ",
+      "ref": "4:51:16"
+    },
+    {
+      "word_ar": "سَبِيلًا",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:51:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:51:1",
+    "4:51:2",
+    "4:51:3",
+    "4:51:4",
+    "4:51:5",
+    "4:51:6",
+    "4:51:7",
+    "4:51:8",
+    "4:51:9",
+    "4:51:10",
+    "4:51:11",
+    "4:51:12",
+    "4:51:13",
+    "4:51:14",
+    "4:51:15",
+    "4:51:16",
+    "4:51:17",
+    "4:51:18",
+    "4:51:19",
+    "4:51:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

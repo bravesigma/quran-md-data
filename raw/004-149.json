@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:149",
+  "surah_number": 4,
+  "ayah_number": 149,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 102,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِن تُبْدُوا۟ خَيْرًا أَوْ تُخْفُوهُ أَوْ تَعْفُوا۟ عَن سُوٓءٍ فَإِنَّ ٱللَّهَ كَانَ عَفُوًّا قَدِيرًا",
+  "translations": {
+    "sahih_international": "If [instead] you show [some] good or conceal it or pardon an offense - indeed, Allāh is ever Pardoning and Competent.<sup foot_note=196155>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تُبْدُ وا@",
+      "transliteration": "",
+      "root": "بدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُبْدِىَ",
+      "ref": "4:149:2"
+    },
+    {
+      "word_ar": "خَيْرًا",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "4:149:3"
+    },
+    {
+      "word_ar": "تُخْفُ و هُ",
+      "transliteration": "",
+      "root": "خفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُخْفِىَ",
+      "ref": "4:149:5"
+    },
+    {
+      "word_ar": "تَعْفُ وا@",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفَا",
+      "ref": "4:149:7"
+    },
+    {
+      "word_ar": "سُو^اٌ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُو^ا",
+      "ref": "4:149:9"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:149:11"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:149:12"
+    },
+    {
+      "word_ar": "قَدِيرًا",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدِير",
+      "ref": "4:149:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:149:1",
+    "4:149:2",
+    "4:149:3",
+    "4:149:4",
+    "4:149:5",
+    "4:149:6",
+    "4:149:7",
+    "4:149:8",
+    "4:149:9",
+    "4:149:10",
+    "4:149:11",
+    "4:149:12",
+    "4:149:13",
+    "4:149:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

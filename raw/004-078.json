@@ -1,0 +1,251 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:78",
+  "surah_number": 4,
+  "ayah_number": 78,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 90,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "أَيْنَمَا تَكُونُوا۟ يُدْرِككُّمُ ٱلْمَوْتُ وَلَوْ كُنتُمْ فِى بُرُوجٍ مُّشَيَّدَةٍ ۗ وَإِن تُصِبْهُمْ حَسَنَةٌ يَقُولُوا۟ هَـٰذِهِۦ مِنْ عِندِ ٱللَّهِ ۖ وَإِن تُصِبْهُمْ سَيِّئَةٌ يَقُولُوا۟ هَـٰذِهِۦ مِنْ عِندِكَ ۚ قُلْ كُلٌّ مِّنْ عِندِ ٱللَّهِ ۖ فَمَالِ هَـٰٓؤُلَآءِ ٱلْقَوْمِ لَا يَكَادُونَ يَفْقَهُونَ حَدِيثًا",
+  "translations": {
+    "sahih_international": "Wherever you may be, death will overtake you, even if you should be within towers of lofty construction. But if good comes to them, they say, \"This is from Allāh\"; and if evil befalls them, they say,<sup foot_note=196126>1</sup> \"This is from you.\" Say, \"All [things] are from Allāh.\" So what is [the matter] with those people that they can hardly understand any statement?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَكُونُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:78:2"
+    },
+    {
+      "word_ar": "يُدْرِك كُّمُ",
+      "transliteration": "",
+      "root": "درك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَدْرَكَ",
+      "ref": "4:78:3"
+    },
+    {
+      "word_ar": "ٱلْ مَوْتُ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَوْت",
+      "ref": "4:78:4"
+    },
+    {
+      "word_ar": "بُرُوجٌ",
+      "transliteration": "",
+      "root": "برج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُرُوج",
+      "ref": "4:78:8"
+    },
+    {
+      "word_ar": "مُّشَيَّدَةٌ",
+      "transliteration": "",
+      "root": "شيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّشَيَّدَة",
+      "ref": "4:78:9"
+    },
+    {
+      "word_ar": "تُصِبْ هُمْ",
+      "transliteration": "",
+      "root": "صوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَابَ",
+      "ref": "4:78:11"
+    },
+    {
+      "word_ar": "حَسَنَةٍ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسَنَة",
+      "ref": "4:78:12"
+    },
+    {
+      "word_ar": "يَقُولُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:78:13"
+    },
+    {
+      "word_ar": "عِندِ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "4:78:16"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:78:17"
+    },
+    {
+      "word_ar": "سَيِّةَةٍ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَيِّةَة",
+      "ref": "4:78:20"
+    },
+    {
+      "word_ar": "كُلٍّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "4:78:26"
+    },
+    {
+      "word_ar": "ٱلْ قَوْمِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "4:78:32"
+    },
+    {
+      "word_ar": "يَكَادُ ونَ",
+      "transliteration": "",
+      "root": "كود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَادَ",
+      "ref": "4:78:34"
+    },
+    {
+      "word_ar": "يَفْقَهُ ونَ",
+      "transliteration": "",
+      "root": "فقه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَفْقَهُ",
+      "ref": "4:78:35"
+    },
+    {
+      "word_ar": "حَدِيثًا",
+      "transliteration": "",
+      "root": "حدث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَدِيث",
+      "ref": "4:78:36"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:78:1",
+    "4:78:2",
+    "4:78:3",
+    "4:78:4",
+    "4:78:5",
+    "4:78:6",
+    "4:78:7",
+    "4:78:8",
+    "4:78:9",
+    "4:78:10",
+    "4:78:11",
+    "4:78:12",
+    "4:78:13",
+    "4:78:14",
+    "4:78:15",
+    "4:78:16",
+    "4:78:17",
+    "4:78:18",
+    "4:78:19",
+    "4:78:20",
+    "4:78:21",
+    "4:78:22",
+    "4:78:23",
+    "4:78:24",
+    "4:78:25",
+    "4:78:26",
+    "4:78:27",
+    "4:78:28",
+    "4:78:29",
+    "4:78:30",
+    "4:78:31",
+    "4:78:32",
+    "4:78:33",
+    "4:78:34",
+    "4:78:35",
+    "4:78:36"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

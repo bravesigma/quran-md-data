@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:156",
+  "surah_number": 4,
+  "ayah_number": 156,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 103,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَبِكُفْرِهِمْ وَقَوْلِهِمْ عَلَىٰ مَرْيَمَ بُهْتَـٰنًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "And [We cursed them] for their disbelief and their saying against Mary a great slander<sup foot_note=196158>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ بِ كُفْرِ هِمْ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُفْر",
+      "ref": "4:156:1"
+    },
+    {
+      "word_ar": "وَ قَوْلِ هِمْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "4:156:2"
+    },
+    {
+      "word_ar": "بُهْتَٰنًا",
+      "transliteration": "",
+      "root": "بهت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُهْتَٰن",
+      "ref": "4:156:5"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:156:6"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:156:1",
+    "4:156:2",
+    "4:156:3",
+    "4:156:4",
+    "4:156:5",
+    "4:156:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

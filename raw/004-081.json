@@ -1,0 +1,199 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:81",
+  "surah_number": 4,
+  "ayah_number": 81,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 91,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَيَقُولُونَ طَاعَةٌ فَإِذَا بَرَزُوا۟ مِنْ عِندِكَ بَيَّتَ طَآئِفَةٌ مِّنْهُمْ غَيْرَ ٱلَّذِى تَقُولُ ۖ وَٱللَّهُ يَكْتُبُ مَا يُبَيِّتُونَ ۖ فَأَعْرِضْ عَنْهُمْ وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ وَكَفَىٰ بِٱللَّهِ وَكِيلًا",
+  "translations": {
+    "sahih_international": "And they say, \"[We pledge] obedience.\" But when they leave you, a group of them spend the night determining to do other than what you say. But Allāh records what they plan by night. So leave them alone and rely upon Allāh. And sufficient is Allāh as Disposer of affairs.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ يَقُولُ ونَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:81:1"
+    },
+    {
+      "word_ar": "طَاعَةٍ",
+      "transliteration": "",
+      "root": "طوع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَاعَة",
+      "ref": "4:81:2"
+    },
+    {
+      "word_ar": "بَرَزُ وا@",
+      "transliteration": "",
+      "root": "برز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَرَزَ",
+      "ref": "4:81:4"
+    },
+    {
+      "word_ar": "عِندِ كَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "4:81:6"
+    },
+    {
+      "word_ar": "بَيَّتَ",
+      "transliteration": "",
+      "root": "بيت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيَّتَ",
+      "ref": "4:81:7"
+    },
+    {
+      "word_ar": "طَا^ةِفَةٍ",
+      "transliteration": "",
+      "root": "طوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَا^ةِفَة",
+      "ref": "4:81:8"
+    },
+    {
+      "word_ar": "غَيْرَ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "4:81:10"
+    },
+    {
+      "word_ar": "وَ ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:81:13"
+    },
+    {
+      "word_ar": "يَكْتُبُ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَبَ",
+      "ref": "4:81:14"
+    },
+    {
+      "word_ar": "فَ أَعْرِضْ",
+      "transliteration": "",
+      "root": "عرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْرَضَ",
+      "ref": "4:81:17"
+    },
+    {
+      "word_ar": "وَ تَوَكَّلْ",
+      "transliteration": "",
+      "root": "وكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَكَّلْ",
+      "ref": "4:81:19"
+    },
+    {
+      "word_ar": "وَ كَفَىٰ",
+      "transliteration": "",
+      "root": "كفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَىٰ",
+      "ref": "4:81:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:81:1",
+    "4:81:2",
+    "4:81:3",
+    "4:81:4",
+    "4:81:5",
+    "4:81:6",
+    "4:81:7",
+    "4:81:8",
+    "4:81:9",
+    "4:81:10",
+    "4:81:11",
+    "4:81:12",
+    "4:81:13",
+    "4:81:14",
+    "4:81:15",
+    "4:81:16",
+    "4:81:17",
+    "4:81:18",
+    "4:81:19",
+    "4:81:20",
+    "4:81:21",
+    "4:81:22",
+    "4:81:23",
+    "4:81:24"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

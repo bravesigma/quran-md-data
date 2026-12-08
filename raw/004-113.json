@@ -1,0 +1,238 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:113",
+  "surah_number": 4,
+  "ayah_number": 113,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 96,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَلَوْلَا فَضْلُ ٱللَّهِ عَلَيْكَ وَرَحْمَتُهُۥ لَهَمَّت طَّآئِفَةٌ مِّنْهُمْ أَن يُضِلُّوكَ وَمَا يُضِلُّونَ إِلَّآ أَنفُسَهُمْ ۖ وَمَا يَضُرُّونَكَ مِن شَىْءٍ ۚ وَأَنزَلَ ٱللَّهُ عَلَيْكَ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَعَلَّمَكَ مَا لَمْ تَكُن تَعْلَمُ ۚ وَكَانَ فَضْلُ ٱللَّهِ عَلَيْكَ عَظِيمًا",
+  "translations": {
+    "sahih_international": "And if it was not for the favor of Allāh upon you, [O Muḥammad], and His mercy, a group of them would have determined to mislead you. But they do not mislead except themselves, and they will not harm you at all. And Allāh has revealed to you the Book and wisdom and has taught you that which you did not know. And ever has the favor of Allāh upon you been great.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَضْلُ",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "4:113:2"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:113:3"
+    },
+    {
+      "word_ar": "وَ رَحْمَتُ هُ,",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَحْمَة",
+      "ref": "4:113:5"
+    },
+    {
+      "word_ar": "لَ هَمَّت",
+      "transliteration": "",
+      "root": "همم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَمَّ",
+      "ref": "4:113:6"
+    },
+    {
+      "word_ar": "طَّا^ةِفَةٍ",
+      "transliteration": "",
+      "root": "طوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَا^ةِفَة",
+      "ref": "4:113:7"
+    },
+    {
+      "word_ar": "يُضِلُّ و كَ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَلَّ",
+      "ref": "4:113:10"
+    },
+    {
+      "word_ar": "أَنفُسَ هُمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:113:14"
+    },
+    {
+      "word_ar": "يَضُرُّ ونَ كَ",
+      "transliteration": "",
+      "root": "ضرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَضُرَّ",
+      "ref": "4:113:16"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "4:113:18"
+    },
+    {
+      "word_ar": "وَ أَنزَلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "4:113:19"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبَ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:113:22"
+    },
+    {
+      "word_ar": "وَ ٱلْ حِكْمَةَ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِكْمَة",
+      "ref": "4:113:23"
+    },
+    {
+      "word_ar": "وَ عَلَّمَ كَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلَّمَ",
+      "ref": "4:113:24"
+    },
+    {
+      "word_ar": "تَكُن",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:113:27"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:113:33"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:113:1",
+    "4:113:2",
+    "4:113:3",
+    "4:113:4",
+    "4:113:5",
+    "4:113:6",
+    "4:113:7",
+    "4:113:8",
+    "4:113:9",
+    "4:113:10",
+    "4:113:11",
+    "4:113:12",
+    "4:113:13",
+    "4:113:14",
+    "4:113:15",
+    "4:113:16",
+    "4:113:17",
+    "4:113:18",
+    "4:113:19",
+    "4:113:20",
+    "4:113:21",
+    "4:113:22",
+    "4:113:23",
+    "4:113:24",
+    "4:113:25",
+    "4:113:26",
+    "4:113:27",
+    "4:113:28",
+    "4:113:29",
+    "4:113:30",
+    "4:113:31",
+    "4:113:32",
+    "4:113:33"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:145",
+  "surah_number": 4,
+  "ayah_number": 145,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 101,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّ ٱلْمُنَـٰفِقِينَ فِى ٱلدَّرْكِ ٱلْأَسْفَلِ مِنَ ٱلنَّارِ وَلَن تَجِدَ لَهُمْ نَصِيرًا",
+  "translations": {
+    "sahih_international": "Indeed, the hypocrites will be in the lowest depths of the Fire - and never will you find for them a helper -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱلْ مُنَٰفِقِينَ",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُنَٰفِقُون",
+      "ref": "4:145:2"
+    },
+    {
+      "word_ar": "ٱل دَّرْكِ",
+      "transliteration": "",
+      "root": "درك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَّرْك",
+      "ref": "4:145:4"
+    },
+    {
+      "word_ar": "ٱلْ أَسْفَلِ",
+      "transliteration": "",
+      "root": "سفل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسْفَل",
+      "ref": "4:145:5"
+    },
+    {
+      "word_ar": "ٱل نَّارِ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "4:145:7"
+    },
+    {
+      "word_ar": "تَجِدَ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:145:9"
+    },
+    {
+      "word_ar": "نَصِيرًا",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِير",
+      "ref": "4:145:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:145:1",
+    "4:145:2",
+    "4:145:3",
+    "4:145:4",
+    "4:145:5",
+    "4:145:6",
+    "4:145:7",
+    "4:145:8",
+    "4:145:9",
+    "4:145:10",
+    "4:145:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

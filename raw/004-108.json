@@ -1,0 +1,166 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:108",
+  "surah_number": 4,
+  "ayah_number": 108,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 96,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "يَسْتَخْفُونَ مِنَ ٱلنَّاسِ وَلَا يَسْتَخْفُونَ مِنَ ٱللَّهِ وَهُوَ مَعَهُمْ إِذْ يُبَيِّتُونَ مَا لَا يَرْضَىٰ مِنَ ٱلْقَوْلِ ۚ وَكَانَ ٱللَّهُ بِمَا يَعْمَلُونَ مُحِيطًا",
+  "translations": {
+    "sahih_international": "They conceal [their evil intentions and deeds] from the people, but they cannot conceal [them] from Allāh, and He is with them [in His knowledge] when they spend the night in such as He does not accept of speech. And ever is Allāh, of what they do, encompassing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَسْتَخْفُ ونَ",
+      "transliteration": "",
+      "root": "خفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَسْتَخْفُ",
+      "ref": "4:108:1"
+    },
+    {
+      "word_ar": "ٱل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:108:3"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:108:7"
+    },
+    {
+      "word_ar": "يُبَيِّتُ ونَ",
+      "transliteration": "",
+      "root": "بيت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيَّتَ",
+      "ref": "4:108:11"
+    },
+    {
+      "word_ar": "يَرْضَىٰ",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّضِىَ",
+      "ref": "4:108:14"
+    },
+    {
+      "word_ar": "ٱلْ قَوْلِ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "4:108:16"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:108:17"
+    },
+    {
+      "word_ar": "يَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "4:108:20"
+    },
+    {
+      "word_ar": "مُحِيطًا",
+      "transliteration": "",
+      "root": "حوط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُحِيط",
+      "ref": "4:108:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:108:1",
+    "4:108:2",
+    "4:108:3",
+    "4:108:4",
+    "4:108:5",
+    "4:108:6",
+    "4:108:7",
+    "4:108:8",
+    "4:108:9",
+    "4:108:10",
+    "4:108:11",
+    "4:108:12",
+    "4:108:13",
+    "4:108:14",
+    "4:108:15",
+    "4:108:16",
+    "4:108:17",
+    "4:108:18",
+    "4:108:19",
+    "4:108:20",
+    "4:108:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

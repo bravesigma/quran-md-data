@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:63",
+  "surah_number": 4,
+  "ayah_number": 63,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 88,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ يَعْلَمُ ٱللَّهُ مَا فِى قُلُوبِهِمْ فَأَعْرِضْ عَنْهُمْ وَعِظْهُمْ وَقُل لَّهُمْ فِىٓ أَنفُسِهِمْ قَوْلًۢا بَلِيغًا",
+  "translations": {
+    "sahih_international": "Those are the ones of whom Allāh knows what is in their hearts, so turn away from them<sup foot_note=196122>1</sup> but admonish them and speak to them a far-reaching [i.e., effective] word.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَعْلَمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "4:63:3"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:63:4"
+    },
+    {
+      "word_ar": "قُلُوبِ هِمْ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "4:63:7"
+    },
+    {
+      "word_ar": "فَ أَعْرِضْ",
+      "transliteration": "",
+      "root": "عرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْرَضَ",
+      "ref": "4:63:8"
+    },
+    {
+      "word_ar": "وَ عِظْ هُمْ",
+      "transliteration": "",
+      "root": "وعظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَعَظْ",
+      "ref": "4:63:10"
+    },
+    {
+      "word_ar": "وَ قُل",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:63:11"
+    },
+    {
+      "word_ar": "أَنفُسِ هِمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:63:14"
+    },
+    {
+      "word_ar": "بَلِيغًا",
+      "transliteration": "",
+      "root": "بلغ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَلِيغ",
+      "ref": "4:63:16"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:63:1",
+    "4:63:2",
+    "4:63:3",
+    "4:63:4",
+    "4:63:5",
+    "4:63:6",
+    "4:63:7",
+    "4:63:8",
+    "4:63:9",
+    "4:63:10",
+    "4:63:11",
+    "4:63:12",
+    "4:63:13",
+    "4:63:14",
+    "4:63:15",
+    "4:63:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

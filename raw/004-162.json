@@ -1,0 +1,221 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:162",
+  "surah_number": 4,
+  "ayah_number": 162,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 103,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "لَّـٰكِنِ ٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ مِنْهُمْ وَٱلْمُؤْمِنُونَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ ۚ وَٱلْمُقِيمِينَ ٱلصَّلَوٰةَ ۚ وَٱلْمُؤْتُونَ ٱلزَّكَوٰةَ وَٱلْمُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ أُو۟لَـٰٓئِكَ سَنُؤْتِيهِمْ أَجْرًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "But those firm in knowledge among them and the believers believe in what has been revealed to you, [O Muḥammad], and what was revealed before you. And the establishers of prayer [especially] and the givers of zakāh and the believers in Allāh and the Last Day - those We will give a great reward.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱل رَّٰسِخُونَ",
+      "transliteration": "",
+      "root": "رسخ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّٰسِخُون",
+      "ref": "4:162:2"
+    },
+    {
+      "word_ar": "ٱلْ عِلْمِ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِلْم",
+      "ref": "4:162:4"
+    },
+    {
+      "word_ar": "وَ ٱلْ مُؤْمِنُونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "4:162:6"
+    },
+    {
+      "word_ar": "أُنزِلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "4:162:9"
+    },
+    {
+      "word_ar": "قَبْلِ كَ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "4:162:14"
+    },
+    {
+      "word_ar": "وَ ٱلْ مُقِيمِينَ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّقِيم",
+      "ref": "4:162:15"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةَ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "4:162:16"
+    },
+    {
+      "word_ar": "وَ ٱلْ مُؤْتُونَ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْتُون",
+      "ref": "4:162:17"
+    },
+    {
+      "word_ar": "ٱل زَّكَوٰةَ",
+      "transliteration": "",
+      "root": "زكو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَكَوٰة",
+      "ref": "4:162:18"
+    },
+    {
+      "word_ar": "بِ ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:162:20"
+    },
+    {
+      "word_ar": "وَ ٱلْ يَوْمِ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "4:162:21"
+    },
+    {
+      "word_ar": "ٱلْ اَاخِرِ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خِر",
+      "ref": "4:162:22"
+    },
+    {
+      "word_ar": "أَجْرًا",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "4:162:25"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:162:26"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:162:1",
+    "4:162:2",
+    "4:162:3",
+    "4:162:4",
+    "4:162:5",
+    "4:162:6",
+    "4:162:7",
+    "4:162:8",
+    "4:162:9",
+    "4:162:10",
+    "4:162:11",
+    "4:162:12",
+    "4:162:13",
+    "4:162:14",
+    "4:162:15",
+    "4:162:16",
+    "4:162:17",
+    "4:162:18",
+    "4:162:19",
+    "4:162:20",
+    "4:162:21",
+    "4:162:22",
+    "4:162:23",
+    "4:162:24",
+    "4:162:25",
+    "4:162:26"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

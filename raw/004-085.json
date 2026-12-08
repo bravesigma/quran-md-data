@@ -1,0 +1,177 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:85",
+  "surah_number": 4,
+  "ayah_number": 85,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 91,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "مَّن يَشْفَعْ شَفَـٰعَةً حَسَنَةً يَكُن لَّهُۥ نَصِيبٌ مِّنْهَا ۖ وَمَن يَشْفَعْ شَفَـٰعَةً سَيِّئَةً يَكُن لَّهُۥ كِفْلٌ مِّنْهَا ۗ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ مُّقِيتًا",
+  "translations": {
+    "sahih_international": "Whoever intercedes for a good cause will have a share [i.e., reward] therefrom; and whoever intercedes for an evil cause will have a portion [i.e., burden] therefrom. And ever is Allāh, over all things, a Keeper.<sup foot_note=196131>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَشْفَعْ",
+      "transliteration": "",
+      "root": "شفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَشْفَعُ",
+      "ref": "4:85:2"
+    },
+    {
+      "word_ar": "حَسَنَةً",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسَنَة",
+      "ref": "4:85:4"
+    },
+    {
+      "word_ar": "يَكُن",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:85:5"
+    },
+    {
+      "word_ar": "نَصِيبٍ",
+      "transliteration": "",
+      "root": "نصب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِيب",
+      "ref": "4:85:7"
+    },
+    {
+      "word_ar": "سَيِّةَةً",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَيِّةَة",
+      "ref": "4:85:12"
+    },
+    {
+      "word_ar": "كِفْلٍ",
+      "transliteration": "",
+      "root": "كفل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِفْل",
+      "ref": "4:85:15"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:85:18"
+    },
+    {
+      "word_ar": "كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "4:85:20"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "4:85:21"
+    },
+    {
+      "word_ar": "مُّقِيتًا",
+      "transliteration": "",
+      "root": "قوت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّقِيت",
+      "ref": "4:85:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:85:1",
+    "4:85:2",
+    "4:85:3",
+    "4:85:4",
+    "4:85:5",
+    "4:85:6",
+    "4:85:7",
+    "4:85:8",
+    "4:85:9",
+    "4:85:10",
+    "4:85:11",
+    "4:85:12",
+    "4:85:13",
+    "4:85:14",
+    "4:85:15",
+    "4:85:16",
+    "4:85:17",
+    "4:85:18",
+    "4:85:19",
+    "4:85:20",
+    "4:85:21",
+    "4:85:22"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

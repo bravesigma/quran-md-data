@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:61",
+  "surah_number": 4,
+  "ayah_number": 61,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 88,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا۟ إِلَىٰ مَآ أَنزَلَ ٱللَّهُ وَإِلَى ٱلرَّسُولِ رَأَيْتَ ٱلْمُنَـٰفِقِينَ يَصُدُّونَ عَنكَ صُدُودًا",
+  "translations": {
+    "sahih_international": "And when it is said to them, \"Come to what Allāh has revealed and to the Messenger,\" you see the hypocrites turning away from you in aversion.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قِيلَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:61:2"
+    },
+    {
+      "word_ar": "تَعَالَ وْا@",
+      "transliteration": "",
+      "root": "علو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَعَالَ",
+      "ref": "4:61:4"
+    },
+    {
+      "word_ar": "أَنزَلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "4:61:7"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:61:8"
+    },
+    {
+      "word_ar": "ٱل رَّسُولِ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "4:61:10"
+    },
+    {
+      "word_ar": "رَأَيْ تَ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "4:61:11"
+    },
+    {
+      "word_ar": "ٱلْ مُنَٰفِقِينَ",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُنَٰفِقُون",
+      "ref": "4:61:12"
+    },
+    {
+      "word_ar": "يَصُدُّ ونَ",
+      "transliteration": "",
+      "root": "صدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدَّ",
+      "ref": "4:61:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:61:1",
+    "4:61:2",
+    "4:61:3",
+    "4:61:4",
+    "4:61:5",
+    "4:61:6",
+    "4:61:7",
+    "4:61:8",
+    "4:61:9",
+    "4:61:10",
+    "4:61:11",
+    "4:61:12",
+    "4:61:13",
+    "4:61:14",
+    "4:61:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

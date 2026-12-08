@@ -1,0 +1,292 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:153",
+  "surah_number": 4,
+  "ayah_number": 153,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 102,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "يَسْـَٔلُكَ أَهْلُ ٱلْكِتَـٰبِ أَن تُنَزِّلَ عَلَيْهِمْ كِتَـٰبًا مِّنَ ٱلسَّمَآءِ ۚ فَقَدْ سَأَلُوا۟ مُوسَىٰٓ أَكْبَرَ مِن ذَٰلِكَ فَقَالُوٓا۟ أَرِنَا ٱللَّهَ جَهْرَةً فَأَخَذَتْهُمُ ٱلصَّـٰعِقَةُ بِظُلْمِهِمْ ۚ ثُمَّ ٱتَّخَذُوا۟ ٱلْعِجْلَ مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَـٰتُ فَعَفَوْنَا عَن ذَٰلِكَ ۚ وَءَاتَيْنَا مُوسَىٰ سُلْطَـٰنًا مُّبِينًا",
+  "translations": {
+    "sahih_international": "The People of the Scripture ask you to bring down to them a book from the heaven. But they had asked of Moses [even] greater than that and said, \"Show us Allāh outright,\" so the thunderbolt struck them for their wrongdoing. Then they took the calf [for worship] after clear evidences had come to them, and We pardoned that. And We gave Moses a clear authority.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَسْ_#َلُ كَ",
+      "transliteration": "",
+      "root": "سال",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَأَلَ",
+      "ref": "4:153:1"
+    },
+    {
+      "word_ar": "أَهْلُ",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "4:153:2"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:153:3"
+    },
+    {
+      "word_ar": "تُنَزِّلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "4:153:5"
+    },
+    {
+      "word_ar": "ٱل سَّمَا^اِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "4:153:9"
+    },
+    {
+      "word_ar": "أَكْبَرَ",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْبَر",
+      "ref": "4:153:13"
+    },
+    {
+      "word_ar": "فَ قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "4:153:16"
+    },
+    {
+      "word_ar": "أَرِ نَا",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَيْ",
+      "ref": "4:153:17"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:153:18"
+    },
+    {
+      "word_ar": "جَهْرَةً",
+      "transliteration": "",
+      "root": "جهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَهْرَة",
+      "ref": "4:153:19"
+    },
+    {
+      "word_ar": "فَ أَخَذَتْ هُمُ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "4:153:20"
+    },
+    {
+      "word_ar": "ٱل صَّٰعِقَةُ",
+      "transliteration": "",
+      "root": "صعق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَاعِقَة",
+      "ref": "4:153:21"
+    },
+    {
+      "word_ar": "بِ ظُلْمِ هِمْ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظُلْم",
+      "ref": "4:153:22"
+    },
+    {
+      "word_ar": "ٱلْ عِجْلَ",
+      "transliteration": "",
+      "root": "عجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِجْل",
+      "ref": "4:153:25"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "4:153:27"
+    },
+    {
+      "word_ar": "جَا^اَتْ هُمُ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "4:153:29"
+    },
+    {
+      "word_ar": "ٱلْ بَيِّنَٰتُ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيِّنَة",
+      "ref": "4:153:30"
+    },
+    {
+      "word_ar": "فَ عَفَوْ نَا",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفَا",
+      "ref": "4:153:31"
+    },
+    {
+      "word_ar": "وَ اَاتَيْ نَا",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:153:34"
+    },
+    {
+      "word_ar": "سُلْطَٰنًا",
+      "transliteration": "",
+      "root": "سلط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُلْطَٰن",
+      "ref": "4:153:36"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:153:1",
+    "4:153:2",
+    "4:153:3",
+    "4:153:4",
+    "4:153:5",
+    "4:153:6",
+    "4:153:7",
+    "4:153:8",
+    "4:153:9",
+    "4:153:10",
+    "4:153:11",
+    "4:153:12",
+    "4:153:13",
+    "4:153:14",
+    "4:153:15",
+    "4:153:16",
+    "4:153:17",
+    "4:153:18",
+    "4:153:19",
+    "4:153:20",
+    "4:153:21",
+    "4:153:22",
+    "4:153:23",
+    "4:153:24",
+    "4:153:25",
+    "4:153:26",
+    "4:153:27",
+    "4:153:28",
+    "4:153:29",
+    "4:153:30",
+    "4:153:31",
+    "4:153:32",
+    "4:153:33",
+    "4:153:34",
+    "4:153:35",
+    "4:153:36",
+    "4:153:37"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

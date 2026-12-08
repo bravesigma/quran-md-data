@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:74",
+  "surah_number": 4,
+  "ayah_number": 74,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 89,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ فَلْيُقَـٰتِلْ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يَشْرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا بِٱلْـَٔاخِرَةِ ۚ وَمَن يُقَـٰتِلْ فِى سَبِيلِ ٱللَّهِ فَيُقْتَلْ أَوْ يَغْلِبْ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًا",
+  "translations": {
+    "sahih_international": "So let those fight in the cause of Allāh who sell the life of this world for the Hereafter. And he who fights in the cause of Allāh and is killed or achieves victory - We will bestow upon him a great reward.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ لْ يُقَٰتِلْ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "4:74:1"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:74:3"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:74:4"
+    },
+    {
+      "word_ar": "يَشْرُ ونَ",
+      "transliteration": "",
+      "root": "شري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرَ",
+      "ref": "4:74:6"
+    },
+    {
+      "word_ar": "ٱلْ حَيَوٰةَ",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَيَوٰة",
+      "ref": "4:74:7"
+    },
+    {
+      "word_ar": "ٱل دُّنْيَا",
+      "transliteration": "",
+      "root": "دنو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُّنْيَا",
+      "ref": "4:74:8"
+    },
+    {
+      "word_ar": "بِ ٱلْ اَاخِرَةِ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خِر",
+      "ref": "4:74:9"
+    },
+    {
+      "word_ar": "يَغْلِبْ",
+      "transliteration": "",
+      "root": "غلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَلَبُ",
+      "ref": "4:74:17"
+    },
+    {
+      "word_ar": "نُؤْتِي هِ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:74:19"
+    },
+    {
+      "word_ar": "أَجْرًا",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "4:74:20"
+    },
+    {
+      "word_ar": "عَظِيمًا",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "4:74:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:74:1",
+    "4:74:2",
+    "4:74:3",
+    "4:74:4",
+    "4:74:5",
+    "4:74:6",
+    "4:74:7",
+    "4:74:8",
+    "4:74:9",
+    "4:74:10",
+    "4:74:11",
+    "4:74:12",
+    "4:74:13",
+    "4:74:14",
+    "4:74:15",
+    "4:74:16",
+    "4:74:17",
+    "4:74:18",
+    "4:74:19",
+    "4:74:20",
+    "4:74:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

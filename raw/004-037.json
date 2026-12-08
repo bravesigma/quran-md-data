@@ -1,0 +1,180 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:37",
+  "surah_number": 4,
+  "ayah_number": 37,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 84,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "ٱلَّذِينَ يَبْخَلُونَ وَيَأْمُرُونَ ٱلنَّاسَ بِٱلْبُخْلِ وَيَكْتُمُونَ مَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ ۗ وَأَعْتَدْنَا لِلْكَـٰفِرِينَ عَذَابًا مُّهِينًا",
+  "translations": {
+    "sahih_international": "Who are stingy and enjoin upon [other] people stinginess and conceal what Allāh has given them of His bounty - and We have prepared for the disbelievers a humiliating punishment -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَبْخَلُ ونَ",
+      "transliteration": "",
+      "root": "بخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَخِلَ",
+      "ref": "4:37:2"
+    },
+    {
+      "word_ar": "وَ يَأْمُرُ ونَ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "4:37:3"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:37:4"
+    },
+    {
+      "word_ar": "وَ يَكْتُمُ ونَ",
+      "transliteration": "",
+      "root": "كتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَمَ",
+      "ref": "4:37:6"
+    },
+    {
+      "word_ar": "اَاتَىٰ هُمُ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:37:8"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:37:9"
+    },
+    {
+      "word_ar": "فَضْلِ هِ.",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "4:37:11"
+    },
+    {
+      "word_ar": "وَ أَعْتَدْ نَا",
+      "transliteration": "",
+      "root": "عتد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْتَدَتْ",
+      "ref": "4:37:12"
+    },
+    {
+      "word_ar": "لِ لْ كَٰفِرِينَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰفِرُون",
+      "ref": "4:37:13"
+    },
+    {
+      "word_ar": "عَذَابًا",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "4:37:14"
+    },
+    {
+      "word_ar": "مُّهِينًا",
+      "transliteration": "",
+      "root": "هون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّهِين",
+      "ref": "4:37:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:37:1",
+    "4:37:2",
+    "4:37:3",
+    "4:37:4",
+    "4:37:5",
+    "4:37:6",
+    "4:37:7",
+    "4:37:8",
+    "4:37:9",
+    "4:37:10",
+    "4:37:11",
+    "4:37:12",
+    "4:37:13",
+    "4:37:14",
+    "4:37:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

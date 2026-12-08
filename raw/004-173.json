@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:173",
+  "surah_number": 4,
+  "ayah_number": 173,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 105,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَيُوَفِّيهِمْ أُجُورَهُمْ وَيَزِيدُهُم مِّن فَضْلِهِۦ ۖ وَأَمَّا ٱلَّذِينَ ٱسْتَنكَفُوا۟ وَٱسْتَكْبَرُوا۟ فَيُعَذِّبُهُمْ عَذَابًا أَلِيمًا وَلَا يَجِدُونَ لَهُم مِّن دُونِ ٱللَّهِ وَلِيًّا وَلَا نَصِيرًا",
+  "translations": {
+    "sahih_international": "And as for those who believed and did righteous deeds, He will give them in full their rewards and grant them extra from His bounty. But as for those who disdained and were arrogant, He will punish them with a painful punishment, and they will not find for themselves besides Allāh any protector or helper.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:173:3"
+    },
+    {
+      "word_ar": "وَ عَمِلُ وا@",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "4:173:4"
+    },
+    {
+      "word_ar": "ٱل صَّٰلِحَٰتِ",
+      "transliteration": "",
+      "root": "صلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَّٰلِحَٰت",
+      "ref": "4:173:5"
+    },
+    {
+      "word_ar": "فَ يُوَفِّي هِمْ",
+      "transliteration": "",
+      "root": "وفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَفَّىٰ^",
+      "ref": "4:173:6"
+    },
+    {
+      "word_ar": "أُجُورَ هُمْ",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "4:173:7"
+    },
+    {
+      "word_ar": "وَ يَزِيدُ هُم",
+      "transliteration": "",
+      "root": "زيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَادَ",
+      "ref": "4:173:8"
+    },
+    {
+      "word_ar": "فَضْلِ هِ.",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "4:173:10"
+    },
+    {
+      "word_ar": "ٱسْتَنكَفُ وا@",
+      "transliteration": "",
+      "root": "نكف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَنكَفُ",
+      "ref": "4:173:13"
+    },
+    {
+      "word_ar": "وَ ٱسْتَكْبَرُ وا@",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكْبَرَ",
+      "ref": "4:173:14"
+    },
+    {
+      "word_ar": "فَ يُعَذِّبُ هُمْ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَّبَ",
+      "ref": "4:173:15"
+    },
+    {
+      "word_ar": "أَلِيمًا",
+      "transliteration": "",
+      "root": "الم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلِيم",
+      "ref": "4:173:17"
+    },
+    {
+      "word_ar": "يَجِدُ ونَ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:173:19"
+    },
+    {
+      "word_ar": "دُونِ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "4:173:22"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:173:23"
+    },
+    {
+      "word_ar": "وَلِيًّا",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "4:173:24"
+    },
+    {
+      "word_ar": "نَصِيرًا",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِير",
+      "ref": "4:173:26"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:173:1",
+    "4:173:2",
+    "4:173:3",
+    "4:173:4",
+    "4:173:5",
+    "4:173:6",
+    "4:173:7",
+    "4:173:8",
+    "4:173:9",
+    "4:173:10",
+    "4:173:11",
+    "4:173:12",
+    "4:173:13",
+    "4:173:14",
+    "4:173:15",
+    "4:173:16",
+    "4:173:17",
+    "4:173:18",
+    "4:173:19",
+    "4:173:20",
+    "4:173:21",
+    "4:173:22",
+    "4:173:23",
+    "4:173:24",
+    "4:173:25",
+    "4:173:26"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

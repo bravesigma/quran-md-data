@@ -169,11 +169,20 @@ bug to be smoothed away.
 
 "An AI-readable Quranic knowledge base where **every quote is provably in the
 source, every sectarian claim is stored as a position rather than a verdict, and
-every gap is documented instead of faked** — currently 12 surahs deep, designed to
-scale the other 102 the same way."
+every gap is documented instead of faked** — currently 14 surahs deep, designed to
+scale the other 100 the same way."
 
 10. **First new-surah onboarding (session 16): Ali 'Imran joins the KB.** 200 verses
    scaffolded (api.quran.com v4 meta; arabic_text fold-verified 200/200 against the stored
    Tanzil uthmani), corpus morphology attached, and Kenz al-Daqa'iq (the riwayat compilation)
    extracted from the cached vol2 pp. 8-334 al-Imran section — 200/200 units anchored with
    ZERO honest gaps. 13 surahs, 639 verses, 2,882 units.
+11. **Second new-surah onboarding (session 17): An-Nisa joins the KB — queue item 4 CLOSED.**
+   176 verses scaffolded (arabic_text fold-verified 176/176 against the sha256-checked Tanzil
+   substrate via the new reusable gate `scripts/verify_scaffold_tanzil.py`), corpus morphology
+   re-ingested (815 verse files), Kenz vol2 pp. 335-703 extracted (span pre-wired session 16) —
+   176/176 units anchored, ZERO honest gaps; the riwayat compilation quotes every verse of all
+   three hosted surahs (Kenz 62 → 438 — its hosted-print scope is now fully ingested). SFT train
+   layer expanded 407 → 783 (surah 3 backfilled +200, surah 4 +176, canonical composer, flats
+   rebuilt; DPO/probe deliberately untouched — documented policy). 14 surahs, 815 verses, 3,058
+   units (imami 1,745). verify.py G1–G6 PASS; QA battery ALL PASS (re-baselined); plugin 9/9 v0.5.0.

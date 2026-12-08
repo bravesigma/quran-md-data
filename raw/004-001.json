@@ -1,0 +1,243 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:1",
+  "surah_number": 4,
+  "ayah_number": 1,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 77,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": " يَـٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُم مِّن نَّفْسٍ وَٰحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَآءً ۚ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِى تَسَآءَلُونَ بِهِۦ وَٱلْأَرْحَامَ ۚ إِنَّ ٱللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا",
+  "translations": {
+    "sahih_international": "O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women. And fear Allāh, through whom<sup foot_note=196086>1</sup> you ask one another,<sup foot_note=196085>2</sup> and the wombs.<sup foot_note=196084>3</sup> Indeed Allāh is ever,<sup foot_note=196083>4</sup> over you, an Observer.<sup foot_note=196082>5</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱل نَّاسُ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:1:2"
+    },
+    {
+      "word_ar": "ٱتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "4:1:3"
+    },
+    {
+      "word_ar": "رَبَّ كُمُ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "4:1:4"
+    },
+    {
+      "word_ar": "خَلَقَ كُم",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "4:1:6"
+    },
+    {
+      "word_ar": "نَّفْسٌ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:1:8"
+    },
+    {
+      "word_ar": "وَٰحِدَةٌ",
+      "transliteration": "",
+      "root": "وحد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰحِدَة",
+      "ref": "4:1:9"
+    },
+    {
+      "word_ar": "زَوْجَ هَا",
+      "transliteration": "",
+      "root": "زوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَوْج",
+      "ref": "4:1:12"
+    },
+    {
+      "word_ar": "وَ بَثَّ",
+      "transliteration": "",
+      "root": "بثث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَثَّ",
+      "ref": "4:1:13"
+    },
+    {
+      "word_ar": "رِجَالًا",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجَال",
+      "ref": "4:1:15"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "4:1:16"
+    },
+    {
+      "word_ar": "وَ نِسَا^اً",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "4:1:17"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:1:19"
+    },
+    {
+      "word_ar": "تَسَا^اَلُ ونَ",
+      "transliteration": "",
+      "root": "سال",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتَسَا^اَلُ",
+      "ref": "4:1:21"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَرْحَامَ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْحَام",
+      "ref": "4:1:23"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:1:26"
+    },
+    {
+      "word_ar": "رَقِيبًا",
+      "transliteration": "",
+      "root": "رقب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَقِيب",
+      "ref": "4:1:28"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:1:1",
+    "4:1:2",
+    "4:1:3",
+    "4:1:4",
+    "4:1:5",
+    "4:1:6",
+    "4:1:7",
+    "4:1:8",
+    "4:1:9",
+    "4:1:10",
+    "4:1:11",
+    "4:1:12",
+    "4:1:13",
+    "4:1:14",
+    "4:1:15",
+    "4:1:16",
+    "4:1:17",
+    "4:1:18",
+    "4:1:19",
+    "4:1:20",
+    "4:1:21",
+    "4:1:22",
+    "4:1:23",
+    "4:1:24",
+    "4:1:25",
+    "4:1:26",
+    "4:1:27",
+    "4:1:28"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:140",
+  "surah_number": 4,
+  "ayah_number": 140,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 100,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَقَدْ نَزَّلَ عَلَيْكُمْ فِى ٱلْكِتَـٰبِ أَنْ إِذَا سَمِعْتُمْ ءَايَـٰتِ ٱللَّهِ يُكْفَرُ بِهَا وَيُسْتَهْزَأُ بِهَا فَلَا تَقْعُدُوا۟ مَعَهُمْ حَتَّىٰ يَخُوضُوا۟ فِى حَدِيثٍ غَيْرِهِۦٓ ۚ إِنَّكُمْ إِذًا مِّثْلُهُمْ ۗ إِنَّ ٱللَّهَ جَامِعُ ٱلْمُنَـٰفِقِينَ وَٱلْكَـٰفِرِينَ فِى جَهَنَّمَ جَمِيعًا",
+  "translations": {
+    "sahih_international": "And it has already come down to you in the Book [i.e., the Qur’ān] that when you hear the verses of Allāh [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation. Indeed, you would then be like them.<sup foot_note=196152>1</sup> Indeed, Allāh will gather the hypocrites and disbelievers in Hell all together -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نَزَّلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "4:140:2"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:140:5"
+    },
+    {
+      "word_ar": "سَمِعْ تُمْ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِعَ",
+      "ref": "4:140:8"
+    },
+    {
+      "word_ar": "اَايَٰتِ",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "4:140:9"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:140:10"
+    },
+    {
+      "word_ar": "يُكْفَرُ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:140:11"
+    },
+    {
+      "word_ar": "وَ يُسْتَهْزَأُ",
+      "transliteration": "",
+      "root": "هزا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتُهْزِةَ",
+      "ref": "4:140:13"
+    },
+    {
+      "word_ar": "تَقْعُدُ وا@",
+      "transliteration": "",
+      "root": "قعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَعَدَ",
+      "ref": "4:140:16"
+    },
+    {
+      "word_ar": "يَخُوضُ وا@",
+      "transliteration": "",
+      "root": "خوض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَاضُ",
+      "ref": "4:140:19"
+    },
+    {
+      "word_ar": "حَدِيثٌ",
+      "transliteration": "",
+      "root": "حدث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَدِيث",
+      "ref": "4:140:21"
+    },
+    {
+      "word_ar": "غَيْرِ هِ.^",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "4:140:22"
+    },
+    {
+      "word_ar": "مِّثْلُ هُمْ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "4:140:25"
+    },
+    {
+      "word_ar": "جَامِعُ",
+      "transliteration": "",
+      "root": "جمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَامِع",
+      "ref": "4:140:28"
+    },
+    {
+      "word_ar": "ٱلْ مُنَٰفِقِينَ",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُنَٰفِقُون",
+      "ref": "4:140:29"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:140:1",
+    "4:140:2",
+    "4:140:3",
+    "4:140:4",
+    "4:140:5",
+    "4:140:6",
+    "4:140:7",
+    "4:140:8",
+    "4:140:9",
+    "4:140:10",
+    "4:140:11",
+    "4:140:12",
+    "4:140:13",
+    "4:140:14",
+    "4:140:15",
+    "4:140:16",
+    "4:140:17",
+    "4:140:18",
+    "4:140:19",
+    "4:140:20",
+    "4:140:21",
+    "4:140:22",
+    "4:140:23",
+    "4:140:24",
+    "4:140:25",
+    "4:140:26",
+    "4:140:27",
+    "4:140:28",
+    "4:140:29",
+    "4:140:30",
+    "4:140:31",
+    "4:140:32",
+    "4:140:33"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

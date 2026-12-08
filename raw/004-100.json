@@ -1,0 +1,266 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:100",
+  "surah_number": 4,
+  "ayah_number": 100,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 94,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ وَمَن يُهَاجِرْ فِى سَبِيلِ ٱللَّهِ يَجِدْ فِى ٱلْأَرْضِ مُرَٰغَمًا كَثِيرًا وَسَعَةً ۚ وَمَن يَخْرُجْ مِنۢ بَيْتِهِۦ مُهَاجِرًا إِلَى ٱللَّهِ وَرَسُولِهِۦ ثُمَّ يُدْرِكْهُ ٱلْمَوْتُ فَقَدْ وَقَعَ أَجْرُهُۥ عَلَى ٱللَّهِ ۗ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا",
+  "translations": {
+    "sahih_international": "And whoever emigrates for the cause of Allāh will find on the earth many [alternative] locations and abundance. And whoever leaves his home as an emigrant to Allāh and His Messenger and then death overtakes him - his reward has already become incumbent upon Allāh. And Allāh is ever Forgiving and Merciful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يُهَاجِرْ",
+      "transliteration": "",
+      "root": "هجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَاجَرَ",
+      "ref": "4:100:2"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:100:4"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:100:5"
+    },
+    {
+      "word_ar": "يَجِدْ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:100:6"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "4:100:8"
+    },
+    {
+      "word_ar": "مُرَٰغَمًا",
+      "transliteration": "",
+      "root": "رغم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُرَٰغَم",
+      "ref": "4:100:9"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "4:100:10"
+    },
+    {
+      "word_ar": "وَ سَعَةً",
+      "transliteration": "",
+      "root": "وسع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعَة",
+      "ref": "4:100:11"
+    },
+    {
+      "word_ar": "يَخْرُجْ",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَرَجَ",
+      "ref": "4:100:13"
+    },
+    {
+      "word_ar": "بَيْتِ هِ.",
+      "transliteration": "",
+      "root": "بيت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْت",
+      "ref": "4:100:15"
+    },
+    {
+      "word_ar": "وَ رَسُولِ هِ.",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "4:100:19"
+    },
+    {
+      "word_ar": "يُدْرِكْ هُ",
+      "transliteration": "",
+      "root": "درك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَدْرَكَ",
+      "ref": "4:100:21"
+    },
+    {
+      "word_ar": "ٱلْ مَوْتُ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَوْت",
+      "ref": "4:100:22"
+    },
+    {
+      "word_ar": "وَقَعَ",
+      "transliteration": "",
+      "root": "وقع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَقَعَ",
+      "ref": "4:100:24"
+    },
+    {
+      "word_ar": "أَجْرُ هُ,",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "4:100:25"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:100:28"
+    },
+    {
+      "word_ar": "غَفُورًا",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفُور",
+      "ref": "4:100:30"
+    },
+    {
+      "word_ar": "رَّحِيمًا",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِيم",
+      "ref": "4:100:31"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:100:1",
+    "4:100:2",
+    "4:100:3",
+    "4:100:4",
+    "4:100:5",
+    "4:100:6",
+    "4:100:7",
+    "4:100:8",
+    "4:100:9",
+    "4:100:10",
+    "4:100:11",
+    "4:100:12",
+    "4:100:13",
+    "4:100:14",
+    "4:100:15",
+    "4:100:16",
+    "4:100:17",
+    "4:100:18",
+    "4:100:19",
+    "4:100:20",
+    "4:100:21",
+    "4:100:22",
+    "4:100:23",
+    "4:100:24",
+    "4:100:25",
+    "4:100:26",
+    "4:100:27",
+    "4:100:28",
+    "4:100:29",
+    "4:100:30",
+    "4:100:31"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

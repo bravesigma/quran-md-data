@@ -1,0 +1,226 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:119",
+  "surah_number": 4,
+  "ayah_number": 119,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 97,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَلَأُضِلَّنَّهُمْ وَلَأُمَنِّيَنَّهُمْ وَلَـَٔامُرَنَّهُمْ فَلَيُبَتِّكُنَّ ءَاذَانَ ٱلْأَنْعَـٰمِ وَلَـَٔامُرَنَّهُمْ فَلَيُغَيِّرُنَّ خَلْقَ ٱللَّهِ ۚ وَمَن يَتَّخِذِ ٱلشَّيْطَـٰنَ وَلِيًّا مِّن دُونِ ٱللَّهِ فَقَدْ خَسِرَ خُسْرَانًا مُّبِينًا",
+  "translations": {
+    "sahih_international": "And I will mislead them, and I will arouse in them [sinful] desires, and I will command them so they will slit the ears of cattle, and I will command them so they will change the creation of Allāh.\" And whoever takes Satan as an ally instead of Allāh has certainly sustained a clear loss.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ لَ أُضِلَّ نَّ هُمْ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَلَّ",
+      "ref": "4:119:1"
+    },
+    {
+      "word_ar": "وَ لَ أُمَنِّيَ نَّ هُمْ",
+      "transliteration": "",
+      "root": "مني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُمَنِّي",
+      "ref": "4:119:2"
+    },
+    {
+      "word_ar": "وَ لَ اَامُرَ نَّ هُمْ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "4:119:3"
+    },
+    {
+      "word_ar": "فَ لَ يُبَتِّكُ نَّ",
+      "transliteration": "",
+      "root": "بتك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُبَتِّكُ",
+      "ref": "4:119:4"
+    },
+    {
+      "word_ar": "اَاذَانَ",
+      "transliteration": "",
+      "root": "اذن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُذُنٍ",
+      "ref": "4:119:5"
+    },
+    {
+      "word_ar": "ٱلْ أَنْعَٰمِ",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّعَم",
+      "ref": "4:119:6"
+    },
+    {
+      "word_ar": "فَ لَ يُغَيِّرُ نَّ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُغَيِّرُ",
+      "ref": "4:119:8"
+    },
+    {
+      "word_ar": "خَلْقَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلْق",
+      "ref": "4:119:9"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:119:10"
+    },
+    {
+      "word_ar": "يَتَّخِذِ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "4:119:12"
+    },
+    {
+      "word_ar": "ٱل شَّيْطَٰنَ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "4:119:13"
+    },
+    {
+      "word_ar": "وَلِيًّا",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "4:119:14"
+    },
+    {
+      "word_ar": "دُونِ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "4:119:16"
+    },
+    {
+      "word_ar": "خَسِرَ",
+      "transliteration": "",
+      "root": "خسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَسِرَ",
+      "ref": "4:119:19"
+    },
+    {
+      "word_ar": "مُّبِينًا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "4:119:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:119:1",
+    "4:119:2",
+    "4:119:3",
+    "4:119:4",
+    "4:119:5",
+    "4:119:6",
+    "4:119:7",
+    "4:119:8",
+    "4:119:9",
+    "4:119:10",
+    "4:119:11",
+    "4:119:12",
+    "4:119:13",
+    "4:119:14",
+    "4:119:15",
+    "4:119:16",
+    "4:119:17",
+    "4:119:18",
+    "4:119:19",
+    "4:119:20",
+    "4:119:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

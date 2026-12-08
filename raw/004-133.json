@@ -1,0 +1,147 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:133",
+  "surah_number": 4,
+  "ayah_number": 133,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 99,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِن يَشَأْ يُذْهِبْكُمْ أَيُّهَا ٱلنَّاسُ وَيَأْتِ بِـَٔاخَرِينَ ۚ وَكَانَ ٱللَّهُ عَلَىٰ ذَٰلِكَ قَدِيرًا",
+  "translations": {
+    "sahih_international": "If He wills, He can do away with you, O people, and bring others [in your place]. And ever is Allāh competent to do that.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَشَأْ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "4:133:2"
+    },
+    {
+      "word_ar": "يُذْهِبْ كُمْ",
+      "transliteration": "",
+      "root": "ذهب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَذْهَبَ",
+      "ref": "4:133:3"
+    },
+    {
+      "word_ar": "ٱل نَّاسُ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:133:5"
+    },
+    {
+      "word_ar": "وَ يَأْتِ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "4:133:6"
+    },
+    {
+      "word_ar": "بِ _#َاخَرِينَ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خَر",
+      "ref": "4:133:7"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:133:8"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:133:9"
+    },
+    {
+      "word_ar": "قَدِيرًا",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدِير",
+      "ref": "4:133:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:133:1",
+    "4:133:2",
+    "4:133:3",
+    "4:133:4",
+    "4:133:5",
+    "4:133:6",
+    "4:133:7",
+    "4:133:8",
+    "4:133:9",
+    "4:133:10",
+    "4:133:11",
+    "4:133:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:112",
+  "surah_number": 4,
+  "ayah_number": 112,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 96,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَمَن يَكْسِبْ خَطِيٓـَٔةً أَوْ إِثْمًا ثُمَّ يَرْمِ بِهِۦ بَرِيٓـًٔا فَقَدِ ٱحْتَمَلَ بُهْتَـٰنًا وَإِثْمًا مُّبِينًا",
+  "translations": {
+    "sahih_international": "But whoever earns an offense or a sin and then blames it on an innocent [person] has taken upon himself a slander and manifest sin.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَكْسِبْ",
+      "transliteration": "",
+      "root": "كسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَسَبَ",
+      "ref": "4:112:2"
+    },
+    {
+      "word_ar": "خَطِي^_#َةً",
+      "transliteration": "",
+      "root": "خطا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَطِي^_#َة",
+      "ref": "4:112:3"
+    },
+    {
+      "word_ar": "إِثْمًا",
+      "transliteration": "",
+      "root": "اثم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِثْم",
+      "ref": "4:112:5"
+    },
+    {
+      "word_ar": "يَرْمِ",
+      "transliteration": "",
+      "root": "رمي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَمَىٰ",
+      "ref": "4:112:7"
+    },
+    {
+      "word_ar": "بَرِي^_#ًا",
+      "transliteration": "",
+      "root": "برا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَرِى^ا",
+      "ref": "4:112:9"
+    },
+    {
+      "word_ar": "ٱحْتَمَلَ",
+      "transliteration": "",
+      "root": "حمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱحْتَمَلَ",
+      "ref": "4:112:11"
+    },
+    {
+      "word_ar": "بُهْتَٰنًا",
+      "transliteration": "",
+      "root": "بهت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُهْتَٰن",
+      "ref": "4:112:12"
+    },
+    {
+      "word_ar": "مُّبِينًا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "4:112:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:112:1",
+    "4:112:2",
+    "4:112:3",
+    "4:112:4",
+    "4:112:5",
+    "4:112:6",
+    "4:112:7",
+    "4:112:8",
+    "4:112:9",
+    "4:112:10",
+    "4:112:11",
+    "4:112:12",
+    "4:112:13",
+    "4:112:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:47",
+  "surah_number": 4,
+  "ayah_number": 47,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 86,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ ءَامِنُوا۟ بِمَا نَزَّلْنَا مُصَدِّقًا لِّمَا مَعَكُم مِّن قَبْلِ أَن نَّطْمِسَ وُجُوهًا فَنَرُدَّهَا عَلَىٰٓ أَدْبَارِهَآ أَوْ نَلْعَنَهُمْ كَمَا لَعَنَّآ أَصْحَـٰبَ ٱلسَّبْتِ ۚ وَكَانَ أَمْرُ ٱللَّهِ مَفْعُولًا",
+  "translations": {
+    "sahih_international": "O you who were given the Scripture, believe in what We have sent down [to Prophet Muḥammad (ﷺ)], confirming that which is with you, before We obliterate faces and turn them toward their backs or curse them as We cursed the sabbath-breakers.<sup foot_note=196118>1</sup> And ever is the matter [i.e., decree] of Allāh accomplished.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أُوتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "4:47:3"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبَ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "4:47:4"
+    },
+    {
+      "word_ar": "اَامِنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:47:5"
+    },
+    {
+      "word_ar": "نَزَّلْ نَا",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "4:47:7"
+    },
+    {
+      "word_ar": "مُصَدِّقًا",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُصَدِّق",
+      "ref": "4:47:8"
+    },
+    {
+      "word_ar": "قَبْلِ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "4:47:12"
+    },
+    {
+      "word_ar": "نَّطْمِسَ",
+      "transliteration": "",
+      "root": "طمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طُمِسَتْ",
+      "ref": "4:47:14"
+    },
+    {
+      "word_ar": "وُجُوهًا",
+      "transliteration": "",
+      "root": "وجه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجْه",
+      "ref": "4:47:15"
+    },
+    {
+      "word_ar": "فَ نَرُدَّ هَا",
+      "transliteration": "",
+      "root": "ردد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَدَّ",
+      "ref": "4:47:16"
+    },
+    {
+      "word_ar": "أَدْبَارِ هَا^",
+      "transliteration": "",
+      "root": "دبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُبُر",
+      "ref": "4:47:18"
+    },
+    {
+      "word_ar": "نَلْعَنَ هُمْ",
+      "transliteration": "",
+      "root": "لعن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَعَنَ",
+      "ref": "4:47:20"
+    },
+    {
+      "word_ar": "أَصْحَٰبَ",
+      "transliteration": "",
+      "root": "صحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْحَٰب",
+      "ref": "4:47:23"
+    },
+    {
+      "word_ar": "ٱل سَّبْتِ",
+      "transliteration": "",
+      "root": "سبت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَّبْت",
+      "ref": "4:47:24"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:47:25"
+    },
+    {
+      "word_ar": "أَمْرُ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "4:47:26"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:47:27"
+    },
+    {
+      "word_ar": "مَفْعُولًا",
+      "transliteration": "",
+      "root": "فعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَفْعُول",
+      "ref": "4:47:28"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:47:1",
+    "4:47:2",
+    "4:47:3",
+    "4:47:4",
+    "4:47:5",
+    "4:47:6",
+    "4:47:7",
+    "4:47:8",
+    "4:47:9",
+    "4:47:10",
+    "4:47:11",
+    "4:47:12",
+    "4:47:13",
+    "4:47:14",
+    "4:47:15",
+    "4:47:16",
+    "4:47:17",
+    "4:47:18",
+    "4:47:19",
+    "4:47:20",
+    "4:47:21",
+    "4:47:22",
+    "4:47:23",
+    "4:47:24",
+    "4:47:25",
+    "4:47:26",
+    "4:47:27",
+    "4:47:28"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

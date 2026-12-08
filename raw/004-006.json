@@ -1,0 +1,302 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:6",
+  "surah_number": 4,
+  "ayah_number": 6,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 77,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَٱبْتَلُوا۟ ٱلْيَتَـٰمَىٰ حَتَّىٰٓ إِذَا بَلَغُوا۟ ٱلنِّكَاحَ فَإِنْ ءَانَسْتُم مِّنْهُمْ رُشْدًا فَٱدْفَعُوٓا۟ إِلَيْهِمْ أَمْوَٰلَهُمْ ۖ وَلَا تَأْكُلُوهَآ إِسْرَافًا وَبِدَارًا أَن يَكْبَرُوا۟ ۚ وَمَن كَانَ غَنِيًّا فَلْيَسْتَعْفِفْ ۖ وَمَن كَانَ فَقِيرًا فَلْيَأْكُلْ بِٱلْمَعْرُوفِ ۚ فَإِذَا دَفَعْتُمْ إِلَيْهِمْ أَمْوَٰلَهُمْ فَأَشْهِدُوا۟ عَلَيْهِمْ ۚ وَكَفَىٰ بِٱللَّهِ حَسِيبًا",
+  "translations": {
+    "sahih_international": "And test the orphans [in their abilities] until they reach marriageable age. Then if you perceive in them sound judgement, release their property to them. And do not consume it excessively and quickly, [anticipating] that they will grow up. And whoever, [when acting as guardian], is self-sufficient should refrain [from taking a fee]; and whoever is poor - let him take according to what is acceptable. Then when you release their property to them, bring witnesses upon them. And sufficient is Allāh as Accountant.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ ٱبْتَلُ وا@",
+      "transliteration": "",
+      "root": "بلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْتَلَىٰ^",
+      "ref": "4:6:1"
+    },
+    {
+      "word_ar": "ٱلْ يَتَٰمَىٰ",
+      "transliteration": "",
+      "root": "يتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتِيم",
+      "ref": "4:6:2"
+    },
+    {
+      "word_ar": "بَلَغُ وا@",
+      "transliteration": "",
+      "root": "بلغ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَلَغَ",
+      "ref": "4:6:5"
+    },
+    {
+      "word_ar": "ٱل نِّكَاحَ",
+      "transliteration": "",
+      "root": "نكح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِكَاح",
+      "ref": "4:6:6"
+    },
+    {
+      "word_ar": "اَانَسْ تُم",
+      "transliteration": "",
+      "root": "انس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَانَسَ",
+      "ref": "4:6:8"
+    },
+    {
+      "word_ar": "رُشْدًا",
+      "transliteration": "",
+      "root": "رشد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رُشْد",
+      "ref": "4:6:10"
+    },
+    {
+      "word_ar": "فَ ٱدْفَعُ و^ا@",
+      "transliteration": "",
+      "root": "دفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَفَعْ",
+      "ref": "4:6:11"
+    },
+    {
+      "word_ar": "أَمْوَٰلَ هُمْ",
+      "transliteration": "",
+      "root": "مول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَال",
+      "ref": "4:6:13"
+    },
+    {
+      "word_ar": "تَأْكُلُ و هَا^",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكَلَ",
+      "ref": "4:6:15"
+    },
+    {
+      "word_ar": "إِسْرَافًا",
+      "transliteration": "",
+      "root": "سرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِسْرَاف",
+      "ref": "4:6:16"
+    },
+    {
+      "word_ar": "وَ بِدَارًا",
+      "transliteration": "",
+      "root": "بدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بِدَار",
+      "ref": "4:6:17"
+    },
+    {
+      "word_ar": "يَكْبَرُ وا@",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَبُرَ",
+      "ref": "4:6:19"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:6:21"
+    },
+    {
+      "word_ar": "غَنِيًّا",
+      "transliteration": "",
+      "root": "غني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَنِىّ",
+      "ref": "4:6:22"
+    },
+    {
+      "word_ar": "فَ لْ يَسْتَعْفِفْ",
+      "transliteration": "",
+      "root": "عفف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَسْتَعْفِفْ",
+      "ref": "4:6:23"
+    },
+    {
+      "word_ar": "فَقِيرًا",
+      "transliteration": "",
+      "root": "فقر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَقِير",
+      "ref": "4:6:26"
+    },
+    {
+      "word_ar": "بِ ٱلْ مَعْرُوفِ",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّعْرُوف",
+      "ref": "4:6:28"
+    },
+    {
+      "word_ar": "فَ أَشْهِدُ وا@",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْهَدَ",
+      "ref": "4:6:33"
+    },
+    {
+      "word_ar": "وَ كَفَىٰ",
+      "transliteration": "",
+      "root": "كفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَىٰ",
+      "ref": "4:6:35"
+    },
+    {
+      "word_ar": "بِ ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:6:36"
+    },
+    {
+      "word_ar": "حَسِيبًا",
+      "transliteration": "",
+      "root": "حسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسِيب",
+      "ref": "4:6:37"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:6:1",
+    "4:6:2",
+    "4:6:3",
+    "4:6:4",
+    "4:6:5",
+    "4:6:6",
+    "4:6:7",
+    "4:6:8",
+    "4:6:9",
+    "4:6:10",
+    "4:6:11",
+    "4:6:12",
+    "4:6:13",
+    "4:6:14",
+    "4:6:15",
+    "4:6:16",
+    "4:6:17",
+    "4:6:18",
+    "4:6:19",
+    "4:6:20",
+    "4:6:21",
+    "4:6:22",
+    "4:6:23",
+    "4:6:24",
+    "4:6:25",
+    "4:6:26",
+    "4:6:27",
+    "4:6:28",
+    "4:6:29",
+    "4:6:30",
+    "4:6:31",
+    "4:6:32",
+    "4:6:33",
+    "4:6:34",
+    "4:6:35",
+    "4:6:36",
+    "4:6:37"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

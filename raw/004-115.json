@@ -1,0 +1,205 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:115",
+  "surah_number": 4,
+  "ayah_number": 115,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 97,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَمَن يُشَاقِقِ ٱلرَّسُولَ مِنۢ بَعْدِ مَا تَبَيَّنَ لَهُ ٱلْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ ٱلْمُؤْمِنِينَ نُوَلِّهِۦ مَا تَوَلَّىٰ وَنُصْلِهِۦ جَهَنَّمَ ۖ وَسَآءَتْ مَصِيرًا",
+  "translations": {
+    "sahih_international": "And whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers - We will give him what he has taken<sup foot_note=196144>1</sup> and drive him into Hell, and evil it is as a destination.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يُشَاقِقِ",
+      "transliteration": "",
+      "root": "شقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^قُّ",
+      "ref": "4:115:2"
+    },
+    {
+      "word_ar": "ٱل رَّسُولَ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "4:115:3"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "4:115:5"
+    },
+    {
+      "word_ar": "تَبَيَّنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَبَيَّنَ",
+      "ref": "4:115:7"
+    },
+    {
+      "word_ar": "ٱلْ هُدَىٰ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هُدًى",
+      "ref": "4:115:9"
+    },
+    {
+      "word_ar": "وَ يَتَّبِعْ",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "4:115:10"
+    },
+    {
+      "word_ar": "غَيْرَ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "4:115:11"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "4:115:12"
+    },
+    {
+      "word_ar": "ٱلْ مُؤْمِنِينَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "4:115:13"
+    },
+    {
+      "word_ar": "نُوَلِّ هِ.",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلَّىٰ",
+      "ref": "4:115:14"
+    },
+    {
+      "word_ar": "وَ نُصْلِ هِ.",
+      "transliteration": "",
+      "root": "صلي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُصْلِي",
+      "ref": "4:115:17"
+    },
+    {
+      "word_ar": "وَ سَا^اَتْ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَا^اَ",
+      "ref": "4:115:19"
+    },
+    {
+      "word_ar": "مَصِيرًا",
+      "transliteration": "",
+      "root": "صير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَصِير",
+      "ref": "4:115:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:115:1",
+    "4:115:2",
+    "4:115:3",
+    "4:115:4",
+    "4:115:5",
+    "4:115:6",
+    "4:115:7",
+    "4:115:8",
+    "4:115:9",
+    "4:115:10",
+    "4:115:11",
+    "4:115:12",
+    "4:115:13",
+    "4:115:14",
+    "4:115:15",
+    "4:115:16",
+    "4:115:17",
+    "4:115:18",
+    "4:115:19",
+    "4:115:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

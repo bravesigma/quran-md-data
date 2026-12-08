@@ -1,0 +1,335 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:92",
+  "surah_number": 4,
+  "ayah_number": 92,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 93,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَمَا كَانَ لِمُؤْمِنٍ أَن يَقْتُلَ مُؤْمِنًا إِلَّا خَطَـًٔا ۚ وَمَن قَتَلَ مُؤْمِنًا خَطَـًٔا فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ وَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦٓ إِلَّآ أَن يَصَّدَّقُوا۟ ۚ فَإِن كَانَ مِن قَوْمٍ عَدُوٍّ لَّكُمْ وَهُوَ مُؤْمِنٌ فَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ ۖ وَإِن كَانَ مِن قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَـٰقٌ فَدِيَةٌ مُّسَلَّمَةٌ إِلَىٰٓ أَهْلِهِۦ وَتَحْرِيرُ رَقَبَةٍ مُّؤْمِنَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ تَوْبَةً مِّنَ ٱللَّهِ ۗ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًا",
+  "translations": {
+    "sahih_international": "And never is it for a believer to kill a believer except by mistake. And whoever kills a believer by mistake - then the freeing of a believing slave and a compensation payment [diyah] presented to his [i.e., the deceased's] family [is required], unless they give [up their right as] charity. But if he [i.e., the deceased] was from a people at war with you and he was a believer - then [only] the freeing of a believing slave; and if he was from a people with whom you have a treaty - then a compensation payment presented to his family and the freeing of a believing slave. And whoever does not find [one or cannot afford to buy one] - then [instead], a fast for two months consecutively,<sup foot_note=196136>1</sup> [seeking] acceptance of repentance from Allāh.<sup foot_note=196135>2</sup> And Allāh is ever Knowing and Wise.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:92:2"
+    },
+    {
+      "word_ar": "لِ مُؤْمِنٌ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "4:92:3"
+    },
+    {
+      "word_ar": "يَقْتُلَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "4:92:5"
+    },
+    {
+      "word_ar": "خَطَ_#ًا",
+      "transliteration": "",
+      "root": "خطا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَطَ_#",
+      "ref": "4:92:8"
+    },
+    {
+      "word_ar": "فَ تَحْرِيرُ",
+      "transliteration": "",
+      "root": "حرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْرِير",
+      "ref": "4:92:13"
+    },
+    {
+      "word_ar": "رَقَبَةٌ",
+      "transliteration": "",
+      "root": "رقب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَقَبَة",
+      "ref": "4:92:14"
+    },
+    {
+      "word_ar": "وَ دِيَةٍ",
+      "transliteration": "",
+      "root": "ودي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دِيَة",
+      "ref": "4:92:16"
+    },
+    {
+      "word_ar": "مُّسَلَّمَةٍ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسَلَّمَة",
+      "ref": "4:92:17"
+    },
+    {
+      "word_ar": "أَهْلِ هِ.^",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "4:92:19"
+    },
+    {
+      "word_ar": "يَصَّدَّقُ وا@",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَصَدَّقَ",
+      "ref": "4:92:22"
+    },
+    {
+      "word_ar": "قَوْمٌ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "4:92:26"
+    },
+    {
+      "word_ar": "عَدُوٌّ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدُوّ",
+      "ref": "4:92:27"
+    },
+    {
+      "word_ar": "بَيْنَ كُمْ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "4:92:38"
+    },
+    {
+      "word_ar": "مِّيثَٰقٍ",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "4:92:40"
+    },
+    {
+      "word_ar": "يَجِدْ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:92:50"
+    },
+    {
+      "word_ar": "فَ صِيَامُ",
+      "transliteration": "",
+      "root": "صوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِيَام",
+      "ref": "4:92:51"
+    },
+    {
+      "word_ar": "شَهْرَيْنِ",
+      "transliteration": "",
+      "root": "شهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهْر",
+      "ref": "4:92:52"
+    },
+    {
+      "word_ar": "مُتَتَابِعَيْنِ",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُتَتَابِعَيْن",
+      "ref": "4:92:53"
+    },
+    {
+      "word_ar": "تَوْبَةً",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوْبَة",
+      "ref": "4:92:54"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:92:56"
+    },
+    {
+      "word_ar": "عَلِيمًا",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "4:92:59"
+    },
+    {
+      "word_ar": "حَكِيمًا",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكِيم",
+      "ref": "4:92:60"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:92:1",
+    "4:92:2",
+    "4:92:3",
+    "4:92:4",
+    "4:92:5",
+    "4:92:6",
+    "4:92:7",
+    "4:92:8",
+    "4:92:9",
+    "4:92:10",
+    "4:92:11",
+    "4:92:12",
+    "4:92:13",
+    "4:92:14",
+    "4:92:15",
+    "4:92:16",
+    "4:92:17",
+    "4:92:18",
+    "4:92:19",
+    "4:92:20",
+    "4:92:21",
+    "4:92:22",
+    "4:92:23",
+    "4:92:24",
+    "4:92:25",
+    "4:92:26",
+    "4:92:27",
+    "4:92:28",
+    "4:92:29",
+    "4:92:30",
+    "4:92:31",
+    "4:92:32",
+    "4:92:33",
+    "4:92:34",
+    "4:92:35",
+    "4:92:36",
+    "4:92:37",
+    "4:92:38",
+    "4:92:39",
+    "4:92:40",
+    "4:92:41",
+    "4:92:42",
+    "4:92:43",
+    "4:92:44",
+    "4:92:45",
+    "4:92:46",
+    "4:92:47",
+    "4:92:48",
+    "4:92:49",
+    "4:92:50",
+    "4:92:51",
+    "4:92:52",
+    "4:92:53",
+    "4:92:54",
+    "4:92:55",
+    "4:92:56",
+    "4:92:57",
+    "4:92:58",
+    "4:92:59",
+    "4:92:60"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

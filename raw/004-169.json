@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:169",
+  "surah_number": 4,
+  "ayah_number": 169,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 104,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِلَّا طَرِيقَ جَهَنَّمَ خَـٰلِدِينَ فِيهَآ أَبَدًا ۚ وَكَانَ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرًا",
+  "translations": {
+    "sahih_international": "Except the path of Hell; they will abide therein forever. And that, for Allāh, is [always] easy.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "طَرِيقَ",
+      "transliteration": "",
+      "root": "طرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَرِيق",
+      "ref": "4:169:2"
+    },
+    {
+      "word_ar": "خَٰلِدِينَ",
+      "transliteration": "",
+      "root": "خلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰلِد",
+      "ref": "4:169:4"
+    },
+    {
+      "word_ar": "أَبَدًا",
+      "transliteration": "",
+      "root": "ابد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبَدًا",
+      "ref": "4:169:6"
+    },
+    {
+      "word_ar": "وَ كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:169:7"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:169:10"
+    },
+    {
+      "word_ar": "يَسِيرًا",
+      "transliteration": "",
+      "root": "يسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَسِير",
+      "ref": "4:169:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:169:1",
+    "4:169:2",
+    "4:169:3",
+    "4:169:4",
+    "4:169:5",
+    "4:169:6",
+    "4:169:7",
+    "4:169:8",
+    "4:169:9",
+    "4:169:10",
+    "4:169:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:82",
+  "surah_number": 4,
+  "ayah_number": 82,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 91,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَـٰفًا كَثِيرًا",
+  "translations": {
+    "sahih_international": "Then do they not reflect upon the Qur’ān?<sup foot_note=196129>1</sup> If it had been from [any] other than Allāh, they would have found within it much contradiction.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَتَدَبَّرُ ونَ",
+      "transliteration": "",
+      "root": "دبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتَدَبَّرُ",
+      "ref": "4:82:2"
+    },
+    {
+      "word_ar": "ٱلْ قُرْاَانَ",
+      "transliteration": "",
+      "root": "قرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُرْاَان",
+      "ref": "4:82:3"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:82:5"
+    },
+    {
+      "word_ar": "عِندِ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "4:82:7"
+    },
+    {
+      "word_ar": "غَيْرِ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "4:82:8"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:82:9"
+    },
+    {
+      "word_ar": "لَ وَجَدُ وا@",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "4:82:10"
+    },
+    {
+      "word_ar": "ٱخْتِلَٰفًا",
+      "transliteration": "",
+      "root": "خلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱخْتِلَٰف",
+      "ref": "4:82:12"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "4:82:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:82:1",
+    "4:82:2",
+    "4:82:3",
+    "4:82:4",
+    "4:82:5",
+    "4:82:6",
+    "4:82:7",
+    "4:82:8",
+    "4:82:9",
+    "4:82:10",
+    "4:82:11",
+    "4:82:12",
+    "4:82:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

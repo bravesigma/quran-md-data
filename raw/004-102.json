@@ -1,0 +1,377 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:102",
+  "surah_number": 4,
+  "ayah_number": 102,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 95,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَإِذَا كُنتَ فِيهِمْ فَأَقَمْتَ لَهُمُ ٱلصَّلَوٰةَ فَلْتَقُمْ طَآئِفَةٌ مِّنْهُم مَّعَكَ وَلْيَأْخُذُوٓا۟ أَسْلِحَتَهُمْ فَإِذَا سَجَدُوا۟ فَلْيَكُونُوا۟ مِن وَرَآئِكُمْ وَلْتَأْتِ طَآئِفَةٌ أُخْرَىٰ لَمْ يُصَلُّوا۟ فَلْيُصَلُّوا۟ مَعَكَ وَلْيَأْخُذُوا۟ حِذْرَهُمْ وَأَسْلِحَتَهُمْ ۗ وَدَّ ٱلَّذِينَ كَفَرُوا۟ لَوْ تَغْفُلُونَ عَنْ أَسْلِحَتِكُمْ وَأَمْتِعَتِكُمْ فَيَمِيلُونَ عَلَيْكُم مَّيْلَةً وَٰحِدَةً ۚ وَلَا جُنَاحَ عَلَيْكُمْ إِن كَانَ بِكُمْ أَذًى مِّن مَّطَرٍ أَوْ كُنتُم مَّرْضَىٰٓ أَن تَضَعُوٓا۟ أَسْلِحَتَكُمْ ۖ وَخُذُوا۟ حِذْرَكُمْ ۗ إِنَّ ٱللَّهَ أَعَدَّ لِلْكَـٰفِرِينَ عَذَابًا مُّهِينًا",
+  "translations": {
+    "sahih_international": "And when you [i.e., the commander of an army] are among them and lead them in prayer,<sup foot_note=196143>1</sup> let a group of them stand [in prayer] with you and let them carry their arms. And when they have prostrated, let them be [in position] behind you and have the other group come forward which has not [yet] prayed and let them pray with you, taking precaution and carrying their arms. Those who disbelieve wish that you would neglect your weapons and your baggage so they could come down upon you in one [single] attack. But there is no blame upon you, if you are troubled by rain or are ill, for putting down your arms, but take precaution. Indeed, Allāh has prepared for the disbelievers a humiliating punishment.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كُن تَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:102:2"
+    },
+    {
+      "word_ar": "فَ أَقَمْ تَ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقَامَ",
+      "ref": "4:102:4"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةَ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "4:102:6"
+    },
+    {
+      "word_ar": "طَا^ةِفَةٍ",
+      "transliteration": "",
+      "root": "طوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَا^ةِفَة",
+      "ref": "4:102:8"
+    },
+    {
+      "word_ar": "وَ لْ يَأْخُذُ و^ا@",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "4:102:11"
+    },
+    {
+      "word_ar": "أَسْلِحَتَ هُمْ",
+      "transliteration": "",
+      "root": "سلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسْلِحَت",
+      "ref": "4:102:12"
+    },
+    {
+      "word_ar": "سَجَدُ وا@",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَجَدَ",
+      "ref": "4:102:14"
+    },
+    {
+      "word_ar": "وَرَا^ةِ كُمْ",
+      "transliteration": "",
+      "root": "وري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَرَا^ا",
+      "ref": "4:102:17"
+    },
+    {
+      "word_ar": "وَ لْ تَأْتِ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "4:102:18"
+    },
+    {
+      "word_ar": "أُخْرَىٰ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خَر",
+      "ref": "4:102:20"
+    },
+    {
+      "word_ar": "حِذْرَ هُمْ",
+      "transliteration": "",
+      "root": "حذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِذْر",
+      "ref": "4:102:26"
+    },
+    {
+      "word_ar": "وَدَّ",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَدَّ",
+      "ref": "4:102:28"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:102:30"
+    },
+    {
+      "word_ar": "تَغْفُلُ ونَ",
+      "transliteration": "",
+      "root": "غفل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَغْفُلُ",
+      "ref": "4:102:32"
+    },
+    {
+      "word_ar": "وَ أَمْتِعَتِ كُمْ",
+      "transliteration": "",
+      "root": "متع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَتَٰع",
+      "ref": "4:102:35"
+    },
+    {
+      "word_ar": "فَ يَمِيلُ ونَ",
+      "transliteration": "",
+      "root": "ميل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَمِيلُ",
+      "ref": "4:102:36"
+    },
+    {
+      "word_ar": "وَٰحِدَةً",
+      "transliteration": "",
+      "root": "وحد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰحِدَة",
+      "ref": "4:102:39"
+    },
+    {
+      "word_ar": "جُنَاحَ",
+      "transliteration": "",
+      "root": "جنح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُنَاح",
+      "ref": "4:102:41"
+    },
+    {
+      "word_ar": "أَذًى",
+      "transliteration": "",
+      "root": "اذي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَذًى",
+      "ref": "4:102:46"
+    },
+    {
+      "word_ar": "مَّطَرٌ",
+      "transliteration": "",
+      "root": "مطر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّطَر",
+      "ref": "4:102:48"
+    },
+    {
+      "word_ar": "مَّرْضَىٰ^",
+      "transliteration": "",
+      "root": "مرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّرِيض",
+      "ref": "4:102:51"
+    },
+    {
+      "word_ar": "تَضَعُ و^ا@",
+      "transliteration": "",
+      "root": "وضع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَضَعَ",
+      "ref": "4:102:53"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:102:58"
+    },
+    {
+      "word_ar": "أَعَدَّ",
+      "transliteration": "",
+      "root": "عدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعَدَّ",
+      "ref": "4:102:59"
+    },
+    {
+      "word_ar": "عَذَابًا",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "4:102:61"
+    },
+    {
+      "word_ar": "مُّهِينًا",
+      "transliteration": "",
+      "root": "هون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّهِين",
+      "ref": "4:102:62"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:102:1",
+    "4:102:2",
+    "4:102:3",
+    "4:102:4",
+    "4:102:5",
+    "4:102:6",
+    "4:102:7",
+    "4:102:8",
+    "4:102:9",
+    "4:102:10",
+    "4:102:11",
+    "4:102:12",
+    "4:102:13",
+    "4:102:14",
+    "4:102:15",
+    "4:102:16",
+    "4:102:17",
+    "4:102:18",
+    "4:102:19",
+    "4:102:20",
+    "4:102:21",
+    "4:102:22",
+    "4:102:23",
+    "4:102:24",
+    "4:102:25",
+    "4:102:26",
+    "4:102:27",
+    "4:102:28",
+    "4:102:29",
+    "4:102:30",
+    "4:102:31",
+    "4:102:32",
+    "4:102:33",
+    "4:102:34",
+    "4:102:35",
+    "4:102:36",
+    "4:102:37",
+    "4:102:38",
+    "4:102:39",
+    "4:102:40",
+    "4:102:41",
+    "4:102:42",
+    "4:102:43",
+    "4:102:44",
+    "4:102:45",
+    "4:102:46",
+    "4:102:47",
+    "4:102:48",
+    "4:102:49",
+    "4:102:50",
+    "4:102:51",
+    "4:102:52",
+    "4:102:53",
+    "4:102:54",
+    "4:102:55",
+    "4:102:56",
+    "4:102:57",
+    "4:102:58",
+    "4:102:59",
+    "4:102:60",
+    "4:102:61",
+    "4:102:62"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

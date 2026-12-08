@@ -1,0 +1,282 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:135",
+  "surah_number": 4,
+  "ayah_number": 135,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 100,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "۞ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ ۚ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+  "translations": {
+    "sahih_international": "O you who have believed, be persistently standing firm in justice, witnesses for Allāh, even if it be against yourselves or parents and relatives. Whether one is rich or poor, Allāh is more worthy of both.<sup foot_note=196149>1</sup> So follow not [personal] inclination, lest you not be just. And if you distort [your testimony] or refuse [to give it], then indeed Allāh is ever, of what you do, Aware.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "4:135:3"
+    },
+    {
+      "word_ar": "كُونُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:135:4"
+    },
+    {
+      "word_ar": "قَوَّٰمِينَ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوَّٰمِين",
+      "ref": "4:135:5"
+    },
+    {
+      "word_ar": "بِ ٱلْ قِسْطِ",
+      "transliteration": "",
+      "root": "قسط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِسْط",
+      "ref": "4:135:6"
+    },
+    {
+      "word_ar": "شُهَدَا^اَ",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِيد",
+      "ref": "4:135:7"
+    },
+    {
+      "word_ar": "لِ لَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:135:8"
+    },
+    {
+      "word_ar": "أَنفُسِ كُمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "4:135:11"
+    },
+    {
+      "word_ar": "ٱلْ وَٰلِدَيْنِ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَالِد",
+      "ref": "4:135:13"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَقْرَبِينَ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْرَب",
+      "ref": "4:135:14"
+    },
+    {
+      "word_ar": "غَنِيًّا",
+      "transliteration": "",
+      "root": "غني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَنِىّ",
+      "ref": "4:135:17"
+    },
+    {
+      "word_ar": "فَقِيرًا",
+      "transliteration": "",
+      "root": "فقر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَقِير",
+      "ref": "4:135:19"
+    },
+    {
+      "word_ar": "أَوْلَىٰ",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوْلَىٰ",
+      "ref": "4:135:21"
+    },
+    {
+      "word_ar": "تَتَّبِعُ وا@",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "4:135:24"
+    },
+    {
+      "word_ar": "ٱلْ هَوَىٰ^",
+      "transliteration": "",
+      "root": "هوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَوَا^ا",
+      "ref": "4:135:25"
+    },
+    {
+      "word_ar": "تَعْدِلُ وا@",
+      "transliteration": "",
+      "root": "عدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَلَ",
+      "ref": "4:135:27"
+    },
+    {
+      "word_ar": "تَلْوُ ,^ا@",
+      "transliteration": "",
+      "root": "لوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَلْ",
+      "ref": "4:135:29"
+    },
+    {
+      "word_ar": "تُعْرِضُ وا@",
+      "transliteration": "",
+      "root": "عرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْرَضَ",
+      "ref": "4:135:31"
+    },
+    {
+      "word_ar": "تَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "4:135:36"
+    },
+    {
+      "word_ar": "خَبِيرًا",
+      "transliteration": "",
+      "root": "خبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِير",
+      "ref": "4:135:37"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:135:1",
+    "4:135:2",
+    "4:135:3",
+    "4:135:4",
+    "4:135:5",
+    "4:135:6",
+    "4:135:7",
+    "4:135:8",
+    "4:135:9",
+    "4:135:10",
+    "4:135:11",
+    "4:135:12",
+    "4:135:13",
+    "4:135:14",
+    "4:135:15",
+    "4:135:16",
+    "4:135:17",
+    "4:135:18",
+    "4:135:19",
+    "4:135:20",
+    "4:135:21",
+    "4:135:22",
+    "4:135:23",
+    "4:135:24",
+    "4:135:25",
+    "4:135:26",
+    "4:135:27",
+    "4:135:28",
+    "4:135:29",
+    "4:135:30",
+    "4:135:31",
+    "4:135:32",
+    "4:135:33",
+    "4:135:34",
+    "4:135:35",
+    "4:135:36",
+    "4:135:37"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

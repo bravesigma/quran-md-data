@@ -1,0 +1,198 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:101",
+  "surah_number": 4,
+  "ayah_number": 101,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 94,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا۟ مِنَ ٱلصَّلَوٰةِ إِنْ خِفْتُمْ أَن يَفْتِنَكُمُ ٱلَّذِينَ كَفَرُوٓا۟ ۚ إِنَّ ٱلْكَـٰفِرِينَ كَانُوا۟ لَكُمْ عَدُوًّا مُّبِينًا",
+  "translations": {
+    "sahih_international": "And when you travel throughout the land, there is no blame upon you for shortening the prayer,<sup foot_note=196142>1</sup> [especially] if you fear that those who disbelieve may disrupt [or attack] you.<sup foot_note=196141>2</sup> Indeed, the disbelievers are ever to you a clear enemy.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ضَرَبْ تُمْ",
+      "transliteration": "",
+      "root": "ضرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَرَبَ",
+      "ref": "4:101:2"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "4:101:4"
+    },
+    {
+      "word_ar": "فَ لَيْسَ",
+      "transliteration": "",
+      "root": "ليس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّيْسَ",
+      "ref": "4:101:5"
+    },
+    {
+      "word_ar": "جُنَاحٍ",
+      "transliteration": "",
+      "root": "جنح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُنَاح",
+      "ref": "4:101:7"
+    },
+    {
+      "word_ar": "تَقْصُرُ وا@",
+      "transliteration": "",
+      "root": "قصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَقْصُرُ",
+      "ref": "4:101:9"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةِ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "4:101:11"
+    },
+    {
+      "word_ar": "خِفْ تُمْ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "4:101:13"
+    },
+    {
+      "word_ar": "يَفْتِنَ كُمُ",
+      "transliteration": "",
+      "root": "فتن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَتَنُ",
+      "ref": "4:101:15"
+    },
+    {
+      "word_ar": "كَفَرُ و^ا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:101:17"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:101:20"
+    },
+    {
+      "word_ar": "عَدُوًّا",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدُوّ",
+      "ref": "4:101:22"
+    },
+    {
+      "word_ar": "مُّبِينًا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "4:101:23"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:101:1",
+    "4:101:2",
+    "4:101:3",
+    "4:101:4",
+    "4:101:5",
+    "4:101:6",
+    "4:101:7",
+    "4:101:8",
+    "4:101:9",
+    "4:101:10",
+    "4:101:11",
+    "4:101:12",
+    "4:101:13",
+    "4:101:14",
+    "4:101:15",
+    "4:101:16",
+    "4:101:17",
+    "4:101:18",
+    "4:101:19",
+    "4:101:20",
+    "4:101:21",
+    "4:101:22",
+    "4:101:23"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

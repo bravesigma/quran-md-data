@@ -86,7 +86,7 @@ training splits).
 | `data/commentary_units.jsonl` | tafsir commentary units (verbatim `quote_ar`, span, ayah citations, provenance) |
 | `data/xref_edges.jsonl` | cross-reference graph: lexical (IDF-weighted shared root/lemma), exegetical (mufassir-cited), parallel-phrase; `relation` from a closed set; `review_status` exposed |
 | `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
-| `training/sft.jsonl` | grounded SFT train — 407 rows, split BY SURAH: surah 1 (7), 2 (55), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28). Never split randomly. |
+| `training/sft.jsonl` | grounded SFT train — 783 rows, split BY SURAH: surah 1 (7), 2 (55), 3 (200, session 17), 4 (176, session 17), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28). Never split randomly. |
 | `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
 | `training/dpo.jsonl` | DPO train — 364 rows (surah 2: 55, 19: 98, 36: 77, 55: 78, 71: 28, 72: 28), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage FULL on all 364 rows: the single outage-pending row 72:28 (2026-12-05 endpoint degradation mid-sweep, 18 failed attempts incl. a trivial-prompt probe) was purged and re-judged to FULL the same day once the endpoint recovered, per the sweep protocol; earlier the 25 surah-36 backlog rows from the 2026-12-04 endpoint 429 outage were re-judged after endpoint recovery, with 5 stale `__ERROR__` batch entries purged and re-judged; the outage history stays documented in `training/dpo_generation_report.json`, never hand-filled); 6 Ya-Sin rows were dropped because no valid draft could be generated (same 429 outage, dropped with reason in the report — not synthesized); generation dates per row in `rejected_source`; see `training/dpo_generation_report.json` |
 | `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated pool (402 rows generated to date) |
@@ -157,14 +157,14 @@ training splits).
   is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
   carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
   honest gaps; Qummi units 285 -> 402.
-  Total KB: 2,882 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 1,569 Imami (439 Majma' + 402 Qummi + 420 Al-Mizan
+  Total KB: 3,058 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 1,745 Imami (439 Majma' + 402 Qummi + 420 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) + surah 6 al-An'am range 74-90 (17, 2026-12-07: vol 7 pp.165-267,
   all 17 target verses bracketed-anchored, zero merged flags — see the Al-Mizan
   bullets below) + al-Tawba 9:114 (1, 2026-12-08: vol 9 pp.146-414, bracketed-
-  anchored, zero merged flags) + 262 Kenz al-Daqa'iq (62 Fatihah+Baqarah + 200 Ali 'Imran, session 16), see the Kenz bullet + 46
+  anchored, zero merged flags) + 438 Kenz al-Daqa'iq (62 Fatihah+Baqarah + 200 Ali 'Imran, session 16 + 176 An-Nisa, session 17 — all three riwayat-coverage surahs gapless), see the Kenz bullet + 46
   al-Ayyashi, see the Ayyashi bullet).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
@@ -415,6 +415,19 @@ training splits).
   permission letter appended. Imami totals 1,026 -> 1,088; total KB 2,339 -> 2,401;
   verify.py G1-G6 PASS; QA battery ALL PASS incl. the new 2f Kenz integrity block.
   Training layer deliberately NOT regenerated (same documented policy).
+  ONBOARDING CONTINUATION (2026-12-08, sessions 16-17): the Kenz work completed
+  its hosted-print scope — surah 3 (Ali 'Imran, session 16) 200 verses scaffolded
+  + Kenz vol2 pp. 8-334: 200/200 anchored, zero honest gaps; surah 4 (An-Nisa,
+  session 17) 176 verses scaffolded (arabic_text fold-verified 176/176 against
+  the stored Tanzil uthmani, zero mismatches) + Kenz vol2 pp. 335-703 (span
+  pre-wired session 16, head-marker basis in spans.json): 176/176 anchored, zero
+  honest gaps. The riwayat compilation quotes every verse of all three hosted
+  surahs — Kenz 62 -> 262 -> 438 units. SFT train layer expanded 407 -> 783
+  (surah 3 +200, surah 4 +176, canonical compile_v2 composer via
+  expand_sft_surah.py; flats rebuilt; DPO/probe deliberately untouched —
+  documented policy). Imami 1,569 -> 1,745; total KB 2,882 -> 3,058; 14 surahs,
+  815 verses. verify.py G1-G6 PASS (815 raw files); QA battery ALL PASS
+  (re-baselined); plugin 9/9 v0.5.0.
 - 8th work, Tafsir al-Ayyashi (2026-12-06, phase4e): Muhammad ibn Mas'ud al-Ayyashi
   al-Sulami al-Samarqandi (d. ~320 AH / ~932 CE) — the EARLIEST hadith-based
   (riwayat-class) Imami witness in the dataset, one of only two extant early Imami

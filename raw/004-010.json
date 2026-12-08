@@ -1,0 +1,148 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:10",
+  "surah_number": 4,
+  "ayah_number": 10,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 78,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "إِنَّ ٱلَّذِينَ يَأْكُلُونَ أَمْوَٰلَ ٱلْيَتَـٰمَىٰ ظُلْمًا إِنَّمَا يَأْكُلُونَ فِى بُطُونِهِمْ نَارًا ۖ وَسَيَصْلَوْنَ سَعِيرًا",
+  "translations": {
+    "sahih_international": "Indeed, those who devour the property of orphans unjustly are only consuming into their bellies fire. And they will be burned in a Blaze [i.e., Hellfire].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَأْكُلُ ونَ",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكَلَ",
+      "ref": "4:10:3"
+    },
+    {
+      "word_ar": "أَمْوَٰلَ",
+      "transliteration": "",
+      "root": "مول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَال",
+      "ref": "4:10:4"
+    },
+    {
+      "word_ar": "ٱلْ يَتَٰمَىٰ",
+      "transliteration": "",
+      "root": "يتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتِيم",
+      "ref": "4:10:5"
+    },
+    {
+      "word_ar": "ظُلْمًا",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظُلْم",
+      "ref": "4:10:6"
+    },
+    {
+      "word_ar": "بُطُونِ هِمْ",
+      "transliteration": "",
+      "root": "بطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَطْن",
+      "ref": "4:10:10"
+    },
+    {
+      "word_ar": "نَارًا",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "4:10:11"
+    },
+    {
+      "word_ar": "وَ سَ يَصْلَ وْنَ",
+      "transliteration": "",
+      "root": "صلي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَصْلَى",
+      "ref": "4:10:12"
+    },
+    {
+      "word_ar": "سَعِيرًا",
+      "transliteration": "",
+      "root": "سعر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعِير",
+      "ref": "4:10:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:10:1",
+    "4:10:2",
+    "4:10:3",
+    "4:10:4",
+    "4:10:5",
+    "4:10:6",
+    "4:10:7",
+    "4:10:8",
+    "4:10:9",
+    "4:10:10",
+    "4:10:11",
+    "4:10:12",
+    "4:10:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

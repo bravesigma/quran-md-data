@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:174",
+  "surah_number": 4,
+  "ayah_number": 174,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 105,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُم بُرْهَـٰنٌ مِّن رَّبِّكُمْ وَأَنزَلْنَآ إِلَيْكُمْ نُورًا مُّبِينًا",
+  "translations": {
+    "sahih_international": "O mankind, there has come to you a conclusive proof from your Lord, and We have sent down to you a clear light.<sup foot_note=196163>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱل نَّاسُ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "4:174:2"
+    },
+    {
+      "word_ar": "جَا^اَ كُم",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "4:174:4"
+    },
+    {
+      "word_ar": "بُرْهَٰنٍ",
+      "transliteration": "",
+      "root": "برهن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُرْهَٰن",
+      "ref": "4:174:5"
+    },
+    {
+      "word_ar": "رَّبِّ كُمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "4:174:7"
+    },
+    {
+      "word_ar": "وَ أَنزَلْ نَا^",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "4:174:8"
+    },
+    {
+      "word_ar": "نُورًا",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُور",
+      "ref": "4:174:10"
+    },
+    {
+      "word_ar": "مُّبِينًا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "4:174:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:174:1",
+    "4:174:2",
+    "4:174:3",
+    "4:174:4",
+    "4:174:5",
+    "4:174:6",
+    "4:174:7",
+    "4:174:8",
+    "4:174:9",
+    "4:174:10",
+    "4:174:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

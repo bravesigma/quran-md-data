@@ -1,0 +1,163 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:172",
+  "surah_number": 4,
+  "ayah_number": 172,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 105,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "لَّن يَسْتَنكِفَ ٱلْمَسِيحُ أَن يَكُونَ عَبْدًا لِّلَّهِ وَلَا ٱلْمَلَـٰٓئِكَةُ ٱلْمُقَرَّبُونَ ۚ وَمَن يَسْتَنكِفْ عَنْ عِبَادَتِهِۦ وَيَسْتَكْبِرْ فَسَيَحْشُرُهُمْ إِلَيْهِ جَمِيعًا",
+  "translations": {
+    "sahih_international": "Never would the Messiah disdain to be a servant of Allāh, nor would the angels near [to Him]. And whoever disdains His worship and is arrogant - He will gather them to Himself all together.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَسْتَنكِفَ",
+      "transliteration": "",
+      "root": "نكف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَنكَفُ",
+      "ref": "4:172:2"
+    },
+    {
+      "word_ar": "يَكُونَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "4:172:5"
+    },
+    {
+      "word_ar": "عَبْدًا",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبْد",
+      "ref": "4:172:6"
+    },
+    {
+      "word_ar": "لِّ لَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:172:7"
+    },
+    {
+      "word_ar": "ٱلْ مَلَٰ^ةِكَةُ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَك",
+      "ref": "4:172:9"
+    },
+    {
+      "word_ar": "ٱلْ مُقَرَّبُونَ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُقَرَّبُون",
+      "ref": "4:172:10"
+    },
+    {
+      "word_ar": "وَ يَسْتَكْبِرْ",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكْبَرَ",
+      "ref": "4:172:15"
+    },
+    {
+      "word_ar": "فَ سَ يَحْشُرُ هُمْ",
+      "transliteration": "",
+      "root": "حشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَشَرَ",
+      "ref": "4:172:16"
+    },
+    {
+      "word_ar": "جَمِيعًا",
+      "transliteration": "",
+      "root": "جمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَمِيع",
+      "ref": "4:172:18"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:172:1",
+    "4:172:2",
+    "4:172:3",
+    "4:172:4",
+    "4:172:5",
+    "4:172:6",
+    "4:172:7",
+    "4:172:8",
+    "4:172:9",
+    "4:172:10",
+    "4:172:11",
+    "4:172:12",
+    "4:172:13",
+    "4:172:14",
+    "4:172:15",
+    "4:172:16",
+    "4:172:17",
+    "4:172:18"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

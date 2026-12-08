@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "4:42",
+  "surah_number": 4,
+  "ayah_number": 42,
+  "surah_name_en": "An-Nisa",
+  "surah_name_ar": "النساء",
+  "page": 85,
+  "revelation_type": "Medinan",
+  "revelation_order": 4,
+  "arabic_text": "يَوْمَئِذٍ يَوَدُّ ٱلَّذِينَ كَفَرُوا۟ وَعَصَوُا۟ ٱلرَّسُولَ لَوْ تُسَوَّىٰ بِهِمُ ٱلْأَرْضُ وَلَا يَكْتُمُونَ ٱللَّهَ حَدِيثًا",
+  "translations": {
+    "sahih_international": "That Day, those who disbelieved and disobeyed the Messenger will wish they could be covered by the earth. And they will not conceal from Allāh a [single] statement.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَوَدُّ",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَدَّ",
+      "ref": "4:42:2"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "4:42:4"
+    },
+    {
+      "word_ar": "وَ عَصَ وُا@",
+      "transliteration": "",
+      "root": "عصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَصَا",
+      "ref": "4:42:5"
+    },
+    {
+      "word_ar": "ٱل رَّسُولَ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "4:42:6"
+    },
+    {
+      "word_ar": "تُسَوَّىٰ",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تُسَوَّىٰ",
+      "ref": "4:42:8"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضُ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "4:42:10"
+    },
+    {
+      "word_ar": "يَكْتُمُ ونَ",
+      "transliteration": "",
+      "root": "كتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَمَ",
+      "ref": "4:42:12"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "4:42:13"
+    },
+    {
+      "word_ar": "حَدِيثًا",
+      "transliteration": "",
+      "root": "حدث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَدِيث",
+      "ref": "4:42:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "4:42:1",
+    "4:42:2",
+    "4:42:3",
+    "4:42:4",
+    "4:42:5",
+    "4:42:6",
+    "4:42:7",
+    "4:42:8",
+    "4:42:9",
+    "4:42:10",
+    "4:42:11",
+    "4:42:12",
+    "4:42:13",
+    "4:42:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}
