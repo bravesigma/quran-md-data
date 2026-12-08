@@ -157,8 +157,8 @@ training splits).
   is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
   carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
   honest gaps; Qummi units 285 -> 402.
-  Total KB: 3,058 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 1,745 Imami (439 Majma' + 402 Qummi + 420 Al-Mizan
+  Total KB: 4,186 commentary units = 2,441 Sunni (Tabari 811 +
+  Ibn Kathir 815 + Qurtubi 815) + 1,745 Imami (439 Majma' + 402 Qummi + 420 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) + surah 6 al-An'am range 74-90 (17, 2026-12-07: vol 7 pp.165-267,
@@ -428,6 +428,16 @@ training splits).
   documented policy). Imami 1,569 -> 1,745; total KB 2,882 -> 3,058; 14 surahs,
   815 verses. verify.py G1-G6 PASS (815 raw files); QA battery ALL PASS
   (re-baselined); plugin 9/9 v0.5.0.
+  SUNNI-SIDE FILL (2026-12-08, session 17 continuation): the full PD Arabic
+  Sunni side now covers ALL 14 surahs — 1,128 new units fetched via
+  api.quran.com (Tabari 200+176, Ibn Kathir 200+176, Qurtubi 200+176 for
+  surahs 3+4; the four known Tabari 404s on 55:36/51/53 + 72:2 remain the only
+  honest Sunni gaps) — Sunni 1,313 -> 2,441 (Tabari 435 -> 811, Ibn Kathir
+  439 -> 815, Qurtubi 439 -> 815); total KB 3,058 -> 4,186. The Imami store
+  was rebuilt work-by-work after the Sunni ingest (append-with-dedup
+  semantics; 1,745 Imami units restored byte-identical). SFT rows for surahs
+  3+4 re-composed from the enriched KB (Sunni excerpts now in the answers);
+  flats rebuilt. verify.py G1–G6 PASS; QA battery ALL PASS; plugin 9/9 v0.6.0.
 - 8th work, Tafsir al-Ayyashi (2026-12-06, phase4e): Muhammad ibn Mas'ud al-Ayyashi
   al-Sulami al-Samarqandi (d. ~320 AH / ~932 CE) — the EARLIEST hadith-based
   (riwayat-class) Imami witness in the dataset, one of only two extant early Imami

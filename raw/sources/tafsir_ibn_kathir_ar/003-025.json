@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:25": {
+    "id": 318
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال الله تعالى متهددا لهم ومتوعدا : <span class=\"arabic qpc-hafs\">( فكيف إذا جمعناهم ليوم لا ريب فيه )</span> أي : كيف يكون حالهم وقد افتروا على الله وكذبوا رسله وقتلوا أنبياءه والعلماء من قومهم ، الآمرين بالمعروف والناهين عن المنكر ، والله تعالى سائلهم عن ذلك كله ، ومحاسبهم عليه ، ومجازيهم به،<span class=\"blue\"> ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( فكيف إذا جمعناهم ليوم لا ريب فيه )</span> لا شك في وقوعه وكونه <span class=\"arabic qpc-hafs\">( ووفيت كل نفس ما كسبت وهم لا يظلمون )</span></p>"
+ }
+}

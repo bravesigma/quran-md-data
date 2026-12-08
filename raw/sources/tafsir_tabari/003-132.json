@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:132": {
+    "id": 425
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله :  وَاتَّقُوا النَّارَ الَّتِي أُعِدَّتْ لِلْكَافِرِينَ <span class=\"arabic qpc-hafs green\">(131)</span></p><p lang=\"ar\" class=\"ar \">قال أبو جعفر: يقول تعالى ذكره للمؤمنين: واتقوا، أيها المؤمنون، النارَ أن تصلوْها بأكلكم الربا بعد نهيي إياكم عنه = التي أعددتها لمن كفر بي، فتدخلوا مَدْخَلَهم بعد إيمانكم بي، <span class=\"arabic qpc-hafs green\">(79)</span> بخلافكم أمري، وترككم طاعتي.<span class=\"blue\"> كما:</span>-</p><p lang=\"ar\" class=\"ar \">7828- حدثنا ابن حميد قال، حدثنا سلمة،<span class=\"blue\"> عن ابن إسحاق:</span> <span class=\"red\">\" واتقوا النار التي أعدت للكافرين \"</span>، التي جعلت دارًا لمن كفر بي. <span class=\"arabic qpc-hafs green\">(80)</span></p><p>--------------------</p><p>الهوامش :</p><p><span class=\"arabic qpc-hafs green\">(79)</span> في المطبوعة: <span class=\"red\">\"مداخلهم\"</span> بالجمع ، وأثبت ما في المخطوطة.</p><p><span class=\"arabic qpc-hafs green\">(80)</span> الأثر: 7828-<span class=\"blue\"> سيرة ابن هشام 3:</span> 115 تابع الآثار التي آخرها: 7827.</p>"
+ }
+}

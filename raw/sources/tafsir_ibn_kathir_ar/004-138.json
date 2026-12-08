@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:138": {
+    "id": 631
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( بشر المنافقين بأن لهم عذابا أليما )</span> يعني : أن المنافقين من هذه الصفة فإنهم آمنوا ثم كفروا ، فطبع على قلوبهم ،</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:89": {
+    "id": 582
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( ودوا لو تكفرون كما كفروا فتكونون سواء )</span> أي : هم يودون لكم الضلالة لتستووا أنتم وإياهم فيها ،<span class=\"blue\"> وما ذاك إلا لشدة عداوتهم وبغضهم لكم ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( فلا تتخذوا منهم أولياء حتى يهاجروا في سبيل الله فإن تولوا )</span> أي : تركوا الهجرة ، قاله العوفي عن ابن عباس .<span class=\"blue\"> وقال السدي :</span> أظهروا كفرهم <span class=\"arabic qpc-hafs\">( فخذوهم واقتلوهم حيث وجدتموهم ولا تتخذوا منهم وليا ولا نصيرا )</span> أي : لا توالوهم ولا تستنصروا بهم على الأعداء ما داموا كذلك .</p>"
+ }
+}

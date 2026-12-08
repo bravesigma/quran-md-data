@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:189": {
+    "id": 482
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( ولله ملك السماوات والأرض والله على كل شيء قدير )</span> أي : هو مالك كل شيء ، والقادر على كل شيء فلا يعجزه شيء ، فهابوه ولا تخالفوه ، واحذروا نقمته وغضبه ، فإنه العظيم الذي لا أعظم منه ، القدير الذي لا أقدر منه .</p>"
+ }
+}

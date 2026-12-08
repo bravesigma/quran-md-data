@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:89": {
+    "id": 382
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( إلا الذين تابوا من بعد ذلك وأصلحوا فإن الله غفور رحيم )</span> وهذا من لطفه وبره ورأفته ورحمته وعائدته على خلقه : أنه من تاب إليه تاب عليه .</p>"
+ }
+}

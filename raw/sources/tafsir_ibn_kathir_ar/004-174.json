@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:174": {
+    "id": 667
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخاطبا جميع الناس ومخبرا بأنه قد جاءهم منه برهان عظيم ، وهو الدليل القاطع للعذر ،<span class=\"blue\"> والحجة المزيلة للشبهة ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( وأنزلنا إليكم نورا مبينا )</span> أي : ضياء واضحا على الحق ،<span class=\"blue\"> قال ابن جريج وغيره :</span> وهو القرآن .</p>"
+ }
+}

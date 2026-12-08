@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:67": {
+    "id": 560
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( وإذا لآتيناهم من لدنا )</span> أي : من عندنا ، <span class=\"arabic qpc-hafs\">( أجرا عظيما )</span> يعني : الجنة .</p>"
+ }
+}

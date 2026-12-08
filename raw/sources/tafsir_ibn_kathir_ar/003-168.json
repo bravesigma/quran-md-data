@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:168": {
+    "id": 461
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( الذين قالوا لإخوانهم وقعدوا لو أطاعونا ما قتلوا )</span> أي : لو سمعوا من مشورتنا عليهم في القعود وعدم الخروج ما قتلوا مع من قتل .<span class=\"blue\"> قال الله تعالى :</span> <span class=\"arabic qpc-hafs\">( قل فادرءوا عن أنفسكم الموت إن كنتم صادقين )</span> أي : إن كان القعود يسلم به الشخص من القتل والموت ، فينبغي ، أنكم لا تموتون ، والموت لا بد آت إليكم ولو كنتم في بروج مشيدة ، فادفعوا عن أنفسكم الموت إن كنتم صادقين . قال مجاهد ،<span class=\"blue\"> عن جابر بن عبد الله :</span> نزلت هذه الآية في عبد الله بن أبي - ابن سلول .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:131": {
+    "id": 624
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى أنه مالك السماوات والأرض ،<span class=\"blue\"> وأنه الحاكم فيهما ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( ولقد وصينا الذين أوتوا الكتاب من قبلكم وإياكم )</span> أي : وصيناكم بما وصيناهم به ، من تقوى الله ، عز وجل ، بعبادته وحده لا شريك له .</p><p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( وإن تكفروا فإن لله ما في السماوات وما في الأرض <span class=\"reference brown\">[ وكان الله غنيا حميدا ]</span> )</span> كما قال تعالى إخبارا عن موسى أنه قال لقومه : <span class=\"arabic qpc-hafs\">( إن تكفروا أنتم ومن في الأرض جميعا فإن الله لغني حميد )</span> <span class=\"reference brown\">[ إبراهيم : 8 ]</span> ، وقال <span class=\"arabic qpc-hafs\">( فكفروا وتولوا واستغنى الله والله غني حميد )</span> <span class=\"reference brown\">[ التغابن : 6 ]</span> أي : غني عن عباده ، <span class=\"arabic qpc-hafs\">( حميد )</span> أي : محمود في جميع ما يقدره ويشرعه .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:133": {
+    "id": 626
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إن يشأ يذهبكم أيها الناس ويأت بآخرين وكان الله على ذلك قديرا )</span> أي : هو قادر على إذهابكم وتبديلكم بغيركم إذا عصيتموه ، وكما قال <span class=\"reference brown\">[ تعالى ]</span> <span class=\"arabic qpc-hafs\">( وإن تتولوا يستبدل قوما غيركم ثم لا يكونوا أمثالكم )</span> <span class=\"reference brown\">[ محمد : 38 ]</span> .<span class=\"blue\"> وقال بعض السلف :</span> ما أهون العباد على الله إذا أضاعوا أمره ! وقال تعالى : <span class=\"arabic qpc-hafs\">( إن يشأ يذهبكم ويأت بخلق جديد . وما ذلك على الله بعزيز )</span> <span class=\"reference brown\">[ إبراهيم : 19 ، 20 ]</span> أي : ما هو عليه بممتنع .</p>"
+ }
+}

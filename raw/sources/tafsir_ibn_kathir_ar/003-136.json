@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:136": {
+    "id": 429
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى - بعد وصفهم بما وصفهم به -<span class=\"blue\"> :</span> <span class=\"arabic qpc-hafs\">( أولئك جزاؤهم مغفرة من ربهم وجنات )</span> أي : جزاؤهم على هذه الصفات مغفرة من الله وجنات <span class=\"arabic qpc-hafs\">( تجري من تحتها الأنهار )</span> أي : من أنواع المشروبات <span class=\"arabic qpc-hafs\">( خالدين فيها )</span> أي : ماكثين فيها <span class=\"arabic qpc-hafs\">( ونعم أجر العاملين )</span> يمدح تعالى الجنة .</p>"
+ }
+}

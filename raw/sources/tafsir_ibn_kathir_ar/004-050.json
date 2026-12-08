@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:50": {
+    "id": 543
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( انظر كيف يفترون على الله الكذب )</span> أي : في تزكيتهم أنفسهم ودعواهم أنهم أبناء الله وأحباؤه وقولهم : <span class=\"arabic qpc-hafs\">( لن يدخل الجنة إلا من كان هودا أو نصارى )</span> <span class=\"reference brown\">[ البقرة : 111 ]</span> وقولهم : <span class=\"arabic qpc-hafs\">( لن تمسنا النار إلا أياما معدودة )</span> <span class=\"reference brown\">[ البقرة : 80 ]</span> واتكالهم على أعمال آبائهم الصالحة ، وقد حكم الله أن أعمال الآباء لا تجزي عن الأبناء شيئا ،<span class=\"blue\"> في قوله :</span> <span class=\"arabic qpc-hafs\">( تلك أمة قد خلت لها ما كسبت ولكم ما كسبتم <span class=\"reference brown\">[ ولا تسألون عما كانوا يعملون ]</span> )</span> <span class=\"reference brown\">[ البقرة : 141 ]</span> .</p><p>ثم قال : <span class=\"arabic qpc-hafs\">( وكفى به إثما مبينا )</span> أي : وكفى بصنعهم هذا كذبا وافتراء ظاهرا .</p>"
+ }
+}

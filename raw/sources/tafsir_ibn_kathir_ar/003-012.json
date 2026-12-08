@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:12": {
+    "id": 305
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : قل يا محمد للكافرين : <span class=\"arabic qpc-hafs\">( ستغلبون )</span> أي : في الدنيا ، <span class=\"arabic qpc-hafs\">( وتحشرون )</span> أي : يوم القيامة <span class=\"arabic qpc-hafs\">( إلى جهنم وبئس المهاد )</span> .</p><p lang=\"ar\" class=\"ar \">وقد ذكر محمد بن إسحاق بن يسار ، عن عاصم بن عمر بن قتادة ، أن رسول الله صلى الله عليه وسلم لما أصاب من أهل بدر ما أصاب ورجع إلى المدينة ،<span class=\"blue\"> جمع اليهود في سوق بني قينقاع وقال :</span> <span class=\"red\">\" يا معشر يهود ، أسلموا قبل أن يصيبكم الله ما أصاب قريشا \"</span> .<span class=\"blue\"> فقالوا :</span> يا محمد ، لا يغرنك من نفسك أن قتلت نفرا من قريش كانوا أغمارا لا يعرفون القتال ، إنك والله لو قاتلتنا لعرفت أنا نحن الناس ، وأنك لم تلق مثلنا ؟<span class=\"blue\"> فأنزل الله في ذلك من قولهم :</span> <span class=\"arabic qpc-hafs\">( قل للذين كفروا ستغلبون وتحشرون إلى جهنم وبئس المهاد )</span> إلى قوله : <span class=\"arabic qpc-hafs\">( لعبرة لأولي الأبصار )</span> .</p><p lang=\"ar\" class=\"ar \">وقد رواه ابن إسحاق أيضا ، عن محمد بن أبي محمد ، عن سعيد أو عكرمة ، عن ابن عباس فذكره</p>"
+ }
+}

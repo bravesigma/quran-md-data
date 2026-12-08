@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:30": {
+    "id": 523
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ولهذا قال الله تعالى : <span class=\"arabic qpc-hafs\">( ومن يفعل ذلك عدوانا وظلما )</span> أي : ومن يتعاطى ما نهاه الله عنه متعديا فيه ظالما في تعاطيه ،<span class=\"blue\"> أي :</span> عالما بتحريمه متجاسرا على انتهاكه <span class=\"arabic qpc-hafs\">( فسوف نصليه نارا <span class=\"reference brown\">[ وكان ذلك على الله يسيرا ]</span> )</span> وهذا تهديد شديد ووعيد أكيد ، فليحذر منه كل عاقل لبيب ممن ألقى السمع وهو شهيد .</p>"
+ }
+}

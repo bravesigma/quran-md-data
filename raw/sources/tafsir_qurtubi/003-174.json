@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:174": {
+    "id": 467
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : فانقلبوا بنعمة من الله وفضل لم يمسسهم سوء واتبعوا رضوان الله والله ذو فضل عظيم قال علماؤنا : لما فوضوا أمورهم إليه ، واعتمدوا بقلوبهم عليه ، أعطاهم من الجزاء أربعة معان : النعمة ، والفضل ، وصرف السوء ، واتباع الرضا . فرضاهم عنه ، ورضي عنهم ."
+ }
+}

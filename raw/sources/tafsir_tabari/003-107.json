@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:107": {
+    "id": 400
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">=<span class=\"red\">\" وأما الذين أبيضَّت وجوههم \"</span>. ممن ثبتَ على عهد الله وميثاقه، فلم يبدِّل دينه، ولم ينقلب على عَقِبيه بعد الإقرار بالتوحيد، والشهادة لربه بالألوهة، وأنه لا إله غيره =<span class=\"red\">\" ففي رحمة الله \"</span>،<span class=\"blue\"> يقول:</span> فهم في رحمة الله،<span class=\"blue\"> يعني:</span> في جنته ونعيمها وما أعد الله لأهلها فيها=<span class=\"red\">\" هم فيها خالدون \"</span>،<span class=\"blue\"> أي:</span> باقون فيها أبدًا بغير نهاية ولا غاية.</p>"
+ }
+}

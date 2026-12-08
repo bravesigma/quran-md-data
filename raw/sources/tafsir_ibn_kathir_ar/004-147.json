@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:147": {
+    "id": 640
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال مخبرا عن غناه عما سواه ، وأنه إنما يعذب العباد بذنوبهم ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( ما يفعل الله بعذابكم إن شكرتم وآمنتم )</span> أي : أصلحتم العمل وآمنتم بالله ورسوله ، <span class=\"arabic qpc-hafs\">( وكان الله شاكرا عليما )</span> أي : من شكر شكر له ومن آمن قلبه به علمه ، وجازاه على ذلك أوفر الجزاء .</p>"
+ }
+}

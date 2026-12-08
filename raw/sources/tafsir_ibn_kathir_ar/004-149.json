@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:149": {
+    "id": 642
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إن تبدوا خيرا أو تخفوه أو تعفوا عن سوء فإن الله كان عفوا قديرا )</span> أي : إن تظهروا - أيها الناس - خيرا ، أو أخفيتموه ، أو عفوتم عمن أساء إليكم ، فإن ذلك مما يقربكم عند الله ويجزل ثوابكم لديه ، فإن من صفاته تعالى أن يعفو عن عباده مع قدرته على عقابهم .<span class=\"blue\"> ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( إن الله كان عفوا قديرا )</span> ; ولهذا ورد في الأثر : أن حملة العرش يسبحون الله ،<span class=\"blue\"> فيقول بعضهم :</span> سبحانك على حلمك بعد علمك .<span class=\"blue\"> ويقول بعضهم :</span> سبحانك على عفوك بعد قدرتك .<span class=\"blue\"> وفي الحديث الصحيح :</span> <span class=\"red\">\" ما نقص مال من صدقة ، ولا زاد الله عبدا بعفو إلا عزا ، ومن تواضع لله رفعه الله \"</span> .</p>"
+ }
+}

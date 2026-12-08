@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:116": {
+    "id": 409
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى مخبرا عن الكفرة المشركين بأنه <span class=\"arabic qpc-hafs\">( لن تغني عنهم أموالهم ولا أولادهم من الله شيئا )</span> أي لا يرد عنهم بأس الله ولا عذابه إذا أراده بهم <span class=\"arabic qpc-hafs\">( وأولئك أصحاب النار هم فيها خالدون )</span></p>"
+ }
+}

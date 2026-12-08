@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:87": {
+    "id": 580
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( الله لا إله إلا هو )</span> إخبار بتوحيده وتفرده بالإلهية لجميع المخلوقات ، وتضمن قسما ،<span class=\"blue\"> لقوله :</span> <span class=\"arabic qpc-hafs\">( ليجمعنكم إلى يوم القيامة لا ريب فيه )</span> وهذه اللام موطئة للقسم ،<span class=\"blue\"> فقوله :</span> <span class=\"arabic qpc-hafs\">( الله لا إله إلا هو )</span> خبر وقسم أنه سيجمع الأولين والآخرين في صعيد واحد فيجازي كل عامل بعمله .</p><p lang=\"ar\" class=\"ar \">وقوله تعالى : <span class=\"arabic qpc-hafs\">( ومن أصدق من الله حديثا )</span> أي : لا أحد أصدق منه في حديثه وخبره ، ووعده ووعيده ، فلا إله إلا هو ، ولا رب سواه .</p>"
+ }
+}

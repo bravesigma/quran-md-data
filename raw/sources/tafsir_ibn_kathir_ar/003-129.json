@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:129": {
+    "id": 422
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ولله ما في السماوات وما في الأرض )</span> أي : الجميع ملك له ، وأهلهما عبيد بين يديه <span class=\"arabic qpc-hafs\">( يغفر لمن يشاء ويعذب من يشاء )</span> أي : هو المتصرف فلا معقب لحكمه ، ولا يسأل عما يفعل وهم يسألون ، والله غفور رحيم .</p>"
+ }
+}

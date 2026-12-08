@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:71": {
+    "id": 364
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : يا أهل الكتاب لم تلبسون الحق بالباطل وتكتمون الحق وأنتم تعلموناللبس الخلط ، وقد تقدم في البقرة . ومعنى هذه الآية والتي قبلها معنى ذلك وتكتمون الحق ويجوز \" تكتموا \" على جواب الاستفهام . وأنتم تعلمون جملة في موضع الحال ."
+ }
+}

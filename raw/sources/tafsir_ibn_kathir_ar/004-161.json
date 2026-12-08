@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:161": {
+    "id": 654
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وأخذهم الربا وقد نهوا عنه )</span> أي : أن الله قد نهاهم عن الربا فتناولوه وأخذوه ، واحتالوا عليه بأنواع من الحيل وصنوف من الشبه ، وأكلوا أموال الناس بالباطل .<span class=\"blue\"> قال تعالى :</span> <span class=\"arabic qpc-hafs\">( وأعتدنا للكافرين منهم عذابا أليما )</span></p>"
+ }
+}

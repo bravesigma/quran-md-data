@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:108": {
+    "id": 401
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال <span class=\"reference brown\">[ تعالى ]</span> <span class=\"arabic qpc-hafs\">( تلك آيات الله )</span> أي : هذه آيات الله وحججه وبيناته <span class=\"arabic qpc-hafs\">( نتلوها عليك )</span> يا محمد <span class=\"arabic qpc-hafs\">( بالحق )</span> أي : نكشف ما الأمر عليه في الدنيا والآخرة .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وما الله يريد ظلما للعالمين )</span> أي : ليس بظالم لهم بل هو الحكم العدل الذي لا يجور ، لأنه القادر على كل شيء ، العالم بكل شيء ، فلا يحتاج مع ذلك إلى أن يظلم أحدا من خلقه</p>"
+ }
+}

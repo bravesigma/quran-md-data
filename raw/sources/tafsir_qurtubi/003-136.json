@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:136": {
+    "id": 429
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : أولئك جزاؤهم مغفرة من ربهم وجنات تجري من تحتها الأنهار خالدين فيها ونعم أجر العاملينرتب تعالى بفضله وكرمه غفران الذنوب لمن أخلص في توبته ولم يصر على ذنبه . ويمكن أن يتصل هذا بقصة أحد ، أي من فر ثم تاب ولم يصر فله مغفرة الله ."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:139": {
+    "id": 432
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال مسليا للمؤمنين : <span class=\"arabic qpc-hafs\">( ولا تهنوا )</span> أي : لا تضعفوا بسبب ما جرى <span class=\"arabic qpc-hafs\">( ولا تحزنوا وأنتم الأعلون إن كنتم مؤمنين )</span> أي العاقبة والنصرة لكم أيها المؤمنون .</p>"
+ }
+}

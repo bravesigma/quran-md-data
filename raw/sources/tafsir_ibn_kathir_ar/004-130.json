@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:130": {
+    "id": 623
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( وإن يتفرقا يغن الله كلا من سعته وكان الله واسعا حكيما )</span> وهذه هي الحالة الثالثة ، وهي حالة الفراق ، وقد أخبر تعالى أنهما إذا تفرقا فإن الله يغنيه عنها ويغنيها عنه ، بأن يعوضه بها من هو خير له منها ،<span class=\"blue\"> ويعوضها عنه بمن هو خير لها منه :</span> <span class=\"arabic qpc-hafs\">( وكان الله واسعا حكيما )</span> أي : واسع الفضل عظيم المن ، حكيما في جميع أفعاله وأقداره وشرعه .</p>"
+ }
+}

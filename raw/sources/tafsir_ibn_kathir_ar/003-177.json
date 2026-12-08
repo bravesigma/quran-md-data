@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:177": {
+    "id": 470
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى مخبرا عن ذلك إخبارا مقررا : <span class=\"arabic qpc-hafs\">( إن الذين اشتروا الكفر بالإيمان )</span> أي : استبدلوا هذا بهذا <span class=\"arabic qpc-hafs\">( لن يضروا الله شيئا )</span> أي : ولكن يضرون أنفسهم <span class=\"arabic qpc-hafs\">( ولهم عذاب أليم )</span> .</p>"
+ }
+}

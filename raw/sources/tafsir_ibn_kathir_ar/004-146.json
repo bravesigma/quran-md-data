@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:146": {
+    "id": 639
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم أخبر تعالى أن من تاب <span class=\"reference brown\">[ منهم ]</span> في الدنيا تاب عليه وقبل ندمه إذا أخلص في توبته وأصلح عمله ، واعتصم بربه في جميع أمره ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( إلا الذين تابوا وأصلحوا واعتصموا بالله وأخلصوا دينهم لله )</span> أي : بدلوا الرياء بالإخلاص ، فينفعهم العمل الصالح وإن قل .</p><p lang=\"ar\" class=\"ar \">قال ابن أبي حاتم : أخبرنا يونس بن عبد الأعلى قراءة ، أنبأنا ابن وهب ، أخبرني يحيى بن أيوب ، عن عبيد الله بن زحر ، عن خالد بن أبي عمران ، عن عمرو بن مرة ،<span class=\"blue\"> عن معاذ بن جبل :</span> أن رسول الله صلى الله عليه وسلم قال : <span class=\"red\">\" أخلص دينك ، يكفك القليل من العمل \"</span> .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فأولئك مع المؤمنين )</span> أي : في زمرتهم يوم القيامة <span class=\"arabic qpc-hafs\">( وسوف يؤت الله المؤمنين أجرا عظيما )</span></p>"
+ }
+}

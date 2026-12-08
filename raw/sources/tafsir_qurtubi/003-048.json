@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:48": {
+    "id": 341
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : ويعلمه الكتاب والحكمة والتوراة والإنجيلقوله تعالى : ويعلمه الكتاب والحكمة والتوراة والإنجيل قال ابن جريج : الكتاب الكتابة والخط . وقيل : هو كتاب غير التوراة والإنجيل علمه الله عيسى عليه السلام ."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:63": {
+    "id": 356
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فإن تولوا )</span> أي : عن هذا إلى غيره . <span class=\"arabic qpc-hafs\">( فإن الله عليم بالمفسدين )</span> أي : من عدل عن الحق إلى الباطل فهو المفسد والله عليم به ، وسيجزيه على ذلك شر الجزاء ، وهو القادر ، الذي لا يفوته شيء <span class=\"reference brown\">[ سبحانه وبحمده ونعوذ به من حلول نقمه ]</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:58": {
+    "id": 351
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ذلك نتلوه عليك ذلك في موضع رفع بالابتداء وخبره نتلوه . ويجوز : الأمر ذلك ، على إضمار المبتدأ ."
+ }
+}

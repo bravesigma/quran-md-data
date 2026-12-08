@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:41": {
+    "id": 334
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قال رب اجعل لي آية )</span> أي : علامة أستدل بها على وجود الولد مني <span class=\"arabic qpc-hafs\">( قال آيتك ألا تكلم الناس ثلاثة أيام إلا رمزا )</span> أي : إشارة لا تستطيع النطق ، مع أنك سوي صحيح ،<span class=\"blue\"> كما في قوله :</span> <span class=\"arabic qpc-hafs\">( ثلاث ليال سويا )</span> <span class=\"reference brown\">[ مريم : 10 ]</span> ثم أمر بكثرة الذكر والشكر والتسبيح في هذه الحال ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( واذكر ربك كثيرا وسبح بالعشي والإبكار )</span> وسيأتي طرف آخر في بسط هذا المقام في أول سورة مريم ، إن شاء الله تعالى .</p>"
+ }
+}

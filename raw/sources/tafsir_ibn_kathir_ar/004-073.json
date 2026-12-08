@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:73": {
+    "id": 566
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ولئن أصابكم فضل من الله )</span> أي : نصر وظفر وغنيمة <span class=\"arabic qpc-hafs\">( ليقولن كأن لم تكن بينكم وبينه مودة )</span> أي : كأنه ليس من أهل دينكم <span class=\"arabic qpc-hafs\">( يا ليتني كنت معهم فأفوز فوزا عظيما )</span> أي : بأن يضرب لي بسهم معهم فأحصل عليه . وهو أكبر قصده وغاية مراده .</p>"
+ }
+}

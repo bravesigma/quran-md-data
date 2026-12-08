@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:58": {
+    "id": 351
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ذلك نتلوه عليك من الآيات والذكر الحكيم )</span> أي : هذا الذي قصصناه عليك يا محمد في أمر عيسى ومبدأ ميلاده وكيفية أمره ، هو مما قاله الله تعالى ، وأوحاه إليك ونزله عليك من اللوح المحفوظ ، فلا مرية فيه ولا شك ،<span class=\"blue\"> كما قال تعالى في سورة مريم :</span> <span class=\"arabic qpc-hafs\">( ذلك عيسى ابن مريم قول الحق الذي فيه يمترون . ما كان لله أن يتخذ من ولد سبحانه إذا قضى أمرا فإنما يقول له كن فيكون )</span> <span class=\"reference brown\">[ مريم : 34 - 35 ]</span> وهاهنا قال تعالى .</p>"
+ }
+}

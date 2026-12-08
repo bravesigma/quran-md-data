@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:182": {
+    "id": 475
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : ذلك بما قدمت أيديكم أي ذلك العذاب بما سلف من الذنوب . وخص الأيدي بالذكر ليدل على تولي الفعل ومباشرته ; إذ قد يضاف الفعل إلى الإنسان بمعنى أنه أمر به ; كقوله : يذبح أبناءهم وأصل \" أيديكم \" أيديكم فحذفت الضمة لثقلها ، والله أعلم ."
+ }
+}

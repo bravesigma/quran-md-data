@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:35": {
+    "id": 328
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">امرأة عمران هذه أم مريم <span class=\"reference brown\">[ بنت عمران ]</span> عليها السلام وهي حنة بنت فاقوذ ،<span class=\"blue\"> قال محمد بن إسحاق :</span> وكانت امرأة لا تحمل ، فرأت يوما طائرا يزق فرخه ، فاشتهت الولد ، فدعت الله ، عز وجل ، أن يهبها ولدا ، فاستجاب الله دعاءها ، فواقعها زوجها ، فحملت منه ، فلما تحققت الحمل نذرته أن يكون <span class=\"arabic qpc-hafs\">( محررا )</span> أي : خالصا مفرغا للعبادة ، ولخدمة بيت المقدس ،<span class=\"blue\"> فقالت :</span> <span class=\"arabic qpc-hafs\">( رب إني نذرت لك ما في بطني محررا فتقبل مني إنك أنت السميع العليم )</span> أي : السميع لدعائي ، العليم بنيتي ، ولم تكن تعلم ما في بطنها أذكرا أم أنثى ؟</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:105": {
+    "id": 598
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله :  إِنَّا أَنْزَلْنَا إِلَيْكَ الْكِتَابَ بِالْحَقِّ لِتَحْكُمَ بَيْنَ النَّاسِ بِمَا أَرَاكَ اللَّهُ وَلا تَكُنْ لِلْخَائِنِينَ خَصِيمًا <span class=\"arabic qpc-hafs green\">(105)</span></p><p lang=\"ar\" class=\"ar \">قال أبو جعفر: يعني جل ثناؤه بقوله: <span class=\"red\">\" إنا أنـزلنا إليك الكتاب بالحق لتحكم بين الناس بما أراك الله \"</span>،<span class=\"red\">\" إنا أنـزلنا إليك \"</span> يا محمد=<span class=\"red\">\" الكتاب \"</span>،<span class=\"blue\"> يعني:</span> القرآن=<span class=\"red\">\" لتحكم بين الناس \"</span>، لتقضي بين الناس فتفصل بينهم=<span class=\"red\">\" بما أراك الله \"</span>،<span class=\"blue\"> يعني:</span> بما أنـزل الله إليك من كتابه=<span class=\"red\">\" ولا تكن للخائنين خصيمًا \"</span>،<span class=\"blue\"> يقول:</span> ولا تكن لمن خان مسلمًا أو معاهدًا في نفسه أو ماله=<span class=\"red\">\" خصيما \"</span> تخاصم عنه، وتدفع عنه من طالبه بحقِّه الذي خانه فيه. =</p>"
+ }
+}

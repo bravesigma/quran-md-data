@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:63": {
+    "id": 556
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( أولئك الذين يعلم الله ما في قلوبهم )</span> <span class=\"reference brown\">[ أي ]</span> هذا الضرب من الناس هم المنافقون ، والله يعلم ما في قلوبهم وسيجزيهم على ذلك ، فإنه لا تخفى عليه خافية ، فاكتف به يا محمد فيهم ،<span class=\"blue\"> فإن الله عالم بظواهرهم وبواطنهم ; ولهذا قال له :</span> <span class=\"arabic qpc-hafs\">( فأعرض عنهم )</span> أي : لا تعنفهم على ما في قلوبهم <span class=\"arabic qpc-hafs\">( وعظهم )</span> أي : وانههم على ما في قلوبهم من النفاق وسرائر الشر <span class=\"arabic qpc-hafs\">( وقل لهم في أنفسهم قولا بليغا )</span> أي : وانصحهم فيما بينك وبينهم بكلام بليغ رادع لهم .</p>"
+ }
+}

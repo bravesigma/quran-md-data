@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:165": {
+    "id": 658
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( رسلا مبشرين ومنذرين )</span> أي : يبشرون من أطاع الله واتبع رضوانه بالخيرات ، وينذرون من خالف أمره وكذب رسله بالعقاب والعذاب .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( لئلا يكون للناس على الله حجة بعد الرسل وكان الله عزيزا حكيما )</span> أي : أنه تعالى أنزل كتبه وأرسل رسله بالبشارة والنذارة ، وبين ما يحبه ويرضاه مما يكرهه ويأباه ; لئلا يبقى لمعتذر عذر ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( ولو أنا أهلكناهم بعذاب من قبله لقالوا ربنا لولا أرسلت إلينا رسولا فنتبع آياتك من قبل أن نذل ونخزى )</span> <span class=\"reference brown\">[ طه : 134 ]</span> ،<span class=\"blue\"> وكذا قوله تعالى :</span> <span class=\"arabic qpc-hafs\">( ولولا أن تصيبهم مصيبة بما قدمت أيديهم <span class=\"reference brown\">[ فيقولوا ربنا لولا أرسلت إلينا رسولا فنتبع آياتك ونكون من المؤمنين ]</span> )</span> <span class=\"reference brown\">[ القصص : 47 ]</span> .</p><p lang=\"ar\" class=\"ar \">وقد ثبت في الصحيحين عن ابن مسعود ، <span class=\"reference brown\">[ رضي الله عنه ]</span> قال : قال رسول الله صلى الله عليه وسلم : <span class=\"red\">\" لا أحد أغير من الله ، من أجل ذلك حرم الفواحش ما ظهر منها وما بطن ، ولا أحد أحب إليه المدح من الله ، من أجل ذلك مدح نفسه ، ولا أحد أحب إليه العذر من الله ، من أجل ذلك بعث النبيين مبشرين ومنذرين \"</span> وفي لفظ : <span class=\"red\">\" من أجل ذلك أرسل رسله ، وأنزل كتبه \"</span> .</p>"
+ }
+}

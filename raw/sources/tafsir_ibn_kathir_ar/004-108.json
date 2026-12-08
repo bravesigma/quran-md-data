@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:108": {
+    "id": 601
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( يستخفون من الناس ولا يستخفون من الله <span class=\"reference brown\">[ وهو معهم إذ يبيتون ما لا يرضى من القول ]</span> )</span> الآية ، هذا إنكار على المنافقين في كونهم يستخفون بقبائحهم من الناس لئلا ينكروا عليهم ،<span class=\"blue\"> ويجاهرون الله بها لأنه مطلع على سرائرهم وعالم بما في ضمائرهم ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( وهو معهم إذ يبيتون ما لا يرضى من القول وكان الله بما يعملون محيطا )</span> تهديد لهم ووعيد .</p>"
+ }
+}

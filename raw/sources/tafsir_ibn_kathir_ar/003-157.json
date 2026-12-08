@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:157": {
+    "id": 450
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ولئن قتلتم في سبيل الله أو متم لمغفرة من الله ورحمة خير مما يجمعون )</span> تضمن هذا أن القتل في سبيل الله ، والموت أيضا ، وسيلة إلى نيل رحمة الله وعفوه ورضوانه ، وذلك خير من البقاء في الدنيا وجمع حطامها الفاني .</p>"
+ }
+}

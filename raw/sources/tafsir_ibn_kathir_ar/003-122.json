@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:122": {
+    "id": 415
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إذ همت طائفتان منكم أن تفشلا <span class=\"reference brown\">[ والله وليهما وعلى الله فليتوكل المؤمنون ]</span> )</span> قال البخاري : حدثنا علي بن عبد الله ،<span class=\"blue\"> حدثنا سفيان قال :</span> قال عمرو : سمعت جابر بن عبد الله يقول : فينا نزلت : <span class=\"arabic qpc-hafs\">( إذ همت طائفتان منكم أن تفشلا <span class=\"reference brown\">[ والله وليهما وعلى الله فليتوكل المؤمنون ]</span> )</span> قال : نحن الطائفتان بنو حارثة وبنو سلمة ، وما نحب -<span class=\"blue\"> وقال سفيان مرة :</span> وما يسرني - أنها لم تنزل ،<span class=\"blue\"> لقول الله تعالى :</span> <span class=\"arabic qpc-hafs\">( والله وليهما )</span> .</p><p lang=\"ar\" class=\"ar \">وكذا رواه مسلم من حديث سفيان بن عيينة به .<span class=\"blue\"> وكذا قال غير واحد من السلف :</span> إنهم بنو حارثة وبنو سلمة .</p>"
+ }
+}

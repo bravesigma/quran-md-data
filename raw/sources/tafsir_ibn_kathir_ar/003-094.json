@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:94": {
+    "id": 387
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فمن افترى على الله الكذب من بعد ذلك فأولئك هم الظالمون )</span> أي : فمن كذب على الله وادعى أنه شرع لهم السبت والتمسك بالتوراة دائما ، وأنه لم يبعث نبيا آخر يدعو إلى الله بالبراهين والحجج بعد هذا الذي بيناه من وقوع النسخ وظهور ما ذكرناه <span class=\"arabic qpc-hafs\">( فأولئك هم الظالمون )</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:118": {
+    "id": 611
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( لعنه الله )</span> أي : طرده وأبعده من رحمته ، وأخرجه من جواره .</p><p lang=\"ar\" class=\"ar \">وقال : <span class=\"arabic qpc-hafs\">( لأتخذن من عبادك نصيبا مفروضا )</span> أي : معينا مقدرا معلوما .<span class=\"blue\"> قال مقاتل بن حيان :</span> من كل ألف تسعمائة وتسعة وتسعون إلى النار ، وواحد إلى الجنة .</p>"
+ }
+}

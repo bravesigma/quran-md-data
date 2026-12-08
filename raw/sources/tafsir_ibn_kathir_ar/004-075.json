@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:75": {
+    "id": 568
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يحرض تعالى عباده المؤمنين على الجهاد في سبيله وعلى السعي في استنقاذ المستضعفين بمكة من الرجال والنساء والصبيان المتبرمين بالمقام بها ; ولهذا قال تعالى : <span class=\"arabic qpc-hafs\">( الذين يقولون ربنا أخرجنا من هذه القرية )</span> يعني : مكة ،<span class=\"blue\"> كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( وكأين من قرية هي أشد قوة من قريتك التي أخرجتك )</span> <span class=\"reference brown\">[ محمد : 13 ]</span> .</p><p>ثم وصفها بقوله : <span class=\"arabic qpc-hafs\">( الظالم أهلها واجعل لنا من لدنك وليا واجعل لنا من لدنك نصيرا )</span> أي : سخر لنا من عندك وليا وناصرا .</p><p lang=\"ar\" class=\"ar \">قال البخاري : حدثنا عبد الله بن محمد ، حدثنا سفيان ،<span class=\"blue\"> عن عبيد الله قال :</span> سمعت ابن عباس قال : كنت أنا وأمي من المستضعفين .</p><p lang=\"ar\" class=\"ar \">حدثنا سليمان بن حرب ، حدثنا حماد بن زيد ، عن أيوب ، عن ابن <span class=\"reference brown\">[ أبي ]</span> مليكة أن ابن عباس تلا <span class=\"arabic qpc-hafs\">( إلا المستضعفين من الرجال والنساء والولدان )</span> قال : كنت أنا وأمي ممن عذر الله عز وجل .</p>"
+ }
+}

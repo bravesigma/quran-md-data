@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:140": {
+    "id": 433
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( إن يمسسكم قرح فقد مس القوم قرح مثله )</span> أي : إن كنتم قد أصابتكم جراح وقتل منكم طائفة ، فقد أصاب أعداءكم قريب من ذلك من قتل وجراح <span class=\"arabic qpc-hafs\">( وتلك الأيام نداولها بين الناس )</span> أي : نديل عليكم الأعداء تارة ، وإن كانت العاقبة لكم لما لنا في ذلك من الحكم ،<span class=\"blue\"> ولهذا قال تعالى :</span><span class=\"arabic qpc-hafs\">( وليعلم الله الذين آمنوا )</span> قال ابن عباس : في مثل هذا لنرى ،<span class=\"blue\"> أي :</span> من يصبر على مناجزة الأعداء <span class=\"arabic qpc-hafs\">( ويتخذ منكم شهداء )</span> يعني : يقتلون في سبيله ، ويبذلون مهجهم في مرضاته . <span class=\"arabic qpc-hafs\">( والله لا يحب الظالمين )</span></p>"
+ }
+}

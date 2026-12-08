@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:67": {
+    "id": 560
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وإذا لآتيناهم من لدنا أجرا عظيما أي ثوابا في الآخرة . وقيل : اللام لام الجواب ، وإذا دالة على الجزاء ، والمعنى لو فعلوا ما يوعظون به لآتيناهم ."
+ }
+}

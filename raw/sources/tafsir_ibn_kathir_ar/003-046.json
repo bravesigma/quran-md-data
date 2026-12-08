@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:46": {
+    "id": 339
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ويكلم الناس في المهد وكهلا )</span> أي : يدعو إلى عبادة الله وحده لا شريك له ، في حال صغره ، معجزة وآية ، و <span class=\"reference brown\">[ في ]</span> حال كهوليته حين يوحي الله إليه بذلك <span class=\"arabic qpc-hafs\">( ومن الصالحين )</span> أي : في قوله وعمله ، له علم صحيح وعمل صالح .</p><p lang=\"ar\" class=\"ar \">قال محمد بن إسحاق ، عن يزيد بن عبد الله بن قسيط ، عن محمد بن شرحبيل ،<span class=\"blue\"> عن أبي هريرة قال :</span> قال رسول الله صلى الله عليه وسلم : <span class=\"red\">\" ما تكلم مولود في صغره إلا عيسى وصاحب جريج \"</span> .</p><p lang=\"ar\" class=\"ar \">وقال ابن أبي حاتم : حدثنا أبو الصقر يحيى بن محمد بن قزعة ، حدثنا الحسين - يعني المروزي - حدثنا جرير - يعني ابن حازم - عن محمد ، عن أبي هريرة ،<span class=\"blue\"> عن النبي صلى الله عليه وسلم قال :</span> <span class=\"red\">\" لم يتكلم في المهد إلا ثلاثة ، عيسى ، وصبي كان في زمن جريج ، وصبي آخر \"</span> .</p>"
+ }
+}

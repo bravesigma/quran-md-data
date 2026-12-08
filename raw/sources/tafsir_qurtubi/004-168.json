@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:168": {
+    "id": 661
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : إن الذين كفروا وظلموا لم يكن الله ليغفر لهم ولا ليهديهم طريقاقوله تعالى : إن الذين كفروا وظلموا يعني اليهود ؛ أي ظلموا محمدا بكتمان نعته ، وأنفسهم إذ كفروا ، والناس إذ كتموهم . لم يكن الله ليغفر لهم هذا فيمن يموت على كفره ولم يتب ."
+ }
+}

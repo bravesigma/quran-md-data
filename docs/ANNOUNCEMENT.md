@@ -186,3 +186,12 @@ scale the other 100 the same way."
    layer expanded 407 → 783 (surah 3 backfilled +200, surah 4 +176, canonical composer, flats
    rebuilt; DPO/probe deliberately untouched — documented policy). 14 surahs, 815 verses, 3,058
    units (imami 1,745). verify.py G1–G6 PASS; QA battery ALL PASS (re-baselined); plugin 9/9 v0.5.0.
+12. **Full Sunni-side fill (session 17 continuation): surahs 3+4 had ZERO Sunni units — fixed.**
+   1,128 new PD Arabic units fetched via api.quran.com (Tabari 200+176, Ibn Kathir 200+176,
+   Qurtubi 200+176; the four known Tabari 404s on 55:36/51/53 and 72:2 remain the only honest
+   Sunni gaps dataset-wide) — Sunni 1,313 → 2,441 (Tabari 435 → 811, Ibn Kathir 439 → 815,
+   Qurtubi 439 → 815); total KB 3,058 → **4,186**. The Imami store was rebuilt work-by-work
+   after the Sunni ingest (append-with-dedup semantics, every unit re-anchored from its
+   sha-pinned substrate; 1,745 Imami restored). SFT rows for surahs 3+4 re-composed from the
+   enriched KB so answers carry the Sunni excerpts too. verify.py G1–G6 PASS; QA battery ALL
+   PASS; plugin 9/9 v0.6.0.

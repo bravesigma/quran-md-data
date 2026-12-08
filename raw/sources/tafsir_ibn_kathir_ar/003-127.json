@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:127": {
+    "id": 420
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ليقطع طرفا من الذين كفروا )</span> أي : أمركم بالجهاد والجلاد ، لما له في ذلك من الحكمة في كل تقدير ، ولهذا ذكر جميع الأقسام الممكنة في الكفار المجاهدين .<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( ليقطع طرفا )</span> أي : ليهلك أمة <span class=\"arabic qpc-hafs\">( من الذين كفروا أو يكبتهم )</span> أي : يخزيهم ويردهم بغيظهم لما لم ينالوا منكم ما أرادوا ،<span class=\"blue\"> ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( أو يكبتهم فينقلبوا )</span> أي : يرجعوا <span class=\"arabic qpc-hafs\">( خائبين )</span> أي : لم يحصلوا على ما أملوا .</p>"
+ }
+}

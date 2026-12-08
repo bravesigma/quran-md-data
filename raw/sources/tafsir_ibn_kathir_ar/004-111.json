@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:111": {
+    "id": 604
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ومن يكسب إثما فإنما يكسبه على نفسه <span class=\"reference brown\">[ وكان الله عليما حكيما ]</span> )</span> كقوله تعالى : <span class=\"arabic qpc-hafs\">( ولا تزر وازرة وزر أخرى <span class=\"reference brown\">[ وإن تدع مثقلة إلى حملها لا يحمل منه شيء ولو كان ذا قربى ]</span> )</span> الآية : <span class=\"reference brown\">[ فاطر : 18 ]</span> يعني أنه لا يجني أحد على أحد ، وإنما على كل نفس ما عملت ،<span class=\"blue\"> لا يحمل عنها غيرها ; ولهذا قال تعالى :</span> <span class=\"arabic qpc-hafs\">( وكان الله عليما حكيما )</span> أي : من علمه وحكمته ، وعدله ورحمته كان ذلك .</p>"
+ }
+}

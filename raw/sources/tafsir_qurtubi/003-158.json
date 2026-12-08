@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:158": {
+    "id": 451
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وقوله : لإلى الله تحشرون وعظ . وعظهم الله بهذا القول ، أي لا تفروا من القتال ومما أمركم به ، بل فروا من عقابه وأليم عذابه ، فإن مردكم إليه لا يملك لكم أحد ضرا ولا نفعا غيره . والله سبحانه وتعالى أعلم ."
+ }
+}

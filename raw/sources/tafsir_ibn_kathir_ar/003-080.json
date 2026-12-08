@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:80": {
+    "id": 373
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( ولا يأمركم أن تتخذوا الملائكة والنبيين أربابا )</span> أي : ولا يأمركم بعبادة أحد غير الله ، لا نبي مرسل ولا ملك مقرب <span class=\"arabic qpc-hafs\">( أيأمركم بالكفر بعد إذ أنتم مسلمون )</span> أي : لا يفعل ذلك ، لأن من دعا إلى عبادة غير الله فقد دعا إلى الكفر ، والأنبياء إنما يأمرون بالإيمان ، وهو عبادة الله وحده لا شريك له ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( وما أرسلنا من قبلك من رسول إلا نوحي إليه أنه لا إله إلا أنا فاعبدون )</span> <span class=\"reference brown\">[ الأنبياء : 25 ]</span> وقال تعالى : <span class=\"arabic qpc-hafs\">( ولقد بعثنا في كل أمة رسولا أن اعبدوا الله واجتنبوا الطاغوت )</span> الآية ، <span class=\"reference brown\">[ النحل : 36 ]</span> وقال تعالى <span class=\"arabic qpc-hafs\">( واسأل من أرسلنا من قبلك من رسلنا أجعلنا من دون الرحمن آلهة يعبدون )</span> <span class=\"reference brown\">[ الزخرف : 45 ]</span> وقال <span class=\"reference brown\">[ تعالى ]</span> إخبارا عن الملائكة : <span class=\"arabic qpc-hafs\">( ومن يقل منهم إني إله من دونه فذلك نجزيه جهنم كذلك نجزي الظالمين )</span> <span class=\"reference brown\">[ الأنبياء : 29 ]</span> .</p>"
+ }
+}

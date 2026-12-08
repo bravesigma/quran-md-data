@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:193": {
+    "id": 486
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ربنا إننا سمعنا مناديا ينادي للإيمان )</span> أي : داعيا يدعو إلى الإيمان ، وهو الرسول صلى الله عليه وسلم <span class=\"arabic qpc-hafs\">( أن آمنوا بربكم فآمنا )</span> أي يقول : <span class=\"arabic qpc-hafs\">( آمنوا بربكم فآمنا )</span> أي : فاستجبنا له واتبعناه <span class=\"arabic qpc-hafs\">( ربنا فاغفر لنا ذنوبنا )</span> أي : بإيماننا واتباعنا نبيك فاغفر لنا ذنوبنا ،<span class=\"blue\"> أي :</span> استرها <span class=\"arabic qpc-hafs\">( وكفر عنا سيئاتنا )</span> أي : فيما بيننا وبينك <span class=\"arabic qpc-hafs\">( وتوفنا مع الأبرار )</span> أي : ألحقنا بالصالحين</p>"
+ }
+}

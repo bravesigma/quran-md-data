@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:138": {
+    "id": 431
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( هذا بيان للناس )</span> يعني القرآن فيه بيان للأمور على جليتها ، وكيف كان الأمم الأقدمون مع أعدائهم <span class=\"arabic qpc-hafs\">( وهدى وموعظة )</span> يعني القرآن فيه خبر ما قبلكم و ) هدى ) لقلوبكم و ) موعظة ) أي : زاجر <span class=\"reference brown\">[ عن المحارم والمآثم ]</span> .</p>"
+ }
+}

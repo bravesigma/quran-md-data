@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:61": {
+    "id": 554
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( يصدون عنك صدودا )</span> أي : يعرضون عنك إعراضا كالمستكبرين عن ذلك ،<span class=\"blue\"> كما قال تعالى عن المشركين :</span> <span class=\"arabic qpc-hafs\">( وإذا قيل لهم اتبعوا ما أنزل الله قالوا بل نتبع ما وجدنا عليه آباءنا )</span> <span class=\"reference brown\">[ لقمان : 21 ]</span> هؤلاء وهؤلاء بخلاف المؤمنين ،<span class=\"blue\"> الذين قال الله فيهم :</span> <span class=\"arabic qpc-hafs\">( إنما كان قول المؤمنين إذا دعوا إلى الله ورسوله ليحكم بينهم أن يقولوا سمعنا <span class=\"reference brown\">[ وأطعنا وأولئك هم المفلحون ]</span> )</span> <span class=\"reference brown\">[ النور : 51 ]</span> .</p>"
+ }
+}

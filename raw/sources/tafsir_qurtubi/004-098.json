@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:98": {
+    "id": 591
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وقوله تعالى : لا يستطيعون حيلة الحيلة لفظ عام لأنواع أسباب التخلص . والسبيل سبيل المدينة ؛ فيما ذكر مجاهد والسدي وغيرهما ، والصواب أنه عام في جميع السبل ."
+ }
+}

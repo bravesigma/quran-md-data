@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:76": {
+    "id": 569
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( الذين آمنوا يقاتلون في سبيل الله والذين كفروا يقاتلون في سبيل الطاغوت )</span> أي : المؤمنون يقاتلون في طاعة الله ورضوانه ، والكافرون يقاتلون في طاعة الشيطان .</p><p lang=\"ar\" class=\"ar \">ثم هيج تعالى المؤمنين على قتال أعدائه بقوله : <span class=\"arabic qpc-hafs\">( فقاتلوا أولياء الشيطان إن كيد الشيطان كان ضعيفا )</span></p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:85": {
+    "id": 378
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ومن يبتغ غير الإسلام دينا فلن يقبل منه )</span> أي : من سلك طريقا سوى ما شرعه الله فلن يقبل منه <span class=\"arabic qpc-hafs\">( وهو في الآخرة من الخاسرين )</span> كما قال النبي صلى الله عليه وسلم في الحديث الصحيح : <span class=\"red\">\" من عمل عملا ليس عليه أمرنا فهو رد \"</span> .</p><p lang=\"ar\" class=\"ar \">وقال الإمام أحمد : حدثنا أبو سعيد مولى بني هاشم ، حدثنا عباد بن راشد ، حدثنا الحسن ، حدثنا أبو هريرة ، إذ ذاك ونحن بالمدينة ،<span class=\"blue\"> قال :</span> قال رسول الله صلى الله عليه وسلم : \" تجيء الأعمال يوم القيامة ،<span class=\"blue\"> فتجيء الصلاة فتقول :</span> يا رب ، أنا الصلاة .<span class=\"blue\"> فيقول :</span> إنك على خير .<span class=\"blue\"> فتجيء الصدقة فتقول :</span> يا رب ، أنا الصدقة .<span class=\"blue\"> فيقول :</span> إنك على خير .<span class=\"blue\"> ثم يجيء الصيام فيقول :</span> أي يا رب ، أنا الصيام .<span class=\"blue\"> فيقول :</span> إنك على خير . ثم تجيء الأعمال ،<span class=\"blue\"> كل ذلك يقول الله تعالى :</span> إنك على خير ،<span class=\"blue\"> ثم يجيء الإسلام فيقول :</span> يا رب ، أنت السلام وأنا الإسلام . فيقول الله <span class=\"reference brown\">[ تعالى ]</span> : إنك على خير ، بك اليوم آخذ وبك أعطي ،<span class=\"blue\"> قال الله في كتابه :</span> <span class=\"arabic qpc-hafs\">( ومن يبتغ غير الإسلام دينا فلن يقبل منه وهو في الآخرة من الخاسرين )</span> .</p><p lang=\"ar\" class=\"ar \">تفرد به أحمد .<span class=\"blue\"> قال أبو عبد الرحمن عبد الله بن الإمام أحمد :</span> عباد بن راشد ثقة ، ولكن الحسن لم يسمع من أبي هريرة .</p>"
+ }
+}

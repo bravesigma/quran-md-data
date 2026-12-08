@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:95": {
+    "id": 388
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">م قال تعالى : <span class=\"arabic qpc-hafs\">( قل صدق الله )</span> أي : قل يا محمد : صدق فيما أخبر به وفيما شرعه في القرآن <span class=\"arabic qpc-hafs\">( فاتبعوا ملة إبراهيم حنيفا وما كان من المشركين )</span> أي : اتبعوا ملة إبراهيم التي شرعها الله في القرآن على لسان محمد صلى الله عليه وسلم ، فإنه الحق الذي لا شك فيه ولا مرية ، وهي الطريقة التي لم يأت نبي بأكمل منها ولا أبين ولا أوضح ولا أتم ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( قل إنني هداني ربي إلى صراط مستقيم دينا قيما ملة إبراهيم حنيفا وما كان من المشركين )</span> <span class=\"reference brown\">[ الأنعام : 161 ]</span> وقال تعالى : <span class=\"arabic qpc-hafs\">( ثم أوحينا إليك أن اتبع ملة إبراهيم حنيفا وما كان من المشركين )</span> <span class=\"reference brown\">[ النحل : 123 ]</span> .</p>"
+ }
+}

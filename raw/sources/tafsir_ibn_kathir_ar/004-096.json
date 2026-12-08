@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:96": {
+    "id": 589
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( درجات منه ومغفرة ورحمة وكان الله غفورا رحيما )</span></p><p lang=\"ar\" class=\"ar \">وقد ثبت في الصحيحين عن أبي سعيد الخدري أن رسول الله صلى الله عليه وسلم قال : <span class=\"red\">\" إن في الجنة مائة درجة ، أعدها الله للمجاهدين في سبيله ، ما بين كل درجتين كما بين السماء والأرض \"</span> .</p><p lang=\"ar\" class=\"ar \">وقال الأعمش ، عن عمرو بن مرة ، عن أبي عبيدة ،<span class=\"blue\"> عن عبد الله بن مسعود قال :</span> قال رسول الله صلى الله عليه وسلم : <span class=\"red\">\" من بلغ بسهم فله أجره درجة \"</span> فقال رجل : يا رسول الله ، وما الدرجة ؟<span class=\"blue\"> فقال :</span> <span class=\"red\">\" أما إنها ليست بعتبة أمك ، ما بين الدرجتين مائة عام \"</span> .</p>"
+ }
+}

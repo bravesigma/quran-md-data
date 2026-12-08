@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:163": {
+    "id": 456
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( هم درجات عند الله )</span> قال الحسن البصري ومحمد بن إسحاق : يعني : أهل الخير وأهل الشر درجات ،<span class=\"blue\"> وقال أبو عبيدة والكسائي :</span> منازل ،<span class=\"blue\"> يعني :</span> متفاوتون في منازلهم ودرجاتهم في الجنة ودركاتهم في النار ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( ولكل درجات مما عملوا )</span> الآية <span class=\"reference brown\">[ الأنعام : 132 ]</span> ،<span class=\"blue\"> ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( والله بصير بما يعملون )</span> أي : وسيوفيهم إياها ، لا يظلمهم خيرا ولا يزيدهم شرا ، بل يجازي كلا بعمله .</p>"
+ }
+}

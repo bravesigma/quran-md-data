@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:183": {
+    "id": 476
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( الذين قالوا إن الله عهد إلينا ألا نؤمن لرسول حتى يأتينا بقربان تأكله النار )</span> يقول تعالى تكذيبا أيضا لهؤلاء الذين زعموا أن الله عهد إليهم في كتبهم ألا يؤمنوا برسول حتى يكون من معجزاته أن من تصدق بصدقة من أمته فقبلت منه أن تنزل نار من السماء تأكلها . قاله ابن عباس والحسن وغيرهما .<span class=\"blue\"> قال الله تعالى :</span> <span class=\"arabic qpc-hafs\">( قل قد جاءكم رسل من قبلي بالبينات )</span> أي : بالحجج والبراهين <span class=\"arabic qpc-hafs\">( وبالذي قلتم )</span> أي : وبنار تأكل القرابين المتقبلة <span class=\"arabic qpc-hafs\">( فلم قتلتموهم )</span> أي : فلم قابلتموهم بالتكذيب والمخالفة والمعاندة وقتلتموهم <span class=\"arabic qpc-hafs\">( إن كنتم صادقين )</span> أنكم تتبعون الحق وتنقادون للرسل .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:122": {
+    "id": 615
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ومن أصدق من الله قيلا ابتداء وخبر . ( قيلا ) على البيان ؛ قال قيلا وقولا وقالا ، بمعنى أي لا أحد أصدق من الله . وقد مضى الكلام على ما تضمنته هذه الآي من المعاني والحمد لله ."
+ }
+}

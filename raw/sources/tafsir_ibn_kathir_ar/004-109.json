@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:109": {
+    "id": 602
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( ها أنتم هؤلاء جادلتم عنهم في الحياة الدنيا <span class=\"reference brown\">[ فمن يجادل الله عنهم يوم القيامة أم من يكون عليهم وكيلا ]</span> )</span> أي : هب أن هؤلاء انتصروا في الدنيا بما أبدوه أو أبدي لهم عند الحكام الذين يحكمون بالظاهر - وهم متعبدون بذلك - فماذا يكون صنيعهم يوم القيامة بين يدي الله ، عز وجل ، الذي يعلم السر وأخفى ؟ ومن ذا الذي يتوكل لهم يومئذ في ترويج دعواهم ؟<span class=\"blue\"> أي :</span> لا أحد يكون يومئذ لهم وكيلا ولهذا قال : <span class=\"arabic qpc-hafs\">( أم من يكون عليهم وكيلا )</span></p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:61": {
+    "id": 554
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "\" صدودا \" اسم للمصدر عند الخليل ، والمصدر الصد . والكوفيون يقولون : هما مصدران ."
+ }
+}

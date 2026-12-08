@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:26": {
+    "id": 519
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى أنه يريد أن يبين لكم - أيها المؤمنون - ما أحل لكم وحرم عليكم ، مما تقدم ذكره في هذه السورة وغيرها ، <span class=\"arabic qpc-hafs\">( ويهديكم سنن الذين من قبلكم )</span> يعني : طرائقهم الحميدة واتباع شرائعه التي يحبها ويرضاها <span class=\"arabic qpc-hafs\">( ويتوب عليكم )</span> أي من الإثم والمحارم ، <span class=\"arabic qpc-hafs\">( والله عليم حكيم )</span> أي في شرعه وقدره وأفعاله وأقواله .</p>"
+ }
+}

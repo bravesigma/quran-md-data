@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:55": {
+    "id": 548
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : فمنهم من آمن به يعني بالنبي صلى الله عليه وسلم لأنه تقدم ذكره وهو [ ص: 219 ] المحسود . ومنهم من صد عنه أعرض فلم يؤمن به . وقيل : الضمير في به راجع إلى إبراهيم . والمعنى : فمن آل إبراهيم من آمن به ومنهم من صد عنه . وقيل : يرجع إلى الكتاب . والله أعلم ."
+ }
+}

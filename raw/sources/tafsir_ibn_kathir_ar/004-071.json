@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:71": {
+    "id": 564
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يأمر الله عباده المؤمنين بأخذ الحذر من عدوهم ، وهذا يستلزم التأهب لهم بإعداد الأسلحة والعدد وتكثير العدد بالنفير في سبيله .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ثبات )</span> أي : جماعة بعد جماعة ، وفرقة بعد فرقة ، وسرية بعد سرية ،<span class=\"blue\"> والثبات :</span> جمع ثبة ، وقد تجمع الثبة على ثبين .</p><p lang=\"ar\" class=\"ar \">قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس قوله :</span> <span class=\"arabic qpc-hafs\">( فانفروا ثبات )</span> أي : عصبا يعني : سرايا متفرقين <span class=\"arabic qpc-hafs\">( أو انفروا جميعا )</span> يعني : كلكم .</p><p lang=\"ar\" class=\"ar \">وكذا روي عن مجاهد ، وعكرمة ، والسدي ، وقتادة ، والضحاك ، وعطاء الخراساني ، ومقاتل بن حيان ، وخصيف الجزري .</p>"
+ }
+}

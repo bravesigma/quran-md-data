@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:120": {
+    "id": 613
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( يعدهم ويمنيهم وما يعدهم الشيطان إلا غرورا )</span> وهذا إخبار عن الواقع ; لأن الشيطان يعد أولياءه ويمنيهم بأنهم هم الفائزون في الدنيا والآخرة ،<span class=\"blue\"> وقد كذب وافترى في ذلك ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( وما يعدهم الشيطان إلا غرورا )</span> كما قال تعالى مخبرا عن إبليس يوم المعاد : <span class=\"arabic qpc-hafs\">( وقال الشيطان لما قضي الأمر إن الله وعدكم وعد الحق ووعدتكم فأخلفتكم وما كان لي عليكم من سلطان <span class=\"reference brown\">[ إلا أن دعوتكم فاستجبتم لي فلا تلوموني ولوموا أنفسكم ما أنا بمصرخكم وما أنتم بمصرخي إني كفرت بما أشركتمون من قبل ]</span> إن الظالمين لهم عذاب أليم )</span> <span class=\"reference brown\">[ إبراهيم : 22 ]</span> .</p>"
+ }
+}

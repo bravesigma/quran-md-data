@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:178": {
+    "id": 471
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ولا يحسبن الذين كفروا أنما نملي لهم خير لأنفسهم إنما نملي لهم ليزدادوا إثما ولهم عذاب مهين )</span> كقوله تعالى : <span class=\"arabic qpc-hafs\">( أيحسبون أنما نمدهم به من مال وبنين نسارع لهم في الخيرات بل لا يشعرون )</span> <span class=\"reference brown\">[ المؤمنون : 55 ، 56 ]</span> ، وكقوله <span class=\"arabic qpc-hafs\">( فذرني ومن يكذب بهذا الحديث سنستدرجهم من حيث لا يعلمون )</span> <span class=\"reference brown\">[ القلم : 44 ]</span> ، وكقوله <span class=\"arabic qpc-hafs\">( فلا تعجبك أموالهم ولا أولادهم إنما يريد الله ليعذبهم بها في الحياة الدنيا وتزهق أنفسهم وهم كافرون )</span> <span class=\"reference brown\">[ التوبة : 55 ]</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:50": {
+    "id": 343
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ومصدقا لما بين يدي من التوراة )</span> أي : مقرر لهم ومثبت <span class=\"arabic qpc-hafs\">( ولأحل لكم بعض الذي حرم عليكم )</span> فيه دلالة على أن عيسى ، عليه السلام ، نسخ بعض شريعة التوراة ، وهو الصحيح من القولين ،<span class=\"blue\"> ومن العلماء من قال :</span> لم ينسخ منها شيئا ، وإنما أحل لهم بعض ما كانوا يتنازعون فيه فأخطئوا ، فكشف لهم عن المغطى في ذلك ،<span class=\"blue\"> كما قال في الآية الأخرى :</span> <span class=\"arabic qpc-hafs\">( ولأبين لكم بعض الذي تختلفون فيه )</span> <span class=\"reference brown\">[ الزخرف : 63 ]</span> والله أعلم .</p><p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( وجئتكم بآية من ربكم )</span> أي : بحجة ودلالة على صدقي فيما أقوله لكم . <span class=\"arabic qpc-hafs\">( فاتقوا الله وأطيعون)</span></p>"
+ }
+}

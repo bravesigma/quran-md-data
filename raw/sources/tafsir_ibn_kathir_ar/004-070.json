@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:70": {
+    "id": 563
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ولهذا قال تعالى : <span class=\"arabic qpc-hafs\">( ذلك الفضل من الله )</span> أي : من عند الله برحمته ، هو الذي أهلهم لذلك ، لا بأعمالهم . <span class=\"arabic qpc-hafs\">( وكفى بالله عليما )</span> أي : هو عليم بمن يستحق الهداية والتوفيق .</p>"
+ }
+}

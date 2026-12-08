@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:24": {
+    "id": 317
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : ذلك بأنهم قالوا لن تمسنا النار إلا أياما معدودات وغرهم في دينهم ما كانوا يفترون إشارة إلى التولي والإعراض ، واغترار منهم في قولهم : نحن أبناء الله وأحباؤه إلى غير ذلك من أقوالهم وقد مضى الكلام في معنى قولهم : لن تمسنا النار في البقرة ."
+ }
+}

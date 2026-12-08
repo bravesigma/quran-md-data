@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:48": {
+    "id": 341
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى - مخبرا عن تمام بشارة الملائكة لمريم بابنها عيسى ، عليه السلام - أن الله يعلمه <span class=\"arabic qpc-hafs\">( الكتاب والحكمة )</span> الظاهر أن المراد بالكتاب هاهنا الكتابة . والحكمة تقدم الكلام على تفسيرها في سورة البقرة .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( والتوراة والإنجيل )</span> فالتوراة : هو الكتاب الذي أنزله الله على موسى بن عمران .<span class=\"blue\"> والإنجيل :</span> الذي أنزله الله على عيسى عليهما السلام ، وقد كان <span class=\"reference brown\">[ عيسى ]</span> عليه السلام ، يحفظ هذا وهذا .</p>"
+ }
+}

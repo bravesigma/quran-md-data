@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:40": {
+    "id": 333
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فلما تحقق زكريا ، عليه السلام ، هذه البشارة أخذ يتعجب من وجود الولد منه بعد الكبر <span class=\"arabic qpc-hafs\">( قال رب أنى يكون لي غلام وقد بلغني الكبر وامرأتي عاقر قال )</span> أي الملك : <span class=\"arabic qpc-hafs\">( كذلك الله يفعل ما يشاء )</span> أي : هكذا أمر الله عظيم ، لا يعجزه شيء ولا يتعاظمه أمر .</p>"
+ }
+}

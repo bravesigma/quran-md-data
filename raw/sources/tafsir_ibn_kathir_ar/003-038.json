@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:38": {
+    "id": 331
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">لما رأى زكريا ، عليه السلام ، أن الله تعالى يرزق مريم ، عليها السلام ، فاكهة الشتاء في الصيف ، وفاكهة الصيف في الشتاء ، طمع حينئذ في الولد ، و <span class=\"reference brown\">[ إن ]</span> كان شيخا كبيرا قد <span class=\"reference brown\">[ ضعف و ]</span> وهن منه العظم ، واشتعل رأسه شيبا ، وإن كانت امرأته مع ذلك كبيرة وعاقرا ، لكنه مع هذا كله سأل ربه وناداه نداء خفيا ،<span class=\"blue\"> وقال :</span> <span class=\"arabic qpc-hafs\">( رب هب لي من لدنك )</span> أي : من عندك <span class=\"arabic qpc-hafs\">( ذرية طيبة )</span> أي : ولدا صالحا <span class=\"arabic qpc-hafs\">( إنك سميع الدعاء )</span> .</p>"
+ }
+}

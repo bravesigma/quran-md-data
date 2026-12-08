@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:67": {
+    "id": 360
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ما كان إبراهيم يهوديا ولا نصرانيا ولكن كان حنيفا مسلما )</span> أي : متحنفا عن الشرك قصدا إلى الإيمان <span class=\"arabic qpc-hafs\">( وما كان من المشركين )</span> <span class=\"reference brown\">[ البقرة : 135 ]</span></p><p lang=\"ar\" class=\"ar \">وهذه الآية كالتي تقدمت في سورة البقرة : <span class=\"arabic qpc-hafs\">( وقالوا كونوا هودا أو نصارى تهتدوا <span class=\"reference brown\">[ قل بل ملة إبراهيم حنيفا وما كان من المشركين ]</span> )</span> <span class=\"reference brown\">[ البقرة : 135 ]</span> .</p>"
+ }
+}

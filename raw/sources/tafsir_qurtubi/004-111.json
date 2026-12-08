@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "4:111": {
+    "id": 604
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : ومن يكسب إثما فإنما يكسبه على نفسه وكان الله عليما حكيماقوله تعالى : ومن يكسب إثما أي ذنبا فإنما يكسبه على نفسه أي عاقبته عائدة عليه . والكسب ما يجر به الإنسان إلى نفسه نفعا أو يدفع عنه به ضررا ؛ ولهذا لا يسمى فعل الرب تعالى كسبا ."
+ }
+}

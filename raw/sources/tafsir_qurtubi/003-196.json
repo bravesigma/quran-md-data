@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:196": {
+    "id": 489
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قيل : الخطاب للنبي صلى الله عليه وسلم والمراد الأمة .وقيل : للجميع .وذلك أن المسلمين قالوا : هؤلاء الكفار لهم تجائر وأموال واضطراب في البلاد , وقد هلكنا نحن من الجوع ; فنزلت هذه الآية .أي لا يغرنكم سلامتهم بتقلبهم في أسفارهم ."
+ }
+}

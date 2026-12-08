@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "3:74": {
+    "id": 367
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( يختص برحمته من يشاء والله ذو الفضل العظيم )</span> أي : اختصكم - أيها المؤمنون - من الفضل بما لا يحد ولا يوصف ، بما شرف به نبيكم محمدا صلى الله عليه وسلم على سائر الأنبياء وهداكم به لأحمد الشرائع .</p>"
+ }
+}
