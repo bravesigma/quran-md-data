@@ -1,0 +1,192 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:40",
+  "surah_number": 3,
+  "ayah_number": 40,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 55,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِى غُلَـٰمٌ وَقَدْ بَلَغَنِىَ ٱلْكِبَرُ وَٱمْرَأَتِى عَاقِرٌ ۖ قَالَ كَذَٰلِكَ ٱللَّهُ يَفْعَلُ مَا يَشَآءُ",
+  "translations": {
+    "sahih_international": "He said, \"My Lord, how will I have a boy when I have reached old age and my wife is barren?\" He [the angel] said, \"Such is Allāh; He does what He wills.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:40:1"
+    },
+    {
+      "word_ar": "رَبِّ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:40:2"
+    },
+    {
+      "word_ar": "أَنَّىٰ",
+      "transliteration": "",
+      "root": "اني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنَّىٰ",
+      "ref": "3:40:3"
+    },
+    {
+      "word_ar": "يَكُونُ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:40:4"
+    },
+    {
+      "word_ar": "غُلَٰمٍ",
+      "transliteration": "",
+      "root": "غلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غُلَٰم",
+      "ref": "3:40:6"
+    },
+    {
+      "word_ar": "بَلَغَ نِىَ",
+      "transliteration": "",
+      "root": "بلغ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَلَغَ",
+      "ref": "3:40:8"
+    },
+    {
+      "word_ar": "ٱلْ كِبَرُ",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِبَر",
+      "ref": "3:40:9"
+    },
+    {
+      "word_ar": "وَ ٱمْرَأَتِ ى",
+      "transliteration": "",
+      "root": "مرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱمْرَأَت",
+      "ref": "3:40:10"
+    },
+    {
+      "word_ar": "عَاقِرٍ",
+      "transliteration": "",
+      "root": "عقر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَاقِر",
+      "ref": "3:40:11"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:40:14"
+    },
+    {
+      "word_ar": "يَفْعَلُ",
+      "transliteration": "",
+      "root": "فعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَعَلَ",
+      "ref": "3:40:15"
+    },
+    {
+      "word_ar": "يَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "3:40:17"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:40:1",
+    "3:40:2",
+    "3:40:3",
+    "3:40:4",
+    "3:40:5",
+    "3:40:6",
+    "3:40:7",
+    "3:40:8",
+    "3:40:9",
+    "3:40:10",
+    "3:40:11",
+    "3:40:12",
+    "3:40:13",
+    "3:40:14",
+    "3:40:15",
+    "3:40:16",
+    "3:40:17"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

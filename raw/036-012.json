@@ -13,7 +13,108 @@
     "sahih_international": "Indeed, it is We who bring the dead to life and record what they have put forth and what they left behind, and all things We have enumerated in a clear register.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "نُحْىِ",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْيَا",
+      "ref": "36:12:3"
+    },
+    {
+      "word_ar": "ٱلْ مَوْتَىٰ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّيِّت",
+      "ref": "36:12:4"
+    },
+    {
+      "word_ar": "وَ نَكْتُبُ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَبَ",
+      "ref": "36:12:5"
+    },
+    {
+      "word_ar": "قَدَّمُ وا@",
+      "transliteration": "",
+      "root": "قدم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَّمَ",
+      "ref": "36:12:7"
+    },
+    {
+      "word_ar": "وَ اَاثَٰرَ هُمْ",
+      "transliteration": "",
+      "root": "اثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَثَر",
+      "ref": "36:12:8"
+    },
+    {
+      "word_ar": "وَ كُلَّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "36:12:9"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "36:12:10"
+    },
+    {
+      "word_ar": "أَحْصَيْ نَٰ هُ",
+      "transliteration": "",
+      "root": "حصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْصَىٰ",
+      "ref": "36:12:11"
+    },
+    {
+      "word_ar": "إِمَامٌ",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِمَام",
+      "ref": "36:12:13"
+    },
+    {
+      "word_ar": "مُّبِينٌ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "36:12:14"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +140,30 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:12:1",
+    "36:12:2",
+    "36:12:3",
+    "36:12:4",
+    "36:12:5",
+    "36:12:6",
+    "36:12:7",
+    "36:12:8",
+    "36:12:9",
+    "36:12:10",
+    "36:12:11",
+    "36:12:12",
+    "36:12:13",
+    "36:12:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

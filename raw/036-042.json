@@ -13,7 +13,38 @@
     "sahih_international": "And We created for them from the likes of it that which they ride.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ خَلَقْ نَا",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "36:42:1"
+    },
+    {
+      "word_ar": "مِّثْلِ هِ.",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "36:42:4"
+    },
+    {
+      "word_ar": "يَرْكَبُ ونَ",
+      "transliteration": "",
+      "root": "ركب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَكِبَ",
+      "ref": "36:42:6"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +70,22 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:42:1",
+    "36:42:2",
+    "36:42:3",
+    "36:42:4",
+    "36:42:5",
+    "36:42:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

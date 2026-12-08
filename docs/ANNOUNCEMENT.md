@@ -171,3 +171,9 @@ bug to be smoothed away.
 source, every sectarian claim is stored as a position rather than a verdict, and
 every gap is documented instead of faked** — currently 12 surahs deep, designed to
 scale the other 102 the same way."
+
+10. **First new-surah onboarding (session 16): Ali 'Imran joins the KB.** 200 verses
+   scaffolded (api.quran.com v4 meta; arabic_text fold-verified 200/200 against the stored
+   Tanzil uthmani), corpus morphology attached, and Kenz al-Daqa'iq (the riwayat compilation)
+   extracted from the cached vol2 pp. 8-334 al-Imran section — 200/200 units anchored with
+   ZERO honest gaps. 13 surahs, 639 verses, 2,882 units.

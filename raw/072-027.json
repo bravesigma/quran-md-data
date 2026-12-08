@@ -13,7 +13,78 @@
     "sahih_international": "Except whom He has approved of messengers, and indeed, He sends before him [i.e., each messenger] and behind him observers<sup foot_note=197633>1</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱرْتَضَىٰ",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱرْتَضَىٰ",
+      "ref": "72:27:3"
+    },
+    {
+      "word_ar": "رَّسُولٌ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "72:27:5"
+    },
+    {
+      "word_ar": "يَسْلُكُ",
+      "transliteration": "",
+      "root": "سلك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَكَ",
+      "ref": "72:27:7"
+    },
+    {
+      "word_ar": "بَيْنِ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "72:27:9"
+    },
+    {
+      "word_ar": "يَدَيْ هِ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "72:27:10"
+    },
+    {
+      "word_ar": "خَلْفِ هِ.",
+      "transliteration": "",
+      "root": "خلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلْف",
+      "ref": "72:27:12"
+    },
+    {
+      "word_ar": "رَصَدًا",
+      "transliteration": "",
+      "root": "رصد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَصَد",
+      "ref": "72:27:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:27:1",
+    "72:27:2",
+    "72:27:3",
+    "72:27:4",
+    "72:27:5",
+    "72:27:6",
+    "72:27:7",
+    "72:27:8",
+    "72:27:9",
+    "72:27:10",
+    "72:27:11",
+    "72:27:12",
+    "72:27:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

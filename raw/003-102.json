@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:102",
+  "surah_number": 3,
+  "ayah_number": 102,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 63,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ",
+  "translations": {
+    "sahih_international": "O you who have believed, fear Allāh as He should be feared and do not die except as Muslims [in submission to Him].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "3:102:3"
+    },
+    {
+      "word_ar": "ٱتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "3:102:4"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:102:5"
+    },
+    {
+      "word_ar": "حَقَّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "3:102:6"
+    },
+    {
+      "word_ar": "تَمُوتُ نَّ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّاتَ",
+      "ref": "3:102:9"
+    },
+    {
+      "word_ar": "مُّسْلِمُونَ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْلِم",
+      "ref": "3:102:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:102:1",
+    "3:102:2",
+    "3:102:3",
+    "3:102:4",
+    "3:102:5",
+    "3:102:6",
+    "3:102:7",
+    "3:102:8",
+    "3:102:9",
+    "3:102:10",
+    "3:102:11",
+    "3:102:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

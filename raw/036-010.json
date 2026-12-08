@@ -13,7 +13,38 @@
     "sahih_international": "And it is all the same for them whether you warn them or do not warn them - they will not believe.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ سَوَا^اٍ",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوَا^ا",
+      "ref": "36:10:1"
+    },
+    {
+      "word_ar": "اَ أَنذَرْ تَ هُمْ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنذَرَ",
+      "ref": "36:10:3"
+    },
+    {
+      "word_ar": "يُؤْمِنُ ونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "36:10:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +70,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:10:1",
+    "36:10:2",
+    "36:10:3",
+    "36:10:4",
+    "36:10:5",
+    "36:10:6",
+    "36:10:7",
+    "36:10:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

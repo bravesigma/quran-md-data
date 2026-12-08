@@ -13,7 +13,68 @@
     "sahih_international": "So exalted is He in whose hand is the realm of all things, and to Him you will be returned.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "فَ سُبْحَٰنَ",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُبْحَٰن",
+      "ref": "36:83:1"
+    },
+    {
+      "word_ar": "بِ يَدِ هِ.",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "36:83:3"
+    },
+    {
+      "word_ar": "مَلَكُوتُ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَكُوت",
+      "ref": "36:83:4"
+    },
+    {
+      "word_ar": "كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "36:83:5"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "36:83:6"
+    },
+    {
+      "word_ar": "تُرْجَعُ ونَ",
+      "transliteration": "",
+      "root": "رجع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَجَعَ",
+      "ref": "36:83:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:83:1",
+    "36:83:2",
+    "36:83:3",
+    "36:83:4",
+    "36:83:5",
+    "36:83:6",
+    "36:83:7",
+    "36:83:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

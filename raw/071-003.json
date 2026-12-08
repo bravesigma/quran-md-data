@@ -13,7 +13,48 @@
     "sahih_international": "To worship Allāh, fear Him and obey me.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱعْبُدُ وا@",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "71:3:2"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "71:3:3"
+    },
+    {
+      "word_ar": "وَ ٱتَّقُ و هُ",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "71:3:4"
+    },
+    {
+      "word_ar": "وَ أَطِيعُ و نِ",
+      "transliteration": "",
+      "root": "طوع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَطَاعَ",
+      "ref": "71:3:5"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,21 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:3:1",
+    "71:3:2",
+    "71:3:3",
+    "71:3:4",
+    "71:3:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

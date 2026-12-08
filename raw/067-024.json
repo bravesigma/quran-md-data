@@ -13,7 +13,48 @@
     "sahih_international": "Say, \"It is He who has multiplied you throughout the earth, and to Him you will be gathered.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "67:24:1"
+    },
+    {
+      "word_ar": "ذَرَأَ كُمْ",
+      "transliteration": "",
+      "root": "ذرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَرَأَ",
+      "ref": "67:24:4"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "67:24:6"
+    },
+    {
+      "word_ar": "تُحْشَرُ ونَ",
+      "transliteration": "",
+      "root": "حشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَشَرَ",
+      "ref": "67:24:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:24:1",
+    "67:24:2",
+    "67:24:3",
+    "67:24:4",
+    "67:24:5",
+    "67:24:6",
+    "67:24:7",
+    "67:24:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

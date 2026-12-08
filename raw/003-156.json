@@ -1,0 +1,271 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:156",
+  "surah_number": 3,
+  "ayah_number": 156,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 70,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَكُونُوا۟ كَٱلَّذِينَ كَفَرُوا۟ وَقَالُوا۟ لِإِخْوَٰنِهِمْ إِذَا ضَرَبُوا۟ فِى ٱلْأَرْضِ أَوْ كَانُوا۟ غُزًّى لَّوْ كَانُوا۟ عِندَنَا مَا مَاتُوا۟ وَمَا قُتِلُوا۟ لِيَجْعَلَ ٱللَّهُ ذَٰلِكَ حَسْرَةً فِى قُلُوبِهِمْ ۗ وَٱللَّهُ يُحْىِۦ وَيُمِيتُ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "translations": {
+    "sahih_international": "O you who have believed, do not be like those who disbelieved and said about their brothers when they traveled through the land or went out to fight, \"If they had been with us, they would not have died or have been killed,\" so Allāh makes that [misconception] a regret within their hearts. And it is Allāh who gives life and causes death, and Allāh is Seeing of what you do.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "3:156:3"
+    },
+    {
+      "word_ar": "تَكُونُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:156:5"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "3:156:7"
+    },
+    {
+      "word_ar": "وَ قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:156:8"
+    },
+    {
+      "word_ar": "لِ إِخْوَٰنِ هِمْ",
+      "transliteration": "",
+      "root": "اخو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخ",
+      "ref": "3:156:9"
+    },
+    {
+      "word_ar": "ضَرَبُ وا@",
+      "transliteration": "",
+      "root": "ضرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَرَبَ",
+      "ref": "3:156:11"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "3:156:13"
+    },
+    {
+      "word_ar": "غُزًّى",
+      "transliteration": "",
+      "root": "غزو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غُزًّى",
+      "ref": "3:156:16"
+    },
+    {
+      "word_ar": "عِندَ نَا",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "3:156:19"
+    },
+    {
+      "word_ar": "مَاتُ وا@",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّاتَ",
+      "ref": "3:156:21"
+    },
+    {
+      "word_ar": "قُتِلُ وا@",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "3:156:23"
+    },
+    {
+      "word_ar": "لِ يَجْعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "3:156:24"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:156:25"
+    },
+    {
+      "word_ar": "حَسْرَةً",
+      "transliteration": "",
+      "root": "حسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسْرَة",
+      "ref": "3:156:27"
+    },
+    {
+      "word_ar": "قُلُوبِ هِمْ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "3:156:29"
+    },
+    {
+      "word_ar": "يُحْىِ.",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْيَا",
+      "ref": "3:156:31"
+    },
+    {
+      "word_ar": "تَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "3:156:35"
+    },
+    {
+      "word_ar": "بَصِيرٍ",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَصِير",
+      "ref": "3:156:36"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:156:1",
+    "3:156:2",
+    "3:156:3",
+    "3:156:4",
+    "3:156:5",
+    "3:156:6",
+    "3:156:7",
+    "3:156:8",
+    "3:156:9",
+    "3:156:10",
+    "3:156:11",
+    "3:156:12",
+    "3:156:13",
+    "3:156:14",
+    "3:156:15",
+    "3:156:16",
+    "3:156:17",
+    "3:156:18",
+    "3:156:19",
+    "3:156:20",
+    "3:156:21",
+    "3:156:22",
+    "3:156:23",
+    "3:156:24",
+    "3:156:25",
+    "3:156:26",
+    "3:156:27",
+    "3:156:28",
+    "3:156:29",
+    "3:156:30",
+    "3:156:31",
+    "3:156:32",
+    "3:156:33",
+    "3:156:34",
+    "3:156:35",
+    "3:156:36"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

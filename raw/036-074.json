@@ -13,7 +13,48 @@
     "sahih_international": "But they have taken besides Allāh [false] deities that perhaps they would be helped.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ ٱتَّخَذُ وا@",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "36:74:1"
+    },
+    {
+      "word_ar": "دُونِ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "36:74:3"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "36:74:4"
+    },
+    {
+      "word_ar": "يُنصَرُ ونَ",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصَرَ",
+      "ref": "36:74:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:74:1",
+    "36:74:2",
+    "36:74:3",
+    "36:74:4",
+    "36:74:5",
+    "36:74:6",
+    "36:74:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -13,7 +13,58 @@
     "sahih_international": "They said, \"Your omen [i.e., fate] is with yourselves. Is it<sup foot_note=197156>1</sup> because you were reminded? Rather, you are a transgressing people.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "36:19:1"
+    },
+    {
+      "word_ar": "طَٰ^ةِرُ كُم",
+      "transliteration": "",
+      "root": "طير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَٰ^ةِر",
+      "ref": "36:19:2"
+    },
+    {
+      "word_ar": "ذُكِّرْ تُم",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُكِّرَ",
+      "ref": "36:19:5"
+    },
+    {
+      "word_ar": "قَوْمٍ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "36:19:8"
+    },
+    {
+      "word_ar": "مُّسْرِفُونَ",
+      "transliteration": "",
+      "root": "سرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْرِف",
+      "ref": "36:19:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:19:1",
+    "36:19:2",
+    "36:19:3",
+    "36:19:4",
+    "36:19:5",
+    "36:19:6",
+    "36:19:7",
+    "36:19:8",
+    "36:19:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

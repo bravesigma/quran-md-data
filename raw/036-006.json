@@ -13,7 +13,48 @@
     "sahih_international": "That you may warn a people whose forefathers were not warned, so they are unaware.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "لِ تُنذِرَ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنذَرَ",
+      "ref": "36:6:1"
+    },
+    {
+      "word_ar": "قَوْمًا",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "36:6:2"
+    },
+    {
+      "word_ar": "اَابَا^ؤُ هُمْ",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^بَاا",
+      "ref": "36:6:5"
+    },
+    {
+      "word_ar": "غَٰفِلُونَ",
+      "transliteration": "",
+      "root": "غفل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَٰفِل",
+      "ref": "36:6:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:6:1",
+    "36:6:2",
+    "36:6:3",
+    "36:6:4",
+    "36:6:5",
+    "36:6:6",
+    "36:6:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

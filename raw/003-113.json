@@ -1,0 +1,189 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:113",
+  "surah_number": 3,
+  "ayah_number": 113,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 64,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "۞ لَيْسُوا۟ سَوَآءً ۗ مِّنْ أَهْلِ ٱلْكِتَـٰبِ أُمَّةٌ قَآئِمَةٌ يَتْلُونَ ءَايَـٰتِ ٱللَّهِ ءَانَآءَ ٱلَّيْلِ وَهُمْ يَسْجُدُونَ",
+  "translations": {
+    "sahih_international": "They are not [all] the same; among the People of the Scripture is a community<sup foot_note=196072>1</sup> standing [in obedience], reciting the verses of Allāh during periods of the night and prostrating [in prayer].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "لَيْسُ وا@",
+      "transliteration": "",
+      "root": "ليس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّيْسَ",
+      "ref": "3:113:1"
+    },
+    {
+      "word_ar": "سَوَا^اً",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوَا^ا",
+      "ref": "3:113:2"
+    },
+    {
+      "word_ar": "أَهْلِ",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "3:113:4"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "3:113:5"
+    },
+    {
+      "word_ar": "أُمَّةٍ",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُمَّة",
+      "ref": "3:113:6"
+    },
+    {
+      "word_ar": "قَا^ةِمَةٍ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَا^ةِمَة",
+      "ref": "3:113:7"
+    },
+    {
+      "word_ar": "يَتْلُ ونَ",
+      "transliteration": "",
+      "root": "تلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَلَىٰ",
+      "ref": "3:113:8"
+    },
+    {
+      "word_ar": "اَايَٰتِ",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "3:113:9"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:113:10"
+    },
+    {
+      "word_ar": "اَانَا^اَ",
+      "transliteration": "",
+      "root": "اني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَانَا^ا",
+      "ref": "3:113:11"
+    },
+    {
+      "word_ar": "ٱلَّ يْلِ",
+      "transliteration": "",
+      "root": "ليل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَيْل",
+      "ref": "3:113:12"
+    },
+    {
+      "word_ar": "يَسْجُدُ ونَ",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَجَدَ",
+      "ref": "3:113:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:113:1",
+    "3:113:2",
+    "3:113:3",
+    "3:113:4",
+    "3:113:5",
+    "3:113:6",
+    "3:113:7",
+    "3:113:8",
+    "3:113:9",
+    "3:113:10",
+    "3:113:11",
+    "3:113:12",
+    "3:113:13",
+    "3:113:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

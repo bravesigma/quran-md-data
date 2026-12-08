@@ -1,0 +1,164 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:170",
+  "surah_number": 3,
+  "ayah_number": 170,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 72,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ وَيَسْتَبْشِرُونَ بِٱلَّذِينَ لَمْ يَلْحَقُوا۟ بِهِم مِّنْ خَلْفِهِمْ أَلَّا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+  "translations": {
+    "sahih_international": "Rejoicing in what Allāh has bestowed upon them of His bounty, and they receive good tidings about those [to be martyred] after them who have not yet joined them - that there will be no fear concerning them, nor will they grieve.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَرِحِينَ",
+      "transliteration": "",
+      "root": "فرح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَرِح",
+      "ref": "3:170:1"
+    },
+    {
+      "word_ar": "اَاتَىٰ هُمُ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "3:170:3"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:170:4"
+    },
+    {
+      "word_ar": "فَضْلِ هِ.",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "3:170:6"
+    },
+    {
+      "word_ar": "وَ يَسْتَبْشِرُ ونَ",
+      "transliteration": "",
+      "root": "بشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَسْتَبْشِرُ",
+      "ref": "3:170:7"
+    },
+    {
+      "word_ar": "يَلْحَقُ وا@",
+      "transliteration": "",
+      "root": "لحق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَلْحَقُ",
+      "ref": "3:170:10"
+    },
+    {
+      "word_ar": "خَلْفِ هِمْ",
+      "transliteration": "",
+      "root": "خلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلْف",
+      "ref": "3:170:13"
+    },
+    {
+      "word_ar": "خَوْفٍ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَوْف",
+      "ref": "3:170:15"
+    },
+    {
+      "word_ar": "يَحْزَنُ ونَ",
+      "transliteration": "",
+      "root": "حزن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَحْزُن",
+      "ref": "3:170:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:170:1",
+    "3:170:2",
+    "3:170:3",
+    "3:170:4",
+    "3:170:5",
+    "3:170:6",
+    "3:170:7",
+    "3:170:8",
+    "3:170:9",
+    "3:170:10",
+    "3:170:11",
+    "3:170:12",
+    "3:170:13",
+    "3:170:14",
+    "3:170:15",
+    "3:170:16",
+    "3:170:17",
+    "3:170:18",
+    "3:170:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

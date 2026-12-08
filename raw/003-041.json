@@ -1,0 +1,215 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:41",
+  "surah_number": 3,
+  "ayah_number": 41,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 55,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "قَالَ رَبِّ ٱجْعَل لِّىٓ ءَايَةً ۖ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَـٰثَةَ أَيَّامٍ إِلَّا رَمْزًا ۗ وَٱذْكُر رَّبَّكَ كَثِيرًا وَسَبِّحْ بِٱلْعَشِىِّ وَٱلْإِبْكَـٰرِ",
+  "translations": {
+    "sahih_international": "He said, \"My Lord, make for me a sign.\" He said, \"Your sign is that you will not [be able to] speak to the people for three days except by gesture. And remember your Lord much and exalt [Him with praise] in the evening and the morning.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:41:1"
+    },
+    {
+      "word_ar": "رَبِّ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:41:2"
+    },
+    {
+      "word_ar": "ٱجْعَل",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "3:41:3"
+    },
+    {
+      "word_ar": "اَايَةً",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "3:41:5"
+    },
+    {
+      "word_ar": "تُكَلِّمَ",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلَّمَ",
+      "ref": "3:41:9"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "3:41:10"
+    },
+    {
+      "word_ar": "ثَلَٰثَةَ",
+      "transliteration": "",
+      "root": "ثلث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَلَٰثَة",
+      "ref": "3:41:11"
+    },
+    {
+      "word_ar": "أَيَّامٌ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "3:41:12"
+    },
+    {
+      "word_ar": "رَمْزًا",
+      "transliteration": "",
+      "root": "رمز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَمْز",
+      "ref": "3:41:14"
+    },
+    {
+      "word_ar": "وَ ٱذْكُر",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَرَ",
+      "ref": "3:41:15"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "3:41:17"
+    },
+    {
+      "word_ar": "وَ سَبِّحْ",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبَّحَ",
+      "ref": "3:41:18"
+    },
+    {
+      "word_ar": "بِ ٱلْ عَشِىِّ",
+      "transliteration": "",
+      "root": "عشو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَشِىّ",
+      "ref": "3:41:19"
+    },
+    {
+      "word_ar": "وَ ٱلْ إِبْكَٰرِ",
+      "transliteration": "",
+      "root": "بكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِبْكَٰر",
+      "ref": "3:41:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:41:1",
+    "3:41:2",
+    "3:41:3",
+    "3:41:4",
+    "3:41:5",
+    "3:41:6",
+    "3:41:7",
+    "3:41:8",
+    "3:41:9",
+    "3:41:10",
+    "3:41:11",
+    "3:41:12",
+    "3:41:13",
+    "3:41:14",
+    "3:41:15",
+    "3:41:16",
+    "3:41:17",
+    "3:41:18",
+    "3:41:19",
+    "3:41:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

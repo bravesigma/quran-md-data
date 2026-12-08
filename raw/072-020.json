@@ -13,7 +13,58 @@
     "sahih_international": "Say, [O Muḥammad], \"I only invoke my Lord and do not associate with Him anyone.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "72:20:1"
+    },
+    {
+      "word_ar": "أَدْعُوا@",
+      "transliteration": "",
+      "root": "دعو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَعَا",
+      "ref": "72:20:3"
+    },
+    {
+      "word_ar": "رَبِّ ى",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "72:20:4"
+    },
+    {
+      "word_ar": "أُشْرِكُ",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْرَكَ",
+      "ref": "72:20:6"
+    },
+    {
+      "word_ar": "أَحَدًا",
+      "transliteration": "",
+      "root": "احد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحَد",
+      "ref": "72:20:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:20:1",
+    "72:20:2",
+    "72:20:3",
+    "72:20:4",
+    "72:20:5",
+    "72:20:6",
+    "72:20:7",
+    "72:20:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -13,7 +13,68 @@
     "sahih_international": "Say, \"The knowledge is only with Allāh, and I am only a clear warner.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "67:26:1"
+    },
+    {
+      "word_ar": "ٱلْ عِلْمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِلْم",
+      "ref": "67:26:3"
+    },
+    {
+      "word_ar": "عِندَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "67:26:4"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "67:26:5"
+    },
+    {
+      "word_ar": "نَذِيرٍ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَذِير",
+      "ref": "67:26:8"
+    },
+    {
+      "word_ar": "مُّبِينٍ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "67:26:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:26:1",
+    "67:26:2",
+    "67:26:3",
+    "67:26:4",
+    "67:26:5",
+    "67:26:6",
+    "67:26:7",
+    "67:26:8",
+    "67:26:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

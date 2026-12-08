@@ -1,0 +1,248 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:81",
+  "surah_number": 3,
+  "ayah_number": 81,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 60,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَإِذْ أَخَذَ ٱللَّهُ مِيثَـٰقَ ٱلنَّبِيِّـۧنَ لَمَآ ءَاتَيْتُكُم مِّن كِتَـٰبٍ وَحِكْمَةٍ ثُمَّ جَآءَكُمْ رَسُولٌ مُّصَدِّقٌ لِّمَا مَعَكُمْ لَتُؤْمِنُنَّ بِهِۦ وَلَتَنصُرُنَّهُۥ ۚ قَالَ ءَأَقْرَرْتُمْ وَأَخَذْتُمْ عَلَىٰ ذَٰلِكُمْ إِصْرِى ۖ قَالُوٓا۟ أَقْرَرْنَا ۚ قَالَ فَٱشْهَدُوا۟ وَأَنَا۠ مَعَكُم مِّنَ ٱلشَّـٰهِدِينَ",
+  "translations": {
+    "sahih_international": "And [recall, O People of the Scripture], when Allāh took the covenant of the prophets, [saying], \"Whatever I give you of the Scripture and wisdom and then there comes to you a messenger confirming what is with you, you [must] believe in him and support him.\" [Allāh] said, \"Have you acknowledged and taken upon that My commitment?\"<sup foot_note=196063>1</sup> They said, \"We have acknowledged it.\" He said, \"Then bear witness, and I am with you among the witnesses.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَخَذَ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "3:81:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:81:3"
+    },
+    {
+      "word_ar": "مِيثَٰقَ",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "3:81:4"
+    },
+    {
+      "word_ar": "ٱل نَّبِيِّ.نَ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "3:81:5"
+    },
+    {
+      "word_ar": "اَاتَيْ تُ كُم",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "3:81:7"
+    },
+    {
+      "word_ar": "كِتَٰبٌ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "3:81:9"
+    },
+    {
+      "word_ar": "وَ حِكْمَةٌ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِكْمَة",
+      "ref": "3:81:10"
+    },
+    {
+      "word_ar": "جَا^اَ كُمْ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "3:81:12"
+    },
+    {
+      "word_ar": "رَسُولٍ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "3:81:13"
+    },
+    {
+      "word_ar": "مُّصَدِّقٍ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُصَدِّق",
+      "ref": "3:81:14"
+    },
+    {
+      "word_ar": "لَ تُؤْمِنُ نَّ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "3:81:17"
+    },
+    {
+      "word_ar": "وَ لَ تَنصُرُ نَّ هُ,",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصَرَ",
+      "ref": "3:81:19"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:81:20"
+    },
+    {
+      "word_ar": "اَ أَقْرَرْ تُمْ",
+      "transliteration": "",
+      "root": "قرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْرَرْ",
+      "ref": "3:81:21"
+    },
+    {
+      "word_ar": "إِصْرِ ى",
+      "transliteration": "",
+      "root": "اصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِصْر",
+      "ref": "3:81:25"
+    },
+    {
+      "word_ar": "فَ ٱشْهَدُ وا@",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِدَ",
+      "ref": "3:81:29"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:81:1",
+    "3:81:2",
+    "3:81:3",
+    "3:81:4",
+    "3:81:5",
+    "3:81:6",
+    "3:81:7",
+    "3:81:8",
+    "3:81:9",
+    "3:81:10",
+    "3:81:11",
+    "3:81:12",
+    "3:81:13",
+    "3:81:14",
+    "3:81:15",
+    "3:81:16",
+    "3:81:17",
+    "3:81:18",
+    "3:81:19",
+    "3:81:20",
+    "3:81:21",
+    "3:81:22",
+    "3:81:23",
+    "3:81:24",
+    "3:81:25",
+    "3:81:26",
+    "3:81:27",
+    "3:81:28",
+    "3:81:29",
+    "3:81:30",
+    "3:81:31",
+    "3:81:32",
+    "3:81:33"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

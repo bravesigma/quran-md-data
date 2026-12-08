@@ -1,0 +1,249 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:15",
+  "surah_number": 3,
+  "ayah_number": 15,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 51,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "۞ قُلْ أَؤُنَبِّئُكُم بِخَيْرٍ مِّن ذَٰلِكُمْ ۚ لِلَّذِينَ ٱتَّقَوْا۟ عِندَ رَبِّهِمْ جَنَّـٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا وَأَزْوَٰجٌ مُّطَهَّرَةٌ وَرِضْوَٰنٌ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ بَصِيرٌۢ بِٱلْعِبَادِ",
+  "translations": {
+    "sahih_international": "Say, \"Shall I inform you of [something] better than that? For those who fear Allāh will be gardens in the presence of their Lord beneath which rivers flow, wherein they abide eternally, and purified spouses and approval from Allāh. And Allāh is Seeing [i.e., aware] of [His] servants -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:15:1"
+    },
+    {
+      "word_ar": "أَ ؤُنَبِّةُ كُم",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَبَّأَ",
+      "ref": "3:15:2"
+    },
+    {
+      "word_ar": "بِ خَيْرٌ",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "3:15:3"
+    },
+    {
+      "word_ar": "ٱتَّقَ وْا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "3:15:7"
+    },
+    {
+      "word_ar": "عِندَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "3:15:8"
+    },
+    {
+      "word_ar": "رَبِّ هِمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:15:9"
+    },
+    {
+      "word_ar": "جَنَّٰتٍ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "3:15:10"
+    },
+    {
+      "word_ar": "تَجْرِى",
+      "transliteration": "",
+      "root": "جري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَرَيْ",
+      "ref": "3:15:11"
+    },
+    {
+      "word_ar": "تَحْتِ هَا",
+      "transliteration": "",
+      "root": "تحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْت",
+      "ref": "3:15:13"
+    },
+    {
+      "word_ar": "ٱلْ أَنْهَٰرُ",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَر",
+      "ref": "3:15:14"
+    },
+    {
+      "word_ar": "خَٰلِدِينَ",
+      "transliteration": "",
+      "root": "خلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰلِد",
+      "ref": "3:15:15"
+    },
+    {
+      "word_ar": "وَ أَزْوَٰجٍ",
+      "transliteration": "",
+      "root": "زوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَوْج",
+      "ref": "3:15:17"
+    },
+    {
+      "word_ar": "مُّطَهَّرَةٍ",
+      "transliteration": "",
+      "root": "طهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّطَهَّرَة",
+      "ref": "3:15:18"
+    },
+    {
+      "word_ar": "وَ رِضْوَٰنٍ",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِضْوَٰن",
+      "ref": "3:15:19"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:15:21"
+    },
+    {
+      "word_ar": "بَصِيرٍ[",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَصِير",
+      "ref": "3:15:23"
+    },
+    {
+      "word_ar": "بِ ٱلْ عِبَادِ",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبْد",
+      "ref": "3:15:24"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:15:1",
+    "3:15:2",
+    "3:15:3",
+    "3:15:4",
+    "3:15:5",
+    "3:15:6",
+    "3:15:7",
+    "3:15:8",
+    "3:15:9",
+    "3:15:10",
+    "3:15:11",
+    "3:15:12",
+    "3:15:13",
+    "3:15:14",
+    "3:15:15",
+    "3:15:16",
+    "3:15:17",
+    "3:15:18",
+    "3:15:19",
+    "3:15:20",
+    "3:15:21",
+    "3:15:22",
+    "3:15:23",
+    "3:15:24"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

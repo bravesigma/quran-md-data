@@ -15,5 +15,21 @@
    701
   ]
  ],
- "_basis": "surah-head markers verified in served page text (same evidence class as the Al-Mizan served-head rule): vol1 p23 carries '[سورة الفاتحة]' followed by Majma-riwayat compilation text; vol1 p71 carries '[سورة البقرة]' naming discussion ('أي سورة تذكر فيها قصة البقرة'); vol2 p8 carries 'سورة آل عمران' (vol2 = Ali-Imran + An-Nisa of the 1407 AH 2-vol print), so Baqarah runs vol1 p71-701 whole. Fatiha span starts at the surah head p23: pages 1-22 are the edition's front matter + editor introduction (editor's voice 'وقد كنت فيما...' verified on p20), not the author's verse commentary. Boundaries located empirically via the full linear probe walk (coverage_walk.json, 1404 pages probed) + head-marker checks; pages are sha-pinned at build time."
+ "_basis": "surah-head markers verified in served page text (same evidence class as the Al-Mizan served-head rule): vol1 p23 carries '[سورة الفاتحة]' followed by Majma-riwayat compilation text; vol1 p71 carries '[سورة البقرة]' naming discussion ('أي سورة تذكر فيها قصة البقرة'); vol2 p8 carries 'سورة آل عمران' (vol2 = Ali-Imran + An-Nisa of the 1407 AH 2-vol print), so Baqarah runs vol1 p71-701 whole. Fatiha span starts at the surah head p23: pages 1-22 are the edition's front matter + editor introduction (editor's voice 'وقد كنت فيما...' verified on p20), not the author's verse commentary. Boundaries located empirically via the full linear probe walk (coverage_walk.json, 1404 pages probed) + head-marker checks; pages are sha-pinned at build time. SESSION-16 ADDENDUM (surahs 3-4, queue item 4): vol2 section boundaries located from the cached pages by the served page-chrome section headers (every page carries the current section name): al-Imran mentions run vol2 p8-334 continuous, an-Nisa mentions p335-703 (stray al-Imran header mentions on p353/399/472/610/674-675 are cross-quote pages inside Nisa discussions); boundary verified empirically p334 (last Imran-header page) / p335 (first Nisa-header page); span 4 = pp.335-703 whole tail (Nisa is the print's final surah, 4:176). Pages all content-sized 38-42KB (no stubs).",
+ "3": [
+  [
+   "2",
+   8,
+   "2",
+   334
+  ]
+ ],
+ "4": [
+  [
+   "2",
+   335,
+   "2",
+   703
+  ]
+ ]
 }

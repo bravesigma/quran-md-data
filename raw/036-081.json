@@ -13,7 +13,78 @@
     "sahih_international": "Is not He who created the heavens and the earth Able to create the likes of them? Yes, [it is so]; and He is the Knowing Creator.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "أَ وَ لَيْسَ",
+      "transliteration": "",
+      "root": "ليس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّيْسَ",
+      "ref": "36:81:1"
+    },
+    {
+      "word_ar": "خَلَقَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "36:81:3"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "36:81:4"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَرْضَ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "36:81:5"
+    },
+    {
+      "word_ar": "بِ قَٰدِرٌ",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَادِر",
+      "ref": "36:81:6"
+    },
+    {
+      "word_ar": "مِثْلَ هُم",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "36:81:10"
+    },
+    {
+      "word_ar": "ٱلْ عَلِيمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "36:81:14"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,30 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:81:1",
+    "36:81:2",
+    "36:81:3",
+    "36:81:4",
+    "36:81:5",
+    "36:81:6",
+    "36:81:7",
+    "36:81:8",
+    "36:81:9",
+    "36:81:10",
+    "36:81:11",
+    "36:81:12",
+    "36:81:13",
+    "36:81:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

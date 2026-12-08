@@ -1,0 +1,257 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:73",
+  "surah_number": 3,
+  "ayah_number": 73,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 59,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَلَا تُؤْمِنُوٓا۟ إِلَّا لِمَن تَبِعَ دِينَكُمْ قُلْ إِنَّ ٱلْهُدَىٰ هُدَى ٱللَّهِ أَن يُؤْتَىٰٓ أَحَدٌ مِّثْلَ مَآ أُوتِيتُمْ أَوْ يُحَآجُّوكُمْ عِندَ رَبِّكُمْ ۗ قُلْ إِنَّ ٱلْفَضْلَ بِيَدِ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+  "translations": {
+    "sahih_international": "And do not trust except those who follow your religion.\" Say, \"Indeed, the [true] guidance is the guidance of Allāh. [Do you fear] lest someone be given [knowledge] like you were given or that they would [thereby] argue with you before your Lord?\" Say, \"Indeed, [all] bounty is in the hand<sup foot_note=196059>1</sup> of Allāh - He grants it to whom He wills. And Allāh is all-Encompassing and Wise.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تُؤْمِنُ و^ا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "3:73:2"
+    },
+    {
+      "word_ar": "تَبِعَ",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَبِعَ",
+      "ref": "3:73:5"
+    },
+    {
+      "word_ar": "دِينَ كُمْ",
+      "transliteration": "",
+      "root": "دين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دِين",
+      "ref": "3:73:6"
+    },
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:73:7"
+    },
+    {
+      "word_ar": "ٱلْ هُدَىٰ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هُدًى",
+      "ref": "3:73:9"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:73:11"
+    },
+    {
+      "word_ar": "يُؤْتَىٰ^",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "3:73:13"
+    },
+    {
+      "word_ar": "أَحَدٍ",
+      "transliteration": "",
+      "root": "احد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحَد",
+      "ref": "3:73:14"
+    },
+    {
+      "word_ar": "مِّثْلَ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "3:73:15"
+    },
+    {
+      "word_ar": "يُحَا^جُّ و كُمْ",
+      "transliteration": "",
+      "root": "حجج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَا^جَّ",
+      "ref": "3:73:19"
+    },
+    {
+      "word_ar": "عِندَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "3:73:20"
+    },
+    {
+      "word_ar": "رَبِّ كُمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:73:21"
+    },
+    {
+      "word_ar": "ٱلْ فَضْلَ",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "3:73:24"
+    },
+    {
+      "word_ar": "بِ يَدِ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "3:73:25"
+    },
+    {
+      "word_ar": "يَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "3:73:29"
+    },
+    {
+      "word_ar": "وَٰسِعٍ",
+      "transliteration": "",
+      "root": "وسع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰسِع",
+      "ref": "3:73:31"
+    },
+    {
+      "word_ar": "عَلِيمٍ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "3:73:32"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:73:1",
+    "3:73:2",
+    "3:73:3",
+    "3:73:4",
+    "3:73:5",
+    "3:73:6",
+    "3:73:7",
+    "3:73:8",
+    "3:73:9",
+    "3:73:10",
+    "3:73:11",
+    "3:73:12",
+    "3:73:13",
+    "3:73:14",
+    "3:73:15",
+    "3:73:16",
+    "3:73:17",
+    "3:73:18",
+    "3:73:19",
+    "3:73:20",
+    "3:73:21",
+    "3:73:22",
+    "3:73:23",
+    "3:73:24",
+    "3:73:25",
+    "3:73:26",
+    "3:73:27",
+    "3:73:28",
+    "3:73:29",
+    "3:73:30",
+    "3:73:31",
+    "3:73:32"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

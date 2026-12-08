@@ -1,0 +1,172 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:106",
+  "surah_number": 3,
+  "ayah_number": 106,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 63,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "يَوْمَ تَبْيَضُّ وُجُوهٌ وَتَسْوَدُّ وُجُوهٌ ۚ فَأَمَّا ٱلَّذِينَ ٱسْوَدَّتْ وُجُوهُهُمْ أَكَفَرْتُم بَعْدَ إِيمَـٰنِكُمْ فَذُوقُوا۟ ٱلْعَذَابَ بِمَا كُنتُمْ تَكْفُرُونَ",
+  "translations": {
+    "sahih_international": "On the Day [some] faces will turn white and [some] faces will turn black. As for those whose faces turn black, [to them it will be said], \"Did you disbelieve [i.e., reject faith] after your belief? Then taste the punishment for what you used to reject.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَوْمَ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "3:106:1"
+    },
+    {
+      "word_ar": "تَبْيَضُّ",
+      "transliteration": "",
+      "root": "بيض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْيَضَّتْ",
+      "ref": "3:106:2"
+    },
+    {
+      "word_ar": "وُجُوهٍ",
+      "transliteration": "",
+      "root": "وجه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجْه",
+      "ref": "3:106:3"
+    },
+    {
+      "word_ar": "وَ تَسْوَدُّ",
+      "transliteration": "",
+      "root": "سود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْوَدَّتْ",
+      "ref": "3:106:4"
+    },
+    {
+      "word_ar": "أَ كَفَرْ تُم",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "3:106:10"
+    },
+    {
+      "word_ar": "بَعْدَ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "3:106:11"
+    },
+    {
+      "word_ar": "إِيمَٰنِ كُمْ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِيمَٰن",
+      "ref": "3:106:12"
+    },
+    {
+      "word_ar": "فَ ذُوقُ وا@",
+      "transliteration": "",
+      "root": "ذوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَاقُ",
+      "ref": "3:106:13"
+    },
+    {
+      "word_ar": "ٱلْ عَذَابَ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "3:106:14"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:106:16"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:106:1",
+    "3:106:2",
+    "3:106:3",
+    "3:106:4",
+    "3:106:5",
+    "3:106:6",
+    "3:106:7",
+    "3:106:8",
+    "3:106:9",
+    "3:106:10",
+    "3:106:11",
+    "3:106:12",
+    "3:106:13",
+    "3:106:14",
+    "3:106:15",
+    "3:106:16",
+    "3:106:17"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

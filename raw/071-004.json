@@ -13,7 +13,98 @@
     "sahih_international": "He [i.e., Allāh] will forgive you of your sins and delay you for a specified term. Indeed, the time [set by] Allāh, when it comes, will not be delayed, if you only knew.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَغْفِرْ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفَرَ",
+      "ref": "71:4:1"
+    },
+    {
+      "word_ar": "ذُنُوبِ كُمْ",
+      "transliteration": "",
+      "root": "ذنب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَنب",
+      "ref": "71:4:4"
+    },
+    {
+      "word_ar": "وَ يُؤَخِّرْ كُمْ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَّرَ",
+      "ref": "71:4:5"
+    },
+    {
+      "word_ar": "أَجَلٌ",
+      "transliteration": "",
+      "root": "اجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجَل",
+      "ref": "71:4:7"
+    },
+    {
+      "word_ar": "مُّسَمًّى",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسَمًّى",
+      "ref": "71:4:8"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "71:4:11"
+    },
+    {
+      "word_ar": "جَا^اَ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "71:4:13"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "71:4:17"
+    },
+    {
+      "word_ar": "تَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "71:4:18"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +130,34 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:4:1",
+    "71:4:2",
+    "71:4:3",
+    "71:4:4",
+    "71:4:5",
+    "71:4:6",
+    "71:4:7",
+    "71:4:8",
+    "71:4:9",
+    "71:4:10",
+    "71:4:11",
+    "71:4:12",
+    "71:4:13",
+    "71:4:14",
+    "71:4:15",
+    "71:4:16",
+    "71:4:17",
+    "71:4:18"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

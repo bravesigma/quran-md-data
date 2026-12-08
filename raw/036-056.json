@@ -13,7 +13,48 @@
     "sahih_international": "They and their spouses - in shade, reclining on adorned couches.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ أَزْوَٰجُ هُمْ",
+      "transliteration": "",
+      "root": "زوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَوْج",
+      "ref": "36:56:2"
+    },
+    {
+      "word_ar": "ظِلَٰلٌ",
+      "transliteration": "",
+      "root": "ظلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظِلّ",
+      "ref": "36:56:4"
+    },
+    {
+      "word_ar": "ٱلْ أَرَا^ةِكِ",
+      "transliteration": "",
+      "root": "ارك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَا^ةِك",
+      "ref": "36:56:6"
+    },
+    {
+      "word_ar": "مُتَّكِ_#ُونَ",
+      "transliteration": "",
+      "root": "وكا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُتَّكِ_#ِين",
+      "ref": "36:56:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:56:1",
+    "36:56:2",
+    "36:56:3",
+    "36:56:4",
+    "36:56:5",
+    "36:56:6",
+    "36:56:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

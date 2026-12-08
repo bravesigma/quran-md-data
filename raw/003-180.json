@@ -1,0 +1,235 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:180",
+  "surah_number": 3,
+  "ayah_number": 180,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 73,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَلَا يَحْسَبَنَّ ٱلَّذِينَ يَبْخَلُونَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ هُوَ خَيْرًا لَّهُم ۖ بَلْ هُوَ شَرٌّ لَّهُمْ ۖ سَيُطَوَّقُونَ مَا بَخِلُوا۟ بِهِۦ يَوْمَ ٱلْقِيَـٰمَةِ ۗ وَلِلَّهِ مِيرَٰثُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
+  "translations": {
+    "sahih_international": "And let not those who [greedily] withhold what Allāh has given them of His bounty ever think that it is better for them. Rather, it is worse for them. Their necks will be encircled by what they withheld on the Day of Resurrection. And to Allāh belongs the heritage of the heavens and the earth. And Allāh, of what you do, is [fully] Aware.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَحْسَبَ نَّ",
+      "transliteration": "",
+      "root": "حسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسِبَ",
+      "ref": "3:180:2"
+    },
+    {
+      "word_ar": "يَبْخَلُ ونَ",
+      "transliteration": "",
+      "root": "بخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَخِلَ",
+      "ref": "3:180:4"
+    },
+    {
+      "word_ar": "اَاتَىٰ هُمُ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "3:180:6"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:180:7"
+    },
+    {
+      "word_ar": "فَضْلِ هِ.",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "3:180:9"
+    },
+    {
+      "word_ar": "خَيْرًا",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "3:180:11"
+    },
+    {
+      "word_ar": "شَرٍّ",
+      "transliteration": "",
+      "root": "شرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرّ",
+      "ref": "3:180:15"
+    },
+    {
+      "word_ar": "سَ يُطَوَّقُ ونَ",
+      "transliteration": "",
+      "root": "طوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُطَوَّقُ",
+      "ref": "3:180:17"
+    },
+    {
+      "word_ar": "يَوْمَ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "3:180:21"
+    },
+    {
+      "word_ar": "ٱلْ قِيَٰمَةِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِيَٰمَة",
+      "ref": "3:180:22"
+    },
+    {
+      "word_ar": "مِيرَٰثُ",
+      "transliteration": "",
+      "root": "ورث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِيرَٰث",
+      "ref": "3:180:24"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "3:180:25"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "3:180:26"
+    },
+    {
+      "word_ar": "تَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "3:180:29"
+    },
+    {
+      "word_ar": "خَبِيرٍ",
+      "transliteration": "",
+      "root": "خبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِير",
+      "ref": "3:180:30"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:180:1",
+    "3:180:2",
+    "3:180:3",
+    "3:180:4",
+    "3:180:5",
+    "3:180:6",
+    "3:180:7",
+    "3:180:8",
+    "3:180:9",
+    "3:180:10",
+    "3:180:11",
+    "3:180:12",
+    "3:180:13",
+    "3:180:14",
+    "3:180:15",
+    "3:180:16",
+    "3:180:17",
+    "3:180:18",
+    "3:180:19",
+    "3:180:20",
+    "3:180:21",
+    "3:180:22",
+    "3:180:23",
+    "3:180:24",
+    "3:180:25",
+    "3:180:26",
+    "3:180:27",
+    "3:180:28",
+    "3:180:29",
+    "3:180:30"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

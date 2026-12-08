@@ -19,6 +19,23 @@ def fetch_json(url):
     with urllib.request.urlopen(req, timeout=30) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
+_CHAPTERS = None
+
+def chapters_table():
+    """One-time /v4/chapters fetch (2026-12-08: by_key no longer embeds the
+    chapter object) -> {id: {name_simple, name_arabic, revelation_place}}."""
+    global _CHAPTERS
+    if _CHAPTERS is None:
+        _CHAPTERS = {}
+        d = fetch_json("https://api.quran.com/api/v4/chapters?language=en")
+        for c in d.get("chapters", []):
+            _CHAPTERS[int(c["id"])] = {
+                "name_simple": c.get("name_simple", ""),
+                "name_arabic": c.get("name_arabic", ""),
+                "revelation_place": c.get("revelation_place", ""),
+            }
+    return _CHAPTERS
+
 def scaffold(vk):
     s, a = (int(x) for x in vk.split(":"))
     out = RAW_DIR / f"{s:03d}-{a:03d}.json"
@@ -36,16 +53,16 @@ def scaffold(vk):
     trans = ""
     if v.get("translations"):
         trans = v["translations"][0].get("text", "")
-    chapter = data.get("chapter", {})
+    ch = chapters_table().get(s, {})
     record = {
         "schema_version": "2.0.0",
         "verse_key": vk,
         "surah_number": s,
         "ayah_number": a,
-        "surah_name_en": chapter.get("name_simple", f"Surah {s}"),
-        "surah_name_ar": chapter.get("name_arabic", ""),
-        "page": v.get("page", 0),
-        "revelation_type": chapter.get("revelation_place", "").title().replace("Makkah", "Meccan").replace("Madinah", "Medinan") or "Meccan",
+        "surah_name_en": ch.get("name_simple", f"Surah {s}"),
+        "surah_name_ar": ch.get("name_arabic", ""),
+        "page": v.get("page_number") or v.get("page", 0),
+        "revelation_type": ch.get("revelation_place", "").title().replace("Makkah", "Meccan").replace("Madinah", "Medinan") or "Meccan",
         "revelation_order": s,
         "arabic_text": v.get("text_uthmani", ""),
         "translations": {"sahih_international": trans, "qarai": ""},

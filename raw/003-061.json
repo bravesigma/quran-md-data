@@ -1,0 +1,230 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:61",
+  "surah_number": 3,
+  "ayah_number": 61,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 57,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "فَمَنْ حَآجَّكَ فِيهِ مِنۢ بَعْدِ مَا جَآءَكَ مِنَ ٱلْعِلْمِ فَقُلْ تَعَالَوْا۟ نَدْعُ أَبْنَآءَنَا وَأَبْنَآءَكُمْ وَنِسَآءَنَا وَنِسَآءَكُمْ وَأَنفُسَنَا وَأَنفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَل لَّعْنَتَ ٱللَّهِ عَلَى ٱلْكَـٰذِبِينَ",
+  "translations": {
+    "sahih_international": "Then whoever argues with you about it after [this] knowledge has come to you - say, \"Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allāh upon the liars [among us].\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "حَا^جَّ كَ",
+      "transliteration": "",
+      "root": "حجج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَا^جَّ",
+      "ref": "3:61:2"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "3:61:5"
+    },
+    {
+      "word_ar": "جَا^اَ كَ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "3:61:7"
+    },
+    {
+      "word_ar": "ٱلْ عِلْمِ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِلْم",
+      "ref": "3:61:9"
+    },
+    {
+      "word_ar": "فَ قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:61:10"
+    },
+    {
+      "word_ar": "تَعَالَ وْا@",
+      "transliteration": "",
+      "root": "علو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَعَالَ",
+      "ref": "3:61:11"
+    },
+    {
+      "word_ar": "نَدْعُ",
+      "transliteration": "",
+      "root": "دعو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَعَا",
+      "ref": "3:61:12"
+    },
+    {
+      "word_ar": "أَبْنَا^اَ نَا",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْن",
+      "ref": "3:61:13"
+    },
+    {
+      "word_ar": "وَ نِسَا^اَ نَا",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "3:61:15"
+    },
+    {
+      "word_ar": "وَ أَنفُسَ نَا",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "3:61:17"
+    },
+    {
+      "word_ar": "نَبْتَهِلْ",
+      "transliteration": "",
+      "root": "بهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَبْتَهِلْ",
+      "ref": "3:61:20"
+    },
+    {
+      "word_ar": "فَ نَجْعَل",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "3:61:21"
+    },
+    {
+      "word_ar": "لَّعْنَتَ",
+      "transliteration": "",
+      "root": "لعن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَعْنَة",
+      "ref": "3:61:22"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:61:23"
+    },
+    {
+      "word_ar": "ٱلْ كَٰذِبِينَ",
+      "transliteration": "",
+      "root": "كذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰذِب",
+      "ref": "3:61:25"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:61:1",
+    "3:61:2",
+    "3:61:3",
+    "3:61:4",
+    "3:61:5",
+    "3:61:6",
+    "3:61:7",
+    "3:61:8",
+    "3:61:9",
+    "3:61:10",
+    "3:61:11",
+    "3:61:12",
+    "3:61:13",
+    "3:61:14",
+    "3:61:15",
+    "3:61:16",
+    "3:61:17",
+    "3:61:18",
+    "3:61:19",
+    "3:61:20",
+    "3:61:21",
+    "3:61:22",
+    "3:61:23",
+    "3:61:24",
+    "3:61:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

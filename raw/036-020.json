@@ -13,7 +13,98 @@
     "sahih_international": "And there came from the farthest end of the city a man, running. He said, \"O my people, follow the messengers.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ جَا^اَ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "36:20:1"
+    },
+    {
+      "word_ar": "أَقْصَا",
+      "transliteration": "",
+      "root": "قصو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْصَا",
+      "ref": "36:20:3"
+    },
+    {
+      "word_ar": "ٱلْ مَدِينَةِ",
+      "transliteration": "",
+      "root": "مدن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَدِينَة",
+      "ref": "36:20:4"
+    },
+    {
+      "word_ar": "رَجُلٍ",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَجُل",
+      "ref": "36:20:5"
+    },
+    {
+      "word_ar": "يَسْعَىٰ",
+      "transliteration": "",
+      "root": "سعي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعَىٰ",
+      "ref": "36:20:6"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "36:20:7"
+    },
+    {
+      "word_ar": "يَٰ قَوْمِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "36:20:8"
+    },
+    {
+      "word_ar": "ٱتَّبِعُ وا@",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "36:20:9"
+    },
+    {
+      "word_ar": "ٱلْ مُرْسَلِينَ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّرْسَل",
+      "ref": "36:20:10"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +130,26 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:20:1",
+    "36:20:2",
+    "36:20:3",
+    "36:20:4",
+    "36:20:5",
+    "36:20:6",
+    "36:20:7",
+    "36:20:8",
+    "36:20:9",
+    "36:20:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

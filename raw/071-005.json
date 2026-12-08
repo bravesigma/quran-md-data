@@ -13,7 +13,68 @@
     "sahih_international": "He said, \"My Lord, indeed I invited my people [to truth] night and day.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "71:5:1"
+    },
+    {
+      "word_ar": "رَبِّ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "71:5:2"
+    },
+    {
+      "word_ar": "دَعَوْ تُ",
+      "transliteration": "",
+      "root": "دعو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَعَا",
+      "ref": "71:5:4"
+    },
+    {
+      "word_ar": "قَوْمِ ى",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "71:5:5"
+    },
+    {
+      "word_ar": "لَيْلًا",
+      "transliteration": "",
+      "root": "ليل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَيْل",
+      "ref": "71:5:6"
+    },
+    {
+      "word_ar": "وَ نَهَارًا",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَار",
+      "ref": "71:5:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:5:1",
+    "71:5:2",
+    "71:5:3",
+    "71:5:4",
+    "71:5:5",
+    "71:5:6",
+    "71:5:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -13,7 +13,108 @@
     "sahih_international": "It almost bursts with rage. Every time a company is thrown into it, its keepers ask them, \"Did there not come to you a warner?\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "تَكَادُ",
+      "transliteration": "",
+      "root": "كود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَادَ",
+      "ref": "67:8:1"
+    },
+    {
+      "word_ar": "تَمَيَّزُ",
+      "transliteration": "",
+      "root": "ميز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَمَيَّزُ",
+      "ref": "67:8:2"
+    },
+    {
+      "word_ar": "ٱلْ غَيْظِ",
+      "transliteration": "",
+      "root": "غيظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْظ",
+      "ref": "67:8:4"
+    },
+    {
+      "word_ar": "كُلَّمَا^",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلَّمَا",
+      "ref": "67:8:5"
+    },
+    {
+      "word_ar": "أُلْقِىَ",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْقَىٰ^",
+      "ref": "67:8:6"
+    },
+    {
+      "word_ar": "فَوْجٍ",
+      "transliteration": "",
+      "root": "فوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَوْج",
+      "ref": "67:8:8"
+    },
+    {
+      "word_ar": "سَأَلَ هُمْ",
+      "transliteration": "",
+      "root": "سال",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَأَلَ",
+      "ref": "67:8:9"
+    },
+    {
+      "word_ar": "خَزَنَتُ هَا^",
+      "transliteration": "",
+      "root": "خزن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَزَنَت",
+      "ref": "67:8:10"
+    },
+    {
+      "word_ar": "يَأْتِ كُمْ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "67:8:12"
+    },
+    {
+      "word_ar": "نَذِيرٍ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَذِير",
+      "ref": "67:8:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +140,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:8:1",
+    "67:8:2",
+    "67:8:3",
+    "67:8:4",
+    "67:8:5",
+    "67:8:6",
+    "67:8:7",
+    "67:8:8",
+    "67:8:9",
+    "67:8:10",
+    "67:8:11",
+    "67:8:12",
+    "67:8:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -1,0 +1,209 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:93",
+  "surah_number": 3,
+  "ayah_number": 93,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 62,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "۞ كُلُّ ٱلطَّعَامِ كَانَ حِلًّا لِّبَنِىٓ إِسْرَٰٓءِيلَ إِلَّا مَا حَرَّمَ إِسْرَٰٓءِيلُ عَلَىٰ نَفْسِهِۦ مِن قَبْلِ أَن تُنَزَّلَ ٱلتَّوْرَىٰةُ ۗ قُلْ فَأْتُوا۟ بِٱلتَّوْرَىٰةِ فَٱتْلُوهَآ إِن كُنتُمْ صَـٰدِقِينَ",
+  "translations": {
+    "sahih_international": "All food was lawful to the Children of Israel except what Israel [i.e., Jacob] had made unlawful to himself before the Torah was revealed. Say, [O Muḥammad], \"So bring the Torah and recite it, if you should be truthful.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كُلُّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "3:93:1"
+    },
+    {
+      "word_ar": "ٱل طَّعَامِ",
+      "transliteration": "",
+      "root": "طعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَعَام",
+      "ref": "3:93:2"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:93:3"
+    },
+    {
+      "word_ar": "حِلًّا",
+      "transliteration": "",
+      "root": "حلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِلّ",
+      "ref": "3:93:4"
+    },
+    {
+      "word_ar": "لِّ بَنِى^",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُنَىّ",
+      "ref": "3:93:5"
+    },
+    {
+      "word_ar": "حَرَّمَ",
+      "transliteration": "",
+      "root": "حرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرَّمَ",
+      "ref": "3:93:9"
+    },
+    {
+      "word_ar": "نَفْسِ هِ.",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "3:93:12"
+    },
+    {
+      "word_ar": "قَبْلِ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "3:93:14"
+    },
+    {
+      "word_ar": "تُنَزَّلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "3:93:16"
+    },
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:93:18"
+    },
+    {
+      "word_ar": "فَ أْتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "3:93:19"
+    },
+    {
+      "word_ar": "فَ ٱتْلُ و هَا^",
+      "transliteration": "",
+      "root": "تلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَلَىٰ",
+      "ref": "3:93:21"
+    },
+    {
+      "word_ar": "صَٰدِقِينَ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَادِق",
+      "ref": "3:93:24"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:93:1",
+    "3:93:2",
+    "3:93:3",
+    "3:93:4",
+    "3:93:5",
+    "3:93:6",
+    "3:93:7",
+    "3:93:8",
+    "3:93:9",
+    "3:93:10",
+    "3:93:11",
+    "3:93:12",
+    "3:93:13",
+    "3:93:14",
+    "3:93:15",
+    "3:93:16",
+    "3:93:17",
+    "3:93:18",
+    "3:93:19",
+    "3:93:20",
+    "3:93:21",
+    "3:93:22",
+    "3:93:23",
+    "3:93:24"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

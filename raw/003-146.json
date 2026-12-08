@@ -1,0 +1,196 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:146",
+  "surah_number": 3,
+  "ayah_number": 146,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 68,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَكَأَيِّن مِّن نَّبِىٍّ قَـٰتَلَ مَعَهُۥ رِبِّيُّونَ كَثِيرٌ فَمَا وَهَنُوا۟ لِمَآ أَصَابَهُمْ فِى سَبِيلِ ٱللَّهِ وَمَا ضَعُفُوا۟ وَمَا ٱسْتَكَانُوا۟ ۗ وَٱللَّهُ يُحِبُّ ٱلصَّـٰبِرِينَ",
+  "translations": {
+    "sahih_international": "And how many a prophet [fought in battle and] with him fought many religious scholars. But they never lost assurance due to what afflicted them in the cause of Allāh, nor did they weaken or submit. And Allāh loves the steadfast.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نَّبِىٌّ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "3:146:3"
+    },
+    {
+      "word_ar": "قَٰتَلَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "3:146:4"
+    },
+    {
+      "word_ar": "رِبِّيُّونَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِبِّيُّون",
+      "ref": "3:146:6"
+    },
+    {
+      "word_ar": "كَثِيرٍ",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "3:146:7"
+    },
+    {
+      "word_ar": "وَهَنُ وا@",
+      "transliteration": "",
+      "root": "وهن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَهَنَ",
+      "ref": "3:146:9"
+    },
+    {
+      "word_ar": "أَصَابَ هُمْ",
+      "transliteration": "",
+      "root": "صوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَابَ",
+      "ref": "3:146:11"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "3:146:13"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:146:14"
+    },
+    {
+      "word_ar": "ضَعُفُ وا@",
+      "transliteration": "",
+      "root": "ضعف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَعُفَ",
+      "ref": "3:146:16"
+    },
+    {
+      "word_ar": "ٱسْتَكَانُ وا@",
+      "transliteration": "",
+      "root": "كين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكَانُ",
+      "ref": "3:146:18"
+    },
+    {
+      "word_ar": "يُحِبُّ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "3:146:20"
+    },
+    {
+      "word_ar": "ٱل صَّٰبِرِينَ",
+      "transliteration": "",
+      "root": "صبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَابِر",
+      "ref": "3:146:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:146:1",
+    "3:146:2",
+    "3:146:3",
+    "3:146:4",
+    "3:146:5",
+    "3:146:6",
+    "3:146:7",
+    "3:146:8",
+    "3:146:9",
+    "3:146:10",
+    "3:146:11",
+    "3:146:12",
+    "3:146:13",
+    "3:146:14",
+    "3:146:15",
+    "3:146:16",
+    "3:146:17",
+    "3:146:18",
+    "3:146:19",
+    "3:146:20",
+    "3:146:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

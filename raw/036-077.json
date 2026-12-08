@@ -13,7 +13,68 @@
     "sahih_international": "Does man not consider that We created him from a [mere] sperm-drop - then at once<sup foot_note=197177>1</sup> he is a clear adversary?",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَرَ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "36:77:2"
+    },
+    {
+      "word_ar": "ٱلْ إِنسَٰنُ",
+      "transliteration": "",
+      "root": "انس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِنسَٰن",
+      "ref": "36:77:3"
+    },
+    {
+      "word_ar": "خَلَقْ نَٰ هُ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "36:77:5"
+    },
+    {
+      "word_ar": "نُّطْفَةٌ",
+      "transliteration": "",
+      "root": "نطف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُّطْفَة",
+      "ref": "36:77:7"
+    },
+    {
+      "word_ar": "خَصِيمٍ",
+      "transliteration": "",
+      "root": "خصم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَصِيم",
+      "ref": "36:77:10"
+    },
+    {
+      "word_ar": "مُّبِينٍ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "36:77:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,27 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:77:1",
+    "36:77:2",
+    "36:77:3",
+    "36:77:4",
+    "36:77:5",
+    "36:77:6",
+    "36:77:7",
+    "36:77:8",
+    "36:77:9",
+    "36:77:10",
+    "36:77:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

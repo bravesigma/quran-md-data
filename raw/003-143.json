@@ -1,0 +1,137 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:143",
+  "surah_number": 3,
+  "ayah_number": 143,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 68,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَلَقَدْ كُنتُمْ تَمَنَّوْنَ ٱلْمَوْتَ مِن قَبْلِ أَن تَلْقَوْهُ فَقَدْ رَأَيْتُمُوهُ وَأَنتُمْ تَنظُرُونَ",
+  "translations": {
+    "sahih_international": "And you had certainly wished for death [i.e., martyrdom] before you encountered it, and you have [now] seen it [before you] while you were looking on.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:143:2"
+    },
+    {
+      "word_ar": "تَمَنَّ وْنَ",
+      "transliteration": "",
+      "root": "مني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتَمَنَّ",
+      "ref": "3:143:3"
+    },
+    {
+      "word_ar": "ٱلْ مَوْتَ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَوْت",
+      "ref": "3:143:4"
+    },
+    {
+      "word_ar": "قَبْلِ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "3:143:6"
+    },
+    {
+      "word_ar": "تَلْقَ وْ هُ",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَقُ",
+      "ref": "3:143:8"
+    },
+    {
+      "word_ar": "رَأَيْ تُمُو هُ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "3:143:10"
+    },
+    {
+      "word_ar": "تَنظُرُ ونَ",
+      "transliteration": "",
+      "root": "نظر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّظَرَ",
+      "ref": "3:143:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:143:1",
+    "3:143:2",
+    "3:143:3",
+    "3:143:4",
+    "3:143:5",
+    "3:143:6",
+    "3:143:7",
+    "3:143:8",
+    "3:143:9",
+    "3:143:10",
+    "3:143:11",
+    "3:143:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

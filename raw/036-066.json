@@ -13,7 +13,78 @@
     "sahih_international": "And if We willed, We could have obliterated their eyes, and they would race to [find] the path, and how could they see?<sup foot_note=197171>1</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "نَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "36:66:2"
+    },
+    {
+      "word_ar": "لَ طَمَسْ نَا",
+      "transliteration": "",
+      "root": "طمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طُمِسَتْ",
+      "ref": "36:66:3"
+    },
+    {
+      "word_ar": "أَعْيُنِ هِمْ",
+      "transliteration": "",
+      "root": "عين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَيْن",
+      "ref": "36:66:5"
+    },
+    {
+      "word_ar": "فَ ٱسْتَبَقُ وا@",
+      "transliteration": "",
+      "root": "سبق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَبَقَ",
+      "ref": "36:66:6"
+    },
+    {
+      "word_ar": "ٱل صِّرَٰطَ",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "36:66:7"
+    },
+    {
+      "word_ar": "فَ أَنَّىٰ",
+      "transliteration": "",
+      "root": "اني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنَّىٰ",
+      "ref": "36:66:8"
+    },
+    {
+      "word_ar": "يُبْصِرُ ونَ",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبْصَرَ",
+      "ref": "36:66:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:66:1",
+    "36:66:2",
+    "36:66:3",
+    "36:66:4",
+    "36:66:5",
+    "36:66:6",
+    "36:66:7",
+    "36:66:8",
+    "36:66:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

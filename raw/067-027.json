@@ -13,7 +13,88 @@
     "sahih_international": "But when they see it<sup foot_note=197584>1</sup> approaching, the faces of those who disbelieve will be distressed, and it will be said, \"This is that for which you used to call.\"<sup foot_note=197583>2</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "رَأَ وْ هُ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "67:27:2"
+    },
+    {
+      "word_ar": "زُلْفَةً",
+      "transliteration": "",
+      "root": "زلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زُلْفَة",
+      "ref": "67:27:3"
+    },
+    {
+      "word_ar": "سِي^_#َتْ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَا^اَ",
+      "ref": "67:27:4"
+    },
+    {
+      "word_ar": "وُجُوهُ",
+      "transliteration": "",
+      "root": "وجه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجْه",
+      "ref": "67:27:5"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "67:27:7"
+    },
+    {
+      "word_ar": "وَ قِيلَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "67:27:8"
+    },
+    {
+      "word_ar": "كُن تُم",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "67:27:11"
+    },
+    {
+      "word_ar": "تَدَّعُ ونَ",
+      "transliteration": "",
+      "root": "دعو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَدَّعُ",
+      "ref": "67:27:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +120,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:27:1",
+    "67:27:2",
+    "67:27:3",
+    "67:27:4",
+    "67:27:5",
+    "67:27:6",
+    "67:27:7",
+    "67:27:8",
+    "67:27:9",
+    "67:27:10",
+    "67:27:11",
+    "67:27:12",
+    "67:27:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

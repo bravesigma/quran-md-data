@@ -13,7 +13,78 @@
     "sahih_international": "Say, \"He is the Most Merciful; we have believed in Him, and upon Him we have relied. And you will [come to] know who it is that is in clear error.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "67:29:1"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنُ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "67:29:3"
+    },
+    {
+      "word_ar": "اَامَ نَّا",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "67:29:4"
+    },
+    {
+      "word_ar": "تَوَكَّلْ نَا",
+      "transliteration": "",
+      "root": "وكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَكَّلْ",
+      "ref": "67:29:7"
+    },
+    {
+      "word_ar": "فَ سَ تَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "67:29:8"
+    },
+    {
+      "word_ar": "ضَلَٰلٌ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَلَٰل",
+      "ref": "67:29:12"
+    },
+    {
+      "word_ar": "مُّبِينٌ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "67:29:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:29:1",
+    "67:29:2",
+    "67:29:3",
+    "67:29:4",
+    "67:29:5",
+    "67:29:6",
+    "67:29:7",
+    "67:29:8",
+    "67:29:9",
+    "67:29:10",
+    "67:29:11",
+    "67:29:12",
+    "67:29:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

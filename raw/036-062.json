@@ -13,7 +13,58 @@
     "sahih_international": "And he had already led astray from among you much of creation, so did you not use reason?",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "أَضَلَّ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَلَّ",
+      "ref": "36:62:2"
+    },
+    {
+      "word_ar": "جِبِلًّا",
+      "transliteration": "",
+      "root": "جبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جِبِلَّة",
+      "ref": "36:62:4"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "36:62:5"
+    },
+    {
+      "word_ar": "تَكُونُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "36:62:7"
+    },
+    {
+      "word_ar": "تَعْقِلُ ونَ",
+      "transliteration": "",
+      "root": "عقل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَقَلُ",
+      "ref": "36:62:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:62:1",
+    "36:62:2",
+    "36:62:3",
+    "36:62:4",
+    "36:62:5",
+    "36:62:6",
+    "36:62:7",
+    "36:62:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

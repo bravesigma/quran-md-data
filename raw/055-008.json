@@ -13,7 +13,28 @@
     "sahih_international": "That you not transgress within the balance.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "تَطْغَ وْا@",
+      "transliteration": "",
+      "root": "طغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَغَىٰ",
+      "ref": "55:8:2"
+    },
+    {
+      "word_ar": "ٱلْ مِيزَانِ",
+      "transliteration": "",
+      "root": "وزن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِيزَان",
+      "ref": "55:8:4"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +60,20 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:8:1",
+    "55:8:2",
+    "55:8:3",
+    "55:8:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

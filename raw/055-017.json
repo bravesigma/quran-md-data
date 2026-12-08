@@ -13,7 +13,38 @@
     "sahih_international": "[He is] Lord of the two sunrises and Lord of the two sunsets.<sup foot_note=197470>1</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "رَبُّ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "55:17:1"
+    },
+    {
+      "word_ar": "ٱلْ مَشْرِقَيْنِ",
+      "transliteration": "",
+      "root": "شرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَشْرِق",
+      "ref": "55:17:2"
+    },
+    {
+      "word_ar": "ٱلْ مَغْرِبَيْنِ",
+      "transliteration": "",
+      "root": "غرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَغْرِب",
+      "ref": "55:17:4"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +70,20 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:17:1",
+    "55:17:2",
+    "55:17:3",
+    "55:17:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

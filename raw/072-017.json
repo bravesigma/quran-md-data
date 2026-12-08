@@ -13,7 +13,78 @@
     "sahih_international": "So We might test them therein. And whoever turns away from the remembrance of his Lord<sup foot_note=197629>1</sup> He will put into arduous punishment.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "لِّ نَفْتِنَ هُمْ",
+      "transliteration": "",
+      "root": "فتن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَتَنُ",
+      "ref": "72:17:1"
+    },
+    {
+      "word_ar": "يُعْرِضْ",
+      "transliteration": "",
+      "root": "عرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْرَضَ",
+      "ref": "72:17:4"
+    },
+    {
+      "word_ar": "ذِكْرِ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذِكْر",
+      "ref": "72:17:6"
+    },
+    {
+      "word_ar": "رَبِّ هِ.",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "72:17:7"
+    },
+    {
+      "word_ar": "يَسْلُكْ هُ",
+      "transliteration": "",
+      "root": "سلك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَكَ",
+      "ref": "72:17:8"
+    },
+    {
+      "word_ar": "عَذَابًا",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "72:17:9"
+    },
+    {
+      "word_ar": "صَعَدًا",
+      "transliteration": "",
+      "root": "صعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَعَد",
+      "ref": "72:17:10"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,26 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:17:1",
+    "72:17:2",
+    "72:17:3",
+    "72:17:4",
+    "72:17:5",
+    "72:17:6",
+    "72:17:7",
+    "72:17:8",
+    "72:17:9",
+    "72:17:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

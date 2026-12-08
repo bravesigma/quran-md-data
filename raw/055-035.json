@@ -13,7 +13,58 @@
     "sahih_international": "There will be sent upon you a flame of fire and smoke,<sup foot_note=197475>1</sup> and you will not defend yourselves.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يُرْسَلُ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْسَلَ",
+      "ref": "55:35:1"
+    },
+    {
+      "word_ar": "شُوَاظٍ",
+      "transliteration": "",
+      "root": "شوظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شُوَاظ",
+      "ref": "55:35:3"
+    },
+    {
+      "word_ar": "نَّارٌ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "55:35:5"
+    },
+    {
+      "word_ar": "وَ نُحَاسٍ",
+      "transliteration": "",
+      "root": "نحس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُحَاس",
+      "ref": "55:35:6"
+    },
+    {
+      "word_ar": "تَنتَصِرَ انِ",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنتَصَرَ",
+      "ref": "55:35:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:35:1",
+    "55:35:2",
+    "55:35:3",
+    "55:35:4",
+    "55:35:5",
+    "55:35:6",
+    "55:35:7",
+    "55:35:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

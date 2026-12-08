@@ -13,7 +13,58 @@
     "sahih_international": "And made the moon therein a [reflected] light and made the sun a burning lamp?",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ جَعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "71:16:1"
+    },
+    {
+      "word_ar": "ٱلْ قَمَرَ",
+      "transliteration": "",
+      "root": "قمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَمَر",
+      "ref": "71:16:2"
+    },
+    {
+      "word_ar": "نُورًا",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُور",
+      "ref": "71:16:4"
+    },
+    {
+      "word_ar": "ٱل شَّمْسَ",
+      "transliteration": "",
+      "root": "شمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَمْس",
+      "ref": "71:16:6"
+    },
+    {
+      "word_ar": "سِرَاجًا",
+      "transliteration": "",
+      "root": "سرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سِرَاج",
+      "ref": "71:16:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:16:1",
+    "71:16:2",
+    "71:16:3",
+    "71:16:4",
+    "71:16:5",
+    "71:16:6",
+    "71:16:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

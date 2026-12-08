@@ -13,7 +13,108 @@
     "sahih_international": "Should I take other than Him [false] deities [while], if the Most Merciful intends for me some adversity, their intercession will not avail me at all, nor can they save me?",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "اَ أَتَّخِذُ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "36:23:1"
+    },
+    {
+      "word_ar": "دُونِ هِ.^",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "36:23:3"
+    },
+    {
+      "word_ar": "اَالِهَةً",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِلَٰه",
+      "ref": "36:23:4"
+    },
+    {
+      "word_ar": "يُرِدْ نِ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "36:23:6"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنُ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "36:23:7"
+    },
+    {
+      "word_ar": "بِ ضُرٌّ",
+      "transliteration": "",
+      "root": "ضرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضُرّ",
+      "ref": "36:23:8"
+    },
+    {
+      "word_ar": "تُغْنِ",
+      "transliteration": "",
+      "root": "غني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَغْنَتْ",
+      "ref": "36:23:10"
+    },
+    {
+      "word_ar": "شَفَٰعَتُ هُمْ",
+      "transliteration": "",
+      "root": "شفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَفَٰعَة",
+      "ref": "36:23:12"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "36:23:13"
+    },
+    {
+      "word_ar": "يُنقِذُ و نِ",
+      "transliteration": "",
+      "root": "نقذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنقَذَ",
+      "ref": "36:23:15"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +140,31 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:23:1",
+    "36:23:2",
+    "36:23:3",
+    "36:23:4",
+    "36:23:5",
+    "36:23:6",
+    "36:23:7",
+    "36:23:8",
+    "36:23:9",
+    "36:23:10",
+    "36:23:11",
+    "36:23:12",
+    "36:23:13",
+    "36:23:14",
+    "36:23:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

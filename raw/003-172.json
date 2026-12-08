@@ -1,0 +1,170 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:172",
+  "surah_number": 3,
+  "ayah_number": 172,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 72,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "ٱلَّذِينَ ٱسْتَجَابُوا۟ لِلَّهِ وَٱلرَّسُولِ مِنۢ بَعْدِ مَآ أَصَابَهُمُ ٱلْقَرْحُ ۚ لِلَّذِينَ أَحْسَنُوا۟ مِنْهُمْ وَٱتَّقَوْا۟ أَجْرٌ عَظِيمٌ",
+  "translations": {
+    "sahih_international": "Those [believers] who responded to Allāh and the Messenger after injury had struck them. For those who did good among them and feared Allāh is a great reward -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱسْتَجَابُ وا@",
+      "transliteration": "",
+      "root": "جوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَجَابَ",
+      "ref": "3:172:2"
+    },
+    {
+      "word_ar": "لِ لَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:172:3"
+    },
+    {
+      "word_ar": "وَ ٱل رَّسُولِ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "3:172:4"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "3:172:6"
+    },
+    {
+      "word_ar": "أَصَابَ هُمُ",
+      "transliteration": "",
+      "root": "صوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَابَ",
+      "ref": "3:172:8"
+    },
+    {
+      "word_ar": "ٱلْ قَرْحُ",
+      "transliteration": "",
+      "root": "قرح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَرْح",
+      "ref": "3:172:9"
+    },
+    {
+      "word_ar": "أَحْسَنُ وا@",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْسَنَ",
+      "ref": "3:172:11"
+    },
+    {
+      "word_ar": "وَ ٱتَّقَ وْا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "3:172:13"
+    },
+    {
+      "word_ar": "أَجْرٍ",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "3:172:14"
+    },
+    {
+      "word_ar": "عَظِيمٍ",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "3:172:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:172:1",
+    "3:172:2",
+    "3:172:3",
+    "3:172:4",
+    "3:172:5",
+    "3:172:6",
+    "3:172:7",
+    "3:172:8",
+    "3:172:9",
+    "3:172:10",
+    "3:172:11",
+    "3:172:12",
+    "3:172:13",
+    "3:172:14",
+    "3:172:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

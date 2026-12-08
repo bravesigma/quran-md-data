@@ -1,0 +1,222 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:119",
+  "surah_number": 3,
+  "ayah_number": 119,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 65,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "هَـٰٓأَنتُمْ أُو۟لَآءِ تُحِبُّونَهُمْ وَلَا يُحِبُّونَكُمْ وَتُؤْمِنُونَ بِٱلْكِتَـٰبِ كُلِّهِۦ وَإِذَا لَقُوكُمْ قَالُوٓا۟ ءَامَنَّا وَإِذَا خَلَوْا۟ عَضُّوا۟ عَلَيْكُمُ ٱلْأَنَامِلَ مِنَ ٱلْغَيْظِ ۚ قُلْ مُوتُوا۟ بِغَيْظِكُمْ ۗ إِنَّ ٱللَّهَ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+  "translations": {
+    "sahih_international": "Here you are loving them but they are not loving you, while you believe in the Scripture - all of it.<sup foot_note=196073>1</sup> And when they meet you, they say, \"We believe.\" But when they are alone, they bite their fingertips at you in rage. Say, \"Die in your rage. Indeed, Allāh is Knowing of that within the breasts.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تُحِبُّ ونَ هُمْ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "3:119:3"
+    },
+    {
+      "word_ar": "وَ تُؤْمِنُ ونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "3:119:6"
+    },
+    {
+      "word_ar": "بِ ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "3:119:7"
+    },
+    {
+      "word_ar": "كُلِّ هِ.",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "3:119:8"
+    },
+    {
+      "word_ar": "لَقُ و كُمْ",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَقُ",
+      "ref": "3:119:10"
+    },
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:119:11"
+    },
+    {
+      "word_ar": "خَلَ وْا@",
+      "transliteration": "",
+      "root": "خلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَا",
+      "ref": "3:119:14"
+    },
+    {
+      "word_ar": "عَضُّ وا@",
+      "transliteration": "",
+      "root": "عضض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَضُّ",
+      "ref": "3:119:15"
+    },
+    {
+      "word_ar": "ٱلْ أَنَامِلَ",
+      "transliteration": "",
+      "root": "نمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنَامِل",
+      "ref": "3:119:17"
+    },
+    {
+      "word_ar": "ٱلْ غَيْظِ",
+      "transliteration": "",
+      "root": "غيظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْظ",
+      "ref": "3:119:19"
+    },
+    {
+      "word_ar": "مُوتُ وا@",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّاتَ",
+      "ref": "3:119:21"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:119:24"
+    },
+    {
+      "word_ar": "عَلِيمٍ[",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "3:119:25"
+    },
+    {
+      "word_ar": "ٱل صُّدُورِ",
+      "transliteration": "",
+      "root": "صدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدْر",
+      "ref": "3:119:27"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:119:1",
+    "3:119:2",
+    "3:119:3",
+    "3:119:4",
+    "3:119:5",
+    "3:119:6",
+    "3:119:7",
+    "3:119:8",
+    "3:119:9",
+    "3:119:10",
+    "3:119:11",
+    "3:119:12",
+    "3:119:13",
+    "3:119:14",
+    "3:119:15",
+    "3:119:16",
+    "3:119:17",
+    "3:119:18",
+    "3:119:19",
+    "3:119:20",
+    "3:119:21",
+    "3:119:22",
+    "3:119:23",
+    "3:119:24",
+    "3:119:25",
+    "3:119:26",
+    "3:119:27"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

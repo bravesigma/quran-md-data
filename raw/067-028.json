@@ -13,7 +13,98 @@
     "sahih_international": "Say, [O Muḥammad], \"Have you considered:<sup foot_note=197585>1</sup> whether Allāh should cause my death and those with me or have mercy upon us, who can protect the disbelievers from a painful punishment?\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "67:28:1"
+    },
+    {
+      "word_ar": "أَ رَاَيْ تُمْ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "67:28:2"
+    },
+    {
+      "word_ar": "أَهْلَكَ نِىَ",
+      "transliteration": "",
+      "root": "هلك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْلَكَ",
+      "ref": "67:28:4"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "67:28:5"
+    },
+    {
+      "word_ar": "رَحِمَ نَا",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِمَ",
+      "ref": "67:28:9"
+    },
+    {
+      "word_ar": "يُجِيرُ",
+      "transliteration": "",
+      "root": "جور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُجِيرُ",
+      "ref": "67:28:11"
+    },
+    {
+      "word_ar": "ٱلْ كَٰفِرِينَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰفِرُون",
+      "ref": "67:28:12"
+    },
+    {
+      "word_ar": "عَذَابٌ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "67:28:14"
+    },
+    {
+      "word_ar": "أَلِيمٌ",
+      "transliteration": "",
+      "root": "الم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلِيم",
+      "ref": "67:28:15"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +130,31 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:28:1",
+    "67:28:2",
+    "67:28:3",
+    "67:28:4",
+    "67:28:5",
+    "67:28:6",
+    "67:28:7",
+    "67:28:8",
+    "67:28:9",
+    "67:28:10",
+    "67:28:11",
+    "67:28:12",
+    "67:28:13",
+    "67:28:14",
+    "67:28:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

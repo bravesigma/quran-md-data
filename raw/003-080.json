@@ -1,0 +1,148 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:80",
+  "surah_number": 3,
+  "ayah_number": 80,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 60,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَلَا يَأْمُرَكُمْ أَن تَتَّخِذُوا۟ ٱلْمَلَـٰٓئِكَةَ وَٱلنَّبِيِّـۧنَ أَرْبَابًا ۗ أَيَأْمُرُكُم بِٱلْكُفْرِ بَعْدَ إِذْ أَنتُم مُّسْلِمُونَ",
+  "translations": {
+    "sahih_international": "Nor could he order you to take the angels and prophets as lords. Would he order you to disbelief after you had been Muslims?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَأْمُرَ كُمْ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "3:80:2"
+    },
+    {
+      "word_ar": "تَتَّخِذُ وا@",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "3:80:4"
+    },
+    {
+      "word_ar": "ٱلْ مَلَٰ^ةِكَةَ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَك",
+      "ref": "3:80:5"
+    },
+    {
+      "word_ar": "وَ ٱل نَّبِيِّ.نَ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "3:80:6"
+    },
+    {
+      "word_ar": "أَرْبَابًا",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:80:7"
+    },
+    {
+      "word_ar": "بِ ٱلْ كُفْرِ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُفْر",
+      "ref": "3:80:9"
+    },
+    {
+      "word_ar": "بَعْدَ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "3:80:10"
+    },
+    {
+      "word_ar": "مُّسْلِمُونَ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْلِم",
+      "ref": "3:80:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:80:1",
+    "3:80:2",
+    "3:80:3",
+    "3:80:4",
+    "3:80:5",
+    "3:80:6",
+    "3:80:7",
+    "3:80:8",
+    "3:80:9",
+    "3:80:10",
+    "3:80:11",
+    "3:80:12",
+    "3:80:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

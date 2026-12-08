@@ -13,7 +13,68 @@
     "sahih_international": "And give you increase in wealth and children and provide for you gardens and provide for you rivers.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ يُمْدِدْ كُم",
+      "transliteration": "",
+      "root": "مدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَدَّ",
+      "ref": "71:12:1"
+    },
+    {
+      "word_ar": "بِ أَمْوَٰلٌ",
+      "transliteration": "",
+      "root": "مول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَال",
+      "ref": "71:12:2"
+    },
+    {
+      "word_ar": "وَ بَنِينَ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُنَىّ",
+      "ref": "71:12:3"
+    },
+    {
+      "word_ar": "وَ يَجْعَل",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "71:12:4"
+    },
+    {
+      "word_ar": "جَنَّٰتٌ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "71:12:6"
+    },
+    {
+      "word_ar": "أَنْهَٰرًا",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَر",
+      "ref": "71:12:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:12:1",
+    "71:12:2",
+    "71:12:3",
+    "71:12:4",
+    "71:12:5",
+    "71:12:6",
+    "71:12:7",
+    "71:12:8",
+    "71:12:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

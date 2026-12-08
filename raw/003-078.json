@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:78",
+  "surah_number": 3,
+  "ayah_number": 78,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 60,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَإِنَّ مِنْهُمْ لَفَرِيقًا يَلْوُۥنَ أَلْسِنَتَهُم بِٱلْكِتَـٰبِ لِتَحْسَبُوهُ مِنَ ٱلْكِتَـٰبِ وَمَا هُوَ مِنَ ٱلْكِتَـٰبِ وَيَقُولُونَ هُوَ مِنْ عِندِ ٱللَّهِ وَمَا هُوَ مِنْ عِندِ ٱللَّهِ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+  "translations": {
+    "sahih_international": "And indeed, there is among them a party who alter the Scripture with their tongues so you may think it is from the Scripture, but it is not from the Scripture. And they say, \"This is from Allāh,\" but it is not from Allāh. And they speak untruth about Allāh while they know.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "لَ فَرِيقًا",
+      "transliteration": "",
+      "root": "فرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَرِيق",
+      "ref": "3:78:3"
+    },
+    {
+      "word_ar": "يَلْ وُ,نَ",
+      "transliteration": "",
+      "root": "لوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَلْ",
+      "ref": "3:78:4"
+    },
+    {
+      "word_ar": "أَلْسِنَتَ هُم",
+      "transliteration": "",
+      "root": "لسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لِسَان",
+      "ref": "3:78:5"
+    },
+    {
+      "word_ar": "بِ ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "3:78:6"
+    },
+    {
+      "word_ar": "لِ تَحْسَبُ و هُ",
+      "transliteration": "",
+      "root": "حسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسِبَ",
+      "ref": "3:78:7"
+    },
+    {
+      "word_ar": "وَ يَقُولُ ونَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:78:14"
+    },
+    {
+      "word_ar": "عِندِ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "3:78:17"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:78:18"
+    },
+    {
+      "word_ar": "ٱلْ كَذِبَ",
+      "transliteration": "",
+      "root": "كذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَذِب",
+      "ref": "3:78:27"
+    },
+    {
+      "word_ar": "يَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "3:78:29"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:78:1",
+    "3:78:2",
+    "3:78:3",
+    "3:78:4",
+    "3:78:5",
+    "3:78:6",
+    "3:78:7",
+    "3:78:8",
+    "3:78:9",
+    "3:78:10",
+    "3:78:11",
+    "3:78:12",
+    "3:78:13",
+    "3:78:14",
+    "3:78:15",
+    "3:78:16",
+    "3:78:17",
+    "3:78:18",
+    "3:78:19",
+    "3:78:20",
+    "3:78:21",
+    "3:78:22",
+    "3:78:23",
+    "3:78:24",
+    "3:78:25",
+    "3:78:26",
+    "3:78:27",
+    "3:78:28",
+    "3:78:29"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

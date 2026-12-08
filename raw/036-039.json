@@ -13,7 +13,68 @@
     "sahih_international": "And the moon - We have determined for it phases, until it returns [appearing] like the old date stalk.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ ٱلْ قَمَرَ",
+      "transliteration": "",
+      "root": "قمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَمَر",
+      "ref": "36:39:1"
+    },
+    {
+      "word_ar": "قَدَّرْ نَٰ هُ",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَّرَ",
+      "ref": "36:39:2"
+    },
+    {
+      "word_ar": "مَنَازِلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَنَازِل",
+      "ref": "36:39:3"
+    },
+    {
+      "word_ar": "عَادَ",
+      "transliteration": "",
+      "root": "عود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَادَ",
+      "ref": "36:39:5"
+    },
+    {
+      "word_ar": "كَ ٱلْ عُرْجُونِ",
+      "transliteration": "",
+      "root": "عرجن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عُرْجُون",
+      "ref": "36:39:6"
+    },
+    {
+      "word_ar": "ٱلْ قَدِيمِ",
+      "transliteration": "",
+      "root": "قدم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدِيم",
+      "ref": "36:39:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:39:1",
+    "36:39:2",
+    "36:39:3",
+    "36:39:4",
+    "36:39:5",
+    "36:39:6",
+    "36:39:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

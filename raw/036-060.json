@@ -13,7 +13,68 @@
     "sahih_international": "Did I not enjoin upon you, O children of Adam, that you not worship Satan - [for] indeed, he is to you a clear enemy -",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "أَعْهَدْ",
+      "transliteration": "",
+      "root": "عهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَهِدَ",
+      "ref": "36:60:2"
+    },
+    {
+      "word_ar": "يَٰ بَنِى^",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُنَىّ",
+      "ref": "36:60:4"
+    },
+    {
+      "word_ar": "تَعْبُدُ وا@",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "36:60:8"
+    },
+    {
+      "word_ar": "ٱل شَّيْطَٰنَ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "36:60:9"
+    },
+    {
+      "word_ar": "عَدُوٍّ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدُوّ",
+      "ref": "36:60:12"
+    },
+    {
+      "word_ar": "مُّبِينٍ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "36:60:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:60:1",
+    "36:60:2",
+    "36:60:3",
+    "36:60:4",
+    "36:60:5",
+    "36:60:6",
+    "36:60:7",
+    "36:60:8",
+    "36:60:9",
+    "36:60:10",
+    "36:60:11",
+    "36:60:12",
+    "36:60:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

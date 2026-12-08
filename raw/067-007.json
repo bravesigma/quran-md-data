@@ -13,7 +13,48 @@
     "sahih_international": "When they are thrown into it, they hear from it a [dreadful] inhaling while it boils up.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "أُلْقُ وا@",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْقَىٰ^",
+      "ref": "67:7:2"
+    },
+    {
+      "word_ar": "سَمِعُ وا@",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِعَ",
+      "ref": "67:7:4"
+    },
+    {
+      "word_ar": "شَهِيقًا",
+      "transliteration": "",
+      "root": "شهق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِيق",
+      "ref": "67:7:6"
+    },
+    {
+      "word_ar": "تَفُورُ",
+      "transliteration": "",
+      "root": "فور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَارَ",
+      "ref": "67:7:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:7:1",
+    "67:7:2",
+    "67:7:3",
+    "67:7:4",
+    "67:7:5",
+    "67:7:6",
+    "67:7:7",
+    "67:7:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

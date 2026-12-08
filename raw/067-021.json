@@ -13,7 +13,58 @@
     "sahih_international": "Or who is it that could provide for you if He withheld His provision? But they have persisted in insolence and aversion.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَرْزُقُ كُمْ",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَزَقَ",
+      "ref": "67:21:4"
+    },
+    {
+      "word_ar": "أَمْسَكَ",
+      "transliteration": "",
+      "root": "مسك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْسَكَ",
+      "ref": "67:21:6"
+    },
+    {
+      "word_ar": "لَّجُّ وا@",
+      "transliteration": "",
+      "root": "لجج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّجُّ",
+      "ref": "67:21:9"
+    },
+    {
+      "word_ar": "عُتُوٌّ",
+      "transliteration": "",
+      "root": "عتو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عُتُوّ",
+      "ref": "67:21:11"
+    },
+    {
+      "word_ar": "وَ نُفُورٌ",
+      "transliteration": "",
+      "root": "نفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُفُور",
+      "ref": "67:21:12"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,28 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:21:1",
+    "67:21:2",
+    "67:21:3",
+    "67:21:4",
+    "67:21:5",
+    "67:21:6",
+    "67:21:7",
+    "67:21:8",
+    "67:21:9",
+    "67:21:10",
+    "67:21:11",
+    "67:21:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

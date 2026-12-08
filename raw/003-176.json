@@ -1,0 +1,197 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:176",
+  "surah_number": 3,
+  "ayah_number": 176,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 73,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَلَا يَحْزُنكَ ٱلَّذِينَ يُسَـٰرِعُونَ فِى ٱلْكُفْرِ ۚ إِنَّهُمْ لَن يَضُرُّوا۟ ٱللَّهَ شَيْـًٔا ۗ يُرِيدُ ٱللَّهُ أَلَّا يَجْعَلَ لَهُمْ حَظًّا فِى ٱلْـَٔاخِرَةِ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ",
+  "translations": {
+    "sahih_international": "And do not be grieved, [O Muḥammad], by those who hasten into disbelief. Indeed, they will never harm Allāh at all. Allāh intends that He should give them no share in the Hereafter, and for them is a great punishment.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَحْزُن كَ",
+      "transliteration": "",
+      "root": "حزن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَحْزُن",
+      "ref": "3:176:2"
+    },
+    {
+      "word_ar": "يُسَٰرِعُ ونَ",
+      "transliteration": "",
+      "root": "سرع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُسَٰرِعُ",
+      "ref": "3:176:4"
+    },
+    {
+      "word_ar": "ٱلْ كُفْرِ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُفْر",
+      "ref": "3:176:6"
+    },
+    {
+      "word_ar": "يَضُرُّ وا@",
+      "transliteration": "",
+      "root": "ضرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَضُرَّ",
+      "ref": "3:176:9"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:176:10"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "3:176:11"
+    },
+    {
+      "word_ar": "يُرِيدُ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "3:176:12"
+    },
+    {
+      "word_ar": "يَجْعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "3:176:15"
+    },
+    {
+      "word_ar": "حَظًّا",
+      "transliteration": "",
+      "root": "حظظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَظّ",
+      "ref": "3:176:17"
+    },
+    {
+      "word_ar": "ٱلْ اَاخِرَةِ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خِر",
+      "ref": "3:176:19"
+    },
+    {
+      "word_ar": "عَذَابٍ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "3:176:21"
+    },
+    {
+      "word_ar": "عَظِيمٍ",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "3:176:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:176:1",
+    "3:176:2",
+    "3:176:3",
+    "3:176:4",
+    "3:176:5",
+    "3:176:6",
+    "3:176:7",
+    "3:176:8",
+    "3:176:9",
+    "3:176:10",
+    "3:176:11",
+    "3:176:12",
+    "3:176:13",
+    "3:176:14",
+    "3:176:15",
+    "3:176:16",
+    "3:176:17",
+    "3:176:18",
+    "3:176:19",
+    "3:176:20",
+    "3:176:21",
+    "3:176:22"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

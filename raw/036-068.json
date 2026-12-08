@@ -13,7 +13,48 @@
     "sahih_international": "And he to whom We grant long life We reverse in creation;<sup foot_note=197173>1</sup> so will they not understand?",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "نُّعَمِّرْ هُ",
+      "transliteration": "",
+      "root": "عمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُعَمَّرُ",
+      "ref": "36:68:2"
+    },
+    {
+      "word_ar": "نُنَكِّسْ هُ",
+      "transliteration": "",
+      "root": "نكس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُنَكِّسْ",
+      "ref": "36:68:3"
+    },
+    {
+      "word_ar": "ٱلْ خَلْقِ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلْق",
+      "ref": "36:68:5"
+    },
+    {
+      "word_ar": "يَعْقِلُ ونَ",
+      "transliteration": "",
+      "root": "عقل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَقَلُ",
+      "ref": "36:68:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:68:1",
+    "36:68:2",
+    "36:68:3",
+    "36:68:4",
+    "36:68:5",
+    "36:68:6",
+    "36:68:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

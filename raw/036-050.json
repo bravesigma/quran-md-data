@@ -13,7 +13,48 @@
     "sahih_international": "And they will not be able [to give] any instruction, nor to their people can they return.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَسْتَطِيعُ ونَ",
+      "transliteration": "",
+      "root": "طوع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَطَاعَ",
+      "ref": "36:50:2"
+    },
+    {
+      "word_ar": "تَوْصِيَةً",
+      "transliteration": "",
+      "root": "وصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوْصِيَة",
+      "ref": "36:50:3"
+    },
+    {
+      "word_ar": "أَهْلِ هِمْ",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "36:50:6"
+    },
+    {
+      "word_ar": "يَرْجِعُ ونَ",
+      "transliteration": "",
+      "root": "رجع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَجَعَ",
+      "ref": "36:50:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:50:1",
+    "36:50:2",
+    "36:50:3",
+    "36:50:4",
+    "36:50:5",
+    "36:50:6",
+    "36:50:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

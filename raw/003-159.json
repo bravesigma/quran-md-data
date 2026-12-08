@@ -1,0 +1,245 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:159",
+  "surah_number": 3,
+  "ayah_number": 159,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 71,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+  "translations": {
+    "sahih_international": "So by mercy from Allāh, [O Muḥammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allāh. Indeed, Allāh loves those who rely [upon Him].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "رَحْمَةٌ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَحْمَة",
+      "ref": "3:159:2"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:159:4"
+    },
+    {
+      "word_ar": "لِن تَ",
+      "transliteration": "",
+      "root": "لين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لِن",
+      "ref": "3:159:5"
+    },
+    {
+      "word_ar": "كُن تَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:159:8"
+    },
+    {
+      "word_ar": "فَظًّا",
+      "transliteration": "",
+      "root": "فظظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَظّ",
+      "ref": "3:159:9"
+    },
+    {
+      "word_ar": "غَلِيظَ",
+      "transliteration": "",
+      "root": "غلظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَلِيظ",
+      "ref": "3:159:10"
+    },
+    {
+      "word_ar": "ٱلْ قَلْبِ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "3:159:11"
+    },
+    {
+      "word_ar": "لَ ٱنفَضُّ وا@",
+      "transliteration": "",
+      "root": "فضض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنفَضُّ",
+      "ref": "3:159:12"
+    },
+    {
+      "word_ar": "حَوْلِ كَ",
+      "transliteration": "",
+      "root": "حول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَوْل",
+      "ref": "3:159:14"
+    },
+    {
+      "word_ar": "فَ ٱعْفُ",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفَا",
+      "ref": "3:159:15"
+    },
+    {
+      "word_ar": "وَ ٱسْتَغْفِرْ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَغْفَرَ",
+      "ref": "3:159:17"
+    },
+    {
+      "word_ar": "وَ شَاوِرْ هُمْ",
+      "transliteration": "",
+      "root": "شور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَاوِرْ",
+      "ref": "3:159:19"
+    },
+    {
+      "word_ar": "ٱلْ أَمْرِ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "3:159:21"
+    },
+    {
+      "word_ar": "عَزَمْ تَ",
+      "transliteration": "",
+      "root": "عزم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزَمَ",
+      "ref": "3:159:23"
+    },
+    {
+      "word_ar": "فَ تَوَكَّلْ",
+      "transliteration": "",
+      "root": "وكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَكَّلْ",
+      "ref": "3:159:24"
+    },
+    {
+      "word_ar": "يُحِبُّ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "3:159:29"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:159:1",
+    "3:159:2",
+    "3:159:3",
+    "3:159:4",
+    "3:159:5",
+    "3:159:6",
+    "3:159:7",
+    "3:159:8",
+    "3:159:9",
+    "3:159:10",
+    "3:159:11",
+    "3:159:12",
+    "3:159:13",
+    "3:159:14",
+    "3:159:15",
+    "3:159:16",
+    "3:159:17",
+    "3:159:18",
+    "3:159:19",
+    "3:159:20",
+    "3:159:21",
+    "3:159:22",
+    "3:159:23",
+    "3:159:24",
+    "3:159:25",
+    "3:159:26",
+    "3:159:27",
+    "3:159:28",
+    "3:159:29",
+    "3:159:30"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

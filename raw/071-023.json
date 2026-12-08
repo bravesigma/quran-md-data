@@ -13,7 +13,68 @@
     "sahih_international": "And said, 'Never leave your gods and never leave Wadd or Suwāʿ or Yaghūth and Yaʿūq and Nasr.'<sup foot_note=197623>1</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "71:23:1"
+    },
+    {
+      "word_ar": "تَذَرُ نَّ",
+      "transliteration": "",
+      "root": "وذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَذَرَ",
+      "ref": "71:23:3"
+    },
+    {
+      "word_ar": "اَالِهَتَ كُمْ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِلَٰه",
+      "ref": "71:23:4"
+    },
+    {
+      "word_ar": "وَدًّا",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَدّ",
+      "ref": "71:23:7"
+    },
+    {
+      "word_ar": "سُوَاعًا",
+      "transliteration": "",
+      "root": "سوع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُوَاع",
+      "ref": "71:23:9"
+    },
+    {
+      "word_ar": "وَ نَسْرًا",
+      "transliteration": "",
+      "root": "نسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَسْر",
+      "ref": "71:23:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:23:1",
+    "71:23:2",
+    "71:23:3",
+    "71:23:4",
+    "71:23:5",
+    "71:23:6",
+    "71:23:7",
+    "71:23:8",
+    "71:23:9",
+    "71:23:10",
+    "71:23:11",
+    "71:23:12",
+    "71:23:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

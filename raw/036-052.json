@@ -13,7 +13,78 @@
     "sahih_international": "They will say, \"O woe to us! Who has raised us up from our sleeping place?\" [The reply will be], \"This is what the Most Merciful had promised, and the messengers told the truth.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "36:52:1"
+    },
+    {
+      "word_ar": "بَعَثَ نَا",
+      "transliteration": "",
+      "root": "بعث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعَثَ",
+      "ref": "36:52:4"
+    },
+    {
+      "word_ar": "مَّرْقَدِ نَا",
+      "transliteration": "",
+      "root": "رقد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّرْقَد",
+      "ref": "36:52:6"
+    },
+    {
+      "word_ar": "وَعَدَ",
+      "transliteration": "",
+      "root": "وعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَعَدَ",
+      "ref": "36:52:9"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنُ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "36:52:10"
+    },
+    {
+      "word_ar": "وَ صَدَقَ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدَقَ",
+      "ref": "36:52:11"
+    },
+    {
+      "word_ar": "ٱلْ مُرْسَلُونَ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّرْسَل",
+      "ref": "36:52:12"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,28 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:52:1",
+    "36:52:2",
+    "36:52:3",
+    "36:52:4",
+    "36:52:5",
+    "36:52:6",
+    "36:52:7",
+    "36:52:8",
+    "36:52:9",
+    "36:52:10",
+    "36:52:11",
+    "36:52:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

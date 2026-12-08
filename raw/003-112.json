@@ -1,0 +1,270 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:112",
+  "surah_number": 3,
+  "ayah_number": 112,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 64,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "ضُرِبَتْ عَلَيْهِمُ ٱلذِّلَّةُ أَيْنَ مَا ثُقِفُوٓا۟ إِلَّا بِحَبْلٍ مِّنَ ٱللَّهِ وَحَبْلٍ مِّنَ ٱلنَّاسِ وَبَآءُو بِغَضَبٍ مِّنَ ٱللَّهِ وَضُرِبَتْ عَلَيْهِمُ ٱلْمَسْكَنَةُ ۚ ذَٰلِكَ بِأَنَّهُمْ كَانُوا۟ يَكْفُرُونَ بِـَٔايَـٰتِ ٱللَّهِ وَيَقْتُلُونَ ٱلْأَنۢبِيَآءَ بِغَيْرِ حَقٍّ ۚ ذَٰلِكَ بِمَا عَصَوا۟ وَّكَانُوا۟ يَعْتَدُونَ",
+  "translations": {
+    "sahih_international": "They have been put under humiliation [by Allāh] wherever they are overtaken, except for a rope [i.e., covenant] from Allāh and a rope [i.e., treaty] from the people [i.e., the Muslims].<sup foot_note=196071>1</sup> And they have drawn upon themselves anger from Allāh and have been put under destitution. That is because they disbelieved in [i.e., rejected] the verses of Allāh and killed the prophets without right. That is because they disobeyed and [habitually] transgressed.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ضُرِبَتْ",
+      "transliteration": "",
+      "root": "ضرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَرَبَ",
+      "ref": "3:112:1"
+    },
+    {
+      "word_ar": "ٱل ذِّلَّةُ",
+      "transliteration": "",
+      "root": "ذلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذِلَّة",
+      "ref": "3:112:3"
+    },
+    {
+      "word_ar": "ثُقِفُ و^ا@",
+      "transliteration": "",
+      "root": "ثقف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثُقِفُ",
+      "ref": "3:112:6"
+    },
+    {
+      "word_ar": "بِ حَبْلٌ",
+      "transliteration": "",
+      "root": "حبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَبْل",
+      "ref": "3:112:8"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:112:10"
+    },
+    {
+      "word_ar": "ٱل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "3:112:13"
+    },
+    {
+      "word_ar": "وَ بَا^اُ و",
+      "transliteration": "",
+      "root": "بوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَا^اَ",
+      "ref": "3:112:14"
+    },
+    {
+      "word_ar": "بِ غَضَبٌ",
+      "transliteration": "",
+      "root": "غضب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَضَب",
+      "ref": "3:112:15"
+    },
+    {
+      "word_ar": "ٱلْ مَسْكَنَةُ",
+      "transliteration": "",
+      "root": "سكن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَسْكَنَة",
+      "ref": "3:112:20"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:112:23"
+    },
+    {
+      "word_ar": "يَكْفُرُ ونَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "3:112:24"
+    },
+    {
+      "word_ar": "بِ _#َايَٰتِ",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "3:112:25"
+    },
+    {
+      "word_ar": "وَ يَقْتُلُ ونَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "3:112:27"
+    },
+    {
+      "word_ar": "ٱلْ أَن[بِيَا^اَ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "3:112:28"
+    },
+    {
+      "word_ar": "بِ غَيْرِ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "3:112:29"
+    },
+    {
+      "word_ar": "حَقٌّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "3:112:30"
+    },
+    {
+      "word_ar": "عَصَ وا@",
+      "transliteration": "",
+      "root": "عصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَصَا",
+      "ref": "3:112:33"
+    },
+    {
+      "word_ar": "يَعْتَدُ ونَ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱعْتَدَىٰ",
+      "ref": "3:112:35"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:112:1",
+    "3:112:2",
+    "3:112:3",
+    "3:112:4",
+    "3:112:5",
+    "3:112:6",
+    "3:112:7",
+    "3:112:8",
+    "3:112:9",
+    "3:112:10",
+    "3:112:11",
+    "3:112:12",
+    "3:112:13",
+    "3:112:14",
+    "3:112:15",
+    "3:112:16",
+    "3:112:17",
+    "3:112:18",
+    "3:112:19",
+    "3:112:20",
+    "3:112:21",
+    "3:112:22",
+    "3:112:23",
+    "3:112:24",
+    "3:112:25",
+    "3:112:26",
+    "3:112:27",
+    "3:112:28",
+    "3:112:29",
+    "3:112:30",
+    "3:112:31",
+    "3:112:32",
+    "3:112:33",
+    "3:112:34",
+    "3:112:35"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

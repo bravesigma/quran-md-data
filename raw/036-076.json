@@ -13,7 +13,58 @@
     "sahih_international": "So let not their speech grieve you. Indeed, We know what they conceal and what they declare.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَحْزُن كَ",
+      "transliteration": "",
+      "root": "حزن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَحْزُن",
+      "ref": "36:76:2"
+    },
+    {
+      "word_ar": "قَوْلُ هُمْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "36:76:3"
+    },
+    {
+      "word_ar": "نَعْلَمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "36:76:5"
+    },
+    {
+      "word_ar": "يُسِرُّ ونَ",
+      "transliteration": "",
+      "root": "سرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسَرَّ",
+      "ref": "36:76:7"
+    },
+    {
+      "word_ar": "يُعْلِنُ ونَ",
+      "transliteration": "",
+      "root": "علن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْلَن",
+      "ref": "36:76:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:76:1",
+    "36:76:2",
+    "36:76:3",
+    "36:76:4",
+    "36:76:5",
+    "36:76:6",
+    "36:76:7",
+    "36:76:8",
+    "36:76:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

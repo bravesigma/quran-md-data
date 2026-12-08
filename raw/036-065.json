@@ -13,7 +13,98 @@
     "sahih_international": "That Day, We will seal over their mouths, and their hands will speak to Us, and their feet will testify about what they used to earn.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱلْ يَوْمَ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "36:65:1"
+    },
+    {
+      "word_ar": "نَخْتِمُ",
+      "transliteration": "",
+      "root": "ختم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَتَمَ",
+      "ref": "36:65:2"
+    },
+    {
+      "word_ar": "أَفْوَٰهِ هِمْ",
+      "transliteration": "",
+      "root": "فوه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفْوَٰه",
+      "ref": "36:65:4"
+    },
+    {
+      "word_ar": "وَ تُكَلِّمُ نَا^",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلَّمَ",
+      "ref": "36:65:5"
+    },
+    {
+      "word_ar": "أَيْدِي هِمْ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "36:65:6"
+    },
+    {
+      "word_ar": "وَ تَشْهَدُ",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِدَ",
+      "ref": "36:65:7"
+    },
+    {
+      "word_ar": "أَرْجُلُ هُم",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجْل",
+      "ref": "36:65:8"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "36:65:10"
+    },
+    {
+      "word_ar": "يَكْسِبُ ونَ",
+      "transliteration": "",
+      "root": "كسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَسَبَ",
+      "ref": "36:65:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +130,27 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:65:1",
+    "36:65:2",
+    "36:65:3",
+    "36:65:4",
+    "36:65:5",
+    "36:65:6",
+    "36:65:7",
+    "36:65:8",
+    "36:65:9",
+    "36:65:10",
+    "36:65:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

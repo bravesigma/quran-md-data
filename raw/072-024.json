@@ -13,7 +13,78 @@
     "sahih_international": "[The disbelievers continue] until, when they see that which they are promised, then they will know who is weaker in helpers and less in number.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "رَأَ وْا@",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "72:24:3"
+    },
+    {
+      "word_ar": "يُوعَدُ ونَ",
+      "transliteration": "",
+      "root": "وعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَعَدَ",
+      "ref": "72:24:5"
+    },
+    {
+      "word_ar": "فَ سَ يَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "72:24:6"
+    },
+    {
+      "word_ar": "أَضْعَفُ",
+      "transliteration": "",
+      "root": "ضعف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضْعَف",
+      "ref": "72:24:8"
+    },
+    {
+      "word_ar": "نَاصِرًا",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَاصِر",
+      "ref": "72:24:9"
+    },
+    {
+      "word_ar": "وَ أَقَلُّ",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقَلّ",
+      "ref": "72:24:10"
+    },
+    {
+      "word_ar": "عَدَدًا",
+      "transliteration": "",
+      "root": "عدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَد",
+      "ref": "72:24:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,27 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:24:1",
+    "72:24:2",
+    "72:24:3",
+    "72:24:4",
+    "72:24:5",
+    "72:24:6",
+    "72:24:7",
+    "72:24:8",
+    "72:24:9",
+    "72:24:10",
+    "72:24:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

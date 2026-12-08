@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:192",
+  "surah_number": 3,
+  "ayah_number": 192,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 75,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "رَبَّنَآ إِنَّكَ مَن تُدْخِلِ ٱلنَّارَ فَقَدْ أَخْزَيْتَهُۥ ۖ وَمَا لِلظَّـٰلِمِينَ مِنْ أَنصَارٍ",
+  "translations": {
+    "sahih_international": "Our Lord, indeed whoever You admit to the Fire - You have disgraced him, and for the wrongdoers there are no helpers.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "رَبَّ نَا^",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:192:1"
+    },
+    {
+      "word_ar": "تُدْخِلِ",
+      "transliteration": "",
+      "root": "دخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُدْخِلَ",
+      "ref": "3:192:4"
+    },
+    {
+      "word_ar": "ٱل نَّارَ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "3:192:5"
+    },
+    {
+      "word_ar": "أَخْزَيْ تَ هُ,",
+      "transliteration": "",
+      "root": "خزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْزَيْ",
+      "ref": "3:192:7"
+    },
+    {
+      "word_ar": "لِ ل ظَّٰلِمِينَ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "3:192:9"
+    },
+    {
+      "word_ar": "أَنصَارٌ",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِير",
+      "ref": "3:192:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:192:1",
+    "3:192:2",
+    "3:192:3",
+    "3:192:4",
+    "3:192:5",
+    "3:192:6",
+    "3:192:7",
+    "3:192:8",
+    "3:192:9",
+    "3:192:10",
+    "3:192:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -13,7 +13,48 @@
     "sahih_international": "Does He who created not know,<sup foot_note=197579>1</sup> while He is the Subtle, the Aware?",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَعْلَمُ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "67:14:2"
+    },
+    {
+      "word_ar": "خَلَقَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "67:14:4"
+    },
+    {
+      "word_ar": "ٱل لَّطِيفُ",
+      "transliteration": "",
+      "root": "لطف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَطِيف",
+      "ref": "67:14:6"
+    },
+    {
+      "word_ar": "ٱلْ خَبِيرُ",
+      "transliteration": "",
+      "root": "خبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِير",
+      "ref": "67:14:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:14:1",
+    "67:14:2",
+    "67:14:3",
+    "67:14:4",
+    "67:14:5",
+    "67:14:6",
+    "67:14:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

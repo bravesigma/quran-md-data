@@ -13,7 +13,68 @@
     "sahih_international": "The criminals will be known by their marks, and they will be seized by the forelocks and the feet.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يُعْرَفُ",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَرَفَ",
+      "ref": "55:41:1"
+    },
+    {
+      "word_ar": "ٱلْ مُجْرِمُونَ",
+      "transliteration": "",
+      "root": "جرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُجْرِم",
+      "ref": "55:41:2"
+    },
+    {
+      "word_ar": "بِ سِيمَٰ هُمْ",
+      "transliteration": "",
+      "root": "سوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سِيمَٰ",
+      "ref": "55:41:3"
+    },
+    {
+      "word_ar": "فَ يُؤْخَذُ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "55:41:4"
+    },
+    {
+      "word_ar": "بِ ٱل نَّوَٰصِى",
+      "transliteration": "",
+      "root": "نصي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّوَٰصِى",
+      "ref": "55:41:5"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَقْدَامِ",
+      "transliteration": "",
+      "root": "قدم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَم",
+      "ref": "55:41:6"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,22 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:41:1",
+    "55:41:2",
+    "55:41:3",
+    "55:41:4",
+    "55:41:5",
+    "55:41:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -13,7 +13,68 @@
     "sahih_international": "And they will say, \"If only we had been listening or reasoning, we would not be among the companions of the Blaze.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "67:10:1"
+    },
+    {
+      "word_ar": "كُ نَّا",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "67:10:3"
+    },
+    {
+      "word_ar": "نَسْمَعُ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِعَ",
+      "ref": "67:10:4"
+    },
+    {
+      "word_ar": "نَعْقِلُ",
+      "transliteration": "",
+      "root": "عقل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَقَلُ",
+      "ref": "67:10:6"
+    },
+    {
+      "word_ar": "أَصْحَٰبِ",
+      "transliteration": "",
+      "root": "صحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْحَٰب",
+      "ref": "67:10:10"
+    },
+    {
+      "word_ar": "ٱل سَّعِيرِ",
+      "transliteration": "",
+      "root": "سعر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعِير",
+      "ref": "67:10:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,27 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:10:1",
+    "67:10:2",
+    "67:10:3",
+    "67:10:4",
+    "67:10:5",
+    "67:10:6",
+    "67:10:7",
+    "67:10:8",
+    "67:10:9",
+    "67:10:10",
+    "67:10:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

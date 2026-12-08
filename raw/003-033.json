@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:33",
+  "surah_number": 3,
+  "ayah_number": 33,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 54,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "۞ إِنَّ ٱللَّهَ ٱصْطَفَىٰٓ ءَادَمَ وَنُوحًا وَءَالَ إِبْرَٰهِيمَ وَءَالَ عِمْرَٰنَ عَلَى ٱلْعَـٰلَمِينَ",
+  "translations": {
+    "sahih_international": "Indeed, Allāh chose Adam and Noah and the family of Abraham and the family of ʿImrān over the worlds -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:33:2"
+    },
+    {
+      "word_ar": "ٱصْطَفَىٰ^",
+      "transliteration": "",
+      "root": "صفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱصْطَفَىٰ",
+      "ref": "3:33:3"
+    },
+    {
+      "word_ar": "وَ اَالَ",
+      "transliteration": "",
+      "root": "اول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَال",
+      "ref": "3:33:6"
+    },
+    {
+      "word_ar": "ٱلْ عَٰلَمِينَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَٰلَمِين",
+      "ref": "3:33:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:33:1",
+    "3:33:2",
+    "3:33:3",
+    "3:33:4",
+    "3:33:5",
+    "3:33:6",
+    "3:33:7",
+    "3:33:8",
+    "3:33:9",
+    "3:33:10",
+    "3:33:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

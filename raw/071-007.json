@@ -13,7 +13,108 @@
     "sahih_international": "And indeed, every time I invited them that You may forgive them, they put their fingers in their ears, covered themselves with their garments,<sup foot_note=197620>1</sup> persisted, and were arrogant with [great] arrogance.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "كُلَّمَا",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلَّمَا",
+      "ref": "71:7:2"
+    },
+    {
+      "word_ar": "دَعَوْ تُ هُمْ",
+      "transliteration": "",
+      "root": "دعو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَعَا",
+      "ref": "71:7:3"
+    },
+    {
+      "word_ar": "لِ تَغْفِرَ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفَرَ",
+      "ref": "71:7:4"
+    },
+    {
+      "word_ar": "جَعَلُ و^ا@",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "71:7:6"
+    },
+    {
+      "word_ar": "أَصَٰبِعَ هُمْ",
+      "transliteration": "",
+      "root": "صبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَٰبِع",
+      "ref": "71:7:7"
+    },
+    {
+      "word_ar": "اَاذَانِ هِمْ",
+      "transliteration": "",
+      "root": "اذن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُذُنٍ",
+      "ref": "71:7:9"
+    },
+    {
+      "word_ar": "وَ ٱسْتَغْشَ وْا@",
+      "transliteration": "",
+      "root": "غشو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَغْشَ",
+      "ref": "71:7:10"
+    },
+    {
+      "word_ar": "ثِيَابَ هُمْ",
+      "transliteration": "",
+      "root": "ثوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثِيَاب",
+      "ref": "71:7:11"
+    },
+    {
+      "word_ar": "وَ أَصَرُّ وا@",
+      "transliteration": "",
+      "root": "صرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَرُّ",
+      "ref": "71:7:12"
+    },
+    {
+      "word_ar": "وَ ٱسْتَكْبَرُ وا@",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكْبَرَ",
+      "ref": "71:7:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +140,30 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:7:1",
+    "71:7:2",
+    "71:7:3",
+    "71:7:4",
+    "71:7:5",
+    "71:7:6",
+    "71:7:7",
+    "71:7:8",
+    "71:7:9",
+    "71:7:10",
+    "71:7:11",
+    "71:7:12",
+    "71:7:13",
+    "71:7:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

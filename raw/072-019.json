@@ -13,7 +13,78 @@
     "sahih_international": "And that when the Servant [i.e., Prophet] of Allāh stood up supplicating Him, they almost became about him a compacted mass.\"<sup foot_note=197632>1</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قَامَ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَامَ",
+      "ref": "72:19:3"
+    },
+    {
+      "word_ar": "عَبْدُ",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبْد",
+      "ref": "72:19:4"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "72:19:5"
+    },
+    {
+      "word_ar": "يَدْعُو هُ",
+      "transliteration": "",
+      "root": "دعو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَعَا",
+      "ref": "72:19:6"
+    },
+    {
+      "word_ar": "كَادُ وا@",
+      "transliteration": "",
+      "root": "كود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَادَ",
+      "ref": "72:19:7"
+    },
+    {
+      "word_ar": "يَكُونُ ونَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "72:19:8"
+    },
+    {
+      "word_ar": "لِبَدًا",
+      "transliteration": "",
+      "root": "لبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لِبَد",
+      "ref": "72:19:10"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,26 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:19:1",
+    "72:19:2",
+    "72:19:3",
+    "72:19:4",
+    "72:19:5",
+    "72:19:6",
+    "72:19:7",
+    "72:19:8",
+    "72:19:9",
+    "72:19:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

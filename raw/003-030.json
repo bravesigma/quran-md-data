@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:30",
+  "surah_number": 3,
+  "ayah_number": 30,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 54,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "يَوْمَ تَجِدُ كُلُّ نَفْسٍ مَّا عَمِلَتْ مِنْ خَيْرٍ مُّحْضَرًا وَمَا عَمِلَتْ مِن سُوٓءٍ تَوَدُّ لَوْ أَنَّ بَيْنَهَا وَبَيْنَهُۥٓ أَمَدًۢا بَعِيدًا ۗ وَيُحَذِّرُكُمُ ٱللَّهُ نَفْسَهُۥ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
+  "translations": {
+    "sahih_international": "The Day every soul will find what it has done of good present [before it] and what it has done of evil, it will wish that between itself and that [evil] was a great distance. And Allāh warns you of Himself, and Allāh is Kind to [His] servants.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَوْمَ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "3:30:1"
+    },
+    {
+      "word_ar": "تَجِدُ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "3:30:2"
+    },
+    {
+      "word_ar": "كُلُّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "3:30:3"
+    },
+    {
+      "word_ar": "نَفْسٌ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "3:30:4"
+    },
+    {
+      "word_ar": "عَمِلَتْ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "3:30:6"
+    },
+    {
+      "word_ar": "خَيْرٌ",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "3:30:8"
+    },
+    {
+      "word_ar": "مُّحْضَرًا",
+      "transliteration": "",
+      "root": "حضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّحْضَر",
+      "ref": "3:30:9"
+    },
+    {
+      "word_ar": "سُو^اٌ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُو^ا",
+      "ref": "3:30:13"
+    },
+    {
+      "word_ar": "تَوَدُّ",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَدَّ",
+      "ref": "3:30:14"
+    },
+    {
+      "word_ar": "بَيْنَ هَا",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "3:30:17"
+    },
+    {
+      "word_ar": "أَمَدً[ا",
+      "transliteration": "",
+      "root": "امد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَد",
+      "ref": "3:30:19"
+    },
+    {
+      "word_ar": "بَعِيدًا",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعِيد",
+      "ref": "3:30:20"
+    },
+    {
+      "word_ar": "وَ يُحَذِّرُ كُمُ",
+      "transliteration": "",
+      "root": "حذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُحَذِّرُ",
+      "ref": "3:30:21"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:30:22"
+    },
+    {
+      "word_ar": "رَاُوفٍ[",
+      "transliteration": "",
+      "root": "راف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاُوف",
+      "ref": "3:30:25"
+    },
+    {
+      "word_ar": "بِ ٱلْ عِبَادِ",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبْد",
+      "ref": "3:30:26"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:30:1",
+    "3:30:2",
+    "3:30:3",
+    "3:30:4",
+    "3:30:5",
+    "3:30:6",
+    "3:30:7",
+    "3:30:8",
+    "3:30:9",
+    "3:30:10",
+    "3:30:11",
+    "3:30:12",
+    "3:30:13",
+    "3:30:14",
+    "3:30:15",
+    "3:30:16",
+    "3:30:17",
+    "3:30:18",
+    "3:30:19",
+    "3:30:20",
+    "3:30:21",
+    "3:30:22",
+    "3:30:23",
+    "3:30:24",
+    "3:30:25",
+    "3:30:26"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

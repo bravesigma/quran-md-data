@@ -1,0 +1,162 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:126",
+  "surah_number": 3,
+  "ayah_number": 126,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 66,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَمَا جَعَلَهُ ٱللَّهُ إِلَّا بُشْرَىٰ لَكُمْ وَلِتَطْمَئِنَّ قُلُوبُكُم بِهِۦ ۗ وَمَا ٱلنَّصْرُ إِلَّا مِنْ عِندِ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+  "translations": {
+    "sahih_international": "And Allāh made it not except as [a sign of] good tidings for you and to reassure your hearts thereby. And victory is not except from Allāh, the Exalted in Might, the Wise -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "جَعَلَ هُ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "3:126:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:126:3"
+    },
+    {
+      "word_ar": "بُشْرَىٰ",
+      "transliteration": "",
+      "root": "بشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُشْرَىٰ",
+      "ref": "3:126:5"
+    },
+    {
+      "word_ar": "وَ لِ تَطْمَةِنَّ",
+      "transliteration": "",
+      "root": "طمن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱطْمَأَنَّ",
+      "ref": "3:126:7"
+    },
+    {
+      "word_ar": "قُلُوبُ كُم",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "3:126:8"
+    },
+    {
+      "word_ar": "ٱل نَّصْرُ",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصْر",
+      "ref": "3:126:11"
+    },
+    {
+      "word_ar": "عِندِ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "3:126:14"
+    },
+    {
+      "word_ar": "ٱلْ عَزِيزِ",
+      "transliteration": "",
+      "root": "عزز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزِيز",
+      "ref": "3:126:16"
+    },
+    {
+      "word_ar": "ٱلْ حَكِيمِ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكِيم",
+      "ref": "3:126:17"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:126:1",
+    "3:126:2",
+    "3:126:3",
+    "3:126:4",
+    "3:126:5",
+    "3:126:6",
+    "3:126:7",
+    "3:126:8",
+    "3:126:9",
+    "3:126:10",
+    "3:126:11",
+    "3:126:12",
+    "3:126:13",
+    "3:126:14",
+    "3:126:15",
+    "3:126:16",
+    "3:126:17"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

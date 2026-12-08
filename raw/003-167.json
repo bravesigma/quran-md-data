@@ -1,0 +1,248 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:167",
+  "surah_number": 3,
+  "ayah_number": 167,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 72,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَلِيَعْلَمَ ٱلَّذِينَ نَافَقُوا۟ ۚ وَقِيلَ لَهُمْ تَعَالَوْا۟ قَـٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ أَوِ ٱدْفَعُوا۟ ۖ قَالُوا۟ لَوْ نَعْلَمُ قِتَالًا لَّٱتَّبَعْنَـٰكُمْ ۗ هُمْ لِلْكُفْرِ يَوْمَئِذٍ أَقْرَبُ مِنْهُمْ لِلْإِيمَـٰنِ ۚ يَقُولُونَ بِأَفْوَٰهِهِم مَّا لَيْسَ فِى قُلُوبِهِمْ ۗ وَٱللَّهُ أَعْلَمُ بِمَا يَكْتُمُونَ",
+  "translations": {
+    "sahih_international": "And that He might make evident those who are hypocrites. For it was said to them, \"Come, fight in the way of Allāh or [at least] defend.\" They said, \"If we had known [there would be] battle, we would have followed you.\" They were nearer to disbelief that day than to faith, saying with their mouths what was not in their hearts. And Allāh is most knowing of what they conceal -",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ لِ يَعْلَمَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "3:167:1"
+    },
+    {
+      "word_ar": "نَافَقُ وا@",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَافَقُ",
+      "ref": "3:167:3"
+    },
+    {
+      "word_ar": "وَ قِيلَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "3:167:4"
+    },
+    {
+      "word_ar": "تَعَالَ وْا@",
+      "transliteration": "",
+      "root": "علو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَعَالَ",
+      "ref": "3:167:6"
+    },
+    {
+      "word_ar": "قَٰتِلُ وا@",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "3:167:7"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "3:167:9"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:167:10"
+    },
+    {
+      "word_ar": "ٱدْفَعُ وا@",
+      "transliteration": "",
+      "root": "دفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَفَعْ",
+      "ref": "3:167:12"
+    },
+    {
+      "word_ar": "لَّ ٱتَّبَعْ نَٰ كُمْ",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "3:167:17"
+    },
+    {
+      "word_ar": "لِ لْ كُفْرِ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُفْر",
+      "ref": "3:167:19"
+    },
+    {
+      "word_ar": "أَقْرَبُ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْرَب",
+      "ref": "3:167:21"
+    },
+    {
+      "word_ar": "لِ لْ إِيمَٰنِ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِيمَٰن",
+      "ref": "3:167:23"
+    },
+    {
+      "word_ar": "بِ أَفْوَٰهِ هِم",
+      "transliteration": "",
+      "root": "فوه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفْوَٰه",
+      "ref": "3:167:25"
+    },
+    {
+      "word_ar": "لَيْسَ",
+      "transliteration": "",
+      "root": "ليس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّيْسَ",
+      "ref": "3:167:27"
+    },
+    {
+      "word_ar": "قُلُوبِ هِمْ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "3:167:29"
+    },
+    {
+      "word_ar": "يَكْتُمُ ونَ",
+      "transliteration": "",
+      "root": "كتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَمَ",
+      "ref": "3:167:33"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:167:1",
+    "3:167:2",
+    "3:167:3",
+    "3:167:4",
+    "3:167:5",
+    "3:167:6",
+    "3:167:7",
+    "3:167:8",
+    "3:167:9",
+    "3:167:10",
+    "3:167:11",
+    "3:167:12",
+    "3:167:13",
+    "3:167:14",
+    "3:167:15",
+    "3:167:16",
+    "3:167:17",
+    "3:167:18",
+    "3:167:19",
+    "3:167:20",
+    "3:167:21",
+    "3:167:22",
+    "3:167:23",
+    "3:167:24",
+    "3:167:25",
+    "3:167:26",
+    "3:167:27",
+    "3:167:28",
+    "3:167:29",
+    "3:167:30",
+    "3:167:31",
+    "3:167:32",
+    "3:167:33"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

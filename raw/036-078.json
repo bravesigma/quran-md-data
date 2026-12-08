@@ -13,7 +13,88 @@
     "sahih_international": "And he presents for Us an example<sup foot_note=197178>1</sup> and forgets his [own] creation. He says, \"Who will give life to bones while they are disintegrated?\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ ضَرَبَ",
+      "transliteration": "",
+      "root": "ضرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَرَبَ",
+      "ref": "36:78:1"
+    },
+    {
+      "word_ar": "مَثَلًا",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَثَل",
+      "ref": "36:78:3"
+    },
+    {
+      "word_ar": "وَ نَسِىَ",
+      "transliteration": "",
+      "root": "نسي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَسِىَ",
+      "ref": "36:78:4"
+    },
+    {
+      "word_ar": "خَلْقَ هُ,",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلْق",
+      "ref": "36:78:5"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "36:78:6"
+    },
+    {
+      "word_ar": "يُحْىِ",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْيَا",
+      "ref": "36:78:8"
+    },
+    {
+      "word_ar": "ٱلْ عِظَٰمَ",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "36:78:9"
+    },
+    {
+      "word_ar": "رَمِيمٍ",
+      "transliteration": "",
+      "root": "رمم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَمِيم",
+      "ref": "36:78:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +120,27 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:78:1",
+    "36:78:2",
+    "36:78:3",
+    "36:78:4",
+    "36:78:5",
+    "36:78:6",
+    "36:78:7",
+    "36:78:8",
+    "36:78:9",
+    "36:78:10",
+    "36:78:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

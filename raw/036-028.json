@@ -13,7 +13,68 @@
     "sahih_international": "And We did not send down upon his people after him any soldiers from the heaven, nor would We have done so.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "أَنزَلْ نَا",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "36:28:2"
+    },
+    {
+      "word_ar": "قَوْمِ هِ.",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "36:28:4"
+    },
+    {
+      "word_ar": "بَعْدِ هِ.",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "36:28:6"
+    },
+    {
+      "word_ar": "جُندٌ",
+      "transliteration": "",
+      "root": "جند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُند",
+      "ref": "36:28:8"
+    },
+    {
+      "word_ar": "ٱل سَّمَا^اِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "36:28:10"
+    },
+    {
+      "word_ar": "كُ نَّا",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "36:28:12"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:28:1",
+    "36:28:2",
+    "36:28:3",
+    "36:28:4",
+    "36:28:5",
+    "36:28:6",
+    "36:28:7",
+    "36:28:8",
+    "36:28:9",
+    "36:28:10",
+    "36:28:11",
+    "36:28:12",
+    "36:28:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

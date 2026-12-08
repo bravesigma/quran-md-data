@@ -13,7 +13,48 @@
     "sahih_international": "And if We should will, We could drown them; then no one responding to a cry would there be for them, nor would they be saved",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "نَّشَأْ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "36:43:2"
+    },
+    {
+      "word_ar": "نُغْرِقْ هُمْ",
+      "transliteration": "",
+      "root": "غرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُغْرِقُ",
+      "ref": "36:43:3"
+    },
+    {
+      "word_ar": "صَرِيخَ",
+      "transliteration": "",
+      "root": "صرخ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَرِيخ",
+      "ref": "36:43:5"
+    },
+    {
+      "word_ar": "يُنقَذُ ونَ",
+      "transliteration": "",
+      "root": "نقذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنقَذَ",
+      "ref": "36:43:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:43:1",
+    "36:43:2",
+    "36:43:3",
+    "36:43:4",
+    "36:43:5",
+    "36:43:6",
+    "36:43:7",
+    "36:43:8",
+    "36:43:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -13,7 +13,68 @@
     "sahih_international": "Then return [your] vision twice again.<sup foot_note=197576>1</sup> [Your] vision will return to you humbled while it is fatigued.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱرْجِعِ",
+      "transliteration": "",
+      "root": "رجع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَجَعَ",
+      "ref": "67:4:2"
+    },
+    {
+      "word_ar": "ٱلْ بَصَرَ",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَصَر",
+      "ref": "67:4:3"
+    },
+    {
+      "word_ar": "كَرَّتَيْنِ",
+      "transliteration": "",
+      "root": "كرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَرَّة",
+      "ref": "67:4:4"
+    },
+    {
+      "word_ar": "يَنقَلِبْ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنقَلَبَ",
+      "ref": "67:4:5"
+    },
+    {
+      "word_ar": "خَاسِةًا",
+      "transliteration": "",
+      "root": "خسا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَاسِة",
+      "ref": "67:4:8"
+    },
+    {
+      "word_ar": "حَسِيرٍ",
+      "transliteration": "",
+      "root": "حسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسِير",
+      "ref": "67:4:10"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,26 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:4:1",
+    "67:4:2",
+    "67:4:3",
+    "67:4:4",
+    "67:4:5",
+    "67:4:6",
+    "67:4:7",
+    "67:4:8",
+    "67:4:9",
+    "67:4:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

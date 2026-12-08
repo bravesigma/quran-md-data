@@ -13,7 +13,78 @@
     "sahih_international": "They said, \"Indeed, we consider you a bad omen. If you do not desist, we will surely stone you, and there will surely touch you, from us, a painful punishment.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "36:18:1"
+    },
+    {
+      "word_ar": "تَطَيَّرْ نَا",
+      "transliteration": "",
+      "root": "طير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱطَّيَّرْ",
+      "ref": "36:18:3"
+    },
+    {
+      "word_ar": "تَنتَهُ وا@",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنتَهَىٰ",
+      "ref": "36:18:7"
+    },
+    {
+      "word_ar": "لَ نَرْجُمَ نَّ كُمْ",
+      "transliteration": "",
+      "root": "رجم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَجَمْ",
+      "ref": "36:18:8"
+    },
+    {
+      "word_ar": "وَ لَ يَمَسَّ نَّ كُم",
+      "transliteration": "",
+      "root": "مسس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَسَّ",
+      "ref": "36:18:9"
+    },
+    {
+      "word_ar": "عَذَابٍ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "36:18:11"
+    },
+    {
+      "word_ar": "أَلِيمٍ",
+      "transliteration": "",
+      "root": "الم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلِيم",
+      "ref": "36:18:12"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,28 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:18:1",
+    "36:18:2",
+    "36:18:3",
+    "36:18:4",
+    "36:18:5",
+    "36:18:6",
+    "36:18:7",
+    "36:18:8",
+    "36:18:9",
+    "36:18:10",
+    "36:18:11",
+    "36:18:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

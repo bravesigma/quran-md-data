@@ -13,7 +13,88 @@
     "sahih_international": "Exalted is He who created all pairs<sup foot_note=197162>1</sup> - from what the earth grows and from themselves and from that which they do not know.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "سُبْحَٰنَ",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُبْحَٰن",
+      "ref": "36:36:1"
+    },
+    {
+      "word_ar": "خَلَقَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "36:36:3"
+    },
+    {
+      "word_ar": "ٱلْ أَزْوَٰجَ",
+      "transliteration": "",
+      "root": "زوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَوْج",
+      "ref": "36:36:4"
+    },
+    {
+      "word_ar": "كُلَّ هَا",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "36:36:5"
+    },
+    {
+      "word_ar": "تُن[بِتُ",
+      "transliteration": "",
+      "root": "نبت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَن[بَتَ",
+      "ref": "36:36:7"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضُ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "36:36:8"
+    },
+    {
+      "word_ar": "أَنفُسِ هِمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "36:36:10"
+    },
+    {
+      "word_ar": "يَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "36:36:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +120,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:36:1",
+    "36:36:2",
+    "36:36:3",
+    "36:36:4",
+    "36:36:5",
+    "36:36:6",
+    "36:36:7",
+    "36:36:8",
+    "36:36:9",
+    "36:36:10",
+    "36:36:11",
+    "36:36:12",
+    "36:36:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

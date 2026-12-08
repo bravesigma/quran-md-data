@@ -1,0 +1,170 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:125",
+  "surah_number": 3,
+  "ayah_number": 125,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 66,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "بَلَىٰٓ ۚ إِن تَصْبِرُوا۟ وَتَتَّقُوا۟ وَيَأْتُوكُم مِّن فَوْرِهِمْ هَـٰذَا يُمْدِدْكُمْ رَبُّكُم بِخَمْسَةِ ءَالَـٰفٍ مِّنَ ٱلْمَلَـٰٓئِكَةِ مُسَوِّمِينَ",
+  "translations": {
+    "sahih_international": "Yes, if you remain patient and conscious of Allāh and they [i.e., the enemy] come upon you [attacking] in rage, your Lord will reinforce you with five thousand angels having marks [of distinction].\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَصْبِرُ وا@",
+      "transliteration": "",
+      "root": "صبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَبَرَ",
+      "ref": "3:125:3"
+    },
+    {
+      "word_ar": "وَ تَتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "3:125:4"
+    },
+    {
+      "word_ar": "وَ يَأْتُ و كُم",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "3:125:5"
+    },
+    {
+      "word_ar": "فَوْرِ هِمْ",
+      "transliteration": "",
+      "root": "فور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَوْر",
+      "ref": "3:125:7"
+    },
+    {
+      "word_ar": "يُمْدِدْ كُمْ",
+      "transliteration": "",
+      "root": "مدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَدَّ",
+      "ref": "3:125:9"
+    },
+    {
+      "word_ar": "رَبُّ كُم",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:125:10"
+    },
+    {
+      "word_ar": "بِ خَمْسَةِ",
+      "transliteration": "",
+      "root": "خمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَمْسَة",
+      "ref": "3:125:11"
+    },
+    {
+      "word_ar": "اَالَٰفٌ",
+      "transliteration": "",
+      "root": "الف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْف",
+      "ref": "3:125:12"
+    },
+    {
+      "word_ar": "ٱلْ مَلَٰ^ةِكَةِ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَك",
+      "ref": "3:125:14"
+    },
+    {
+      "word_ar": "مُسَوِّمِينَ",
+      "transliteration": "",
+      "root": "سوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسَوِّمِين",
+      "ref": "3:125:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:125:1",
+    "3:125:2",
+    "3:125:3",
+    "3:125:4",
+    "3:125:5",
+    "3:125:6",
+    "3:125:7",
+    "3:125:8",
+    "3:125:9",
+    "3:125:10",
+    "3:125:11",
+    "3:125:12",
+    "3:125:13",
+    "3:125:14",
+    "3:125:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

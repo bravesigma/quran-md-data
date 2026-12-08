@@ -13,7 +13,58 @@
     "sahih_international": "And a sign for them is that We carried their forefathers<sup foot_note=197164>1</sup> in a laden ship.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ اَايَةٍ",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "36:41:1"
+    },
+    {
+      "word_ar": "حَمَلْ نَا",
+      "transliteration": "",
+      "root": "حمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَمَلَ",
+      "ref": "36:41:4"
+    },
+    {
+      "word_ar": "ذُرِّيَّتَ هُمْ",
+      "transliteration": "",
+      "root": "ذرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُرِّيَّة",
+      "ref": "36:41:5"
+    },
+    {
+      "word_ar": "ٱلْ فُلْكِ",
+      "transliteration": "",
+      "root": "فلك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فُلْك",
+      "ref": "36:41:7"
+    },
+    {
+      "word_ar": "ٱلْ مَشْحُونِ",
+      "transliteration": "",
+      "root": "شحن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَشْحُون",
+      "ref": "36:41:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:41:1",
+    "36:41:2",
+    "36:41:3",
+    "36:41:4",
+    "36:41:5",
+    "36:41:6",
+    "36:41:7",
+    "36:41:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

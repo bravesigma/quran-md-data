@@ -13,7 +13,108 @@
     "sahih_international": "It is not allowable [i.e., possible] for the sun to reach the moon, nor does the night overtake the day, but each, in an orbit, is swimming.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱل شَّمْسُ",
+      "transliteration": "",
+      "root": "شمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَمْس",
+      "ref": "36:40:2"
+    },
+    {
+      "word_ar": "يَن[بَغِى",
+      "transliteration": "",
+      "root": "بغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَن[بَغِى",
+      "ref": "36:40:3"
+    },
+    {
+      "word_ar": "تُدْرِكَ",
+      "transliteration": "",
+      "root": "درك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَدْرَكَ",
+      "ref": "36:40:6"
+    },
+    {
+      "word_ar": "ٱلْ قَمَرَ",
+      "transliteration": "",
+      "root": "قمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَمَر",
+      "ref": "36:40:7"
+    },
+    {
+      "word_ar": "ٱلَّ يْلُ",
+      "transliteration": "",
+      "root": "ليل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَيْل",
+      "ref": "36:40:9"
+    },
+    {
+      "word_ar": "سَابِقُ",
+      "transliteration": "",
+      "root": "سبق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَابِق",
+      "ref": "36:40:10"
+    },
+    {
+      "word_ar": "ٱل نَّهَارِ",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَار",
+      "ref": "36:40:11"
+    },
+    {
+      "word_ar": "وَ كُلٍّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "36:40:12"
+    },
+    {
+      "word_ar": "فَلَكٌ",
+      "transliteration": "",
+      "root": "فلك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَلَك",
+      "ref": "36:40:14"
+    },
+    {
+      "word_ar": "يَسْبَحُ ونَ",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَسْبَحُ",
+      "ref": "36:40:15"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +140,31 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:40:1",
+    "36:40:2",
+    "36:40:3",
+    "36:40:4",
+    "36:40:5",
+    "36:40:6",
+    "36:40:7",
+    "36:40:8",
+    "36:40:9",
+    "36:40:10",
+    "36:40:11",
+    "36:40:12",
+    "36:40:13",
+    "36:40:14",
+    "36:40:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -13,7 +13,68 @@
     "sahih_international": "When We sent to them two but they denied them, so We strengthened [them] with a third, and they said, \"Indeed, we are messengers to you.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "أَرْسَلْ نَا^",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْسَلَ",
+      "ref": "36:14:2"
+    },
+    {
+      "word_ar": "ٱثْنَيْنِ",
+      "transliteration": "",
+      "root": "ثني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱثْنَيْن",
+      "ref": "36:14:4"
+    },
+    {
+      "word_ar": "فَ كَذَّبُ و هُمَا",
+      "transliteration": "",
+      "root": "كذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَذَّبَ",
+      "ref": "36:14:5"
+    },
+    {
+      "word_ar": "فَ عَزَّزْ نَا",
+      "transliteration": "",
+      "root": "عزز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزَّزْ",
+      "ref": "36:14:6"
+    },
+    {
+      "word_ar": "بِ ثَالِثٌ",
+      "transliteration": "",
+      "root": "ثلث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَالِث",
+      "ref": "36:14:7"
+    },
+    {
+      "word_ar": "فَ قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "36:14:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,27 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:14:1",
+    "36:14:2",
+    "36:14:3",
+    "36:14:4",
+    "36:14:5",
+    "36:14:6",
+    "36:14:7",
+    "36:14:8",
+    "36:14:9",
+    "36:14:10",
+    "36:14:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

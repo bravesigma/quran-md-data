@@ -13,7 +13,68 @@
     "sahih_international": "And we used to sit therein in positions for hearing,<sup foot_note=197625>1</sup> but whoever listens now will find a burning flame lying in wait for him.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "كُ نَّا",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "72:9:2"
+    },
+    {
+      "word_ar": "نَقْعُدُ",
+      "transliteration": "",
+      "root": "قعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَعَدَ",
+      "ref": "72:9:3"
+    },
+    {
+      "word_ar": "لِ ل سَّمْعِ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمْع",
+      "ref": "72:9:6"
+    },
+    {
+      "word_ar": "يَجِدْ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "72:9:10"
+    },
+    {
+      "word_ar": "شِهَابًا",
+      "transliteration": "",
+      "root": "شهب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شِهَاب",
+      "ref": "72:9:12"
+    },
+    {
+      "word_ar": "رَّصَدًا",
+      "transliteration": "",
+      "root": "رصد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَصَد",
+      "ref": "72:9:13"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,29 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:9:1",
+    "72:9:2",
+    "72:9:3",
+    "72:9:4",
+    "72:9:5",
+    "72:9:6",
+    "72:9:7",
+    "72:9:8",
+    "72:9:9",
+    "72:9:10",
+    "72:9:11",
+    "72:9:12",
+    "72:9:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

@@ -13,7 +13,108 @@
     "sahih_international": "Do they not see the birds above them with wings outspread and [sometimes] folded in? None holds them [aloft] except the Most Merciful. Indeed He is, of all things, Seeing.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَرَ وْا@",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "67:19:2"
+    },
+    {
+      "word_ar": "ٱل طَّيْرِ",
+      "transliteration": "",
+      "root": "طير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيْر",
+      "ref": "67:19:4"
+    },
+    {
+      "word_ar": "فَوْقَ هُمْ",
+      "transliteration": "",
+      "root": "فوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَوْق",
+      "ref": "67:19:5"
+    },
+    {
+      "word_ar": "صَٰ^فَّٰتٌ",
+      "transliteration": "",
+      "root": "صفف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَٰ^فَّٰت",
+      "ref": "67:19:6"
+    },
+    {
+      "word_ar": "وَ يَقْبِضْ نَ",
+      "transliteration": "",
+      "root": "قبض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبَضْ",
+      "ref": "67:19:7"
+    },
+    {
+      "word_ar": "يُمْسِكُ هُنَّ",
+      "transliteration": "",
+      "root": "مسك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْسَكَ",
+      "ref": "67:19:9"
+    },
+    {
+      "word_ar": "ٱل رَّحْمَٰنُ",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحْمَٰن",
+      "ref": "67:19:11"
+    },
+    {
+      "word_ar": "بِ كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "67:19:13"
+    },
+    {
+      "word_ar": "شَىْاٌ]",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "67:19:14"
+    },
+    {
+      "word_ar": "بَصِيرٍ",
+      "transliteration": "",
+      "root": "بصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَصِير",
+      "ref": "67:19:15"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +140,31 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:19:1",
+    "67:19:2",
+    "67:19:3",
+    "67:19:4",
+    "67:19:5",
+    "67:19:6",
+    "67:19:7",
+    "67:19:8",
+    "67:19:9",
+    "67:19:10",
+    "67:19:11",
+    "67:19:12",
+    "67:19:13",
+    "67:19:14",
+    "67:19:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

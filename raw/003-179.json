@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:179",
+  "surah_number": 3,
+  "ayah_number": 179,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 73,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "مَّا كَانَ ٱللَّهُ لِيَذَرَ ٱلْمُؤْمِنِينَ عَلَىٰ مَآ أَنتُمْ عَلَيْهِ حَتَّىٰ يَمِيزَ ٱلْخَبِيثَ مِنَ ٱلطَّيِّبِ ۗ وَمَا كَانَ ٱللَّهُ لِيُطْلِعَكُمْ عَلَى ٱلْغَيْبِ وَلَـٰكِنَّ ٱللَّهَ يَجْتَبِى مِن رُّسُلِهِۦ مَن يَشَآءُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرُسُلِهِۦ ۚ وَإِن تُؤْمِنُوا۟ وَتَتَّقُوا۟ فَلَكُمْ أَجْرٌ عَظِيمٌ",
+  "translations": {
+    "sahih_international": "Allāh would not leave the believers in that [state] you are in [presently] until He separates the evil from the good. Nor would Allāh reveal to you the unseen. But [instead], Allāh chooses of His messengers whom He wills, so believe in Allāh and His messengers. And if you believe and fear Him, then for you is a great reward.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:179:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:179:3"
+    },
+    {
+      "word_ar": "لِ يَذَرَ",
+      "transliteration": "",
+      "root": "وذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَذَرَ",
+      "ref": "3:179:4"
+    },
+    {
+      "word_ar": "ٱلْ مُؤْمِنِينَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "3:179:5"
+    },
+    {
+      "word_ar": "يَمِيزَ",
+      "transliteration": "",
+      "root": "ميز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَمِيزَ",
+      "ref": "3:179:11"
+    },
+    {
+      "word_ar": "ٱلْ خَبِيثَ",
+      "transliteration": "",
+      "root": "خبث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِيث",
+      "ref": "3:179:12"
+    },
+    {
+      "word_ar": "ٱل طَّيِّبِ",
+      "transliteration": "",
+      "root": "طيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيِّب",
+      "ref": "3:179:14"
+    },
+    {
+      "word_ar": "لِ يُطْلِعَ كُمْ",
+      "transliteration": "",
+      "root": "طلع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُطْلِعَ",
+      "ref": "3:179:18"
+    },
+    {
+      "word_ar": "ٱلْ غَيْبِ",
+      "transliteration": "",
+      "root": "غيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْب",
+      "ref": "3:179:20"
+    },
+    {
+      "word_ar": "يَجْتَبِى",
+      "transliteration": "",
+      "root": "جبي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱجْتَبَىٰ",
+      "ref": "3:179:23"
+    },
+    {
+      "word_ar": "رُّسُلِ هِ.",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "3:179:25"
+    },
+    {
+      "word_ar": "يَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "3:179:27"
+    },
+    {
+      "word_ar": "وَ تَتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "3:179:33"
+    },
+    {
+      "word_ar": "أَجْرٍ",
+      "transliteration": "",
+      "root": "اجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْر",
+      "ref": "3:179:35"
+    },
+    {
+      "word_ar": "عَظِيمٍ",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "3:179:36"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:179:1",
+    "3:179:2",
+    "3:179:3",
+    "3:179:4",
+    "3:179:5",
+    "3:179:6",
+    "3:179:7",
+    "3:179:8",
+    "3:179:9",
+    "3:179:10",
+    "3:179:11",
+    "3:179:12",
+    "3:179:13",
+    "3:179:14",
+    "3:179:15",
+    "3:179:16",
+    "3:179:17",
+    "3:179:18",
+    "3:179:19",
+    "3:179:20",
+    "3:179:21",
+    "3:179:22",
+    "3:179:23",
+    "3:179:24",
+    "3:179:25",
+    "3:179:26",
+    "3:179:27",
+    "3:179:28",
+    "3:179:29",
+    "3:179:30",
+    "3:179:31",
+    "3:179:32",
+    "3:179:33",
+    "3:179:34",
+    "3:179:35",
+    "3:179:36"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

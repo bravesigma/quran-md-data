@@ -13,7 +13,108 @@
     "sahih_international": "And We have certainly beautified the nearest heaven with lamps [i.e., stars] and have made [from] them what is thrown at the devils<sup foot_note=197577>1</sup> and have prepared for them the punishment of the Blaze.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "زَيَّ نَّا",
+      "transliteration": "",
+      "root": "زين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَيَّنَ",
+      "ref": "67:5:2"
+    },
+    {
+      "word_ar": "ٱل سَّمَا^اَ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "67:5:3"
+    },
+    {
+      "word_ar": "ٱل دُّنْيَا",
+      "transliteration": "",
+      "root": "دنو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُّنْيَا",
+      "ref": "67:5:4"
+    },
+    {
+      "word_ar": "بِ مَصَٰبِيحَ",
+      "transliteration": "",
+      "root": "صبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِصْبَاح",
+      "ref": "67:5:5"
+    },
+    {
+      "word_ar": "وَ جَعَلْ نَٰ هَا",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "67:5:6"
+    },
+    {
+      "word_ar": "رُجُومًا",
+      "transliteration": "",
+      "root": "رجم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رُجُوم",
+      "ref": "67:5:7"
+    },
+    {
+      "word_ar": "لِّ ل شَّيَٰطِينِ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "67:5:8"
+    },
+    {
+      "word_ar": "وَ أَعْتَدْ نَا",
+      "transliteration": "",
+      "root": "عتد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْتَدَتْ",
+      "ref": "67:5:9"
+    },
+    {
+      "word_ar": "عَذَابَ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "67:5:11"
+    },
+    {
+      "word_ar": "ٱل سَّعِيرِ",
+      "transliteration": "",
+      "root": "سعر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعِير",
+      "ref": "67:5:12"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +140,28 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:5:1",
+    "67:5:2",
+    "67:5:3",
+    "67:5:4",
+    "67:5:5",
+    "67:5:6",
+    "67:5:7",
+    "67:5:8",
+    "67:5:9",
+    "67:5:10",
+    "67:5:11",
+    "67:5:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

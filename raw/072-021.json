@@ -13,7 +13,48 @@
     "sahih_international": "Say, \"Indeed, I do not possess for you [the power of] harm or right direction.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "72:21:1"
+    },
+    {
+      "word_ar": "أَمْلِكُ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَكَتْ",
+      "ref": "72:21:4"
+    },
+    {
+      "word_ar": "ضَرًّا",
+      "transliteration": "",
+      "root": "ضرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَرّ",
+      "ref": "72:21:6"
+    },
+    {
+      "word_ar": "رَشَدًا",
+      "transliteration": "",
+      "root": "رشد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَشَد",
+      "ref": "72:21:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:21:1",
+    "72:21:2",
+    "72:21:3",
+    "72:21:4",
+    "72:21:5",
+    "72:21:6",
+    "72:21:7",
+    "72:21:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

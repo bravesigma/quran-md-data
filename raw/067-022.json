@@ -13,7 +13,78 @@
     "sahih_international": "Then is one who walks fallen on his face better guided or one who walks erect on a straight path?",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "يَمْشِى",
+      "transliteration": "",
+      "root": "مشي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّشَ",
+      "ref": "67:22:2"
+    },
+    {
+      "word_ar": "مُكِبًّا",
+      "transliteration": "",
+      "root": "كبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُكِبّ",
+      "ref": "67:22:3"
+    },
+    {
+      "word_ar": "وَجْهِ هِ.^",
+      "transliteration": "",
+      "root": "وجه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجْه",
+      "ref": "67:22:5"
+    },
+    {
+      "word_ar": "أَهْدَىٰ^",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْدَىٰ",
+      "ref": "67:22:6"
+    },
+    {
+      "word_ar": "سَوِيًّا",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوِيّ",
+      "ref": "67:22:9"
+    },
+    {
+      "word_ar": "صِرَٰطٌ",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "67:22:11"
+    },
+    {
+      "word_ar": "مُّسْتَقِيمٌ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسْتَقِيم",
+      "ref": "67:22:12"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +110,28 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:22:1",
+    "67:22:2",
+    "67:22:3",
+    "67:22:4",
+    "67:22:5",
+    "67:22:6",
+    "67:22:7",
+    "67:22:8",
+    "67:22:9",
+    "67:22:10",
+    "67:22:11",
+    "67:22:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

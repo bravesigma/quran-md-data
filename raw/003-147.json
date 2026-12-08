@@ -1,0 +1,194 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:147",
+  "surah_number": 3,
+  "ayah_number": 147,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 68,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "وَمَا كَانَ قَوْلَهُمْ إِلَّآ أَن قَالُوا۟ رَبَّنَا ٱغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِىٓ أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+  "translations": {
+    "sahih_international": "And their words were not but that they said, \"Our Lord, forgive us our sins and the excess [committed] in our affairs and plant firmly our feet and give us victory over the disbelieving people.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "3:147:2"
+    },
+    {
+      "word_ar": "قَوْلَ هُمْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "3:147:3"
+    },
+    {
+      "word_ar": "رَبَّ نَا",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:147:7"
+    },
+    {
+      "word_ar": "ٱغْفِرْ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفَرَ",
+      "ref": "3:147:8"
+    },
+    {
+      "word_ar": "ذُنُوبَ نَا",
+      "transliteration": "",
+      "root": "ذنب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَنب",
+      "ref": "3:147:10"
+    },
+    {
+      "word_ar": "وَ إِسْرَافَ نَا",
+      "transliteration": "",
+      "root": "سرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِسْرَاف",
+      "ref": "3:147:11"
+    },
+    {
+      "word_ar": "أَمْرِ نَا",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "3:147:13"
+    },
+    {
+      "word_ar": "وَ ثَبِّتْ",
+      "transliteration": "",
+      "root": "ثبت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَبَّتْ",
+      "ref": "3:147:14"
+    },
+    {
+      "word_ar": "أَقْدَامَ نَا",
+      "transliteration": "",
+      "root": "قدم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَم",
+      "ref": "3:147:15"
+    },
+    {
+      "word_ar": "وَ ٱنصُرْ نَا",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصَرَ",
+      "ref": "3:147:16"
+    },
+    {
+      "word_ar": "ٱلْ قَوْمِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "3:147:18"
+    },
+    {
+      "word_ar": "ٱلْ كَٰفِرِينَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰفِرُون",
+      "ref": "3:147:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:147:1",
+    "3:147:2",
+    "3:147:3",
+    "3:147:4",
+    "3:147:5",
+    "3:147:6",
+    "3:147:7",
+    "3:147:8",
+    "3:147:9",
+    "3:147:10",
+    "3:147:11",
+    "3:147:12",
+    "3:147:13",
+    "3:147:14",
+    "3:147:15",
+    "3:147:16",
+    "3:147:17",
+    "3:147:18",
+    "3:147:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

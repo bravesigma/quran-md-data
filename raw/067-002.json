@@ -13,7 +13,88 @@
     "sahih_international": "[He] who created death and life to test you [as to] which of you is best in deed - and He is the Exalted in Might, the Forgiving -",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "خَلَقَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "67:2:2"
+    },
+    {
+      "word_ar": "ٱلْ مَوْتَ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَوْت",
+      "ref": "67:2:3"
+    },
+    {
+      "word_ar": "وَ ٱلْ حَيَوٰةَ",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَيَوٰة",
+      "ref": "67:2:4"
+    },
+    {
+      "word_ar": "لِ يَبْلُوَ كُمْ",
+      "transliteration": "",
+      "root": "بلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَلَوْ",
+      "ref": "67:2:5"
+    },
+    {
+      "word_ar": "أَحْسَنُ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْسَن",
+      "ref": "67:2:7"
+    },
+    {
+      "word_ar": "عَمَلًا",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمَل",
+      "ref": "67:2:8"
+    },
+    {
+      "word_ar": "ٱلْ عَزِيزُ",
+      "transliteration": "",
+      "root": "عزز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزِيز",
+      "ref": "67:2:10"
+    },
+    {
+      "word_ar": "ٱلْ غَفُورُ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفُور",
+      "ref": "67:2:11"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +120,27 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:2:1",
+    "67:2:2",
+    "67:2:3",
+    "67:2:4",
+    "67:2:5",
+    "67:2:6",
+    "67:2:7",
+    "67:2:8",
+    "67:2:9",
+    "67:2:10",
+    "67:2:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

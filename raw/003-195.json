@@ -1,0 +1,338 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:195",
+  "surah_number": 3,
+  "ayah_number": 195,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 76,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "فَٱسْتَجَابَ لَهُمْ رَبُّهُمْ أَنِّى لَآ أُضِيعُ عَمَلَ عَـٰمِلٍ مِّنكُم مِّن ذَكَرٍ أَوْ أُنثَىٰ ۖ بَعْضُكُم مِّنۢ بَعْضٍ ۖ فَٱلَّذِينَ هَاجَرُوا۟ وَأُخْرِجُوا۟ مِن دِيَـٰرِهِمْ وَأُوذُوا۟ فِى سَبِيلِى وَقَـٰتَلُوا۟ وَقُتِلُوا۟ لَأُكَفِّرَنَّ عَنْهُمْ سَيِّـَٔاتِهِمْ وَلَأُدْخِلَنَّهُمْ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ثَوَابًا مِّنْ عِندِ ٱللَّهِ ۗ وَٱللَّهُ عِندَهُۥ حُسْنُ ٱلثَّوَابِ",
+  "translations": {
+    "sahih_international": "And their Lord responded to them, \"Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds, and I will surely admit them to gardens beneath which rivers flow as reward from Allāh, and Allāh has with Him the best reward.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ ٱسْتَجَابَ",
+      "transliteration": "",
+      "root": "جوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَجَابَ",
+      "ref": "3:195:1"
+    },
+    {
+      "word_ar": "رَبُّ هُمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "3:195:3"
+    },
+    {
+      "word_ar": "أُضِيعُ",
+      "transliteration": "",
+      "root": "ضيع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَاعُ",
+      "ref": "3:195:6"
+    },
+    {
+      "word_ar": "عَمَلَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمَل",
+      "ref": "3:195:7"
+    },
+    {
+      "word_ar": "ذَكَرٌ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَر",
+      "ref": "3:195:11"
+    },
+    {
+      "word_ar": "أُنثَىٰ",
+      "transliteration": "",
+      "root": "انث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُنثَىٰ",
+      "ref": "3:195:13"
+    },
+    {
+      "word_ar": "بَعْضُ كُم",
+      "transliteration": "",
+      "root": "بعض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْض",
+      "ref": "3:195:14"
+    },
+    {
+      "word_ar": "هَاجَرُ وا@",
+      "transliteration": "",
+      "root": "هجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَاجَرَ",
+      "ref": "3:195:18"
+    },
+    {
+      "word_ar": "وَ أُخْرِجُ وا@",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "3:195:19"
+    },
+    {
+      "word_ar": "دِيَٰرِ هِمْ",
+      "transliteration": "",
+      "root": "دور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَار",
+      "ref": "3:195:21"
+    },
+    {
+      "word_ar": "وَ أُوذُ وا@",
+      "transliteration": "",
+      "root": "اذي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُوذِىَ",
+      "ref": "3:195:22"
+    },
+    {
+      "word_ar": "سَبِيلِ ى",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "3:195:24"
+    },
+    {
+      "word_ar": "وَ قَٰتَلُ وا@",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰتَلَ",
+      "ref": "3:195:25"
+    },
+    {
+      "word_ar": "لَ أُكَفِّرَ نَّ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَّرَ",
+      "ref": "3:195:27"
+    },
+    {
+      "word_ar": "سَيِّ_#َاتِ هِمْ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَيِّ_#َات",
+      "ref": "3:195:29"
+    },
+    {
+      "word_ar": "وَ لَ أُدْخِلَ نَّ هُمْ",
+      "transliteration": "",
+      "root": "دخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُدْخِلَ",
+      "ref": "3:195:30"
+    },
+    {
+      "word_ar": "جَنَّٰتٌ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "3:195:31"
+    },
+    {
+      "word_ar": "تَجْرِى",
+      "transliteration": "",
+      "root": "جري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَرَيْ",
+      "ref": "3:195:32"
+    },
+    {
+      "word_ar": "تَحْتِ هَا",
+      "transliteration": "",
+      "root": "تحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْت",
+      "ref": "3:195:34"
+    },
+    {
+      "word_ar": "ٱلْ أَنْهَٰرُ",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَر",
+      "ref": "3:195:35"
+    },
+    {
+      "word_ar": "ثَوَابًا",
+      "transliteration": "",
+      "root": "ثوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَوَاب",
+      "ref": "3:195:36"
+    },
+    {
+      "word_ar": "عِندِ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "3:195:38"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:195:39"
+    },
+    {
+      "word_ar": "حُسْنُ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حُسْن",
+      "ref": "3:195:42"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:195:1",
+    "3:195:2",
+    "3:195:3",
+    "3:195:4",
+    "3:195:5",
+    "3:195:6",
+    "3:195:7",
+    "3:195:8",
+    "3:195:9",
+    "3:195:10",
+    "3:195:11",
+    "3:195:12",
+    "3:195:13",
+    "3:195:14",
+    "3:195:15",
+    "3:195:16",
+    "3:195:17",
+    "3:195:18",
+    "3:195:19",
+    "3:195:20",
+    "3:195:21",
+    "3:195:22",
+    "3:195:23",
+    "3:195:24",
+    "3:195:25",
+    "3:195:26",
+    "3:195:27",
+    "3:195:28",
+    "3:195:29",
+    "3:195:30",
+    "3:195:31",
+    "3:195:32",
+    "3:195:33",
+    "3:195:34",
+    "3:195:35",
+    "3:195:36",
+    "3:195:37",
+    "3:195:38",
+    "3:195:39",
+    "3:195:40",
+    "3:195:41",
+    "3:195:42",
+    "3:195:43"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -13,7 +13,48 @@
     "sahih_international": "And among us are Muslims [in submission to Allāh], and among us are the unjust.<sup foot_note=197628>1</sup> And whoever has become Muslim - those have sought out the right course.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱلْ مُسْلِمُونَ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْلِم",
+      "ref": "72:14:3"
+    },
+    {
+      "word_ar": "ٱلْ قَٰسِطُونَ",
+      "transliteration": "",
+      "root": "قسط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰسِطُون",
+      "ref": "72:14:5"
+    },
+    {
+      "word_ar": "تَحَرَّ وْا@",
+      "transliteration": "",
+      "root": "حري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحَرَّ",
+      "ref": "72:14:9"
+    },
+    {
+      "word_ar": "رَشَدًا",
+      "transliteration": "",
+      "root": "رشد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَشَد",
+      "ref": "72:14:10"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,26 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:14:1",
+    "72:14:2",
+    "72:14:3",
+    "72:14:4",
+    "72:14:5",
+    "72:14:6",
+    "72:14:7",
+    "72:14:8",
+    "72:14:9",
+    "72:14:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

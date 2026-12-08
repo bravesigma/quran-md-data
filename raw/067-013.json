@@ -13,7 +13,58 @@
     "sahih_international": "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ أَسِرُّ وا@",
+      "transliteration": "",
+      "root": "سرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسَرَّ",
+      "ref": "67:13:1"
+    },
+    {
+      "word_ar": "قَوْلَ كُمْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "67:13:2"
+    },
+    {
+      "word_ar": "ٱجْهَرُ وا@",
+      "transliteration": "",
+      "root": "جهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَهَرَ",
+      "ref": "67:13:4"
+    },
+    {
+      "word_ar": "عَلِيمٍ[",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "67:13:7"
+    },
+    {
+      "word_ar": "ٱل صُّدُورِ",
+      "transliteration": "",
+      "root": "صدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدْر",
+      "ref": "67:13:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "67:13:1",
+    "67:13:2",
+    "67:13:3",
+    "67:13:4",
+    "67:13:5",
+    "67:13:6",
+    "67:13:7",
+    "67:13:8",
+    "67:13:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

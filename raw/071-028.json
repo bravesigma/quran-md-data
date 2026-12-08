@@ -13,7 +13,98 @@
     "sahih_international": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women. And do not increase the wrongdoers except in destruction.\"",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "رَّبِّ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "71:28:1"
+    },
+    {
+      "word_ar": "ٱغْفِرْ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفَرَ",
+      "ref": "71:28:2"
+    },
+    {
+      "word_ar": "وَ لِ وَٰلِدَىَّ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰلِدَي",
+      "ref": "71:28:4"
+    },
+    {
+      "word_ar": "دَخَلَ",
+      "transliteration": "",
+      "root": "دخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَخَلَ",
+      "ref": "71:28:6"
+    },
+    {
+      "word_ar": "بَيْتِ ىَ",
+      "transliteration": "",
+      "root": "بيت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْت",
+      "ref": "71:28:7"
+    },
+    {
+      "word_ar": "مُؤْمِنًا",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "71:28:8"
+    },
+    {
+      "word_ar": "تَزِدِ",
+      "transliteration": "",
+      "root": "زيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَادَ",
+      "ref": "71:28:12"
+    },
+    {
+      "word_ar": "ٱل ظَّٰلِمِينَ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "71:28:13"
+    },
+    {
+      "word_ar": "تَبَارً[ا",
+      "transliteration": "",
+      "root": "تبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَبَار",
+      "ref": "71:28:15"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +130,31 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "71:28:1",
+    "71:28:2",
+    "71:28:3",
+    "71:28:4",
+    "71:28:5",
+    "71:28:6",
+    "71:28:7",
+    "71:28:8",
+    "71:28:9",
+    "71:28:10",
+    "71:28:11",
+    "71:28:12",
+    "71:28:13",
+    "71:28:14",
+    "71:28:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

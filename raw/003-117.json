@@ -1,0 +1,208 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "3:117",
+  "surah_number": 3,
+  "ayah_number": 117,
+  "surah_name_en": "Ali 'Imran",
+  "surah_name_ar": "آل عمران",
+  "page": 65,
+  "revelation_type": "Medinan",
+  "revelation_order": 3,
+  "arabic_text": "مَثَلُ مَا يُنفِقُونَ فِى هَـٰذِهِ ٱلْحَيَوٰةِ ٱلدُّنْيَا كَمَثَلِ رِيحٍ فِيهَا صِرٌّ أَصَابَتْ حَرْثَ قَوْمٍ ظَلَمُوٓا۟ أَنفُسَهُمْ فَأَهْلَكَتْهُ ۚ وَمَا ظَلَمَهُمُ ٱللَّهُ وَلَـٰكِنْ أَنفُسَهُمْ يَظْلِمُونَ",
+  "translations": {
+    "sahih_international": "The example of what they spend in this worldly life is like that of a wind containing frost which strikes the harvest of a people who have wronged themselves [i.e., sinned] and destroys it. And Allāh has not wronged them, but they wrong themselves.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "مَثَلُ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَثَل",
+      "ref": "3:117:1"
+    },
+    {
+      "word_ar": "يُنفِقُ ونَ",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنفَقَ",
+      "ref": "3:117:3"
+    },
+    {
+      "word_ar": "ٱلْ حَيَوٰةِ",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَيَوٰة",
+      "ref": "3:117:6"
+    },
+    {
+      "word_ar": "ٱل دُّنْيَا",
+      "transliteration": "",
+      "root": "دنو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُّنْيَا",
+      "ref": "3:117:7"
+    },
+    {
+      "word_ar": "رِيحٌ",
+      "transliteration": "",
+      "root": "روح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِيح",
+      "ref": "3:117:9"
+    },
+    {
+      "word_ar": "صِرٍّ",
+      "transliteration": "",
+      "root": "صرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرّ",
+      "ref": "3:117:11"
+    },
+    {
+      "word_ar": "أَصَابَتْ",
+      "transliteration": "",
+      "root": "صوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَابَ",
+      "ref": "3:117:12"
+    },
+    {
+      "word_ar": "حَرْثَ",
+      "transliteration": "",
+      "root": "حرث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرْث",
+      "ref": "3:117:13"
+    },
+    {
+      "word_ar": "قَوْمٌ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "3:117:14"
+    },
+    {
+      "word_ar": "ظَلَمُ و^ا@",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَلَمَ",
+      "ref": "3:117:15"
+    },
+    {
+      "word_ar": "أَنفُسَ هُمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "3:117:16"
+    },
+    {
+      "word_ar": "فَ أَهْلَكَتْ هُ",
+      "transliteration": "",
+      "root": "هلك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْلَكَ",
+      "ref": "3:117:17"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "3:117:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "3:117:1",
+    "3:117:2",
+    "3:117:3",
+    "3:117:4",
+    "3:117:5",
+    "3:117:6",
+    "3:117:7",
+    "3:117:8",
+    "3:117:9",
+    "3:117:10",
+    "3:117:11",
+    "3:117:12",
+    "3:117:13",
+    "3:117:14",
+    "3:117:15",
+    "3:117:16",
+    "3:117:17",
+    "3:117:18",
+    "3:117:19",
+    "3:117:20",
+    "3:117:21",
+    "3:117:22",
+    "3:117:23"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

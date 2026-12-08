@@ -13,7 +13,48 @@
     "sahih_international": "And the heaven He raised and imposed the balance",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ ٱل سَّمَا^اَ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "55:7:1"
+    },
+    {
+      "word_ar": "رَفَعَ هَا",
+      "transliteration": "",
+      "root": "رفع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَفَعَ",
+      "ref": "55:7:2"
+    },
+    {
+      "word_ar": "وَ وَضَعَ",
+      "transliteration": "",
+      "root": "وضع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَضَعَ",
+      "ref": "55:7:3"
+    },
+    {
+      "word_ar": "ٱلْ مِيزَانَ",
+      "transliteration": "",
+      "root": "وزن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِيزَان",
+      "ref": "55:7:4"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +80,20 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:7:1",
+    "55:7:2",
+    "55:7:3",
+    "55:7:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

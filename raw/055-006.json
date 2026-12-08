@@ -13,7 +13,38 @@
     "sahih_international": "And the stars and trees prostrate.<sup foot_note=197468>1</sup>",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ ٱل نَّجْمُ",
+      "transliteration": "",
+      "root": "نجم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّجْم",
+      "ref": "55:6:1"
+    },
+    {
+      "word_ar": "وَ ٱل شَّجَرُ",
+      "transliteration": "",
+      "root": "شجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَجَر",
+      "ref": "55:6:2"
+    },
+    {
+      "word_ar": "يَسْجُدَ انِ",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَجَدَ",
+      "ref": "55:6:3"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +70,19 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:6:1",
+    "55:6:2",
+    "55:6:3"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

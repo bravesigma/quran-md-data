@@ -13,7 +13,68 @@
     "sahih_international": "In them are women limiting [their] glances,<sup foot_note=197480>1</sup> untouched<sup foot_note=197479>2</sup> before them by man or jinnī -",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "قَٰصِرَٰتُ",
+      "transliteration": "",
+      "root": "قصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰصِرَٰت",
+      "ref": "55:56:2"
+    },
+    {
+      "word_ar": "ٱل طَّرْفِ",
+      "transliteration": "",
+      "root": "طرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَرْف",
+      "ref": "55:56:3"
+    },
+    {
+      "word_ar": "يَطْمِثْ هُنَّ",
+      "transliteration": "",
+      "root": "طمث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَطْمِثْ",
+      "ref": "55:56:5"
+    },
+    {
+      "word_ar": "إِنسٍ",
+      "transliteration": "",
+      "root": "انس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِنس",
+      "ref": "55:56:6"
+    },
+    {
+      "word_ar": "قَبْلَ هُمْ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "55:56:7"
+    },
+    {
+      "word_ar": "جَا^نٍّ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^نّ",
+      "ref": "55:56:9"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,25 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:56:1",
+    "55:56:2",
+    "55:56:3",
+    "55:56:4",
+    "55:56:5",
+    "55:56:6",
+    "55:56:7",
+    "55:56:8",
+    "55:56:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

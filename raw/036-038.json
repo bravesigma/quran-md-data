@@ -13,7 +13,68 @@
     "sahih_international": "And the sun runs [on course] toward its stopping point. That is the determination of the Exalted in Might, the Knowing.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "وَ ٱل شَّمْسُ",
+      "transliteration": "",
+      "root": "شمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَمْس",
+      "ref": "36:38:1"
+    },
+    {
+      "word_ar": "تَجْرِى",
+      "transliteration": "",
+      "root": "جري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَرَيْ",
+      "ref": "36:38:2"
+    },
+    {
+      "word_ar": "لِ مُسْتَقَرٌّ",
+      "transliteration": "",
+      "root": "قرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْتَقَرّ",
+      "ref": "36:38:3"
+    },
+    {
+      "word_ar": "تَقْدِيرُ",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَقْدِير",
+      "ref": "36:38:6"
+    },
+    {
+      "word_ar": "ٱلْ عَزِيزِ",
+      "transliteration": "",
+      "root": "عزز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزِيز",
+      "ref": "36:38:7"
+    },
+    {
+      "word_ar": "ٱلْ عَلِيمِ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِيم",
+      "ref": "36:38:8"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +100,24 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "36:38:1",
+    "36:38:2",
+    "36:38:3",
+    "36:38:4",
+    "36:38:5",
+    "36:38:6",
+    "36:38:7",
+    "36:38:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

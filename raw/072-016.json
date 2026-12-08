@@ -13,7 +13,58 @@
     "sahih_international": "And [Allāh revealed] that if they had remained straight on the way, We would have given them abundant rain [i.e., provision].",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "ٱسْتَقَٰمُ وا@",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَقَٰمُ",
+      "ref": "72:16:2"
+    },
+    {
+      "word_ar": "ٱل طَّرِيقَةِ",
+      "transliteration": "",
+      "root": "طرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَرِيقَة",
+      "ref": "72:16:4"
+    },
+    {
+      "word_ar": "لَ أَسْقَيْ نَٰ هُم",
+      "transliteration": "",
+      "root": "سقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسْقَيْ",
+      "ref": "72:16:5"
+    },
+    {
+      "word_ar": "مَّا^اً",
+      "transliteration": "",
+      "root": "موه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَا^ا",
+      "ref": "72:16:6"
+    },
+    {
+      "word_ar": "غَدَقًا",
+      "transliteration": "",
+      "root": "غدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَدَق",
+      "ref": "72:16:7"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,23 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "72:16:1",
+    "72:16:2",
+    "72:16:3",
+    "72:16:4",
+    "72:16:5",
+    "72:16:6",
+    "72:16:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }

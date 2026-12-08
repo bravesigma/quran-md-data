@@ -13,7 +13,58 @@
     "sahih_international": "Reclining on green cushions and beautiful fine carpets.",
     "qarai": ""
   },
-  "roots": [],
+  "roots": [
+    {
+      "word_ar": "مُتَّكِ_#ِينَ",
+      "transliteration": "",
+      "root": "وكا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُتَّكِ_#ِين",
+      "ref": "55:76:1"
+    },
+    {
+      "word_ar": "رَفْرَفٌ",
+      "transliteration": "",
+      "root": "رفرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَفْرَف",
+      "ref": "55:76:3"
+    },
+    {
+      "word_ar": "خُضْرٌ",
+      "transliteration": "",
+      "root": "خضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خُضْر",
+      "ref": "55:76:4"
+    },
+    {
+      "word_ar": "وَ عَبْقَرِىٌّ",
+      "transliteration": "",
+      "root": "عبقر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبْقَرِىّ",
+      "ref": "55:76:5"
+    },
+    {
+      "word_ar": "حِسَانٌ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسَن",
+      "ref": "55:76:6"
+    }
+  ],
   "themes": [],
   "disputed": false,
   "dispute_types": [],
@@ -39,5 +90,22 @@
   },
   "data_flags": [
     "needs_review"
-  ]
+  ],
+  "words": [
+    "55:76:1",
+    "55:76:2",
+    "55:76:3",
+    "55:76:4",
+    "55:76:5",
+    "55:76:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
 }
