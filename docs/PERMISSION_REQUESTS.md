@@ -77,8 +77,9 @@ extraction, but since no explicit license is stated either, we are asking for yo
 to keep and redistribute this transcription within an openly licensed research dataset. We commit to
 remove it promptly on your request and to keep your attribution regardless.
 
-Fetch profile: 289 pages on 2026-11-27, 0.65 s between requests, generic research user-agent, no
-account/key bypass, no AI-derived paraphrase of your text (verbatim storage only).
+Fetch profile: 289 pages on 2026-11-27 + 35 pages (vol 8 pp.646-680, surah-36 span TOC-pinned) on
+2026-12-08, 0.65 s between requests, generic research user-agent, no account/key bypass, no
+AI-derived paraphrase of your text (verbatim storage only).
 <!-- qummi-permission-2026-11-27 -->
 
 ### ar.lib.eshia.ir (Maktabat Madrasat al-Fiqahah) — Tafsir al-Qummi, Najaf: Maktabat al-Huda 1387/1967 edition (book 12015)

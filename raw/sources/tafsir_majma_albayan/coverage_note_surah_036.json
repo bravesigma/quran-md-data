@@ -1,14 +1,21 @@
 {
-  "audit": "majma-availability-surah-036",
-  "date": "2026-12-04",
-  "question": "Can Tafsir Majma' al-Bayan (Dar al-Ma'rifah ed., ar.lib.eshia.ir book 86854) be fetched for surah 36 (Ya-Sin)?",
-  "method": "direct URL probes + volume list check, same grounding class as the fetcher (no recall)",
-  "findings": {
-    "vol_9_p3": "surah-title page for 41 (Fussilat): vol 9 opens at surah 41, so Ya-Sin (36) would fall in vol 8",
-    "vol_8_probe": "every page 1-400 under /86854/8/ returns a 91-byte stub (HTTP 302 redirect target) - volume not hosted",
-    "vol_2_3_7_probe": "vols 2, 3, 7 likewise redirect to stubs (checked /86854/{2,3,7,8}/1)",
-    "hosted_volumes": "only vols 1, 4, 5, 6, 9, 10 carry real content (consistent with SPANS evidence: 1,2 in vol 1; 5-6 in vol 4; 7-9 in vol 5; 10-19 in vol 6; 41-66 in vol 9; 67+ in vol 10)"
-  },
-  "conclusion": "Majma' al-Bayan commentary for surah 36 (and for any future surah in the vols 2-3 / 7-8 ranges: 3-4, 20-40) is NOT retrievable from the registered source. Surah 36 gets no Majma' units; its Imami coverage is Qummi only (53 anchored verses of 83). This is recorded as an honest source gap - never worked around by recall or by an unregistered edition.",
-  "future_path": "ingesting surahs 3-4 and 20-40 with Majma' coverage requires registering an additional licensed edition (e.g. the same work on another platform whose terms permit ingestion) through the Phase-0 license audit first."
+ "audit": "majma-availability-surah-036",
+ "date": "2026-12-04",
+ "question": "Can Tafsir Majma' al-Bayan (Dar al-Ma'rifah ed., ar.lib.eshia.ir book 86854) be fetched for surah 36 (Ya-Sin)?",
+ "method": "direct URL probes + volume list check, same grounding class as the fetcher (no recall)",
+ "findings": {
+  "vol_9_p3": "surah-title page for 41 (Fussilat): vol 9 opens at surah 41, so Ya-Sin (36) would fall in vol 8",
+  "vol_8_probe": "every page 1-400 under /86854/8/ returns a 91-byte stub (HTTP 302 redirect target) - volume not hosted",
+  "vol_2_3_7_probe": "vols 2, 3, 7 likewise redirect to stubs (checked /86854/{2,3,7,8}/1)",
+  "hosted_volumes": "only vols 1, 4, 5, 6, 9, 10 carry real content (consistent with SPANS evidence: 1,2 in vol 1; 5-6 in vol 4; 7-9 in vol 5; 10-19 in vol 6; 41-66 in vol 9; 67+ in vol 10)"
+ },
+ "conclusion": "Majma' al-Bayan commentary for surah 36 (and for any future surah in the vols 2-3 / 7-8 ranges: 3-4, 20-40) is NOT retrievable from the registered source. Surah 36 gets no Majma' units; its Imami coverage is Qummi only (53 anchored verses of 83). This is recorded as an honest source gap - never worked around by recall or by an unregistered edition.",
+ "future_path": "ingesting surahs 3-4 and 20-40 with Majma' coverage requires registering an additional licensed edition (e.g. the same work on another platform whose terms permit ingestion) through the Phase-0 license audit first.",
+ "resolution_2026_12_08": {
+  "status": "RESOLVED — surah-36 Majma ingested (queue item 2, session 15)",
+  "evidence": "fresh probe: vol-8 TAIL serves content again (p500 = Luqman refs 31:18-19, p680 = 36:83, p740 = Sad 38:31); pp.1-400 still stub; volume TOC served at out-of-range p860 pins BOTH span ends — \"(36) سورة يس مكية و آياتها ثلاث و ثمانون (83) 646\" and \"(37) سورة الصافات ... 681\"",
+  "span": "(8, 646, 680) — TOC-pinned both ends, SPANS[36] in fetch_majma_eshia.py",
+  "result": "83/83 verse rows: 57 bracketed-anchored + 26 merged-with-neighbor honest flags (segment_surah detection-limit flag per unit); 35 pages cached; extraction_report.json 380 pages",
+  "gates": "verify.py G1-G6 PASS; coverage refreshed; battery 36-block re-baselined; plugin s36 asserts added"
+ }
 }

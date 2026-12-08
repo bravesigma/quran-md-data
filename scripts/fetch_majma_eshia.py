@@ -293,6 +293,13 @@ SPANS = {
     # "الجن مكية و آياتها ثمان و عشرو" = 28 ayat, matching Tanzil), last
     # verse-text refs on p562-563 (72:27, 72:28), 73 head at vol10 p565
     72: [(10, 550, 564)],
+    # 36 added 2026-12-08 (queue item 2): the 2026-12-04 availability audit
+    # (coverage_note_surah_036.json) found vols 2/3/7/8 serving 91-byte stubs;
+    # the vol-8 TAIL now serves content (p500 = Luqman refs, p680 = 36:83,
+    # p740 = 38:31) and the volume TOC served at out-of-range p860 lists
+    # "(36) سورة يس مكية و آياتها ثلاث و ثمانون (83) 646" with الصافات at
+    # 681 — span (8, 646, 680), TOC-pinned both ends
+    36: [(8, 646, 680)],
 }
 
 

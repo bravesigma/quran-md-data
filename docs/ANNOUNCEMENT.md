@@ -109,9 +109,10 @@ bug to be smoothed away.
    bracketed-anchored, Nuh 28 — all 28 anchored, al-Jinn 28 — 27 anchored + 1
    honest merged flag, Fatihah 7, Mumtahanah 13, al-An'am 74-90 — 17, all
    anchored, al-Tawba 9:114 — 1, anchored); Ya-Sin's
-   30-verse Imami hole is closed (Majma' upstream is stub-redirected for
-   surahs 3-4/20-40; Al-Mizan now supplies the Imami side for all 83 ingested
-   Ya-Sin verses). The license call is jurisdiction-limited and sourced: author
+   Imami side is now carried by BOTH witnesses — Al-Mizan (all 83 ingested
+   verses) AND Majma' al-Bayan (83/83 units, 2026-12-08: the vol-8 tail of
+   eshia 86854 serves content again, TOC-pinned span 646-680, 57 anchored +
+   26 honest merged flags). The license call is jurisdiction-limited and sourced: author
    d. 15 Nov 1981; Iran reformed Art. 12 to life+50 on 22 Aug 2010 → protected
    in Iran until 2031; but Iran is not Berne/UCC/WTO and URAA does not restore
    Iranian works (U.S. Circ. 38a) → public domain in the US, the host
@@ -135,15 +136,18 @@ bug to be smoothed away.
    نسخة غير مصححة (uncorrected) — orthography noise is possible; the flag rides
    on every Al-Mizan unit and the removal pledge stands if any finding is
    challenged by a verified rights-holder claim.
-3. **Majma' al-Bayan is unavailable on the hosted source for surahs 3–4 and 20–40**
-   (eshia serves only vols 1, 4, 5, 6, 9, 10; vols 2, 3, 7, 8 redirect to stubs —
-   verified). Ya-Sin therefore has no Majma' units at all — its Imami side now
-   comes from Al-Mizan instead (see above), which is a mitigation, not a fix.
+3. **Majma' al-Bayan was unavailable on the hosted source for surahs 3–4 and 20–40 at
+   the 2026-12-04 audit** (eshia served 91-byte stubs on vols 2, 3, 7, 8 — verified).
+   RESOLVED for Ya-Sin on 2026-12-08: the vol-8 tail serves content again and the
+   surah-36 span (pp.646-680, TOC-pinned يس 646 / الصافات 681) is ingested — 83/83
+   units, 57 anchored + 26 honest merged flags. The stub band (vols 2/3/7/8 pp.1-400)
+   still persists for OTHER surah ranges — a real limit for future expansions,
+   recorded, never worked around.
 4. **154 verses have no Qummi unit** (37 with no pericope in the edition TOC, 117
    whose pericope contains no matchable verse anchor above the noise floor). The
    audit proves the gap is genuine; it is still a gap.
 5. **Upstream API holes:** Tabari has no text for 55:36, 55:51, 55:53 and 72:2 (the
-   index itself 404s). Ya-Sin has no Majma' units at all (see below).
+   index itself 404s).
 6. **The LLM supply chain is fragile.** The judge/generator endpoint hard
    rate-limited during the Ya-Sin DPO run (2026-12-04) and degraded again mid-sweep
    on 2026-12-05 (the al-Jinn judge pass left 72:28 pending for hours before the

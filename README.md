@@ -120,10 +120,13 @@ training splits).
 - Al-Mizan Arabic: INGESTED as a third Imami witness under a jurisdiction-limited
   public-domain analysis (`use_with_notice` — see the Al-Mizan bullet below; the
   English translation stays excluded). Majma' al-Bayan: INGESTED —
-  328 Imami commentary units (Dar al-Ma'rifa edition via
+  439 Imami commentary units (Dar al-Ma'rifa edition via
   ar.lib.eshia.ir, v2 `td#book-page-content` extraction; inline edition footnotes kept and
   flagged; underlying text public domain, transcription use-with-notice, permission
-  pending, removal pledged). Tafsir al-Qummi: INGESTED — 263 Imami commentary units
+  pending, removal pledged; 2026-12-08: +83 surah-36 Ya-Sin units — vol 8 pp.646-680,
+  TOC-pinned يس 646 / الصافات 681, 57 bracketed-anchored + 26 merged-with-neighbor honest
+  flags; the 2026-12-04 vol-8 stub audit superseded — the tail serves content again,
+  resolution recorded in `raw/sources/tafsir_majma_albayan/coverage_note_surah_036.json`). Tafsir al-Qummi: INGESTED — 263 Imami commentary units
   (Najaf: Maktabat al-Huda 1387 AH/1967 edition via ar.lib.eshia.ir book 12015; page
   spans derived from the edition's own pericope TOC, with a content-grounded
   opt-in span extension for al-Mulk where the TOC's next-surah start page was
@@ -154,8 +157,8 @@ training splits).
   is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
   carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
   honest gaps; Qummi units 285 -> 402.
-  Total KB: 2,598 commentary units = 1,313 Sunni (Tabari 435 +
-  Ibn Kathir 439 + Qurtubi 439) + 1,285 Imami (356 Majma' + 402 Qummi + 419 Al-Mizan
+  Total KB: 2,681 commentary units = 1,313 Sunni (Tabari 435 +
+  Ibn Kathir 439 + Qurtubi 439) + 1,368 Imami (439 Majma' + 402 Qummi + 419 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) + surah 6 al-An'am range 74-90 (17, 2026-12-07: vol 7 pp.165-267,
