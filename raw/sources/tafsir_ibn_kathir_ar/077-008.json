@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:8": {
+    "id": 5630
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( فإذا النجوم طمست )</span> أي : ذهب ضوؤها ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( وإذا النجوم انكدرت )</span> <span class=\"reference brown\">[ التكوير : 2 ]</span> وكقوله : <span class=\"arabic qpc-hafs\">( وإذا الكواكب انتثرت )</span> <span class=\"reference brown\">[ الانفطار : 2 ]</span> .</p>"
+ }
+}

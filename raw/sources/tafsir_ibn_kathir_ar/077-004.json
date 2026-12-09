@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:4": {
+    "id": 5626
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فالفارقات فرقا فالملقيات ذكرا عذرا أو نذرا )</span> يعني : الملائكة قاله ابن مسعود ، وابن عباس ، ومسروق ، ومجاهد ، وقتادة ، والربيع بن أنس ، والسدي ، والثوري . ولا خلاف هاهنا ; فإنها تنزل بأمر الله على الرسل ، تفرق بين الحق والباطل ، والهدى والغي ، والحلال والحرام ،</p>"
+ }
+}

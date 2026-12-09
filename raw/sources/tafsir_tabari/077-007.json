@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:7": {
+    "id": 5629
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: والمرسلات عرفا، إن الذي توعدون أيها الناس من الأمور لواقع، وهو كائن لا محالة، يعني بذلك يوم القيامة، وما ذكر الله أنه أعدّ لخلقه يومئذ من الثواب والعذاب.</p>"
+ }
+}

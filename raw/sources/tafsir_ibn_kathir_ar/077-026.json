@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:26": {
+    "id": 5648
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقال مجاهد يكفت الميت فلا يرى منه شيء وقال الشعبي بطنها لأمواتكم وظهرها لأحيائكم.</p>"
+ }
+}

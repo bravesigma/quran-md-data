@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:11": {
+    "id": 5633
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وإذا الرسل أقتت )</span> قال العوفي ،<span class=\"blue\"> عن ابن عباس :</span> جمعت .<span class=\"blue\"> وقال ابن زيد :</span> وهذه كقوله تعالى : <span class=\"arabic qpc-hafs\">( يوم يجمع الله الرسل )</span> <span class=\"reference brown\">[ المائدة : 109 ]</span> .<span class=\"blue\"> وقال مجاهد :</span> <span class=\"arabic qpc-hafs\">( أقتت )</span> أجلت .</p><p lang=\"ar\" class=\"ar \">وقال الثوري ، عن منصور ،<span class=\"blue\"> عن إبراهيم :</span> <span class=\"arabic qpc-hafs\">( أقتت )</span> أوعدت .<span class=\"blue\"> وكأنه يجعلها كقوله :</span> <span class=\"arabic qpc-hafs\">( وأشرقت الأرض بنور ربها ووضع الكتاب وجيء بالنبيين والشهداء وقضي بينهم بالحق وهم لا يظلمون )</span> <span class=\"reference brown\">[ الزمر : 69 ]</span> .</p>"
+ }
+}

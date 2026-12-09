@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:13": {
+    "id": 5635
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي ليوم الفصل أجلت . وروى سعيد عن قتادة قال : يفصل فيه بين الناس بأعمالهم إلى الجنة أو إلى النار . وفي الحديث : \" إذا حشر الناس يوم القيامة قاموا أربعين عاما على رؤوسهم الشمس شاخصة أبصارهم إلى السماء ينتظرون الفصل \" ."
+ }
+}

@@ -144,6 +144,14 @@ SPANS = {
     # documented false-positive class — the HEAD-line probe was used instead
     # of a ref walk for the boundary.
     76: [(20, 119, 143)],
+    # Surah 77 (Al-Mursalat — 50 ayat, matches Tanzil): head "( سورة المرسلات
+    # مكية وهي خمسون آية )" verified on vol 20 p.144 (2026-12-09, session 18 —
+    # it pins 76's end; session 19 probe walk: p.144 carries NO 77 refs (head
+    # portion + cross-refs 42:8/52:11/68:48 only), first 77 refs (77:1) p.145,
+    # 77 refs (max 77:48) run through p.157 (77-only page), p.158 = first
+    # 78:1 refs (An-Naba content begins) — span pp.144-157, NEXT_OPENER
+    # (78,1) belt-and-suspenders. diag: scripts/diag_walk_s77.py mizan 144 168.
+    77: [(20, 144, 157)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -250,6 +258,7 @@ SPANS = {
 }
 NEXT_OPENER = {
     76: (77, 1),
+    77: (78, 1),
     14: (15, 1),
     6: (7, 1),
     36: (37, 1),
@@ -262,7 +271,7 @@ NEXT_OPENER = {
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
-               6: 165, 9: 129, 19: 98, 2: 286, 76: 31}
+               6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:12": {
+    "id": 5634
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( لأي يوم أجلت ليوم الفصل وما أدراك ما يوم الفصل ويل يومئذ للمكذبين )</span> يقول تعالى : لأي يوم أجلت الرسل وأرجئ أمرها ؟ حتى تقوم الساعة ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( فلا تحسبن الله مخلف وعده رسله إن الله عزيز ذو انتقام يوم تبدل الأرض غير الأرض والسماوات وبرزوا لله الواحد القهار )</span> <span class=\"reference brown\">[ إبراهيم : 47 ، 48 ]</span> وهو يوم الفصل ، كما قال <span class=\"arabic qpc-hafs\">( ليوم الفصل )</span></p>"
+ }
+}

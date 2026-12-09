@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:15": {
+    "id": 5637
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ )</span> يقول تعالى ذكره: الوادي الذي يسيل في جهنم من صديد أهلها للمكذّبين بيوم الفصل.</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ )</span> ويل والله طويل.</p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: ألم نهلك الأمم الماضين الذين كذّبوا رسلي، وجحدوا آياتي من قوم نوح وعاد وثمود، ثم نتبعهم الآخرين بعدهم، ممن سلك سبيلهم في الكفر بي وبرسولي، كقوم إبراهيم وقوم لوط، وأصحاب مدين، فنهلكهم كما أهلكنا الأوّلين قبلهم.</p>"
+ }
+}

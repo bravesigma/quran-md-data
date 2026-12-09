@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:48": {
+    "id": 5670
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي إذا أمر هؤلاء الجهلة من الكفار أن يكونوا من المصلين مع الجماعة امتنعوا من ذلك واستكبروا عنه.</p>"
+ }
+}

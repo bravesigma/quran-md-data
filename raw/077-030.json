@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "77:30",
+  "surah_number": 77,
+  "ayah_number": 30,
+  "surah_name_en": "Al-Mursalat",
+  "surah_name_ar": "المرسلات",
+  "page": 581,
+  "revelation_type": "Meccan",
+  "revelation_order": 77,
+  "arabic_text": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّ ذِى ثَلَـٰثِ شُعَبٍ",
+  "translations": {
+    "sahih_international": "Proceed to a shadow [of smoke] having three columns.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱنطَلِقُ و^ا@",
+      "transliteration": "",
+      "root": "طلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنطَلَقَ",
+      "ref": "77:30:1"
+    },
+    {
+      "word_ar": "ظِلٌّ",
+      "transliteration": "",
+      "root": "ظلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظِلّ",
+      "ref": "77:30:3"
+    },
+    {
+      "word_ar": "ثَلَٰثِ",
+      "transliteration": "",
+      "root": "ثلث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَلَٰث",
+      "ref": "77:30:5"
+    },
+    {
+      "word_ar": "شُعَبٌ",
+      "transliteration": "",
+      "root": "شعب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شُعَب",
+      "ref": "77:30:6"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "77:30:1",
+    "77:30:2",
+    "77:30:3",
+    "77:30:4",
+    "77:30:5",
+    "77:30:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

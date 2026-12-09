@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:16": {
+    "id": 5638
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أخبر عن إهلاك الكفار من الأمم الماضين من لدن آدم إلى محمد صلى الله عليه وسلم ."
+ }
+}

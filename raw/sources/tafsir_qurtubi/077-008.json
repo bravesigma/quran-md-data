@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:8": {
+    "id": 5630
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ثم بين وقت وقوعه فقال : فإذا النجوم طمست أي ذهب ضوءها ومحي نورها كطمس الكتاب ; يقال : طمس الشيء إذا درس وطمس فهو مطموس ، والريح تطمس الآثار فتكون الريح طامسة والأثر طامسا بمعنى مطموس ."
+ }
+}

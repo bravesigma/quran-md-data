@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:38": {
+    "id": 5660
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( هَذَا يَوْمُ الْفَصْلِ جَمَعْنَاكُمْ وَالأَوَّلِينَ )</span> يقول تعالى ذكره لهؤلاء المكذّبين بالبعث يوم يبعثون: هذا يوم الفصل الذي يَفْصل الله فيه بالحقّ بين عباده <span class=\"arabic qpc-hafs green\">( جَمَعْنَاكُمْ وَالأَوَّلِينَ )</span> يقول: جمعناكم فيه لموعدكم الذي كنا نعدكم في الدنيا، الجمع فيه بينكم وبين سائر من كان قبلكم من الأمم الهالكة. فقد وفَّينا لكم بذلك .</p>"
+ }
+}

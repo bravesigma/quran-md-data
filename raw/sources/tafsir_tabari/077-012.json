@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:12": {
+    "id": 5634
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( لأيِّ يَوْمٍ أُجِّلَتْ )</span> يقول تعالى ذكره مُعَجِّبًا عباده من هول ذلك اليوم وشدّته: لأيِّ يوم أجِّلت الرسل ووقِّتت، ما أعظمه وأهوله؛<span class=\"blue\"> ثم بين ذلك:</span> وأيّ يوم هو؟<span class=\"blue\"> فقال:</span> أجلت .</p>"
+ }
+}

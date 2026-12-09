@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:41": {
+    "id": 5663
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: إن الذين اتقوا عقاب الله بأداء فرائضه في الدنيا، واجتناب معاصيه <span class=\"arabic qpc-hafs green\">( فِي ظِلالٍ )</span> ظليلة، وكِنّ كَنِين، لا يصيبهم أذى حرّ ولا قرّ، إذ كان الكافرون بالله في ظلّ ذي ثلاث شعب، لا ظليل ولا يغني من اللهب <span class=\"arabic qpc-hafs green\">( وَعُيُونٍ )</span> أنهار تجري خلال أشجار جناتهم .</p>"
+ }
+}

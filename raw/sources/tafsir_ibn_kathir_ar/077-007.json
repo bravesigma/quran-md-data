@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:7": {
+    "id": 5629
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إنما توعدون لواقع )</span> هذا هو المقسم عليه بهذه الأقسام ،<span class=\"blue\"> أي :</span> ما وعدتم به من قيام الساعة ، والنفخ في الصور ، وبعث الأجساد وجمع الأولين والآخرين في صعيد واحد ، ومجازاة كل عامل بعمله ، إن خيرا فخير وإن شرا فشر ،<span class=\"blue\"> إن هذا كله ) لواقع ) أي :</span> لكائن لا محالة .</p>"
+ }
+}

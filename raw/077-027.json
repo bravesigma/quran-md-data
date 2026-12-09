@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "77:27",
+  "surah_number": 77,
+  "ayah_number": 27,
+  "surah_name_en": "Al-Mursalat",
+  "surah_name_ar": "المرسلات",
+  "page": 581,
+  "revelation_type": "Meccan",
+  "revelation_order": 77,
+  "arabic_text": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَـٰمِخَـٰتٍ وَأَسْقَيْنَـٰكُم مَّآءً فُرَاتًا",
+  "translations": {
+    "sahih_international": "And We placed therein lofty, firmly set mountains and have given you to drink sweet water.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ جَعَلْ نَا",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "77:27:1"
+    },
+    {
+      "word_ar": "رَوَٰسِىَ",
+      "transliteration": "",
+      "root": "رسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَوَٰسِى",
+      "ref": "77:27:3"
+    },
+    {
+      "word_ar": "شَٰمِخَٰتٌ",
+      "transliteration": "",
+      "root": "شمخ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَٰمِخَٰت",
+      "ref": "77:27:4"
+    },
+    {
+      "word_ar": "وَ أَسْقَيْ نَٰ كُم",
+      "transliteration": "",
+      "root": "سقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسْقَيْ",
+      "ref": "77:27:5"
+    },
+    {
+      "word_ar": "مَّا^اً",
+      "transliteration": "",
+      "root": "موه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَا^ا",
+      "ref": "77:27:6"
+    },
+    {
+      "word_ar": "فُرَاتًا",
+      "transliteration": "",
+      "root": "فرت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فُرَات",
+      "ref": "77:27:7"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "77:27:1",
+    "77:27:2",
+    "77:27:3",
+    "77:27:4",
+    "77:27:5",
+    "77:27:6",
+    "77:27:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

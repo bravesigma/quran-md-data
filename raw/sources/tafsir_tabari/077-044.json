@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:44": {
+    "id": 5666
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّا كَذَلِكَ نَجْزِي الْمُحْسِنِينَ )</span> يقول: إنا كما جزينا هؤلاء المتقين بما وصفنا من الجزاء على طاعتهم إيانا في الدنيا، كذلك نجزي ونثيب أهل الإحسان فى طاعتهم إيانا، وعبادتهم لنا في الدنيا على إحسانهم لا نضيع في الآخرة أجرهم.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:5": {
+    "id": 5627
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يعني الملائكة قاله ابن مسعود وابن عباس ومسروق ومجاهد وقتادة والربيع بن أنس والسدي والثوري ولا خلاف ههنا فإنها تنزل بأمر الله على الرسل وتلقي إليهم وحيا.</p>"
+ }
+}

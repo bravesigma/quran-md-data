@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:13": {
+    "id": 5635
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( لِيَوْمِ الْفَصْلِ )</span> يقول: ليوم يفصل الله فيه بين خلقه القضاء، فيأخذ للمظلوم من الظالم، ويجزي المحسن بإحسانه، والمسيء بإساءته.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( لأيِّ يَوْمٍ أُجِّلَتْ لِيَوْمِ الْفَصْلِ )</span> يوم يفصل فيه بين الناس بأعمالهم إلى الجنة وإلى النار.</p>"
+ }
+}

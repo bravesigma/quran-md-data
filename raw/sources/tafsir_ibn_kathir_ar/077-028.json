@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:28": {
+    "id": 5650
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي ويل لمن تأمل هذه المخلوقات الدالة على عظمة خالقها ثم بعد هذا يستمر على تكذيبه وكفره.</p>"
+ }
+}

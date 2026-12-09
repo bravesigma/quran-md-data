@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:32": {
+    "id": 5654
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي يتطاير الشرر من لهبها كالقصر قال ابن مسعود كالحصون وقال ابن عباس ومجاهد وقتادة ومالك عن زيد بن أسلم وغيرهم يعني أصول الشجر.</p>"
+ }
+}

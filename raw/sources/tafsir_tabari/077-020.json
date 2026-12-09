@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:20": {
+    "id": 5642
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( أَلَمْ نَخْلُقْكُمْ )</span> أيها الناس <span class=\"arabic qpc-hafs green\">( مِنْ مَاءٍ مَهِينٍ )</span> يعني: من نطفة ضعيفة.</p><p lang=\"ar\" class=\"ar \">كما حدثني محمد بن سعد،<span class=\"blue\"> قال:</span> ثني أبي،<span class=\"blue\"> قال:</span> ثني عمي،<span class=\"blue\"> قال:</span> ثني أبي، عن أبيه، عن ابن عباس،<span class=\"blue\"> قوله:</span> أَلَمْ نَخْلُقْكُمْ مِنْ مَاءٍ مَهِينٍ يعنى بالمهين: الضعيف.</p>"
+ }
+}

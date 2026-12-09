@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:41": {
+    "id": 5663
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عن عباده المتقين الذين عبدوه بأداء الواجبات وترك المحرمات إنهم يوم القيامة يكونون في جنات وعيون أي بخلاف ما أولئك الأشقياء فيه من ظل اليحموم وهو الدخان الأسود المنتن.</p>"
+ }
+}

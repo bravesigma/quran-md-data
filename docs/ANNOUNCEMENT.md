@@ -169,7 +169,7 @@ bug to be smoothed away.
 
 "An AI-readable Quranic knowledge base where **every quote is provably in the
 source, every sectarian claim is stored as a position rather than a verdict, and
-every gap is documented instead of faked** — currently 15 surahs deep, designed to
+every gap is documented instead of faked** — currently 16 surahs deep, designed to
 scale the other 100 the same way."
 
 10. **First new-surah onboarding (session 16): Ali 'Imran joins the KB.** 200 verses
@@ -206,3 +206,17 @@ scale the other 100 the same way."
    retried live and remain honest upstream gaps. KB 4,186 → 4,712 (Sunni 2,534 / Imami 2,178).
    verify.py G1–G6 PASS (846 raw files); QA battery re-baselined (846/814/15) ALL PASS; plugin
    9/9 v0.7.0.
+
+   **Session 19 (2026-12-09) — Al-Mursalat (77) joins the KB, 16 surahs / 896 verses / 5,006 units.**
+   Both eshia spans were pinned by bounded probe walks BEFORE any fetch, evidence-adjacent to
+   session 18's boundary work (new reusable diagnostic scripts/diag_walk_s77.py): Majma' vol 10
+   pp.628-636 (27 anchored + 23 merged = 50/50; p.637 = the An-Naba head), Al-Mizan vol 20
+   pp.144-157 (43 anchored + 7 merged = 50/50; first 77 refs p.145, first 78:1 refs p.158).
+   Qummi's TOC lists the whole surah on a single page (vol 2 p.400; 78 opens 401): 19 anchored
+   + 30 merged recoveries = 49/50, honest gap 77:13. Sunni fill 145 fetches (Tabari 48, Ibn
+   Kathir 47, Qurtubi 50; five NEW upstream 404s — Tabari 77:16/17, Ibn Kathir 77:14/18/23 —
+   retried live twice, honest). Machine lesson documented: Al-Mizan targets come from the
+   3-digit text substrates ingest_commentary builds, so the Mizan fetch must run AFTER the
+   Sunni ingest (0/0 caught and root-caused mid-chain). KB 4,712 → 5,006 (Sunni 2,679 / Imami
+   2,327; +294 units, deltas reconcile exactly). verify.py G1–G6 PASS (896 raw files); QA
+   battery re-baselined (896/864/16) ALL PASS; plugin 9/9 v0.8.0.

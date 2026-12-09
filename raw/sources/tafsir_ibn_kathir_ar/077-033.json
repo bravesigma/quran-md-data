@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:33": {
+    "id": 5655
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( كأنه جمالة صفر )</span> أي : كالإبل السود . قاله مجاهد ، والحسن ، وقتادة ، والضحاك . واختاره ابن جرير .</p><p lang=\"ar\" class=\"ar \">وعن ابن عباس ومجاهد وسعيد بن جبير : <span class=\"arabic qpc-hafs\">( جمالة صفر )</span> يعني : حبال السفن . وعنه - أعني ابن عباس -<span class=\"blue\"> :</span> <span class=\"arabic qpc-hafs\">( جمالة صفر )</span> قطع نحاس .</p><p lang=\"ar\" class=\"ar \">وقال البخاري : حدثنا عمرو بن علي ، حدثنا يحيى ، أخبرنا سفيان ،<span class=\"blue\"> عن عبد الرحمن بن عابس قال :</span> سمعت ابن عباس : <span class=\"arabic qpc-hafs\">( إنها ترمي بشرر كالقصر )</span> قال : كنا نعمد إلى الخشبة ثلاثة أذرع وفوق ذلك ، فنرفعه للشتاء ، فنسميه القصر ، <span class=\"arabic qpc-hafs\">( كأنه جمالة صفر )</span> حبال السفن ، تجمع حتى تكون كأوساط الرجال</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:25": {
+    "id": 5647
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: منبها عباده على نعمه عليهم: <span class=\"arabic qpc-hafs green\">( أَلَمْ نَجْعَلِ )</span> أيها الناس <span class=\"arabic qpc-hafs green\">( الأَرْضَ )</span> لكم <span class=\"arabic qpc-hafs green\">( كِفَاتًا )</span> يقول: وعاء،<span class=\"blue\"> تقول:</span> هذا كفت هذا وكفيته، إذا كان وعاءه.</p><p lang=\"ar\" class=\"ar \">وإنما معنى الكلام: ألم نجعل الأرض كِفاتَ أحيائكم وأمواتكم، تكْفِت أحياءكم في المساكن والمنازل، فتضمهم فيها وتجمعهم، وأمواتَكم في بطونها في القبور، فيُدفَنون فيها.</p>"
+ }
+}

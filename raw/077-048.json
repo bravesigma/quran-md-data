@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "77:48",
+  "surah_number": 77,
+  "ayah_number": 48,
+  "surah_name_en": "Al-Mursalat",
+  "surah_name_ar": "المرسلات",
+  "page": 581,
+  "revelation_type": "Meccan",
+  "revelation_order": 77,
+  "arabic_text": "وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ",
+  "translations": {
+    "sahih_international": "And when it is said to them, \"Bow [in prayer],\" they do not bow.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قِيلَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "77:48:2"
+    },
+    {
+      "word_ar": "ٱرْكَعُ وا@",
+      "transliteration": "",
+      "root": "ركع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَرْكَعُ",
+      "ref": "77:48:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "77:48:1",
+    "77:48:2",
+    "77:48:3",
+    "77:48:4",
+    "77:48:5",
+    "77:48:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

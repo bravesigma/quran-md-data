@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:28": {
+    "id": 5650
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ )</span> يقول: ويل يومئذ للمكذّبين بهذه النعم التي أنعمتها عليكم من خلقي الكافرين بها.</p>"
+ }
+}

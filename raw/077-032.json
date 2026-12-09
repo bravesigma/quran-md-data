@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "77:32",
+  "surah_number": 77,
+  "ayah_number": 32,
+  "surah_name_en": "Al-Mursalat",
+  "surah_name_ar": "المرسلات",
+  "page": 581,
+  "revelation_type": "Meccan",
+  "revelation_order": 77,
+  "arabic_text": "إِنَّهَا تَرْمِى بِشَرَرٍ كَٱلْقَصْرِ",
+  "translations": {
+    "sahih_international": "Indeed, it throws sparks [as huge] as a fortress,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَرْمِى",
+      "transliteration": "",
+      "root": "رمي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَمَىٰ",
+      "ref": "77:32:2"
+    },
+    {
+      "word_ar": "بِ شَرَرٌ",
+      "transliteration": "",
+      "root": "شرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرَر",
+      "ref": "77:32:3"
+    },
+    {
+      "word_ar": "كَ ٱلْ قَصْرِ",
+      "transliteration": "",
+      "root": "قصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَصْر",
+      "ref": "77:32:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "77:32:1",
+    "77:32:2",
+    "77:32:3",
+    "77:32:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

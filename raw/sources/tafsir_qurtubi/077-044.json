@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:44": {
+    "id": 5666
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "إنا كذلك نجزي المحسنين أي نثيب الذين أحسنوا في تصديقهم بمحمد - صلى الله عليه وسلم - وأعمالهم في الدنيا ."
+ }
+}

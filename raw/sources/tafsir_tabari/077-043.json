@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:43": {
+    "id": 5665
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( كُلُوا وَاشْرَبُوا هَنِيئًا بِمَا كُنْتُمْ تَعْمَلُونَ )</span> يقول تعالى ذكره: يقال لهم: كلوا أيها القوم من هذه الفواكه،<span class=\"blue\"> واشربوا من هذه العيون كلما اشتهيتم هنيئا:</span> يقول: لا تكدير عليكم، ولا تنغيص فيما تأكلونه وتشربون منه، ولكنه لكم دائم، لا يزول، ومريء لا يورثكم أذى في أبدانكم.</p><p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( بِمَا كُنْتُمْ تَعْمَلُونَ )</span> يقول جلّ ثناؤه: يقال لهم: هذا جزاء بما كنتم في الدنيا تعملون من طاعة الله، وتجتهدون فيما يقرّبكم منه.</p>"
+ }
+}

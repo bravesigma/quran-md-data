@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:29": {
+    "id": 5651
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عن الكفار المكذبين بالمعاد والجزاء والجنة والنار أنهم يقال لهم يوم القيامة <span class=\"red\">\"انطلقوا إلى ما كنتم به تكذبون \"</span>.</p>"
+ }
+}

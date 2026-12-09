@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:31": {
+    "id": 5653
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( لا ظَلِيلٍ وَلا يُغْنِي مِنَ اللَّهَبِ )</span> .</p><p>وقوله: <span class=\"arabic qpc-hafs green\">( لا ظَلِيلٍ )</span> يقول: لا هو يظلهم من حرّها <span class=\"arabic qpc-hafs green\">( وَلا يُغْنِي مِنَ اللَّهَبِ )</span> ولا يُكِنُّهم من لهبها.</p>"
+ }
+}

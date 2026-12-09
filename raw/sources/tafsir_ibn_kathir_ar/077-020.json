@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:20": {
+    "id": 5642
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال ممتنا على خلقه ومحتجا على الإعادة بالبداءة : <span class=\"arabic qpc-hafs\">( ألم نخلقكم من ماء مهين )</span> ؟<span class=\"blue\"> أي :</span> ضعيف حقير بالنسبة إلى قدرة البارئ عز وجل ، كما تقدم في سورة <span class=\"red\">\" يس \"</span> في حديث بسر بن جحاش : <span class=\"red\">\" ابن آدم ، أنى تعجزني وقد خلقتك من مثل هذه؟ \"</span> .</p>"
+ }
+}

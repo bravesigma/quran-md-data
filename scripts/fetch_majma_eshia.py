@@ -292,6 +292,11 @@ SPANS = {
     # last ayah) run through p.626, p.627 carries no verse refs (divider),
     # surah 77 opens p.628. Span excludes the empty divider page.
     76: [(10, 608, 626)],
+    # 77 added 2026-12-09 (session 19): probe walk (scripts/diag_walk_s77.py
+    # majma 628 645) — 77 refs run p.628 (77:2/5/6) through p.636 (max 77:46),
+    # p.637 carries the An-Naba head (78, 'النبإ مكية و آياتها أربعون') with a
+    # 78:40 ref — span pp.628-636, exclusive of the 78-head page.
+    77: [(10, 628, 636)],
     71: [(10, 540, 549)],
     # 72 added 2026-12-05 via dense probe walk (scripts evidence in commit
     # message): 72 head at vol10 p550 (edition TOC line itself says

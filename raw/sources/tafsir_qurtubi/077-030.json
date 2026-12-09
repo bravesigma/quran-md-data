@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:30": {
+    "id": 5652
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "انطلقوا إلى ظل أي دخان ذي ثلاث شعب يعني الدخان الذي يرتفع ثم يتشعب إلى ثلاث شعب . وكذلك شأن الدخان العظيم إذا ارتفع تشعب ."
+ }
+}

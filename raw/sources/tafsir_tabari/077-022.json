@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "77:22": {
+    "id": 5644
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( إِلَى قَدَرٍ مَعْلُومٍ )</span> يقول: إلى وقت معلوم لخروجه من الرحم عند الله.</p>"
+ }
+}
