@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:28": {
+    "id": 5619
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>قوله: <span class=\"arabic qpc-hafs green\">( إِنَّ هَذِهِ تَذْكِرَةٌ )</span> يقول: إن هذه السورة تذكرة لمن تذكر واتعظ واعتبر.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p lang=\"ar\" class=\"ar \">حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر،<span class=\"blue\"> عن قتادة في قوله:</span> <span class=\"arabic qpc-hafs green\">( إِنَّ هَذِهِ تَذْكِرَةٌ )</span> قال: إن هذه السورة تذكرة.</p><p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَمَنْ شَاءَ اتَّخَذَ إِلَى رَبِّهِ سَبِيلا )</span> يقول: فمن شاء أيها الناس اتخذ إلى رضا ربه بالعمل بطاعته، والانتهاء إلى أمره ونهيه .</p>"
+ }
+}

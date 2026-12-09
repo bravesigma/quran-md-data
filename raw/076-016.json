@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:16",
+  "surah_number": 76,
+  "ayah_number": 16,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "قَوَارِيرَا۟ مِن فِضَّةٍ قَدَّرُوهَا تَقْدِيرًا",
+  "translations": {
+    "sahih_international": "Clear glasses [made] from silver of which they have determined the measure.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَوَارِيرَا@",
+      "transliteration": "",
+      "root": "قرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوَارِيرَا",
+      "ref": "76:16:1"
+    },
+    {
+      "word_ar": "فِضَّةٌ",
+      "transliteration": "",
+      "root": "فضض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فِضَّة",
+      "ref": "76:16:3"
+    },
+    {
+      "word_ar": "قَدَّرُ و هَا",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَّرَ",
+      "ref": "76:16:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:16:1",
+    "76:16:2",
+    "76:16:3",
+    "76:16:4",
+    "76:16:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

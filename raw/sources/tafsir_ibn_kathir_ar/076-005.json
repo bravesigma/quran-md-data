@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:5": {
+    "id": 5596
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ولما ذكر ما أعده لهؤلاء الأشقياء من السعير قال بعده : <span class=\"arabic qpc-hafs\">( إن الأبرار يشربون من كأس كان مزاجها كافورا )</span> وقد علم ما في الكافور من التبريد والرائحة الطيبة ، مع ما يضاف إلى ذلك من اللذاذة في الجنة .</p><p>قال الحسن : برد الكافور في طيب الزنجبيل ; ولهذا قال :</p>"
+ }
+}

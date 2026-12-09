@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:23",
+  "surah_number": 76,
+  "ayah_number": 23,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "إِنَّا نَحْنُ نَزَّلْنَا عَلَيْكَ ٱلْقُرْءَانَ تَنزِيلًا",
+  "translations": {
+    "sahih_international": "Indeed, it is We who have sent down to you, [O Muḥammad], the Qur’ān progressively.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نَزَّلْ نَا",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "76:23:3"
+    },
+    {
+      "word_ar": "ٱلْ قُرْاَانَ",
+      "transliteration": "",
+      "root": "قرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُرْاَان",
+      "ref": "76:23:5"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:23:1",
+    "76:23:2",
+    "76:23:3",
+    "76:23:4",
+    "76:23:5",
+    "76:23:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

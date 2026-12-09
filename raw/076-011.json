@@ -1,0 +1,133 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:11",
+  "surah_number": 76,
+  "ayah_number": 11,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "فَوَقَىٰهُمُ ٱللَّهُ شَرَّ ذَٰلِكَ ٱلْيَوْمِ وَلَقَّىٰهُمْ نَضْرَةً وَسُرُورًا",
+  "translations": {
+    "sahih_international": "So Allāh will protect them from the evil of that Day and give them radiance and happiness",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ وَقَىٰ هُمُ",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَقَىٰ",
+      "ref": "76:11:1"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "76:11:2"
+    },
+    {
+      "word_ar": "شَرَّ",
+      "transliteration": "",
+      "root": "شرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرّ",
+      "ref": "76:11:3"
+    },
+    {
+      "word_ar": "ٱلْ يَوْمِ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "76:11:5"
+    },
+    {
+      "word_ar": "وَ لَقَّىٰ هُمْ",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَقَّىٰ",
+      "ref": "76:11:6"
+    },
+    {
+      "word_ar": "نَضْرَةً",
+      "transliteration": "",
+      "root": "نضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَضْرَة",
+      "ref": "76:11:7"
+    },
+    {
+      "word_ar": "وَ سُرُورًا",
+      "transliteration": "",
+      "root": "سرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُرُور",
+      "ref": "76:11:8"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:11:1",
+    "76:11:2",
+    "76:11:3",
+    "76:11:4",
+    "76:11:5",
+    "76:11:6",
+    "76:11:7",
+    "76:11:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

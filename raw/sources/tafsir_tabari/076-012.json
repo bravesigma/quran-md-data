@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:12": {
+    "id": 5603
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: وأثابهم الله بما صبروا في الدنيا على طاعته، والعمل بما يرضيه عنهم جنة وحريرا.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وَجَزَاهُمْ بِمَا صَبَرُوا جَنَّةً وَحَرِيرًا )</span> يقول: وجزاهم بما صبروا على طاعة الله، وصبروا عن معصيته ومحارمه، جنة وحريرا.</p>"
+ }
+}

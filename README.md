@@ -86,7 +86,7 @@ training splits).
 | `data/commentary_units.jsonl` | tafsir commentary units (verbatim `quote_ar`, span, ayah citations, provenance) |
 | `data/xref_edges.jsonl` | cross-reference graph: lexical (IDF-weighted shared root/lemma), exegetical (mufassir-cited), parallel-phrase; `relation` from a closed set; `review_status` exposed |
 | `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
-| `training/sft.jsonl` | grounded SFT train — 783 rows, split BY SURAH: surah 1 (7), 2 (55), 3 (200, session 17), 4 (176, session 17), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28). Never split randomly. |
+| `training/sft.jsonl` | grounded SFT train — 814 rows, split BY SURAH: surah 1 (7), 2 (55), 3 (200), 4 (176), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28), 76 (31, session 18). Never split randomly. |
 | `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
 | `training/dpo.jsonl` | DPO train — 364 rows (surah 2: 55, 19: 98, 36: 77, 55: 78, 71: 28, 72: 28), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage FULL on all 364 rows: the single outage-pending row 72:28 (2026-12-05 endpoint degradation mid-sweep, 18 failed attempts incl. a trivial-prompt probe) was purged and re-judged to FULL the same day once the endpoint recovered, per the sweep protocol; earlier the 25 surah-36 backlog rows from the 2026-12-04 endpoint 429 outage were re-judged after endpoint recovery, with 5 stale `__ERROR__` batch entries purged and re-judged; the outage history stays documented in `training/dpo_generation_report.json`, never hand-filled); 6 Ya-Sin rows were dropped because no valid draft could be generated (same 429 outage, dropped with reason in the report — not synthesized); generation dates per row in `rejected_source`; see `training/dpo_generation_report.json` |
 | `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated pool (402 rows generated to date) |
@@ -156,9 +156,13 @@ training splits).
   the fetch_al_mizan_eshia merged-segment precedent applied to Qummi) — eligibility
   is bounded by the edition's own TOC (only "TOC lists a pericope" ayat), every unit
   carries the honest merged flag, and the 37 verses with NO TOC pericope at all stay
-  honest gaps; Qummi units 285 -> 402.
-  Total KB: 4,186 commentary units = 2,441 Sunni (Tabari 811 +
-  Ibn Kathir 815 + Qurtubi 815) + 1,745 Imami (439 Majma' + 402 Qummi + 420 Al-Mizan
+  honest gaps; Qummi units 285 -> 402. Session 18 (2026-12-09) extended the
+  same machinery to surahs 3 (180/200: 152 anchored + 28 merged, 20 no-TOC
+  honest gaps), 4 (169/176: 155 anchored + 14 merged, 7 honest gaps) and
+  76 (23/31: 16 anchored + 7 merged, 8 honest gaps) — Qummi 402 -> 774,
+  the first Qummi coverage of surahs 3/4 in the dataset.
+  Total KB: 4,712 commentary units = 2,534 Sunni (Tabari 842 +
+  Ibn Kathir 846 + Qurtubi 846) + 2,178 Imami (470 Majma' + 774 Qummi + 450 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) + surah 6 al-An'am range 74-90 (17, 2026-12-07: vol 7 pp.165-267,
@@ -438,6 +442,30 @@ training splits).
   semantics; 1,745 Imami units restored byte-identical). SFT rows for surahs
   3+4 re-composed from the enriched KB (Sunni excerpts now in the answers);
   flats rebuilt. verify.py G1–G6 PASS; QA battery ALL PASS; plugin 9/9 v0.6.0.
+- SURAH 76 (AL-INSAN) ONBOARDING (2026-12-09, session 18): 15th surah joins the KB —
+  the first beyond the hosted Kenz scope, carried by every work except Kenz/Ayyashi.
+  Chain: 31 verses scaffolded (api.quran.com v4; arabic_text fold-verified 31/31 against
+  the sha256-checked Tanzil uthmani, zero mismatches) -> corpus morphology re-ingested
+  (846 verse files) -> Qummi vol 2 pp.398-399 (TOC-planned; full all-surah rebuild +
+  phase4c recovery re-applied: 16 anchored + 7 merged = 23/31, honest gaps 76:4,9,10,11,
+  12,29,30,31 no TOC pericope) -> Majma' vol 10 pp.608-626, located by content probe walk
+  (75 refs end p.607; 76 refs incl. 76:31 run through p.626; p.627 divider; 77 opens
+  p.628): 23 anchored + 8 merged-with-neighbor = 31/31 -> SUNNI fill via api.quran.com
+  (Tabari 31, Ibn Kathir 31, Qurtubi 31 — 93 fetches; the four known Tabari 404s
+  55:36/51/53 + 72:2 retried LIVE 2026-12-09 and still 404, honest gaps stay) ->
+  Al-Mizan vol 20 pp.119-143, head-verified "( سورة الدهر مدنية وهي إحدى وثلاثون آية )"
+  = 31 Madani ayat (the print titles Al-Insan as ad-Dahr; al-Qiyamah head p.102,
+  Mursalat head p.144 pins the end — boundary via HEAD-line probe, NOT a ref walk,
+  the cross-quote-dense band pp.69/74 being the documented false-positive class):
+  30/31 anchored, honest gap 76:16 -> full Imami restore chain (append-with-dedup
+  semantics, all from sha-pinned substrates) -> KB 4,186 -> 4,712 (Sunni 2,534 /
+  Imami 2,178) -> coverage refreshed (846 verses, 15 surahs) -> verify.py G1-G6 PASS
+  (846 raw files) -> SFT +31 rows via the canonical composer (783 -> 814), flats
+  rebuilt 814/32/364/32 -> QA battery re-baselined (846 verses, 15 surahs, sft 814)
+  ALL PASS -> plugin s76 asserts added, 9/9, v0.7.0 -> README/ANNOUNCEMENT/PROGRESS
+  refreshed. DPO/probe deliberately untouched (documented policy — rejected-side
+  generation not re-run).
+
 - 8th work, Tafsir al-Ayyashi (2026-12-06, phase4e): Muhammad ibn Mas'ud al-Ayyashi
   al-Sulami al-Samarqandi (d. ~320 AH / ~932 CE) — the EARLIEST hadith-based
   (riwayat-class) Imami witness in the dataset, one of only two extant early Imami

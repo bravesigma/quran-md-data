@@ -1,7 +1,7 @@
 {
  "audit": "qummi-gap-genuineness",
  "method": "cache-only: TOC pages + per-surah substrates already sha-pinned at fetch time; no network",
- "gap_verses": 154,
+ "gap_verses": 444,
  "pages_missing_from_cache": 0,
  "category_no_pericope_in_toc": [
   "19:32",
@@ -32,6 +32,61 @@
   "36:61",
   "36:63",
   "36:64",
+  "3:105",
+  "3:108",
+  "3:109",
+  "3:111",
+  "3:16",
+  "3:17",
+  "3:175",
+  "3:176",
+  "3:177",
+  "3:178",
+  "3:179",
+  "3:189",
+  "3:190",
+  "3:20",
+  "3:21",
+  "3:22",
+  "3:23",
+  "3:24",
+  "3:25",
+  "3:26",
+  "3:27",
+  "3:34",
+  "3:46",
+  "3:47",
+  "3:48",
+  "3:53",
+  "3:54",
+  "3:56",
+  "3:57",
+  "3:58",
+  "3:62",
+  "3:63",
+  "3:64",
+  "3:69",
+  "3:70",
+  "3:73",
+  "3:74",
+  "3:82",
+  "3:94",
+  "3:95",
+  "4:126",
+  "4:130",
+  "4:131",
+  "4:132",
+  "4:133",
+  "4:134",
+  "4:151",
+  "4:152",
+  "4:153",
+  "4:154",
+  "4:26",
+  "4:27",
+  "4:28",
+  "4:70",
+  "4:99",
   "55:14",
   "55:15",
   "60:2",
@@ -40,129 +95,364 @@
   "60:9",
   "67:9",
   "71:16",
-  "72:5"
+  "72:5",
+  "76:10",
+  "76:11",
+  "76:12",
+  "76:29",
+  "76:30",
+  "76:31",
+  "76:4",
+  "76:9"
  ],
- "category_no_pericope_count": 37,
+ "category_no_pericope_count": 100,
  "category_pericope_cached_but_no_verse_anchor": [
-  "19:11",
-  "19:12",
-  "19:13",
-  "19:14",
-  "19:15",
-  "19:22",
-  "19:43",
-  "19:44",
-  "19:45",
-  "19:46",
-  "19:47",
-  "19:52",
-  "19:53",
-  "19:61",
-  "19:68",
-  "19:69",
-  "19:70",
-  "19:73",
-  "19:79",
-  "19:80",
-  "19:88",
-  "19:90",
-  "19:91",
-  "19:92",
-  "19:94",
-  "19:95",
-  "2:10",
-  "2:11",
-  "2:12",
-  "2:13",
-  "2:130",
-  "2:131",
-  "2:132",
-  "2:133",
-  "2:134",
-  "2:136",
-  "2:18",
-  "2:20",
-  "2:29",
-  "2:9",
-  "36:11",
-  "36:15",
-  "36:16",
-  "36:17",
-  "36:19",
-  "36:21",
-  "36:22",
-  "36:23",
-  "36:24",
-  "36:25",
-  "36:26",
-  "36:28",
-  "36:30",
-  "36:31",
-  "36:33",
-  "36:34",
-  "36:35",
-  "36:54",
-  "36:72",
-  "36:82",
-  "55:2",
-  "55:3",
-  "55:35",
-  "55:37",
-  "55:4",
-  "55:41",
-  "55:46",
-  "55:48",
-  "55:50",
-  "55:52",
-  "55:54",
-  "55:56",
-  "55:58",
-  "55:64",
-  "55:66",
-  "55:68",
-  "55:70",
-  "55:72",
-  "55:74",
-  "55:76",
-  "55:78",
-  "67:12",
-  "67:13",
-  "67:14",
-  "67:16",
-  "67:17",
-  "67:18",
-  "67:19",
-  "67:20",
-  "67:21",
-  "67:22",
-  "67:23",
-  "67:24",
-  "67:25",
-  "67:26",
-  "67:28",
-  "67:29",
-  "67:6",
-  "71:10",
-  "71:11",
-  "71:12",
-  "71:18",
-  "71:19",
-  "71:2",
-  "71:20",
-  "71:25",
-  "71:26",
-  "71:3",
-  "71:4",
-  "71:5",
-  "71:6",
-  "71:8",
-  "72:12",
-  "72:20",
-  "72:7",
-  "72:8",
-  "72:9"
+  "3:1",
+  "3:10",
+  "3:100",
+  "3:101",
+  "3:102",
+  "3:103",
+  "3:104",
+  "3:106",
+  "3:107",
+  "3:11",
+  "3:110",
+  "3:112",
+  "3:113",
+  "3:114",
+  "3:115",
+  "3:116",
+  "3:117",
+  "3:118",
+  "3:119",
+  "3:12",
+  "3:120",
+  "3:121",
+  "3:122",
+  "3:123",
+  "3:124",
+  "3:125",
+  "3:126",
+  "3:127",
+  "3:128",
+  "3:129",
+  "3:13",
+  "3:130",
+  "3:131",
+  "3:132",
+  "3:133",
+  "3:134",
+  "3:135",
+  "3:136",
+  "3:137",
+  "3:138",
+  "3:139",
+  "3:14",
+  "3:140",
+  "3:141",
+  "3:142",
+  "3:143",
+  "3:144",
+  "3:145",
+  "3:146",
+  "3:147",
+  "3:148",
+  "3:149",
+  "3:15",
+  "3:150",
+  "3:151",
+  "3:152",
+  "3:153",
+  "3:154",
+  "3:155",
+  "3:156",
+  "3:157",
+  "3:158",
+  "3:159",
+  "3:160",
+  "3:161",
+  "3:162",
+  "3:163",
+  "3:164",
+  "3:165",
+  "3:166",
+  "3:167",
+  "3:168",
+  "3:169",
+  "3:170",
+  "3:171",
+  "3:172",
+  "3:173",
+  "3:174",
+  "3:18",
+  "3:180",
+  "3:181",
+  "3:182",
+  "3:183",
+  "3:184",
+  "3:185",
+  "3:186",
+  "3:187",
+  "3:188",
+  "3:19",
+  "3:191",
+  "3:192",
+  "3:193",
+  "3:194",
+  "3:195",
+  "3:196",
+  "3:197",
+  "3:198",
+  "3:199",
+  "3:2",
+  "3:200",
+  "3:28",
+  "3:29",
+  "3:3",
+  "3:30",
+  "3:31",
+  "3:32",
+  "3:33",
+  "3:35",
+  "3:36",
+  "3:37",
+  "3:38",
+  "3:39",
+  "3:4",
+  "3:40",
+  "3:41",
+  "3:42",
+  "3:43",
+  "3:44",
+  "3:45",
+  "3:49",
+  "3:5",
+  "3:50",
+  "3:51",
+  "3:52",
+  "3:55",
+  "3:59",
+  "3:6",
+  "3:60",
+  "3:61",
+  "3:65",
+  "3:66",
+  "3:67",
+  "3:68",
+  "3:7",
+  "3:71",
+  "3:72",
+  "3:75",
+  "3:76",
+  "3:77",
+  "3:78",
+  "3:79",
+  "3:8",
+  "3:80",
+  "3:81",
+  "3:83",
+  "3:84",
+  "3:85",
+  "3:86",
+  "3:87",
+  "3:88",
+  "3:89",
+  "3:9",
+  "3:90",
+  "3:91",
+  "3:92",
+  "3:93",
+  "3:96",
+  "3:97",
+  "3:98",
+  "3:99",
+  "4:1",
+  "4:10",
+  "4:100",
+  "4:101",
+  "4:102",
+  "4:103",
+  "4:104",
+  "4:105",
+  "4:106",
+  "4:107",
+  "4:108",
+  "4:109",
+  "4:11",
+  "4:110",
+  "4:111",
+  "4:112",
+  "4:113",
+  "4:114",
+  "4:115",
+  "4:116",
+  "4:117",
+  "4:118",
+  "4:119",
+  "4:12",
+  "4:120",
+  "4:121",
+  "4:122",
+  "4:123",
+  "4:124",
+  "4:125",
+  "4:127",
+  "4:128",
+  "4:129",
+  "4:13",
+  "4:135",
+  "4:136",
+  "4:137",
+  "4:138",
+  "4:139",
+  "4:14",
+  "4:140",
+  "4:141",
+  "4:142",
+  "4:143",
+  "4:144",
+  "4:145",
+  "4:146",
+  "4:147",
+  "4:148",
+  "4:149",
+  "4:15",
+  "4:150",
+  "4:155",
+  "4:156",
+  "4:157",
+  "4:158",
+  "4:159",
+  "4:16",
+  "4:160",
+  "4:161",
+  "4:162",
+  "4:163",
+  "4:164",
+  "4:165",
+  "4:166",
+  "4:167",
+  "4:168",
+  "4:169",
+  "4:17",
+  "4:170",
+  "4:171",
+  "4:172",
+  "4:173",
+  "4:174",
+  "4:175",
+  "4:176",
+  "4:18",
+  "4:19",
+  "4:2",
+  "4:20",
+  "4:21",
+  "4:22",
+  "4:23",
+  "4:24",
+  "4:25",
+  "4:29",
+  "4:3",
+  "4:30",
+  "4:31",
+  "4:32",
+  "4:33",
+  "4:34",
+  "4:35",
+  "4:36",
+  "4:37",
+  "4:38",
+  "4:39",
+  "4:4",
+  "4:40",
+  "4:41",
+  "4:42",
+  "4:43",
+  "4:44",
+  "4:45",
+  "4:46",
+  "4:47",
+  "4:48",
+  "4:49",
+  "4:5",
+  "4:50",
+  "4:51",
+  "4:52",
+  "4:53",
+  "4:54",
+  "4:55",
+  "4:56",
+  "4:57",
+  "4:58",
+  "4:59",
+  "4:6",
+  "4:60",
+  "4:61",
+  "4:62",
+  "4:63",
+  "4:64",
+  "4:65",
+  "4:66",
+  "4:67",
+  "4:68",
+  "4:69",
+  "4:7",
+  "4:71",
+  "4:72",
+  "4:73",
+  "4:74",
+  "4:75",
+  "4:76",
+  "4:77",
+  "4:78",
+  "4:79",
+  "4:8",
+  "4:80",
+  "4:81",
+  "4:82",
+  "4:83",
+  "4:84",
+  "4:85",
+  "4:86",
+  "4:87",
+  "4:88",
+  "4:89",
+  "4:9",
+  "4:90",
+  "4:91",
+  "4:92",
+  "4:93",
+  "4:94",
+  "4:95",
+  "4:96",
+  "4:97",
+  "4:98",
+  "76:1",
+  "76:13",
+  "76:14",
+  "76:15",
+  "76:16",
+  "76:17",
+  "76:18",
+  "76:19",
+  "76:2",
+  "76:20",
+  "76:21",
+  "76:22",
+  "76:23",
+  "76:24",
+  "76:25",
+  "76:26",
+  "76:27",
+  "76:28",
+  "76:3",
+  "76:5",
+  "76:6",
+  "76:7",
+  "76:8"
  ],
- "category_no_anchor_count": 117,
+ "category_no_anchor_count": 344,
  "phrase_scan": {
   "1:2": {
    "best_run_words": 2,
@@ -180,34 +470,6 @@
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "2:9": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "2:10": {
-   "best_run_words": 2,
-   "best_run_chars": 9
-  },
-  "2:11": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "2:12": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "2:13": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "2:18": {
-   "best_run_words": 3,
-   "best_run_chars": 10
-  },
-  "2:20": {
-   "best_run_words": 1,
-   "best_run_chars": 4
-  },
   "2:21": {
    "best_run_words": 0,
    "best_run_chars": 0
@@ -220,34 +482,6 @@
    "best_run_words": 1,
    "best_run_chars": 3
   },
-  "2:29": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "2:130": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "2:131": {
-   "best_run_words": 2,
-   "best_run_chars": 6
-  },
-  "2:132": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "2:133": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "2:134": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "2:136": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
   "2:139": {
    "best_run_words": 1,
    "best_run_chars": 2
@@ -256,29 +490,1509 @@
    "best_run_words": 1,
    "best_run_chars": 3
   },
-  "19:11": {
+  "3:1": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "19:12": {
+  "3:2": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "3:3": {
+   "best_run_words": 2,
+   "best_run_chars": 8
+  },
+  "3:4": {
+   "best_run_words": 4,
+   "best_run_chars": 16
+  },
+  "3:5": {
+   "best_run_words": 2,
+   "best_run_chars": 7
+  },
+  "3:6": {
+   "best_run_words": 6,
+   "best_run_chars": 29
+  },
+  "3:7": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:8": {
+   "best_run_words": 7,
+   "best_run_chars": 32
+  },
+  "3:9": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "19:13": {
+  "3:10": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "3:11": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "3:12": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "3:13": {
+   "best_run_words": 3,
+   "best_run_chars": 10
+  },
+  "3:14": {
+   "best_run_words": 3,
+   "best_run_chars": 12
+  },
+  "3:15": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:16": {
+   "best_run_words": 1,
+   "best_run_chars": 5
+  },
+  "3:17": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "19:14": {
+  "3:18": {
+   "best_run_words": 3,
+   "best_run_chars": 12
+  },
+  "3:19": {
+   "best_run_words": 4,
+   "best_run_chars": 17
+  },
+  "3:20": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:21": {
+   "best_run_words": 2,
+   "best_run_chars": 8
+  },
+  "3:22": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "19:15": {
+  "3:23": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:24": {
+   "best_run_words": 3,
+   "best_run_chars": 15
+  },
+  "3:25": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "3:26": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:27": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "19:22": {
+  "3:28": {
+   "best_run_words": 3,
+   "best_run_chars": 16
+  },
+  "3:29": {
+   "best_run_words": 2,
+   "best_run_chars": 5
+  },
+  "3:30": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:31": {
+   "best_run_words": 4,
+   "best_run_chars": 16
+  },
+  "3:32": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:33": {
+   "best_run_words": 2,
+   "best_run_chars": 7
+  },
+  "3:34": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "3:35": {
+   "best_run_words": 3,
+   "best_run_chars": 13
+  },
+  "3:36": {
+   "best_run_words": 5,
+   "best_run_chars": 23
+  },
+  "3:37": {
    "best_run_words": 0,
    "best_run_chars": 0
+  },
+  "3:38": {
+   "best_run_words": 3,
+   "best_run_chars": 15
+  },
+  "3:39": {
+   "best_run_words": 1,
+   "best_run_chars": 6
+  },
+  "3:40": {
+   "best_run_words": 5,
+   "best_run_chars": 18
+  },
+  "3:41": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "3:42": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:43": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:44": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "3:45": {
+   "best_run_words": 2,
+   "best_run_chars": 7
+  },
+  "3:46": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:47": {
+   "best_run_words": 3,
+   "best_run_chars": 11
+  },
+  "3:48": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:49": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:50": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:51": {
+   "best_run_words": 2,
+   "best_run_chars": 7
+  },
+  "3:52": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:53": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:54": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:55": {
+   "best_run_words": 3,
+   "best_run_chars": 11
+  },
+  "3:56": {
+   "best_run_words": 2,
+   "best_run_chars": 10
+  },
+  "3:57": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:58": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:59": {
+   "best_run_words": 6,
+   "best_run_chars": 25
+  },
+  "3:60": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "3:61": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:62": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "3:63": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:64": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:65": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:66": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:67": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "3:68": {
+   "best_run_words": 3,
+   "best_run_chars": 13
+  },
+  "3:69": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:70": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:71": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:72": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:73": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:74": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:75": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:76": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:77": {
+   "best_run_words": 5,
+   "best_run_chars": 25
+  },
+  "3:78": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:79": {
+   "best_run_words": 6,
+   "best_run_chars": 25
+  },
+  "3:80": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:81": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:82": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:83": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:84": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:85": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:86": {
+   "best_run_words": 6,
+   "best_run_chars": 28
+  },
+  "3:87": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:88": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:89": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:90": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "3:91": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "3:92": {
+   "best_run_words": 7,
+   "best_run_chars": 35
+  },
+  "3:93": {
+   "best_run_words": 4,
+   "best_run_chars": 17
+  },
+  "3:94": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:95": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:96": {
+   "best_run_words": 7,
+   "best_run_chars": 30
+  },
+  "3:97": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:98": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:99": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:100": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:101": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:102": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:103": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:104": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:105": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:106": {
+   "best_run_words": 3,
+   "best_run_chars": 13
+  },
+  "3:107": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:108": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:109": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:110": {
+   "best_run_words": 5,
+   "best_run_chars": 24
+  },
+  "3:111": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:112": {
+   "best_run_words": 5,
+   "best_run_chars": 23
+  },
+  "3:113": {
+   "best_run_words": 1,
+   "best_run_chars": 5
+  },
+  "3:114": {
+   "best_run_words": 2,
+   "best_run_chars": 12
+  },
+  "3:115": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:116": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "3:117": {
+   "best_run_words": 5,
+   "best_run_chars": 20
+  },
+  "3:118": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:119": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:120": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:121": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:122": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "3:123": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:124": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:125": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:126": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:127": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:128": {
+   "best_run_words": 4,
+   "best_run_chars": 15
+  },
+  "3:129": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:130": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:131": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:132": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:133": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:134": {
+   "best_run_words": 1,
+   "best_run_chars": 5
+  },
+  "3:135": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:136": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:137": {
+   "best_run_words": 3,
+   "best_run_chars": 9
+  },
+  "3:138": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:139": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:140": {
+   "best_run_words": 7,
+   "best_run_chars": 30
+  },
+  "3:141": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:142": {
+   "best_run_words": 5,
+   "best_run_chars": 24
+  },
+  "3:143": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:144": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:145": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:146": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:147": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:148": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:149": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:150": {
+   "best_run_words": 2,
+   "best_run_chars": 7
+  },
+  "3:151": {
+   "best_run_words": 6,
+   "best_run_chars": 31
+  },
+  "3:152": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:153": {
+   "best_run_words": 2,
+   "best_run_chars": 9
+  },
+  "3:154": {
+   "best_run_words": 6,
+   "best_run_chars": 25
+  },
+  "3:155": {
+   "best_run_words": 6,
+   "best_run_chars": 29
+  },
+  "3:156": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:157": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:158": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:159": {
+   "best_run_words": 5,
+   "best_run_chars": 21
+  },
+  "3:160": {
+   "best_run_words": 5,
+   "best_run_chars": 23
+  },
+  "3:161": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:162": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:163": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "3:164": {
+   "best_run_words": 4,
+   "best_run_chars": 15
+  },
+  "3:165": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:166": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:167": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:168": {
+   "best_run_words": 2,
+   "best_run_chars": 11
+  },
+  "3:169": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:170": {
+   "best_run_words": 1,
+   "best_run_chars": 5
+  },
+  "3:171": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:172": {
+   "best_run_words": 3,
+   "best_run_chars": 18
+  },
+  "3:173": {
+   "best_run_words": 4,
+   "best_run_chars": 19
+  },
+  "3:174": {
+   "best_run_words": 3,
+   "best_run_chars": 17
+  },
+  "3:175": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "3:176": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:177": {
+   "best_run_words": 2,
+   "best_run_chars": 8
+  },
+  "3:178": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:179": {
+   "best_run_words": 6,
+   "best_run_chars": 29
+  },
+  "3:180": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:181": {
+   "best_run_words": 5,
+   "best_run_chars": 22
+  },
+  "3:182": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:183": {
+   "best_run_words": 1,
+   "best_run_chars": 5
+  },
+  "3:184": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:185": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "3:186": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:187": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:188": {
+   "best_run_words": 4,
+   "best_run_chars": 21
+  },
+  "3:189": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:190": {
+   "best_run_words": 2,
+   "best_run_chars": 5
+  },
+  "3:191": {
+   "best_run_words": 3,
+   "best_run_chars": 17
+  },
+  "3:192": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:193": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:194": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "3:195": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:196": {
+   "best_run_words": 6,
+   "best_run_chars": 28
+  },
+  "3:197": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:198": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "3:199": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "3:200": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:1": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:2": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:3": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:4": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:5": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:6": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:7": {
+   "best_run_words": 4,
+   "best_run_chars": 19
+  },
+  "4:8": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:9": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:10": {
+   "best_run_words": 3,
+   "best_run_chars": 15
+  },
+  "4:11": {
+   "best_run_words": 2,
+   "best_run_chars": 11
+  },
+  "4:12": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:13": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:14": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:15": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:16": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:17": {
+   "best_run_words": 6,
+   "best_run_chars": 33
+  },
+  "4:18": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:19": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:20": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:21": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:22": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:23": {
+   "best_run_words": 2,
+   "best_run_chars": 10
+  },
+  "4:24": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:25": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:26": {
+   "best_run_words": 2,
+   "best_run_chars": 9
+  },
+  "4:27": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:28": {
+   "best_run_words": 3,
+   "best_run_chars": 12
+  },
+  "4:29": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:30": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:31": {
+   "best_run_words": 2,
+   "best_run_chars": 10
+  },
+  "4:32": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:33": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:34": {
+   "best_run_words": 1,
+   "best_run_chars": 6
+  },
+  "4:35": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:36": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:37": {
+   "best_run_words": 2,
+   "best_run_chars": 12
+  },
+  "4:38": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:39": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:40": {
+   "best_run_words": 6,
+   "best_run_chars": 25
+  },
+  "4:41": {
+   "best_run_words": 7,
+   "best_run_chars": 29
+  },
+  "4:42": {
+   "best_run_words": 4,
+   "best_run_chars": 21
+  },
+  "4:43": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:44": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:45": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:46": {
+   "best_run_words": 6,
+   "best_run_chars": 30
+  },
+  "4:47": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:48": {
+   "best_run_words": 6,
+   "best_run_chars": 23
+  },
+  "4:49": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:50": {
+   "best_run_words": 6,
+   "best_run_chars": 30
+  },
+  "4:51": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:52": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:53": {
+   "best_run_words": 4,
+   "best_run_chars": 14
+  },
+  "4:54": {
+   "best_run_words": 3,
+   "best_run_chars": 15
+  },
+  "4:55": {
+   "best_run_words": 2,
+   "best_run_chars": 8
+  },
+  "4:56": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "4:57": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:58": {
+   "best_run_words": 5,
+   "best_run_chars": 23
+  },
+  "4:59": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:60": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:61": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:62": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "4:63": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:64": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:65": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "4:66": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:67": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:68": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:69": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:70": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "4:71": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:72": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:73": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:74": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:75": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:76": {
+   "best_run_words": 1,
+   "best_run_chars": 5
+  },
+  "4:77": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:78": {
+   "best_run_words": 3,
+   "best_run_chars": 19
+  },
+  "4:79": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:80": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "4:81": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:82": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:83": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:84": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:85": {
+   "best_run_words": 2,
+   "best_run_chars": 7
+  },
+  "4:86": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:87": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "4:88": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "4:89": {
+   "best_run_words": 6,
+   "best_run_chars": 32
+  },
+  "4:90": {
+   "best_run_words": 6,
+   "best_run_chars": 29
+  },
+  "4:91": {
+   "best_run_words": 1,
+   "best_run_chars": 6
+  },
+  "4:92": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:93": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:94": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:95": {
+   "best_run_words": 2,
+   "best_run_chars": 8
+  },
+  "4:96": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:97": {
+   "best_run_words": 2,
+   "best_run_chars": 8
+  },
+  "4:98": {
+   "best_run_words": 4,
+   "best_run_chars": 24
+  },
+  "4:99": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:100": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:101": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:102": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:103": {
+   "best_run_words": 2,
+   "best_run_chars": 10
+  },
+  "4:104": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:105": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:106": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:107": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:108": {
+   "best_run_words": 3,
+   "best_run_chars": 16
+  },
+  "4:109": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:110": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:111": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:112": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:113": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:114": {
+   "best_run_words": 5,
+   "best_run_chars": 17
+  },
+  "4:115": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:116": {
+   "best_run_words": 6,
+   "best_run_chars": 23
+  },
+  "4:117": {
+   "best_run_words": 3,
+   "best_run_chars": 11
+  },
+  "4:118": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:119": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:120": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:121": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:122": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:123": {
+   "best_run_words": 2,
+   "best_run_chars": 12
+  },
+  "4:124": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:125": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:126": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:127": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:128": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:129": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:130": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:131": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:132": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:133": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "4:134": {
+   "best_run_words": 2,
+   "best_run_chars": 6
+  },
+  "4:135": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:136": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:137": {
+   "best_run_words": 2,
+   "best_run_chars": 8
+  },
+  "4:138": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "4:139": {
+   "best_run_words": 2,
+   "best_run_chars": 12
+  },
+  "4:140": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:141": {
+   "best_run_words": 8,
+   "best_run_chars": 36
+  },
+  "4:142": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "4:143": {
+   "best_run_words": 2,
+   "best_run_chars": 11
+  },
+  "4:144": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:145": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "4:146": {
+   "best_run_words": 2,
+   "best_run_chars": 9
+  },
+  "4:147": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "4:148": {
+   "best_run_words": 4,
+   "best_run_chars": 17
+  },
+  "4:149": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "4:150": {
+   "best_run_words": 4,
+   "best_run_chars": 21
+  },
+  "4:151": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:152": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:153": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:154": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:155": {
+   "best_run_words": 2,
+   "best_run_chars": 10
+  },
+  "4:156": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:157": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:158": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "4:159": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:160": {
+   "best_run_words": 6,
+   "best_run_chars": 32
+  },
+  "4:161": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:162": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "4:163": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:164": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:165": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:166": {
+   "best_run_words": 3,
+   "best_run_chars": 13
+  },
+  "4:167": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "4:168": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "4:169": {
+   "best_run_words": 3,
+   "best_run_chars": 13
+  },
+  "4:170": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:171": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:172": {
+   "best_run_words": 7,
+   "best_run_chars": 33
+  },
+  "4:173": {
+   "best_run_words": 2,
+   "best_run_chars": 10
+  },
+  "4:174": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "4:175": {
+   "best_run_words": 2,
+   "best_run_chars": 10
+  },
+  "4:176": {
+   "best_run_words": 5,
+   "best_run_chars": 26
   },
   "19:32": {
    "best_run_words": 0,
@@ -304,39 +2018,7 @@
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "19:43": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:44": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:45": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:46": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "19:47": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "19:52": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:53": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
   "19:58": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:61": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
@@ -345,122 +2027,6 @@
    "best_run_chars": 3
   },
   "19:64": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:68": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:69": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "19:70": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "19:73": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:79": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "19:80": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:88": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:90": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:91": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "19:92": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "19:94": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "19:95": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:11": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:15": {
-   "best_run_words": 1,
-   "best_run_chars": 5
-  },
-  "36:16": {
-   "best_run_words": 1,
-   "best_run_chars": 5
-  },
-  "36:17": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:19": {
-   "best_run_words": 1,
-   "best_run_chars": 5
-  },
-  "36:21": {
-   "best_run_words": 1,
-   "best_run_chars": 6
-  },
-  "36:22": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:23": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:24": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:25": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:26": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:28": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:30": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:31": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:33": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:34": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:35": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
@@ -484,10 +2050,6 @@
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "36:54": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
   "36:57": {
    "best_run_words": 2,
    "best_run_chars": 8
@@ -508,103 +2070,11 @@
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "36:72": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "36:82": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:2": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "55:3": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "55:4": {
-   "best_run_words": 2,
-   "best_run_chars": 11
-  },
   "55:14": {
    "best_run_words": 1,
    "best_run_chars": 3
   },
   "55:15": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:35": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:37": {
-   "best_run_words": 1,
-   "best_run_chars": 4
-  },
-  "55:41": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:46": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:48": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:50": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:52": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:54": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:56": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:58": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:64": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:66": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:68": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:70": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:72": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:74": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "55:76": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "55:78": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
@@ -624,111 +2094,7 @@
    "best_run_words": 1,
    "best_run_chars": 4
   },
-  "67:6": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
   "67:9": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:12": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "67:13": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:14": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:16": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:17": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:18": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:19": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:20": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:21": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:22": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:23": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "67:24": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "67:25": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "67:26": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "67:28": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "67:29": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "71:2": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "71:3": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "71:4": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "71:5": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "71:6": {
-   "best_run_words": 1,
-   "best_run_chars": 3
-  },
-  "71:8": {
-   "best_run_words": 2,
-   "best_run_chars": 6
-  },
-  "71:10": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "71:11": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "71:12": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
@@ -736,52 +2102,136 @@
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "71:18": {
-   "best_run_words": 1,
-   "best_run_chars": 2
-  },
-  "71:19": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "71:20": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "71:25": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
-  "71:26": {
-   "best_run_words": 0,
-   "best_run_chars": 0
-  },
   "72:5": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "72:7": {
+  "76:1": {
+   "best_run_words": 3,
+   "best_run_chars": 10
+  },
+  "76:2": {
+   "best_run_words": 2,
+   "best_run_chars": 9
+  },
+  "76:3": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "76:4": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "72:8": {
+  "76:5": {
+   "best_run_words": 8,
+   "best_run_chars": 42
+  },
+  "76:6": {
+   "best_run_words": 6,
+   "best_run_chars": 32
+  },
+  "76:7": {
+   "best_run_words": 2,
+   "best_run_chars": 12
+  },
+  "76:8": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "72:9": {
+  "76:9": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "72:12": {
+  "76:10": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "76:11": {
    "best_run_words": 0,
    "best_run_chars": 0
   },
-  "72:20": {
+  "76:12": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:13": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:14": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:15": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:16": {
+   "best_run_words": 3,
+   "best_run_chars": 14
+  },
+  "76:17": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:18": {
+   "best_run_words": 1,
+   "best_run_chars": 4
+  },
+  "76:19": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:20": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:21": {
+   "best_run_words": 1,
+   "best_run_chars": 5
+  },
+  "76:22": {
    "best_run_words": 1,
    "best_run_chars": 2
+  },
+  "76:23": {
+   "best_run_words": 4,
+   "best_run_chars": 18
+  },
+  "76:24": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:25": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:26": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:27": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "76:28": {
+   "best_run_words": 1,
+   "best_run_chars": 3
+  },
+  "76:29": {
+   "best_run_words": 1,
+   "best_run_chars": 2
+  },
+  "76:30": {
+   "best_run_words": 0,
+   "best_run_chars": 0
+  },
+  "76:31": {
+   "best_run_words": 0,
+   "best_run_chars": 0
   }
  },
- "phrase_scan_max_run_chars": 11,
- "phrase_scan_max_run_words": 3,
- "conclusion": "gap is genuine: every pericope page cached; 37 verses have no pericope in the edition TOC; 117 verses' pericopes contain no >=3-word/>=12-char folded run of the verse text (max observed run 3 words / 11 chars = noise); a looser matcher would fabricate anchors and is therefore forbidden"
+ "phrase_scan_max_run_chars": 42,
+ "phrase_scan_max_run_words": 8,
+ "conclusion": "gap is genuine: every pericope page cached; 100 verses have no pericope in the edition TOC; 344 verses' pericopes contain no >=3-word/>=12-char folded run of the verse text (max observed run 8 words / 42 chars = noise); a looser matcher would fabricate anchors and is therefore forbidden"
 }

@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:15",
+  "surah_number": 76,
+  "ayah_number": 15,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "وَيُطَافُ عَلَيْهِم بِـَٔانِيَةٍ مِّن فِضَّةٍ وَأَكْوَابٍ كَانَتْ قَوَارِيرَا۠",
+  "translations": {
+    "sahih_international": "And there will be circulated among them vessels of silver and cups having been [created] clear [as glass],",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ يُطَافُ",
+      "transliteration": "",
+      "root": "طوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَافَ",
+      "ref": "76:15:1"
+    },
+    {
+      "word_ar": "بِ _#َانِيَةٌ",
+      "transliteration": "",
+      "root": "اني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَانِيَة",
+      "ref": "76:15:3"
+    },
+    {
+      "word_ar": "فِضَّةٌ",
+      "transliteration": "",
+      "root": "فضض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فِضَّة",
+      "ref": "76:15:5"
+    },
+    {
+      "word_ar": "وَ أَكْوَابٌ",
+      "transliteration": "",
+      "root": "كوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْوَاب",
+      "ref": "76:15:6"
+    },
+    {
+      "word_ar": "كَانَتْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "76:15:7"
+    },
+    {
+      "word_ar": "قَوَارِيرَا\"",
+      "transliteration": "",
+      "root": "قرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوَارِيرَا",
+      "ref": "76:15:8"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:15:1",
+    "76:15:2",
+    "76:15:3",
+    "76:15:4",
+    "76:15:5",
+    "76:15:6",
+    "76:15:7",
+    "76:15:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

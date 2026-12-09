@@ -287,6 +287,11 @@ SPANS = {
     55: [(9, 296, 320)],
     60: [(9, 405, 419)],
     67: [(10, 486, 491)],
+    # 76 added 2026-12-09 (session 18): located by content probe walk in vol 10 —
+    # 75 refs end p.607, first 76-carrying page p.608, 76 refs (incl. 76:31, the
+    # last ayah) run through p.626, p.627 carries no verse refs (divider),
+    # surah 77 opens p.628. Span excludes the empty divider page.
+    76: [(10, 608, 626)],
     71: [(10, 540, 549)],
     # 72 added 2026-12-05 via dense probe walk (scripts evidence in commit
     # message): 72 head at vol10 p550 (edition TOC line itself says

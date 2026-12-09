@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:27": {
+    "id": 5618
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : منكرا على الكفار ومن أشبههم في حب الدنيا والإقبال عليها والانصباب إليها ،<span class=\"blue\"> وترك الدار الآخرة وراء ظهورهم :</span> <span class=\"arabic qpc-hafs\">( إن هؤلاء يحبون العاجلة ويذرون وراءهم يوما ثقيلا )</span> يعني : يوم القيامة .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:26": {
+    "id": 5617
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ومن الليل فاسجد له وسبحه ليلا طويلا )</span> كقوله : <span class=\"arabic qpc-hafs\">( ومن الليل فتهجد به نافلة لك عسى أن يبعثك ربك مقاما محمودا )</span> <span class=\"reference brown\">[ الإسراء : 79 ]</span> وكقوله : <span class=\"arabic qpc-hafs\">( يا أيها المزمل قم الليل إلا قليلا نصفه أو انقص منه قليلا أو زد عليه ورتل القرآن ترتيلا )</span> <span class=\"reference brown\">[ المزمل : 1 - 4 ]</span> .</p>"
+ }
+}

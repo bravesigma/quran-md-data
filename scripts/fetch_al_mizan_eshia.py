@@ -134,6 +134,16 @@ SPANS = {
     # -> 20/58 (72,18 tail region) -> 20/59 (Muzzammil head, no matchable
     # quotes on the whole page) -> 20/60 (73,1).
     72: [(20, 37, 59)],
+    # Surah 76 (Al-Insan — the print titles it "سورة الدهر" / ad-Dahr, "مدنية
+    # وهي إحدى وثلاثون آية" = 31 ayat, matches Tanzil): head "( سورة الدهر
+    # مدنية وهي إحدى وثلاثون آية )" verified on vol 20 p.119 (2026-12-09,
+    # session 18); the preceding al-Qiyamah (75) head "(سورة القيامة مكية وهي
+    # أربعون آية)" sits at p.102; the next surah head "( سورة المرسلات مكية
+    # وهي خمسون آية )" at p.144 pins the end — span pp.119-143, no cuts.
+    # Cross-quote-dense band (76:26/22 refs inside Qiyamah pages 69/74) is the
+    # documented false-positive class — the HEAD-line probe was used instead
+    # of a ref walk for the boundary.
+    76: [(20, 119, 143)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -239,6 +249,7 @@ SPANS = {
     2: [(1, 43, 314)],
 }
 NEXT_OPENER = {
+    76: (77, 1),
     14: (15, 1),
     6: (7, 1),
     36: (37, 1),
@@ -251,7 +262,7 @@ NEXT_OPENER = {
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
-               6: 165, 9: 129, 19: 98, 2: 286}
+               6: 165, 9: 129, 19: 98, 2: 286, 76: 31}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page

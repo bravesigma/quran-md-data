@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:22",
+  "surah_number": 76,
+  "ayah_number": 22,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "إِنَّ هَـٰذَا كَانَ لَكُمْ جَزَآءً وَكَانَ سَعْيُكُم مَّشْكُورًا",
+  "translations": {
+    "sahih_international": "[And it will be said], \"Indeed, this is for you a reward, and your effort has been appreciated.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "76:22:3"
+    },
+    {
+      "word_ar": "جَزَا^اً",
+      "transliteration": "",
+      "root": "جزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَزَا^ا",
+      "ref": "76:22:5"
+    },
+    {
+      "word_ar": "سَعْيُ كُم",
+      "transliteration": "",
+      "root": "سعي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعْي",
+      "ref": "76:22:7"
+    },
+    {
+      "word_ar": "مَّشْكُورًا",
+      "transliteration": "",
+      "root": "شكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّشْكُور",
+      "ref": "76:22:8"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:22:1",
+    "76:22:2",
+    "76:22:3",
+    "76:22:4",
+    "76:22:5",
+    "76:22:6",
+    "76:22:7",
+    "76:22:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

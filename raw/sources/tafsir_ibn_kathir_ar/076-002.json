@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:2": {
+    "id": 5593
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم بين ذلك فقال : <span class=\"arabic qpc-hafs\">( إنا خلقنا الإنسان من نطفة أمشاج )</span> أي : أخلاط .<span class=\"blue\"> والمشج والمشيج :</span> الشيء الخليط ، بعضه في بعض .</p><p lang=\"ar\" class=\"ar \">قال ابن عباس في قوله : <span class=\"arabic qpc-hafs\">( من نطفة أمشاج )</span> يعني : ماء الرجل وماء المرأة إذا اجتمعا واختلطا ، ثم ينتقل بعد من طور إلى طور ، وحال إلى حال ، ولون إلى لون . وهكذا قال عكرمة ، ومجاهد ، والحسن ،<span class=\"blue\"> والربيع بن أنس :</span> الأمشاج : هو اختلاط ماء الرجل بماء المرأة .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( نبتليه )</span> أي : نختبره ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( ليبلوكم أيكم أحسن عملا )</span> <span class=\"reference brown\">[ الملك : 2 ]</span> . <span class=\"arabic qpc-hafs\">( فجعلناه سميعا بصيرا )</span> أي : جعلنا له سمعا وبصرا يتمكن بهما من الطاعة والمعصية .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:24": {
+    "id": 5615
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فاصبر لحكم ربك )</span> أي : كما أكرمتك بما أنزلت عليك ، فاصبر على قضائه وقدره ، واعلم أنه سيدبرك بحسن تدبيره ، <span class=\"arabic qpc-hafs\">( ولا تطع منهم آثما أو كفورا )</span> أي : لا تطع الكافرين والمنافقين إن أرادوا صدك عما أنزل إليك بل بلغ ما أنزل إليك من ربك ، وتوكل على الله ; فإن الله يعصمك من الناس ، فالآثم هو الفاجر في أفعاله ، والكفور هو الكافر بقلبه .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:4": {
+    "id": 5595
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّا أَعْتَدْنَا لِلْكَافِرِينَ سَلاسِلَ )</span> يقول تعالى ذكره: إنا أعتدنا لمن كفر نعمتنا وخالف أمرنا سلاسل يُسْتَوْثَق بها منهم شدّا في الجحيم <span class=\"arabic qpc-hafs green\">( وأغْلالا )</span> يقول: وتشدّ بالأغلال فيها أيديهم إلى أعناقهم.</p><p>وقوله: <span class=\"arabic qpc-hafs green\">( وَسَعِيرًا )</span> يقول: ونارا تُسْعر عليهم فتتوقد.</p>"
+ }
+}

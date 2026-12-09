@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:15": {
+    "id": 5606
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ويطاف عليهم بآنية من فضة وأكواب )</span> أي : يطوف عليهم الخدم بأواني الطعام ، وهي من فضة ، وأكواب الشراب وهي الكيزان التي لا عرى لها ولا خراطيم .</p><p>وقوله : <span class=\"arabic qpc-hafs\">( قوارير )</span></p>"
+ }
+}

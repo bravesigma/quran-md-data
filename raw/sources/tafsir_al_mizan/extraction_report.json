@@ -3698,6 +3698,260 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الجن مكية",
    "end_cut_at": "(سورة المزمل"
+  },
+  "76": {
+   "verses": [
+    {
+     "ref": "76:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 8,
+     "segment_chars": 385,
+     "sha256": "4b606400ca197af666c0cfb5dabba0dadfd161aa6baf1a3191842dde1009f6d0"
+    },
+    {
+     "ref": "76:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 6,
+     "segment_chars": 952,
+     "sha256": "2c2b021873a4eba5246fd653508880239c5c9829baf17fdd1918fccba7195a73"
+    },
+    {
+     "ref": "76:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 6,
+     "segment_chars": 4364,
+     "sha256": "703bfb8c2ed72ea00696fb62ac6f7b9ab885234eeb035001d0760d17e2be5e17"
+    },
+    {
+     "ref": "76:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 468,
+     "sha256": "fed1aa785ea41f94204da0298b1450995dd4f53c60ce86dc1cb64d21962bb33c"
+    },
+    {
+     "ref": "76:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1225,
+     "sha256": "3a2350cc63ea5a5d1d1f36e5216264a668000b066d85d1a61946acb6f49756d8"
+    },
+    {
+     "ref": "76:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 1413,
+     "sha256": "47157dea2488fdf7147d2314cc4fe44d50c31e38c637bf4bbb61fc8734a0597c"
+    },
+    {
+     "ref": "76:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 6,
+     "segment_chars": 533,
+     "sha256": "9f70105f2bb442bc74a2525b130ec07e88e515b1f86ae9ffe8dc1b13202e6735"
+    },
+    {
+     "ref": "76:8",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 377,
+     "sha256": "6426fadfa96e36ab31c8cdc4ea9ca84ab824233c48bd2b3a3c6143db30ce012f"
+    },
+    {
+     "ref": "76:9",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 9,
+     "segment_chars": 717,
+     "sha256": "e122912482d4721c4170d037e70aa471e05925bfae2eb113b8901b1cc18815fd"
+    },
+    {
+     "ref": "76:10",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1102,
+     "sha256": "8a313b16d074cb5685dfdabea8b4ad5fde8870bfabced8697a3ab1f1a741524a"
+    },
+    {
+     "ref": "76:11",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 365,
+     "sha256": "89e01c99895cc4cca06d3f6caf0da083f292dba3680c291a98ac9d434b325c00"
+    },
+    {
+     "ref": "76:12",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 375,
+     "sha256": "1e527a05f503c0dfcb736f0c3f6b036c470f71a73c0dad83f281041b5044b87a"
+    },
+    {
+     "ref": "76:13",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 270,
+     "sha256": "35ef4f0c05842dfbceadf56b5f1de0f16b6c36bd50f093f05ced3ed32927ab81"
+    },
+    {
+     "ref": "76:14",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 255,
+     "sha256": "f32a4166308b4ea38440b2a1f45cd5cff452f40e48d717acfffd8e519794bb76"
+    },
+    {
+     "ref": "76:15",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 255,
+     "sha256": "d42ddb903acba1678ea17f3e5202b38a54c142bf9eb7fa7ed9ef1b4a14d31d2c"
+    },
+    {
+     "ref": "76:16",
+     "anchored": false,
+     "skipped": true,
+     "flag": "ayah run located but full ayah text not printable contiguously in-span (print splits it with apparatus); unit not produced (honest work gap)",
+     "anchor_candidates": 0,
+     "segment_chars": 0,
+     "sha256": null
+    },
+    {
+     "ref": "76:17",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 158,
+     "sha256": "421fdf873fadb46c602bc6a0d02acac1882f52d95fd65f7e18cc99aeb4bd1592"
+    },
+    {
+     "ref": "76:18",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 161,
+     "sha256": "89d62fe1002282abc297eaef97af5754c8e514981122ee18713fb375df16aea3"
+    },
+    {
+     "ref": "76:19",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 348,
+     "sha256": "98a4528378f80900f90364c01ca016be7fa5344a6d9985fa96480295656dc499"
+    },
+    {
+     "ref": "76:20",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 459,
+     "sha256": "ccc700787272caef5d23b4c3cde39a95818a71c4259c51154107cb624a37633e"
+    },
+    {
+     "ref": "76:21",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 1100,
+     "sha256": "f27db99912e786fd202f49cf49977509706bdf1ee64a8d00a3b87d63b542b6e2"
+    },
+    {
+     "ref": "76:22",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 8680,
+     "sha256": "7d2136d1a672e2f87e0f2834fb8cded722f33d20e779ef84726e0ff7b878131a"
+    },
+    {
+     "ref": "76:23",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 737,
+     "sha256": "0152b8d2854a042f3f3bde695cf2667f43642944bce4469b6b2555bb4f6c062c"
+    },
+    {
+     "ref": "76:24",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 921,
+     "sha256": "a0fb8cf66d393dfc1fb791065957bf695c83fba2bd08032b38653775d091f97f"
+    },
+    {
+     "ref": "76:25",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 127,
+     "sha256": "629fdec0c1ac3a3573d066085fefa5ce6c734c74503c43deb9e100c1d43337e3"
+    },
+    {
+     "ref": "76:26",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 971,
+     "sha256": "fa1f163e3639a9e6f1abe4d648b78f6a00e6fbfdd2155d9dc3fc54467b9b1195"
+    },
+    {
+     "ref": "76:27",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 672,
+     "sha256": "a58e4171305286722ade311ff022e98265c46fcf84f57f2b6a24eb9d6369dd06"
+    },
+    {
+     "ref": "76:28",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 834,
+     "sha256": "978bff467adb2375ef1fc2e5092130c4b961433707bd5a3c25f4d48e6e95d9b7"
+    },
+    {
+     "ref": "76:29",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 4889,
+     "sha256": "bbdc8a6ad97b554fbb358a2c9e724b8ab3e359d66b50099a8d41be94ca5d617c"
+    },
+    {
+     "ref": "76:30",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 84,
+     "sha256": "219c3d729b6f4646dc5294b58d0f7fbb932553814ab620a41ae49c78f228a45e"
+    },
+    {
+     "ref": "76:31",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1191,
+     "sha256": "7a5a2b911f1c82b9c1af94147b195253d640d13afc75005bec323d783abf2e68"
+    }
+   ],
+   "next_surah_cut": null
   }
  },
  "pages": {
@@ -8304,6 +8558,106 @@
   "20:59": {
    "sha256": "243c79b7a0c63f3aadb529504b4afefb3f3a1dbd62647567a5d92eb72844f946",
    "bytes": 38581
+  },
+  "20:119": {
+   "sha256": "f3ea957f4f9567bd40d5f5849a884e1de7c78a1a983e53bb683ef9bd2ba41068",
+   "bytes": 38484
+  },
+  "20:120": {
+   "sha256": "f7bbfc445c600b26e39ddf776a3c370a568d33a99aab46f0c62c8a5fda4e11c0",
+   "bytes": 38883
+  },
+  "20:121": {
+   "sha256": "01e163f42ce4e01b875bbcc3c6b287111c0ca2fd2229549477d589e4ed3845d7",
+   "bytes": 39207
+  },
+  "20:122": {
+   "sha256": "58c8927f5e5875e0cfe97507c1fe779ca7ee37bab75e7ea7174b0b962dbb3fb9",
+   "bytes": 39078
+  },
+  "20:123": {
+   "sha256": "508e7db0acca22efd3f3000fe29bba08604988744db5fe1b332638dfb1c074d5",
+   "bytes": 39401
+  },
+  "20:124": {
+   "sha256": "df02f26314a820e087e0ce89b4a9803991a8fdfa5771d375c75adf111f34468b",
+   "bytes": 39143
+  },
+  "20:125": {
+   "sha256": "77b7c3165d95ec21bcc93dca208790f9da359b8aabef430a120d0c521ff40efe",
+   "bytes": 39295
+  },
+  "20:126": {
+   "sha256": "712c502cdc6e79a70c833ff022fc5619eea9cf7125480837f263e6de181f27c3",
+   "bytes": 39031
+  },
+  "20:127": {
+   "sha256": "7cf0a260f845251b03c2f6cbf06b4bb6b9bb3fc6e4305815304931bea6947f8e",
+   "bytes": 39248
+  },
+  "20:128": {
+   "sha256": "4e27762731f8f1a3781b06b6d476faf5877277d07618c496df13f3fb79628321",
+   "bytes": 39125
+  },
+  "20:129": {
+   "sha256": "95b18d6f13a303353f36ec018102645e4f44cf21e08f6a0931061dd361c3bec4",
+   "bytes": 39264
+  },
+  "20:130": {
+   "sha256": "874c69a6b20be2f15ad674d98857ea24029ddf0af811f874ea27a8a9bf389f1d",
+   "bytes": 39514
+  },
+  "20:131": {
+   "sha256": "69e67146741145cb473ea69eb74c64ebebd6ac40af6138a7e392b509f93d0867",
+   "bytes": 38699
+  },
+  "20:132": {
+   "sha256": "69778000608bef553c0d51d505126fd93824c7dc15a329cbc4203469e2d1804f",
+   "bytes": 39043
+  },
+  "20:133": {
+   "sha256": "8d01fd97575a0679a607c683832110a019b87b3e609a120e7fd7b11b6dae66da",
+   "bytes": 39038
+  },
+  "20:134": {
+   "sha256": "df3c269b140be67c76dda77888411239541b75043b92f67caa235bdd1491f476",
+   "bytes": 39668
+  },
+  "20:135": {
+   "sha256": "15140599a89321941fbecbd44f857c5dc7dbdfac07d22b2f7cecf591be9acef5",
+   "bytes": 39115
+  },
+  "20:136": {
+   "sha256": "e8af1103f3920a848270a21d27cb82d4942bfe6af1dd46a591daacfae584666e",
+   "bytes": 39246
+  },
+  "20:137": {
+   "sha256": "1ea3490652b52eaf32be037208de758621793199391e46699b6b01d15fe9c729",
+   "bytes": 39441
+  },
+  "20:138": {
+   "sha256": "6763ee305664b7ac9281619d36685d5f3e5f77b38140f988c969e1fc535cbe1d",
+   "bytes": 39092
+  },
+  "20:139": {
+   "sha256": "8ae3b20400781b88219a8d7b32db18be1fb8d135d4d2447769b38230c3a637f3",
+   "bytes": 39104
+  },
+  "20:140": {
+   "sha256": "e771042da4ab343515b90a462bcebd0c973690abc1165270de623742d587485a",
+   "bytes": 38811
+  },
+  "20:141": {
+   "sha256": "0784d820d8d868ba49d4a019bddc890be19539c2fd810b4209657bae233acccf",
+   "bytes": 39172
+  },
+  "20:142": {
+   "sha256": "9985a9cf967433ca42e5c664c1cf6988d3e6c1f2c34d57a0b4c3f1809026da87",
+   "bytes": 39064
+  },
+  "20:143": {
+   "sha256": "bc2a084415603eec8a84a4ac56832b567ec65deebfffa66576769b18d358e015",
+   "bytes": 39147
   }
  }
 }

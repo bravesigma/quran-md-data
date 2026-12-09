@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:28": {
+    "id": 5619
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( نحن خلقناهم وشددنا أسرهم )</span> قال ابن عباس ومجاهد ،<span class=\"blue\"> وغير واحد :</span> يعني خلقهم . <span class=\"arabic qpc-hafs\">( وإذا شئنا بدلنا أمثالهم تبديلا )</span> أي : وإذا شئنا بعثناهم يوم القيامة ، وبدلناهم فأعدناهم خلقا جديدا . وهذا استدلال بالبداءة على الرجعة .</p><p lang=\"ar\" class=\"ar \">وقال ابن زيد وابن جرير : <span class=\"arabic qpc-hafs\">( وإذا شئنا بدلنا أمثالهم تبديلا )</span> <span class=\"reference brown\">[ أي ]</span> : وإذا شئنا أتينا بقوم آخرين غيرهم ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( إن يشأ يذهبكم أيها الناس ويأت بآخرين وكان الله على ذلك قديرا )</span> <span class=\"reference brown\">[ النساء : 133 ]</span> وكقوله : <span class=\"arabic qpc-hafs\">( إن يشأ يذهبكم ويأت بخلق جديد وما ذلك على الله بعزيز )</span> <span class=\"reference brown\">[ إبراهيم : 19 ، 20 ، وفاطر 16 ، 17 ]</span> .</p>"
+ }
+}

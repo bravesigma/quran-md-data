@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:13": {
+    "id": 5604
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عن أهل الجنة وما هم فيه من النعيم المقيم ، وما أسبغ عليهم من الفضل العميم ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( متكئين فيها على الأرائك )</span> وقد تقدم الكلام على ذلك في سورة <span class=\"red\">\" الصافات \"</span> ،<span class=\"blue\"> وذكر الخلاف في الاتكاء :</span> هل هو الاضطجاع ، أو التمرفق ، أو التربع أو التمكن في الجلوس ؟ وأن الأرائك هي السرر تحت الحجال .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( لا يرون فيها شمسا ولا زمهريرا )</span> أي : ليس عندهم حر مزعج ، ولا برد مؤلم ، بل هي مزاج واحد دائم سرمدي ، <span class=\"arabic qpc-hafs\">( لا يبغون عنها حولا )</span> <span class=\"reference brown\">[ الكهف : 108 ]</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:23": {
+    "id": 5614
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يمتن الله على رسوله صلى الله عليه وسلم بما أنزله عليه من القرآن العظيم تنزيلا.</p>"
+ }
+}

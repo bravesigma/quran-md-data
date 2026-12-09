@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:31": {
+    "id": 5622
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( يدخل من يشاء في رحمته والظالمين أعد لهم عذابا أليما )</span> أي : يهدي من يشاء ويضل من يشاء ، ومن يهده فلا مضل له ، ومن يضلل فلا هادي له .</p><p>[ آخر سورة <span class=\"red\">\" الإنسان \"</span> ] <span class=\"reference brown\">[ والله أعلم ]</span></p>"
+ }
+}

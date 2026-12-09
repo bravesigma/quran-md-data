@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:8",
+  "surah_number": 76,
+  "ayah_number": 8,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا",
+  "translations": {
+    "sahih_international": "And they give food in spite of love for it<sup foot_note=197667>1</sup> to the needy, the orphan, and the captive,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ يُطْعِمُ ونَ",
+      "transliteration": "",
+      "root": "طعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَطْعَمَ",
+      "ref": "76:8:1"
+    },
+    {
+      "word_ar": "حُبِّ هِ.",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حُبّ",
+      "ref": "76:8:4"
+    },
+    {
+      "word_ar": "مِسْكِينًا",
+      "transliteration": "",
+      "root": "سكن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِسْكِين",
+      "ref": "76:8:5"
+    },
+    {
+      "word_ar": "وَ يَتِيمًا",
+      "transliteration": "",
+      "root": "يتم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَتِيم",
+      "ref": "76:8:6"
+    },
+    {
+      "word_ar": "وَ أَسِيرًا",
+      "transliteration": "",
+      "root": "اسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسِير",
+      "ref": "76:8:7"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:8:1",
+    "76:8:2",
+    "76:8:3",
+    "76:8:4",
+    "76:8:5",
+    "76:8:6",
+    "76:8:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

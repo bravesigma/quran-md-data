@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:19",
+  "surah_number": 76,
+  "ayah_number": 19,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "۞ وَيَطُوفُ عَلَيْهِمْ وِلْدَٰنٌ مُّخَلَّدُونَ إِذَا رَأَيْتَهُمْ حَسِبْتَهُمْ لُؤْلُؤًا مَّنثُورًا",
+  "translations": {
+    "sahih_international": "There will circulate among them young boys made eternal. When you see them, you would think them [as beautiful as] scattered pearls.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ يَطُوفُ",
+      "transliteration": "",
+      "root": "طوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَافَ",
+      "ref": "76:19:1"
+    },
+    {
+      "word_ar": "وِلْدَٰنٍ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِيد",
+      "ref": "76:19:3"
+    },
+    {
+      "word_ar": "مُّخَلَّدُونَ",
+      "transliteration": "",
+      "root": "خلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّخَلَّدُون",
+      "ref": "76:19:4"
+    },
+    {
+      "word_ar": "رَأَيْ تَ هُمْ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "76:19:6"
+    },
+    {
+      "word_ar": "حَسِبْ تَ هُمْ",
+      "transliteration": "",
+      "root": "حسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسِبَ",
+      "ref": "76:19:7"
+    },
+    {
+      "word_ar": "لُؤْلُؤًا",
+      "transliteration": "",
+      "root": "لالا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لُؤْلُؤ",
+      "ref": "76:19:8"
+    },
+    {
+      "word_ar": "مَّنثُورًا",
+      "transliteration": "",
+      "root": "نثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّنثُور",
+      "ref": "76:19:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:19:1",
+    "76:19:2",
+    "76:19:3",
+    "76:19:4",
+    "76:19:5",
+    "76:19:6",
+    "76:19:7",
+    "76:19:8",
+    "76:19:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

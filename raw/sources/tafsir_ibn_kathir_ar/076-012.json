@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:12": {
+    "id": 5603
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وجزاهم بما صبروا )</span> أي : بسبب صبرهم أعطاهم ونولهم وبوأهم <span class=\"arabic qpc-hafs\">( جنة وحريرا )</span> أي : منزلا رحبا ، وعيشا رغدا ولباسا حسنا .</p><p lang=\"ar\" class=\"ar \">وروى الحافظ ابن عساكر في ترجمة هشام بن سليمان الداراني ،<span class=\"blue\"> قال :</span> قرئ على أبي سليمان الداراني سورة : <span class=\"arabic qpc-hafs\">( هل أتى على الإنسان )</span> فلما بلغ القارئ إلى قوله : <span class=\"arabic qpc-hafs\">( وجزاهم بما صبروا جنة وحريرا )</span> قال بما صبروا على ترك الشهوات في الدنيا ،<span class=\"blue\"> ثم أنشد :</span></p><p>كم قتيل بشهوة وأسير     أف من مشتهي خلاف الجميل</p><p>شهوات الإنسان تورثه الذل     وتلقيه في البلاء الطويل</p>"
+ }
+}

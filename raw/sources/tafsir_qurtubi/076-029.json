@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:29": {
+    "id": 5620
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : إن هذه أي السورة تذكرة أي موعظة فمن شاء اتخذ إلى ربه سبيلا أي طريقا موصلا إلى طاعته وطلب مرضاته . وقيل : سبيلا أي وسيلة . وقيل وجهة [ ص: 133 ] وطريقا إلى الجنة . والمعنى واحد ."
+ }
+}

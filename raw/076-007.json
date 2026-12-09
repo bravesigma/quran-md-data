@@ -1,0 +1,132 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:7",
+  "surah_number": 76,
+  "ayah_number": 7,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "يُوفُونَ بِٱلنَّذْرِ وَيَخَافُونَ يَوْمًا كَانَ شَرُّهُۥ مُسْتَطِيرًا",
+  "translations": {
+    "sahih_international": "They [are those who] fulfill [their] vows and fear a Day whose evil will be widespread.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يُوفُ ونَ",
+      "transliteration": "",
+      "root": "وفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوْفَىٰ",
+      "ref": "76:7:1"
+    },
+    {
+      "word_ar": "بِ ٱل نَّذْرِ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّذْر",
+      "ref": "76:7:2"
+    },
+    {
+      "word_ar": "وَ يَخَافُ ونَ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "76:7:3"
+    },
+    {
+      "word_ar": "يَوْمًا",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "76:7:4"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "76:7:5"
+    },
+    {
+      "word_ar": "شَرُّ هُ,",
+      "transliteration": "",
+      "root": "شرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرّ",
+      "ref": "76:7:6"
+    },
+    {
+      "word_ar": "مُسْتَطِيرًا",
+      "transliteration": "",
+      "root": "طير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْتَطِير",
+      "ref": "76:7:7"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:7:1",
+    "76:7:2",
+    "76:7:3",
+    "76:7:4",
+    "76:7:5",
+    "76:7:6",
+    "76:7:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

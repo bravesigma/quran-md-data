@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:1",
+  "surah_number": 76,
+  "ayah_number": 1,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 578,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": " هَلْ أَتَىٰ عَلَى ٱلْإِنسَـٰنِ حِينٌ مِّنَ ٱلدَّهْرِ لَمْ يَكُن شَيْـًٔا مَّذْكُورًا",
+  "translations": {
+    "sahih_international": "Has there [not] come upon man a period of time when he was not a thing [even] mentioned?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَتَىٰ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "76:1:2"
+    },
+    {
+      "word_ar": "ٱلْ إِنسَٰنِ",
+      "transliteration": "",
+      "root": "انس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِنسَٰن",
+      "ref": "76:1:4"
+    },
+    {
+      "word_ar": "حِينٍ",
+      "transliteration": "",
+      "root": "حين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِين",
+      "ref": "76:1:5"
+    },
+    {
+      "word_ar": "ٱل دَّهْرِ",
+      "transliteration": "",
+      "root": "دهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَّهْر",
+      "ref": "76:1:7"
+    },
+    {
+      "word_ar": "يَكُن",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "76:1:9"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "76:1:10"
+    },
+    {
+      "word_ar": "مَّذْكُورًا",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّذْكُور",
+      "ref": "76:1:11"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:1:1",
+    "76:1:2",
+    "76:1:3",
+    "76:1:4",
+    "76:1:5",
+    "76:1:6",
+    "76:1:7",
+    "76:1:8",
+    "76:1:9",
+    "76:1:10",
+    "76:1:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

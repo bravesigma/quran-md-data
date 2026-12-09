@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:13",
+  "surah_number": 76,
+  "ayah_number": 13,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 579,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلْأَرَآئِكِ ۖ لَا يَرَوْنَ فِيهَا شَمْسًا وَلَا زَمْهَرِيرًا",
+  "translations": {
+    "sahih_international": "[They will be] reclining therein on adorned couches. They will not see therein any [burning] sun or [freezing] cold.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "مُّتَّكِ_#ِينَ",
+      "transliteration": "",
+      "root": "وكا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُتَّكِ_#ِين",
+      "ref": "76:13:1"
+    },
+    {
+      "word_ar": "ٱلْ أَرَا^ةِكِ",
+      "transliteration": "",
+      "root": "ارك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَا^ةِك",
+      "ref": "76:13:4"
+    },
+    {
+      "word_ar": "يَرَ وْنَ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "76:13:6"
+    },
+    {
+      "word_ar": "شَمْسًا",
+      "transliteration": "",
+      "root": "شمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَمْس",
+      "ref": "76:13:8"
+    },
+    {
+      "word_ar": "زَمْهَرِيرًا",
+      "transliteration": "",
+      "root": "زمهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَمْهَرِير",
+      "ref": "76:13:10"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:13:1",
+    "76:13:2",
+    "76:13:3",
+    "76:13:4",
+    "76:13:5",
+    "76:13:6",
+    "76:13:7",
+    "76:13:8",
+    "76:13:9",
+    "76:13:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

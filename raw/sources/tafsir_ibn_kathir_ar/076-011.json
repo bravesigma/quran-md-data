@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:11": {
+    "id": 5602
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال الله تعالى : <span class=\"arabic qpc-hafs\">( فوقاهم الله شر ذلك اليوم ولقاهم نضرة وسرورا )</span> وهذا من باب التجانس البليغ ، <span class=\"arabic qpc-hafs\">( فوقاهم الله شر ذلك اليوم )</span> أي : آمنهم مما خافوا منه ، <span class=\"arabic qpc-hafs\">( ولقاهم نضرة )</span> أي : في وجوههم ، <span class=\"arabic qpc-hafs\">( وسرورا )</span> أي : في قلوبهم . قاله الحسن البصري وقتادة وأبو العالية والربيع بن أنس .<span class=\"blue\"> وهذه كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( وجوه يومئذ مسفرة ضاحكة مستبشرة )</span> <span class=\"reference brown\">[ عبس : 38 ، 39 ]</span> . وذلك أن القلب إذا سر استنار الوجه ،<span class=\"blue\"> قال كعب بن مالك في حديثه الطويل :</span> وكان رسول الله صلى الله عليه وسلم إذا سر استنار وجهه حتى كأنه قطعة قمر وقالت عائشة : دخل علي رسول الله صلى الله عليه وسلم مسرورا تبرق أسارير وجهه . الحديث .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:21": {
+    "id": 5612
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: يقال لهؤلاء الأبرار حينئذ: إن هذا الذي أعطيناكم من الكرامة كان لكم ثوابا على ما كنتم في الدنيا تعملون من الصالحات <span class=\"arabic qpc-hafs green\">( وَكَانَ سَعْيُكُمْ مَشْكُورًا )</span> يقول: كان عملكم فيها مشكورا، حمدكم عليه ربكم، ورضيه لكم، فأثابكم بما أثابكم به من الكرامة عليه.</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( إِنَّ هَذَا كَانَ لَكُمْ جَزَاءً وَكَانَ سَعْيُكُمْ مَشْكُورًا )</span> غفر لهم الذنب، وشكر لهم الحسن.</p><p lang=\"ar\" class=\"ar \">حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر، عن قتادة،<span class=\"blue\"> قال:</span> تلا قتادة: <span class=\"arabic qpc-hafs green\">( وَكَانَ سَعْيُكُمْ مَشْكُورًا )</span> قال: لقد شَكر الله سعيا قليلا.</p>"
+ }
+}

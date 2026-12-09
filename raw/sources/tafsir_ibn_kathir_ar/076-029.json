@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:29": {
+    "id": 5620
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( إن هذه )</span> يعني : هذه السورة <span class=\"arabic qpc-hafs\">( تذكرة فمن شاء اتخذ إلى ربه سبيلا )</span> أي طريقا ومسلكا ،<span class=\"blue\"> أي :</span> من شاء اهتدى بالقرآن ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( وماذا عليهم لو آمنوا بالله واليوم الآخر وأنفقوا مما رزقهم الله وكان الله بهم عليما )</span> <span class=\"reference brown\">[ النساء : 39 ]</span> .</p>"
+ }
+}

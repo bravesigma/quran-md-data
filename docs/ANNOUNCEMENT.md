@@ -169,7 +169,7 @@ bug to be smoothed away.
 
 "An AI-readable Quranic knowledge base where **every quote is provably in the
 source, every sectarian claim is stored as a position rather than a verdict, and
-every gap is documented instead of faked** — currently 14 surahs deep, designed to
+every gap is documented instead of faked** — currently 15 surahs deep, designed to
 scale the other 100 the same way."
 
 10. **First new-surah onboarding (session 16): Ali 'Imran joins the KB.** 200 verses
@@ -195,3 +195,14 @@ scale the other 100 the same way."
    sha-pinned substrate; 1,745 Imami restored). SFT rows for surahs 3+4 re-composed from the
    enriched KB so answers carry the Sunni excerpts too. verify.py G1–G6 PASS; QA battery ALL
    PASS; plugin 9/9 v0.6.0.
+
+   **Session 18 (2026-12-09) — Al-Insan (76) joins the KB, 15 surahs / 846 verses / 4,712 units.**
+   First surah beyond the hosted Kenz scope: Qummi vol 2 pp.398-399 (16 anchored + 7 merged
+   recoveries = 23/31; 8 no-TOC-pericope honest gaps), Majma' vol 10 pp.608-626 (probe-walked,
+   23 anchored + 8 merged = 31/31), Sunni full fill (31×3 via api.quran.com), Al-Mizan vol 20
+   pp.119-143 (head-verified سورة الدهر = 31 Madani ayat; 30/31 anchored, honest gap 76:16).
+   Bonus: the Qummi rebuild extended coverage to surahs 3 (180/200) and 4 (169/176) — the
+   first Qummi units for those surahs anywhere in the dataset. The four Tabari 404s were
+   retried live and remain honest upstream gaps. KB 4,186 → 4,712 (Sunni 2,534 / Imami 2,178).
+   verify.py G1–G6 PASS (846 raw files); QA battery re-baselined (846/814/15) ALL PASS; plugin
+   9/9 v0.7.0.

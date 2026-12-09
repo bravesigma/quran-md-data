@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "76:28",
+  "surah_number": 76,
+  "ayah_number": 28,
+  "surah_name_en": "Al-Insan",
+  "surah_name_ar": "الانسان",
+  "page": 580,
+  "revelation_type": "Medinan",
+  "revelation_order": 76,
+  "arabic_text": "نَّحْنُ خَلَقْنَـٰهُمْ وَشَدَدْنَآ أَسْرَهُمْ ۖ وَإِذَا شِئْنَا بَدَّلْنَآ أَمْثَـٰلَهُمْ تَبْدِيلًا",
+  "translations": {
+    "sahih_international": "We have created them and strengthened their forms, and when We will, We can change their likenesses with [complete] alteration.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "خَلَقْ نَٰ هُمْ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "76:28:2"
+    },
+    {
+      "word_ar": "وَ شَدَدْ نَا^",
+      "transliteration": "",
+      "root": "شدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَدَدْ",
+      "ref": "76:28:3"
+    },
+    {
+      "word_ar": "أَسْرَ هُمْ",
+      "transliteration": "",
+      "root": "اسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسْر",
+      "ref": "76:28:4"
+    },
+    {
+      "word_ar": "شِةْ نَا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "76:28:6"
+    },
+    {
+      "word_ar": "بَدَّلْ نَا^",
+      "transliteration": "",
+      "root": "بدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَدَّلَ",
+      "ref": "76:28:7"
+    },
+    {
+      "word_ar": "أَمْثَٰلَ هُمْ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَثَل",
+      "ref": "76:28:8"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "76:28:1",
+    "76:28:2",
+    "76:28:3",
+    "76:28:4",
+    "76:28:5",
+    "76:28:6",
+    "76:28:7",
+    "76:28:8",
+    "76:28:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

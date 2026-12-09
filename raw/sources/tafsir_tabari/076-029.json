@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "76:29": {
+    "id": 5620
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( وَما تَشاءُونَ )</span> اتخاذ السبيل إلى ربكم أيها الناس <span class=\"arabic qpc-hafs green\">( إِلا أَنْ يَشَاءَ اللَّهُ )</span> ذلك لكم لأن الأمر إليه لا إليكم، وهو في قراءة عبد الله فيما ذُكر <span class=\"arabic qpc-hafs green\">( وَما تَشاءُونَ إِلا مَا شَاءَ اللَّهُ )</span> .</p><p>وقوله <span class=\"arabic qpc-hafs green\">( إِنَّ اللَّهَ كَانَ عَلِيمًا حَكِيمًا )</span> فلن يعدو منكم أحد ما سبق له في علمه بتدبيركم.</p>"
+ }
+}
