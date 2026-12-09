@@ -305,6 +305,13 @@ SPANS = {
     # ayat, matching Tanzil) — span pp.637-648, all 40 ayat represented
     # (78:1 refs p.639, 78:40 refs p.647), exclusive of the 79-head page.
     78: [(10, 637, 648)],
+    # 79 added 2026-12-10 (session 21): probe walk (scripts/diag_walk_s78.py
+    # majma 649 670) — An-Nazi'at head 'النازعات مكية و آياتها ست و أر' (= 46
+    # ayat, matching Tanzil) at the TOP of p.649; 79 refs run p.651 (79:6/8)
+    # through p.660 (max 79:46); p.661 TOP carries the Abasa head (80, 'عبس
+    # مكية و آياتها ثنتان و أربع') — span pp.649-660, exclusive of the
+    # 80-head page.
+    79: [(10, 649, 660)],
     71: [(10, 540, 549)],
     # 72 added 2026-12-05 via dense probe walk (scripts evidence in commit
     # message): 72 head at vol10 p550 (edition TOC line itself says

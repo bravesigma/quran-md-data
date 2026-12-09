@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:5": {
+    "id": 5717
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله:  فَالْمُدَبِّرَاتِ أَمْرًا  يقول: فالملائكة المدبرة ما أمرت به من أمر الله ، وكذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p>حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد،<span class=\"blue\"> عن قتادة  فَالْمُدَبِّرَاتِ أَمْرًا  قال:</span> هي الملائكة .</p><p>حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر، عن قتادة، مثله.</p>"
+ }
+}

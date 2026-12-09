@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:20": {
+    "id": 5732
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يعني فأظهر له موسى مع هذه الدعوة الحق حجة قوية ودليلا واضحا على صدق ما جاءه به من عند الله.</p>"
+ }
+}

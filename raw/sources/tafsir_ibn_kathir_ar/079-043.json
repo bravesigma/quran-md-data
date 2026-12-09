@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:43": {
+    "id": 5755
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( يسألونك عن الساعة أيان مرساها فيم أنت من ذكراها إلى ربك منتهاها )</span> أي : ليس علمها إليك ولا إلى أحد من الخلق ، بل مردها ومرجعها إلى الله - عز وجل - فهو الذي يعلم وقتها على التعيين ، <span class=\"arabic qpc-hafs\">( ثقلت في السماوات والأرض لا تأتيكم إلا بغتة يسألونك كأنك حفي عنها قل إنما علمها عند الله )</span> <span class=\"reference brown\">[ الأعراف : 187 ]</span> ،<span class=\"blue\">وقال هاهنا :</span> <span class=\"arabic qpc-hafs\">( إلى ربك منتهاها )</span> ولهذا لما سأل جبريل رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> عن وقت الساعة قال :</span> <span class=\"red\">\" ما المسئول عنها بأعلم من السائل \"</span> . .</p>"
+ }
+}

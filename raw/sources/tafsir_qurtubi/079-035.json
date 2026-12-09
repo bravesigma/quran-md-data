@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:35": {
+    "id": 5747
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "يوم يتذكر الإنسان ما سعى أي ما عمل من خير أو شر ."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:25": {
+    "id": 5737
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال الله تعالى : <span class=\"arabic qpc-hafs\">( فأخذه الله نكال الآخرة والأولى )</span> أي : انتقم الله منه انتقاما جعله به عبرة ونكالا لأمثاله من المتمردين في الدنيا ، <span class=\"arabic qpc-hafs\">( ويوم القيامة بئس الرفد المرفود )</span> <span class=\"reference brown\">[ هود : 99 ]</span> ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( وجعلناهم أئمة يدعون إلى النار ويوم القيامة لا ينصرون )</span> <span class=\"reference brown\">[ القصص : 41 ]</span> . هذا هو الصحيح في معنى الآية ،<span class=\"blue\"> أن المراد بقوله :</span> <span class=\"arabic qpc-hafs\">( نكال الآخرة والأولى )</span> أي : الدنيا والآخرة ،<span class=\"blue\"> وقيل :</span> المراد بذلك كلمتاه الأولى والثانية .<span class=\"blue\"> وقيل :</span> كفره وعصيانه . والصحيح الذي لا شك فيه الأول .</p>"
+ }
+}

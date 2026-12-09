@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:21": {
+    "id": 5733
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فكذب وعصى )</span> أي : فكذب بالحق وخالف ما أمره به من الطاعة . وحاصله أنه كفر قلبه فلم ينفعل لموسى بباطنه ولا بظاهره ، وعلمه بأن ما جاء به أنه حق لا يلزم منه أنه مؤمن به ; لأن المعرفة علم القلب ، والإيمان عمله ، وهو الانقياد للحق والخضوع له .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:21": {
+    "id": 5733
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَكَذَّبَ وَعَصَى )</span> يقول: فكذّب فرعون موسى فيما أتاه من الآيات المعجزة، وعصاه فيما أمره به من طاعته ربه، وخَشيته إياه.</p>"
+ }
+}

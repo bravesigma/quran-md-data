@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "79:40",
+  "surah_number": 79,
+  "ayah_number": 40,
+  "surah_name_en": "An-Nazi'at",
+  "surah_name_ar": "النازعات",
+  "page": 584,
+  "revelation_type": "Meccan",
+  "revelation_order": 79,
+  "arabic_text": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِۦ وَنَهَى ٱلنَّفْسَ عَنِ ٱلْهَوَىٰ",
+  "translations": {
+    "sahih_international": "But as for he who feared the position of his Lord<sup foot_note=197698>1</sup> and prevented the soul from [unlawful] inclination,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "خَافَ",
+      "transliteration": "",
+      "root": "خوف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَافَ",
+      "ref": "79:40:3"
+    },
+    {
+      "word_ar": "مَقَامَ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَقَام",
+      "ref": "79:40:4"
+    },
+    {
+      "word_ar": "رَبِّ هِ.",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "79:40:5"
+    },
+    {
+      "word_ar": "وَ نَهَى",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَىٰ",
+      "ref": "79:40:6"
+    },
+    {
+      "word_ar": "ٱل نَّفْسَ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "79:40:7"
+    },
+    {
+      "word_ar": "ٱلْ هَوَىٰ",
+      "transliteration": "",
+      "root": "هوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَوَا^ا",
+      "ref": "79:40:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "79:40:1",
+    "79:40:2",
+    "79:40:3",
+    "79:40:4",
+    "79:40:5",
+    "79:40:6",
+    "79:40:7",
+    "79:40:8",
+    "79:40:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

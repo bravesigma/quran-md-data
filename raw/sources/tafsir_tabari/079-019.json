@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:19": {
+    "id": 5731
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  وَأَهْدِيَكَ إِلَى رَبِّكَ فَتَخْشَى <span class=\"arabic qpc-hafs green\">(19)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه موسى: قل لفرعون: هل لك إلى أن أرشدك إلى ما يرضي ربك، وذلك الدين القيم <span class=\"arabic qpc-hafs green\">( فَتَخْشَى )</span> يقول: فتخشى عقابه بأداء ما ألزمك من فرائضه، واجتناب ما نهاك عنه من معاصيه.</p>"
+ }
+}

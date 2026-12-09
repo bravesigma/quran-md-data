@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:40": {
+    "id": 5752
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَى )</span> يقول: وأما من خاف مسألة الله إياه عند وقوفه يوم القيامة بين يديه، فاتقاه بأداء فرائضه، واجتناب معاصيه، <span class=\"arabic qpc-hafs green\">( وَنَهَى النَّفْسَ عَنِ الْهَوَى )</span> يقول: ونهى نفسه عن هواها فيما يكرهه الله، ولا يرضاه منها، فزجرها عن ذلك، وخالف هواها إلى ما أمره به ربه .</p>"
+ }
+}

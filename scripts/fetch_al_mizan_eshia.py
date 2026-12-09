@@ -163,6 +163,15 @@ SPANS = {
     # NOTE pp.173-174 carry only cross-quotes (97:4, 70:4 area) inside the
     # 78:38 روح discussion — kept inside the span, anchor machinery decides.
     78: [(20, 158, 178)],
+    # Surah 79 (An-Nazi'at, 46 ayahs): first 79:1 refs at vol 20 p.179
+    # (verified by probe walk 2026-12-10, scripts/diag_walk_s78.py mizan 179
+    # 204; session 20 saw the same boundary); 79 refs continue through p.198
+    # (79:40/44/46; pp.182-184 mostly بحث apparatus + cross-quotes, anchor
+    # machinery decides); the Abasa head "( سورة عبس مكية وهي اثنان وأربعون
+    # آية )" (print count 42 vs Tanzil 40, noted honestly) verified at char 2
+    # of p.199 TOP — span ends at 198, exclusive of the 80-head page;
+    # NEXT_OPENER (80,1) belt-and-suspenders.
+    79: [(20, 179, 198)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -280,10 +289,11 @@ NEXT_OPENER = {
     55: (56, 1),
     9: (10, 1),
     78: (79, 1),
+    79: (80, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
-               6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40}
+               6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page

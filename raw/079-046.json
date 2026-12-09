@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "79:46",
+  "surah_number": 79,
+  "ayah_number": 46,
+  "surah_name_en": "An-Nazi'at",
+  "surah_name_ar": "النازعات",
+  "page": 584,
+  "revelation_type": "Meccan",
+  "revelation_order": 79,
+  "arabic_text": "كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوٓا۟ إِلَّا عَشِيَّةً أَوْ ضُحَىٰهَا",
+  "translations": {
+    "sahih_international": "It will be, on the Day they see it,<sup foot_note=197702>1</sup> as though they had not remained [in the world] except for an afternoon or a morning thereof.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَوْمَ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "79:46:2"
+    },
+    {
+      "word_ar": "يَرَ وْنَ هَا",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "79:46:3"
+    },
+    {
+      "word_ar": "يَلْبَثُ و^ا@",
+      "transliteration": "",
+      "root": "لبث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَبِثَ",
+      "ref": "79:46:5"
+    },
+    {
+      "word_ar": "عَشِيَّةً",
+      "transliteration": "",
+      "root": "عشو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَشِيَّة",
+      "ref": "79:46:7"
+    },
+    {
+      "word_ar": "ضُحَىٰ هَا",
+      "transliteration": "",
+      "root": "ضحو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضُحًى",
+      "ref": "79:46:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "79:46:1",
+    "79:46:2",
+    "79:46:3",
+    "79:46:4",
+    "79:46:5",
+    "79:46:6",
+    "79:46:7",
+    "79:46:8",
+    "79:46:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

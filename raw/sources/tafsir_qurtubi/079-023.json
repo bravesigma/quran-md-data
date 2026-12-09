@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:23": {
+    "id": 5735
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "\" فحشر \" أي جمع أصحابه ليمنعوه منها .وقيل : جمع جنوده للقتال والمحاربة , والسحرة للمعارضة .وقيل : حشر الناس للحضور .\" فنادى \" أي قال لهم بصوت عال وقيل : في الكلام تقديم وتأخير ; فنادى فحشر ; لأن النداء يكون قبل الحشر ."
+ }
+}

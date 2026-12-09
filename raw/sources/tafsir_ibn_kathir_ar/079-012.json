@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:12": {
+    "id": 5724
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>فقال محمد بن كعب قالت قريش لئن أحيانا الله بعد أن نموت لنخسرن.</p>"
+ }
+}

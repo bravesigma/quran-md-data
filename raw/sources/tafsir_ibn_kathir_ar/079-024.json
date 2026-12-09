@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:24": {
+    "id": 5736
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( فقال أنا ربكم الأعلى )</span></p><p lang=\"ar\" class=\"ar \">قال ابن عباس ومجاهد : وهذه الكلمة قالها فرعون بعد قوله : <span class=\"arabic qpc-hafs\">( ما علمت لكم من إله غيري )</span> <span class=\"reference brown\">[ القصص : 38 ]</span> بأربعين سنة .</p>"
+ }
+}

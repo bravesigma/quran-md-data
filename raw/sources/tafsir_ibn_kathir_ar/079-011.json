@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:11": {
+    "id": 5723
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>ولهذا قالوا : <span class=\"arabic qpc-hafs\">( أئذا كنا عظاما نخرة )</span> ؟<span class=\"blue\"> وقرئ :</span> <span class=\"red\">\" ناخرة \"</span> .</p><p>وقال ابن عباس ، ومجاهد ،<span class=\"blue\"> وقتادة :</span> أي بالية .<span class=\"blue\"> قال ابن عباس :</span> وهو العظم إذا بلي ودخلت</p><p>الريح فيه .</p>"
+ }
+}

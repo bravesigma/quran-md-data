@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:37": {
+    "id": 5749
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  فَأَمَّا مَنْ طَغَى <span class=\"arabic qpc-hafs green\">(37)</span></p><p>يقول تعالى ذكره: فأما من عتا على ربه، وعصاه واستكبر عن عبادته.</p><p lang=\"ar\" class=\"ar \">حدثني محمد بن عمرو،<span class=\"blue\"> قال:</span> ثنا أبو عاصم،<span class=\"blue\"> قال:</span> ثنا عيسى، وحدثني الحارث،<span class=\"blue\"> قال:</span> ثنا الحسن،<span class=\"blue\"> قال:</span> ثنا ورقاء، جميعا عن ابن أبي نجيح، عن مجاهد،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( طَغَى )</span> قال: عصى.</p>"
+ }
+}

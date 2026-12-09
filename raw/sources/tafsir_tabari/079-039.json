@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:39": {
+    "id": 5751
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( فَإِنَّ الْجَحِيمَ هِيَ الْمَأْوَى )</span> يقول: فإن نار الله التي اسمها الجحيم، هي منـزله ومأواه، ومصيره الذي يصير إليه يوم القيامة.</p>"
+ }
+}

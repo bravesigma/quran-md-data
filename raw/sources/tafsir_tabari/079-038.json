@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:38": {
+    "id": 5750
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قوله: <span class=\"arabic qpc-hafs green\">( وَآثَرَ الْحَيَاةَ الدُّنْيَا )</span> يقول: وآثر متاع الحياة الدنيا على كرامة الآخرة، وما أعدّ الله فيها لأوليائه، فعمل للدنيا، وسعى لها، وترك العمل للآخرة .</p>"
+ }
+}

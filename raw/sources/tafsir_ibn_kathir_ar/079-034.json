@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:34": {
+    "id": 5746
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : <span class=\"arabic qpc-hafs\">( فإذا جاءت الطامة الكبرى )</span> وهو يوم القيامة . قاله ابن عباس ، سميت بذلك لأنها تطم على كل أمر هائل مفظع ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( والساعة أدهى وأمر )</span> <span class=\"reference brown\">[ القمر : 46 ]</span> .</p>"
+ }
+}

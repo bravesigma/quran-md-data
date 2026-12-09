@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:35": {
+    "id": 5747
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( يوم يتذكر الإنسان ما سعى )</span> أي : حينئذ يتذكر ابن آدم جميع عمله خيره وشره ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( يومئذ يتذكر الإنسان وأنى له الذكرى )</span> <span class=\"reference brown\">[ الفجر : 23 ]</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:15": {
+    "id": 5727
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى رسوله محمدا - صلى الله عليه وسلم - عن عبده ورسوله موسى ، عليه السلام ، أنه ابتعثه إلى فرعون ، وأيده بالمعجزات ، ومع هذا استمر على كفره وطغيانه ، حتى أخذه الله أخذ عزيز مقتدر .<span class=\"blue\"> وكذلك عاقبة من خالفك وكذب بما جئت به ; ولهذا قال في آخر القصة :</span> <span class=\"arabic qpc-hafs\">( إن في ذلك لعبرة لمن يخشى )</span></p><p>فقوله : <span class=\"arabic qpc-hafs\">( هل أتاك حديث موسى )</span> ؟<span class=\"blue\">أي :</span> هل سمعت بخبره ؟</p>"
+ }
+}

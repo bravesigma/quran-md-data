@@ -236,3 +236,21 @@ scale the other 100 the same way."
    KB 5,006 → 5,243 (Sunni 2,799 / Imami 2,444; +237 units, deltas reconcile exactly; Ayyashi
    46 and Kenz 438 unchanged = honest work-scope for 78). verify.py G1–G6 PASS (936 raw
    files); QA battery re-baselined (936/904/17) ALL PASS; plugin 9/9 v0.8.1.
+
+   **Session 21 (2026-12-10) — An-Nazi'at (79) joins the KB, 18 surahs / 982 verses / 5,507 units.**
+   All three eshia spans pinned by bounded probe walks BEFORE any fetch, reusing the session-20
+   diagnostic (diag_walk_s78.py is host-generic): Majma' vol 10 pp.649-660 (p.649 TOP = the
+   An-Nazi'at head, 46 ayat matching Tanzil; 79:46 refs on p.660; Abasa head TOP p.661 — 24
+   anchored + merged flags = 46/46), Al-Mizan vol 20 pp.179-198 (first 79:1 refs p.179 exactly
+   as session 20 observed; last 79-only refs p.198; the Abasa head verified at char 2 of p.199,
+   print head count 42 vs Tanzil 40 noted honestly — 39 anchored + 7 merged = 46/46). Qummi
+   span override 402-404 with the cut needle extracted PROGRAMMATICALLY from the served page
+   ("80 سُورَةُ عَبَسَ مَكِّيَّةٌ" mid-p.404; diacritic-order trap documented: the typed
+   spelling does not match the served codepoints; needle unique in the blob, loud-fail if
+   absent): 25/46 anchored + 9 merged recoveries = 34/46, honest gaps 79:5/15/17-22/31/37-39;
+   other surahs byte-identical (77 unchanged 19/50, 78 unchanged 18/40). Sunni fill 138 fetches
+   (Tabari/IK/Qurtubi 46 each, ZERO new 404s). KB 5,243 → 5,507 (Sunni 2,937 / Imami 2,570;
+   +264 units, deltas reconcile exactly: +138 Sunni, +46 Majma, +34 Qummi, +46 Mizan; Ayyashi
+   46 and Kenz 438 unchanged = honest work-scope for 79). verify.py G1–G6 PASS (982 raw files);
+   QA battery re-baselined (982/950/18) ALL PASS with a new surah-79 integrity block; plugin
+   9/9 v0.9.0. DPO/probe deliberately untouched (documented policy).

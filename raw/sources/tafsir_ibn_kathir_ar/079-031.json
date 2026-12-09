@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:31": {
+    "id": 5743
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( أخرج منها ماءها ومرعاها )</span> وقد تقدم في سورة <span class=\"red\">\" حم السجدة \"</span> أن الأرض خلقت قبل السماء ، ولكن إنما دحيت بعد خلق السماء ، بمعنى أنه أخرج ما كان فيها بالقوة إلى الفعل . وهذا معنى قول ابن عباس ، وغير واحد ، واختاره ابن جرير .</p><p lang=\"ar\" class=\"ar \">وقال ابن أبي حاتم : حدثنا أبي ، حدثنا عبد الله بن جعفر الرقي ، حدثنا عبيد الله - يعني ابن عمرو - عن زيد بن أبي أنيسة ، عن المنهال بن عمرو ، عن سعيد بن جبير ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( دحاها )</span> ودحيها أن أخرج منها الماء والمرعى ، وشقق <span class=\"reference brown\">[ فيها ]</span> الأنهار ، وجعل فيها الجبال والرمال والسبل والآكام ،<span class=\"blue\"> فذلك قوله :</span> <span class=\"arabic qpc-hafs\">( والأرض بعد ذلك دحاها )</span> وقد تقدم تقرير ذلك هنالك .</p>"
+ }
+}

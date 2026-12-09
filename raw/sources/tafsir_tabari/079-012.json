@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:12": {
+    "id": 5724
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد،<span class=\"blue\"> عن قتادة  إِذًا كَرَّةٌ خَاسِرَةٌ  :</span> أي رجعة خاسرة .</p><p lang=\"ar\" class=\"ar \">حدثني يونس،<span class=\"blue\"> قال:</span> أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد،<span class=\"blue\"> في قوله:</span>  تِلْكَ إِذًا كَرَّةٌ خَاسِرَةٌ  قال: وأيّ كرّة أخسر منها، أُحيوا ثم صاروا إلى النار، فكانت كرّة سوء.</p>"
+ }
+}

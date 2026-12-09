@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:33": {
+    "id": 5745
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  مَتَاعًا لَكُمْ وَلأَنْعَامِكُمْ <span class=\"arabic qpc-hafs green\">(33)</span></p><p lang=\"ar\" class=\"ar \">يعني تعالى ذكره بقوله: <span class=\"arabic qpc-hafs green\">( مَتَاعًا لَكُمْ وَلأنْعَامِكُمْ )</span> أنه خلق هذه الأشياء، وأخرج من الأرض ماءها ومرعاها منفعة لنا ومتاعا إلى حين.</p>"
+ }
+}

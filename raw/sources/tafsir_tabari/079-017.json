@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:17": {
+    "id": 5729
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( اذْهَبْ إِلَى فِرْعَوْنَ إِنَّهُ طَغَى )</span> يقول تعالى ذكره: نادى موسى ربُّه: أن اذهب إلى فرعون، فحذفت <span class=\"red\">\" أن \"</span> إذ كان النداء قولا فكأنه قيل لموسى قال ربه: اذهب إلى فرعون.<span class=\"blue\"> وقوله:</span> <span class=\"arabic qpc-hafs green\">( إِنَّهُ طَغَى )</span> يقول: عتا وتجاوز حدّه في العدوان، والتكبر على ربه.</p>"
+ }
+}

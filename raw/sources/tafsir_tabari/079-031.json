@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:31": {
+    "id": 5743
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( أَخْرَجَ مِنْهَا مَاءَهَا )</span> يقول: فجَّر فيها الأنهار <span class=\"arabic qpc-hafs green\">( وَمَرْعَاهَا )</span> يقول: أنبت نَباتها.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حُدثت عن الحسين،<span class=\"blue\"> قال:</span> سمعت أبا معاذ يقول: أخبرنا عبيد،<span class=\"blue\"> قال:</span> سمعت الضحاك يقول في قوله: <span class=\"arabic qpc-hafs green\">( وَمَرْعَاهَا )</span> ما خلق الله فيها من النبات، ومَاءهَا ما فجر فيها من الأنهار .</p>"
+ }
+}

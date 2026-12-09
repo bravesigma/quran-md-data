@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:18": {
+    "id": 5730
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>أي قل له هل لك أن تجيب إلى طريقة ومسلك تزكى به وتسلم وتطيع.</p>"
+ }
+}

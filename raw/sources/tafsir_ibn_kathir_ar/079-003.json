@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:3": {
+    "id": 5715
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وأما قوله : <span class=\"arabic qpc-hafs\">( والسابحات سبحا )</span> فقال ابن مسعود : هي الملائكة . وروي عن علي ، ومجاهد ، وسعيد بن جبير ، وأبي صالح مثل ذلك .</p><p lang=\"ar\" class=\"ar \">وعن مجاهد : <span class=\"arabic qpc-hafs\">( والسابحات سبحا )</span> الموت .<span class=\"blue\"> وقال قتادة :</span> هي النجوم .<span class=\"blue\"> وقال عطاء بن أبي رباح :</span> هي السفن .</p>"
+ }
+}

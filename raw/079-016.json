@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "79:16",
+  "surah_number": 79,
+  "ayah_number": 16,
+  "surah_name_en": "An-Nazi'at",
+  "surah_name_ar": "النازعات",
+  "page": 584,
+  "revelation_type": "Meccan",
+  "revelation_order": 79,
+  "arabic_text": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
+  "translations": {
+    "sahih_international": "When his Lord called to him in the sacred valley of Ṭuwā,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نَادَىٰ هُ",
+      "transliteration": "",
+      "root": "ندو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَادَىٰ",
+      "ref": "79:16:2"
+    },
+    {
+      "word_ar": "رَبُّ هُ,",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "79:16:3"
+    },
+    {
+      "word_ar": "بِ ٱلْ وَادِ",
+      "transliteration": "",
+      "root": "ودي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَاد",
+      "ref": "79:16:4"
+    },
+    {
+      "word_ar": "ٱلْ مُقَدَّسِ",
+      "transliteration": "",
+      "root": "قدس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُقَدَّس",
+      "ref": "79:16:5"
+    },
+    {
+      "word_ar": "طُوًى",
+      "transliteration": "",
+      "root": "طوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طُوًى",
+      "ref": "79:16:6"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "79:16:1",
+    "79:16:2",
+    "79:16:3",
+    "79:16:4",
+    "79:16:5",
+    "79:16:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

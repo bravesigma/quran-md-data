@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "79:29",
+  "surah_number": 79,
+  "ayah_number": 29,
+  "surah_name_en": "An-Nazi'at",
+  "surah_name_ar": "النازعات",
+  "page": 584,
+  "revelation_type": "Meccan",
+  "revelation_order": 79,
+  "arabic_text": "وَأَغْطَشَ لَيْلَهَا وَأَخْرَجَ ضُحَىٰهَا",
+  "translations": {
+    "sahih_international": "And He darkened its night and extracted its brightness.<sup foot_note=197696>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ أَغْطَشَ",
+      "transliteration": "",
+      "root": "غطش",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَغْطَشَ",
+      "ref": "79:29:1"
+    },
+    {
+      "word_ar": "لَيْلَ هَا",
+      "transliteration": "",
+      "root": "ليل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَيْل",
+      "ref": "79:29:2"
+    },
+    {
+      "word_ar": "وَ أَخْرَجَ",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "79:29:3"
+    },
+    {
+      "word_ar": "ضُحَىٰ هَا",
+      "transliteration": "",
+      "root": "ضحو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضُحًى",
+      "ref": "79:29:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "79:29:1",
+    "79:29:2",
+    "79:29:3",
+    "79:29:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

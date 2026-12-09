@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:44": {
+    "id": 5756
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي منتهى علمها , فلا يوجد عند غيره علم الساعة ; وهو كقوله تعالى : \" قل إنما علمها عند ربي \" [ الأعراف : 187 ] وقوله تعالى : \" إن الله عنده علم الساعة \" [ لقمان : 34 ] ."
+ }
+}

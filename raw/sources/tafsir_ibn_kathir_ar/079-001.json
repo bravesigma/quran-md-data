@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:1": {
+    "id": 5713
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال ابن مسعود وابن عباس ، ومسروق ، وسعيد بن جبير ، وأبو صالح ، وأبو الضحى ،<span class=\"blue\"> والسدي :</span> <span class=\"arabic qpc-hafs\">( والنازعات غرقا )</span> الملائكة ، يعنون حين تنزع أرواح بني آدم ، فمنهم من تأخذ روحه بعنف فتغرق في نزعها ، و <span class=\"reference brown\">[ منهم ]</span> من تأخذ روحه بسهولة وكأنما حلته من نشاط ،<span class=\"blue\"> وهو قوله :</span> <span class=\"arabic qpc-hafs\">( والناشطات نشطا )</span> قاله ابن عباس .</p><p lang=\"ar\" class=\"ar \">وعن ابن عباس : <span class=\"arabic qpc-hafs\">( والنازعات )</span> هي أنفس الكفار ، تنزع ثم تنشط ، ثم تغرق في النار . رواه ابن أبي حاتم .</p><p>وقال مجاهد : <span class=\"arabic qpc-hafs\">( والنازعات غرقا )</span> الموت . وقال الحسن ،<span class=\"blue\"> وقتادة :</span> <span class=\"arabic qpc-hafs\">( والنازعات غرقا والناشطات نشطا )</span> هي النجوم .</p><p lang=\"ar\" class=\"ar \">وقال عطاء بن أبي رباح في قوله : <span class=\"arabic qpc-hafs\">( والنازعات )</span> و ) الناشطات ) هي القسي في القتال . والصحيح الأول ، وعليه الأكثرون .</p>"
+ }
+}

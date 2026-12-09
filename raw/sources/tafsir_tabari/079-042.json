@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:42": {
+    "id": 5754
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا <span class=\"arabic qpc-hafs green\">(42)</span>.</p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: يسألك يا محمد هؤلاء المكذّبون بالبعث عن الساعة التي تبعث فيها الموتى من قبورهم <span class=\"arabic qpc-hafs green\">( أَيَّانَ مُرْسَاهَا )</span> ، متى قيامها وظهورها.<span class=\"blue\"> وكان الفرّاء يقول:</span> إن قال القائل: إنما الإرساء للسفينة، والجبال الراسية وما أشبههنّ، فكيف وصف الساعة بالإرساء؟<span class=\"blue\"> قلت:</span> هي بمنـزلة السفينة إذا كانت جارية فرست،<span class=\"blue\"> ورسوّها:</span> قيامها؛<span class=\"blue\"> قال:</span> وليس قيامها كقيام القائم،<span class=\"blue\"> إنما هي كقولك:</span> قد قام العدل،<span class=\"blue\"> وقام الحقّ:</span> أي ظهر وثبت.</p>"
+ }
+}

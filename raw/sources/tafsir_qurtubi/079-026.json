@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:26": {
+    "id": 5738
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "\" إن في ذلك لعبرة \" أي اعتبارا وعظة .\" لمن يخشى \" أي يخاف الله عز وجل ."
+ }
+}

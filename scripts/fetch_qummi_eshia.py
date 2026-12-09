@@ -104,6 +104,22 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 402,
         "cut": "79 \u0633\u064F\u0648\u0631\u064E\u0629\u064F \u0627\u0644\u0646\u0651\u064E\u0627\u0632\u0650\u0639\u064E\u0627\u062A\u0650 \u0645\u064E\u0643\u0651\u0650\u064A\u0651\u064E\u0629\u064C",
     },
+    79: {
+        # session 21 (2026-12-10): TOC says An-Nazi'at starts p.402 and Abasa
+        # at p.404 -> plan end = p.403. Evidence: diag walk (scripts/
+        # diag_walk_s78.py qummi 402 410) + cached-page inspection — the 79
+        # head sits mid-p.402 (session 20 cut needle), commentary continues
+        # through p.404: the عبس head line sits MID-p.404 at char ~4763
+        # ('80 سُورَةُ عَبَسَ مَكِّيَّةٌ' — print head count 42 vs Tanzil 40,
+        # noted honestly; scaffold gate is Tanzil). Needle extracted
+        # PROGRAMMATICALLY from the served p.404 text (diacritic-order trap:
+        # the typed 78-style spelling does not match — cf. \u064f before
+        # \u0648), verified unique in the 402-404 blob (count=1, loud
+        # SystemExit if absent). Span 402-404 + head-line cut keeps ALL
+        # An-Nazi'at text and discards everything from the 80 head onward.
+        "hi": 404,
+        "cut": "80 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0639\u064e\u0628\u064e\u0633\u064e \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
 
 

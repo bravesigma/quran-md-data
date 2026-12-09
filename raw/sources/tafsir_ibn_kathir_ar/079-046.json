@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:46": {
+    "id": 5758
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( كأنهم يوم يرونها لم يلبثوا إلا عشية أو ضحاها )</span> أي : إذا قاموا من قبورهم إلى المحشر يستقصرون مدة الحياة الدنيا ، حتى كأنها عندهم كانت عشية من يوم أو ضحى من يوم .</p><p lang=\"ar\" class=\"ar \">قال جويبر ، عن الضحاك ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( كأنهم يوم يرونها لم يلبثوا إلا عشية أو ضحاها )</span> أما عشية : فما بين الظهر إلى غروب الشمس ، <span class=\"arabic qpc-hafs\">( أو ضحاها )</span> ما بين طلوع الشمس إلى نصف النهار .</p><p>وقال قتادة : وقت الدنيا في أعين القوم حين عاينوا الآخرة .</p><p>[ آخر تفسير سورة <span class=\"red\">\" النازعات \"</span> ] <span class=\"reference brown\">[ ولله الحمد والمنة]</span></p>"
+ }
+}

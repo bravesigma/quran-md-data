@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:41": {
+    "id": 5753
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( فَإِنَّ الْجَنَّةَ هِيَ الْمَأْوَى )</span> يقول: فإن الجنة هي مأواه ومنـزله يوم القيامة.</p><p lang=\"ar\" class=\"ar \">وقد ذكرنا أقوال أهل التأويل في معنى قوله:  وَلِمَنْ خَافَ مَقَامَ رَبِّهِ  فيما مضى بما أغنى عن إعادته في هذا الموضع.</p>"
+ }
+}

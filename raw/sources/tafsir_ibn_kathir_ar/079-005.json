@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:5": {
+    "id": 5717
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فالمدبرات أمرا )</span> قال علي ، ومجاهد ، وعطاء ، وأبو صالح ، والحسن ، وقتادة ، والربيع بن أنس ،<span class=\"blue\"> والسدي :</span> هي الملائكة ،<span class=\"blue\"> زاد الحسن :</span> تدبر الأمر من السماء إلى الأرض .<span class=\"blue\"> يعني :</span> بأمر ربها - عز وجل - . ولم يختلفوا في هذا ، ولم يقطع ابن جرير بالمراد في شيء من ذلك ، إلا أنه حكى في <span class=\"arabic qpc-hafs\">( فالمدبرات أمرا )</span> أنها الملائكة ، ولا أثبت ولا نفى .</p>"
+ }
+}

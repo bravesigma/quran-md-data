@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "79:4": {
+    "id": 5716
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فالسابقات سبقا )</span> روي عن علي ، ومسروق ، ومجاهد ، وأبي صالح ،<span class=\"blue\"> والحسن البصري :</span> يعني الملائكة ; قال الحسن : سبقت إلى الإيمان والتصديق به .<span class=\"blue\"> وعن مجاهد :</span> الموت .<span class=\"blue\"> وقال قتادة :</span> هي النجوم وقال عطاء : هي الخيل في سبيل الله .</p>"
+ }
+}
