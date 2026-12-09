@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:31": {
+    "id": 5703
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ذكر جزاء من اتقى مخالفة أمر الله \" مفازا \" موضع فوز ونجاة وخلاص مما فيه أهل النار .ولذلك قيل للفلاة إذا قل ماؤها : مفازة , تفاؤلا بالخلاص منها ."
+ }
+}

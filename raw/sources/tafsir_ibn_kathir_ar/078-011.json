@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:11": {
+    "id": 5683
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي جعلناه مشرقا نيرا مضيئا ليتمكن الناس من التصرف فيه والذهاب والمجيء للمعاش والتكسب والتجارات وغير ذلك.</p>"
+ }
+}

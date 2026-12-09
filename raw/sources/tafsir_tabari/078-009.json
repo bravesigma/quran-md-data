@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:9": {
+    "id": 5681
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">(وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا)</span> يقول: وجعلنا نومكم لكم راحة ودَعة، تهدءون به وتسكنون، كأنكم أموات لا تشعرون، وأنتم أحياء لم تفارقكم الأرواح،<span class=\"blue\"> والسبت والسبات:</span> هو السكون، ولذلك سمي السبت سبتا، لأنه يوم راحة ودعة .</p>"
+ }
+}

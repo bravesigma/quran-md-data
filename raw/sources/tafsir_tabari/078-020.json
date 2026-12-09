@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:20": {
+    "id": 5692
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَسُيِّرَتِ الْجِبَالُ فَكَانَتْ سَرَابًا )</span> يقول: ونُسفت الجبال فاجتثت من أصولها، فصيرت هباء منبثا، لعين الناظر، كالسراب الذي يظنّ من يراه من بُعد ماء، وهو في الحقيقة هباء.</p>"
+ }
+}

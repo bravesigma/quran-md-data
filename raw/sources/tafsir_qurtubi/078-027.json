@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:27": {
+    "id": 5699
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "\" إنهم كانوا لا يرجون \" أي لا يخافون \" حسابا \" أي محاسبة على أعمالهم .وقيل : معناه لا يرجون ثواب حساب .الزجاج : أي إنهم كانوا لا يؤمنون بالبعث فيرجون حسابهم ."
+ }
+}

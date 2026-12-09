@@ -220,3 +220,19 @@ scale the other 100 the same way."
    Sunni ingest (0/0 caught and root-caused mid-chain). KB 4,712 → 5,006 (Sunni 2,679 / Imami
    2,327; +294 units, deltas reconcile exactly). verify.py G1–G6 PASS (896 raw files); QA
    battery re-baselined (896/864/16) ALL PASS; plugin 9/9 v0.8.0.
+
+   **Session 20 (2026-12-09) — An-Naba (78) joins the KB, 17 surahs / 936 verses / 5,243 units.**
+   All three eshia spans pinned by bounded probe walks BEFORE any fetch (new reusable
+   diagnostic scripts/diag_walk_s78.py): Majma' vol 10 pp.637-648 (p.637 = the An-Naba head,
+   40 ayat matching Tanzil; 22 anchored + merged flags = 40/40), Al-Mizan vol 20 pp.158-178
+   (37 anchored + 3 merged = 40/40; first 79:1 refs p.179). NEW MACHINERY — opt-in
+   QUMMI_SPAN_OVERRIDES: the TOC-driven plan alone gave span 401-401 (12/40 anchored) because
+   the content-extend rule needs verse-text refs and p.402 quotes none — but cached-page
+   inspection proved commentary flows onto p.402 (the الأحقاب riwaya at p.402 top continues
+   the 78:22 variant reading quoted at p.401 tail) up to the An-Nazi'at head line mid-page;
+   the override (evidence-commented, codepoint-escaped cut needle, loud-fail if absent, other
+   surahs byte-identical) extended the span: 18/40 anchored + 19 merged recoveries = 37/40,
+   honest gaps 78:4/5/22. Sunni fill 120 fetches (Tabari/IK/Qurtubi 40 each, ZERO new 404s).
+   KB 5,006 → 5,243 (Sunni 2,799 / Imami 2,444; +237 units, deltas reconcile exactly; Ayyashi
+   46 and Kenz 438 unchanged = honest work-scope for 78). verify.py G1–G6 PASS (936 raw
+   files); QA battery re-baselined (936/904/17) ALL PASS; plugin 9/9 v0.8.1.

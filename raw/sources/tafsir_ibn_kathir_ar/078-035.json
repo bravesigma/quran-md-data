@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:35": {
+    "id": 5707
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( لا يسمعون فيها لغوا ولا كذابا )</span> كقوله : <span class=\"arabic qpc-hafs\">( لا لغو فيها ولا تأثيم )</span> <span class=\"reference brown\">[ الطور : 23 ]</span> أي : ليس فيها كلام لاغ عار عن الفائدة ، ولا إثم كذب ، بل هي دار السلام ، وكل ما فيها سالم من النقص .</p>"
+ }
+}

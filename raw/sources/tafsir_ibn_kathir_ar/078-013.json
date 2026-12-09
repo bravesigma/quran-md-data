@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:13": {
+    "id": 5685
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>يعني الشمس المنيرة على جميع العالم التي يتوهج ضوءها لأهل الأرض كلهم.</p>"
+ }
+}

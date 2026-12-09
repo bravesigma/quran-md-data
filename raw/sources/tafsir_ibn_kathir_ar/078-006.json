@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:6": {
+    "id": 5678
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم شرع وتعالى يبين قدرته العظيمة على خلق الأشياء الغريبة والأمور العجيبة ، الدالة على قدرته على ما يشاء من أمر المعاد وغيره ،<span class=\"blue\"> فقال :</span> <span class=\"arabic qpc-hafs\">( ألم نجعل الأرض مهادا )</span> ؟<span class=\"blue\"> أي :</span> ممهدة للخلائق ذلولا لهم ، قارة ساكنة ثابتة ،</p>"
+ }
+}

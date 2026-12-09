@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:34": {
+    "id": 5706
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال ابن عباس مملوءة متتابعة وقال عكرمة صافية وقال مجاهد والحسن وقتادة وابن زيد <span class=\"red\">\"دهاقا\"</span> الملأى المترعة وقال مجاهد وسعيد بن جبير هي المتتابعة.</p>"
+ }
+}

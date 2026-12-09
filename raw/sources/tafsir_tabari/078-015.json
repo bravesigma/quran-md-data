@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:15": {
+    "id": 5687
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  لِنُخْرِجَ بِهِ حَبًّا وَنَبَاتًا <span class=\"arabic qpc-hafs green\">(15)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: لنخرج بالماء الذي ننـزله من المعصرات إلى الأرض حبا، والحب كل ما تضمنه كمام الزرع التي تحصد، وهي جمع حبة، كما الشعير جمع شعيرة،<span class=\"blue\"> وكما التمر جمع تمرة:</span> وأما النبات فهو الكلأ الذي يُرْعى، من الحشيش والزروع.</p>"
+ }
+}

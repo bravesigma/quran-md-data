@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:21": {
+    "id": 5693
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي مرصدة معدة وقال الحسن وقتادة في قوله تعالى <span class=\"red\">\"إن جهنم كانت مرصادا\"</span> يعني أنه لا يدخل أحد الجنة حتى يجتاز بالنار فإن كان معه جواز نجا وإلا احتبس وقال سفيان الثوري عليها ثلات قناطر.</p>"
+ }
+}

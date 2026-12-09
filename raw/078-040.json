@@ -1,0 +1,190 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "78:40",
+  "surah_number": 78,
+  "ayah_number": 40,
+  "surah_name_en": "An-Naba",
+  "surah_name_ar": "النبإ",
+  "page": 583,
+  "revelation_type": "Meccan",
+  "revelation_order": 78,
+  "arabic_text": "إِنَّآ أَنذَرْنَـٰكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ ٱلْكَافِرُ يَـٰلَيْتَنِى كُنتُ تُرَٰبًۢا",
+  "translations": {
+    "sahih_international": "Indeed, We have warned you of an impending punishment on the Day when a man will observe what his hands have put forth<sup foot_note=197683>1</sup> and the disbeliever will say, \"Oh, I wish that I were dust!\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَنذَرْ نَٰ كُمْ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنذَرَ",
+      "ref": "78:40:2"
+    },
+    {
+      "word_ar": "عَذَابًا",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "78:40:3"
+    },
+    {
+      "word_ar": "قَرِيبًا",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَرِيب",
+      "ref": "78:40:4"
+    },
+    {
+      "word_ar": "يَوْمَ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "78:40:5"
+    },
+    {
+      "word_ar": "يَنظُرُ",
+      "transliteration": "",
+      "root": "نظر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّظَرَ",
+      "ref": "78:40:6"
+    },
+    {
+      "word_ar": "ٱلْ مَرْاُ",
+      "transliteration": "",
+      "root": "مرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَرْا",
+      "ref": "78:40:7"
+    },
+    {
+      "word_ar": "قَدَّمَتْ",
+      "transliteration": "",
+      "root": "قدم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَّمَ",
+      "ref": "78:40:9"
+    },
+    {
+      "word_ar": "يَدَا هُ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "78:40:10"
+    },
+    {
+      "word_ar": "وَ يَقُولُ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "78:40:11"
+    },
+    {
+      "word_ar": "ٱلْ كَافِرُ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَافِر",
+      "ref": "78:40:12"
+    },
+    {
+      "word_ar": "كُن تُ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "78:40:14"
+    },
+    {
+      "word_ar": "تُرَٰبً[ا",
+      "transliteration": "",
+      "root": "ترب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تُرَاب",
+      "ref": "78:40:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "78:40:1",
+    "78:40:2",
+    "78:40:3",
+    "78:40:4",
+    "78:40:5",
+    "78:40:6",
+    "78:40:7",
+    "78:40:8",
+    "78:40:9",
+    "78:40:10",
+    "78:40:11",
+    "78:40:12",
+    "78:40:13",
+    "78:40:14",
+    "78:40:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

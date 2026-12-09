@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:8": {
+    "id": 5680
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">(وَخَلَقْنَاكُمْ أَزْوَاجًا)</span> ذُكرانا وإناثا، وطوالا وقصارا، أو ذوي دمامة وجمال،<span class=\"blue\"> مثل قوله:</span>  الَّذِينَ ظَلَمُوا وَأَزْوَاجَهُمْ  يعني به: صيرناهم .</p>"
+ }
+}

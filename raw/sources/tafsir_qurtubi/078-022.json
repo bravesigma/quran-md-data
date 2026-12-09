@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:22": {
+    "id": 5694
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "بدل من قوله : \" مرصادا \" والمآب : المرجع , أي مرجعا يرجعون إليها ; يقال : آب يئوب أوبة : إذا رجع .وقال قتادة : مأوى ومنزلا .والمراد بالطاغين من طغى في دينه بالكفر , أو في دنياه بالظلم ."
+ }
+}

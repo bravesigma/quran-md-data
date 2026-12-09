@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "78:21",
+  "surah_number": 78,
+  "ayah_number": 21,
+  "surah_name_en": "An-Naba",
+  "surah_name_ar": "النبإ",
+  "page": 582,
+  "revelation_type": "Meccan",
+  "revelation_order": 78,
+  "arabic_text": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
+  "translations": {
+    "sahih_international": "Indeed, Hell has been lying in wait",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَانَتْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "78:21:3"
+    },
+    {
+      "word_ar": "مِرْصَادًا",
+      "transliteration": "",
+      "root": "رصد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِرْصَاد",
+      "ref": "78:21:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "78:21:1",
+    "78:21:2",
+    "78:21:3",
+    "78:21:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

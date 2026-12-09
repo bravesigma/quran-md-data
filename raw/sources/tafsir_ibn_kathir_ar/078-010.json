@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:10": {
+    "id": 5682
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وجعلنا الليل لباسا )</span> أي : يغشى الناس ظلامه وسواده ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( والليل إذا يغشاها )</span> <span class=\"reference brown\">[ الشمس : 4 ]</span> وقال الشاعر :</p><p>فلما لبسن الليل ، أو حين نصبت له من خذا آذانها وهو جانح</p><p>وقال قتادة في قوله : <span class=\"arabic qpc-hafs\">( وجعلنا الليل لباسا )</span> أي : سكنا .</p>"
+ }
+}

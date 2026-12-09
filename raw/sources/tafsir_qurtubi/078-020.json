@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:20": {
+    "id": 5692
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وسيرت الجبال فكانت سرابا أي لا شيء كما أن السراب كذلك : يظنه الرائي ماء وليس بماء . وقيل : سيرت نسفت من أصولها . وقيل : أزيلت عن مواضعها ."
+ }
+}

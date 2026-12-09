@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:37": {
+    "id": 5709
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عن عظمته وجلاله ، وأنه رب السموات والأرض وما فيهما وما بينهما ، وأنه الرحمن الذي شملت رحمته كل شيء .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( لا يملكون منه خطابا )</span> أي : لا يقدر أحد على ابتداء مخاطبته إلا بإذنه ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( من ذا الذي يشفع عنده إلا بإذنه )</span> <span class=\"reference brown\">[ البقرة : 255 ]</span> ،<span class=\"blue\"> وكقوله :</span> <span class=\"arabic qpc-hafs\">( يوم يأت لا تكلم نفس إلا بإذنه )</span> <span class=\"reference brown\">[ هود : 105 ]</span></p>"
+ }
+}

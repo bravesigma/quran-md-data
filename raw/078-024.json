@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "78:24",
+  "surah_number": 78,
+  "ayah_number": 24,
+  "surah_name_en": "An-Naba",
+  "surah_name_ar": "النبإ",
+  "page": 582,
+  "revelation_type": "Meccan",
+  "revelation_order": 78,
+  "arabic_text": "لَّا يَذُوقُونَ فِيهَا بَرْدًا وَلَا شَرَابًا",
+  "translations": {
+    "sahih_international": "They will not taste therein [any] coolness or drink.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَذُوقُ ونَ",
+      "transliteration": "",
+      "root": "ذوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَاقُ",
+      "ref": "78:24:2"
+    },
+    {
+      "word_ar": "بَرْدًا",
+      "transliteration": "",
+      "root": "برد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَرْد",
+      "ref": "78:24:4"
+    },
+    {
+      "word_ar": "شَرَابًا",
+      "transliteration": "",
+      "root": "شرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرَاب",
+      "ref": "78:24:6"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "78:24:1",
+    "78:24:2",
+    "78:24:3",
+    "78:24:4",
+    "78:24:5",
+    "78:24:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

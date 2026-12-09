@@ -10,9 +10,9 @@ is not), [docs/SOURCE_FINDINGS_2026-12-05.md](docs/SOURCE_FINDINGS_2026-12-05.md
 - **Where to find this report:**
   - GitHub: `https://github.com/bravesigma/quran-md-data/blob/main/PROGRESS.md`
   - Hugging Face dataset page: `https://huggingface.co/datasets/bravesigma/quran-md-data`
-- **Report date:** 2026-12-09 (session 19: Al-Mursalat onboarding — 16 surahs, 896 verses, KB 5,006)
-- **Data repo head:** session-19 commit (see session log)
-- **Plugin repo head:** v0.8.0 — s77 asserts cover Al-Mursalat across 6 works
+- **Report date:** 2026-12-09 (session 20: An-Naba onboarding — 17 surahs, 936 verses, KB 5,243)
+- **Data repo head:** session-20 commit (see session log)
+- **Plugin repo head:** v0.8.1 — s78 asserts cover An-Naba across 6 works
 
 ---
 
@@ -34,14 +34,14 @@ All numbers below come from the committed artifacts themselves
 
 | Metric | Value |
 | --- | --- |
-| Surahs ingested (partial per-surah scopes) | 16 — 1, 2, 3, 4, 6, 9, 14, 19, 36, 55, 60, 67, 71, 72, 76, 77 |
-| Verses covered | **896** |
-| Commentary units (all works) | **5,006** |
-| — Sunni works | **2,679** (Tabari 890, Qurtubi 896, Ibn Kathir 893) |
-| — Imami works | **2,327** (Qummi 823, Majma' al-Bayan 520, Al-Mizan 500, Kenz al-Daqa'iq 438, al-Ayyashi 46) |
+| Surahs ingested (partial per-surah scopes) | 17 — 1, 2, 3, 4, 6, 9, 14, 19, 36, 55, 60, 67, 71, 72, 76, 77, 78 |
+| Verses covered | **936** |
+| Commentary units (all works) | **5,243** |
+| — Sunni works | **2,799** (Tabari 930, Qurtubi 936, Ibn Kathir 933) |
+| — Imami works | **2,444** (Qummi 860, Majma' al-Bayan 560, Al-Mizan 540, Kenz al-Daqa'iq 438, al-Ayyashi 46) |
 | Works (8) | 3 Sunni + 5 Imami |
 | Registered sources | **30** (license-classed; Al-Mizan resolved as jurisdiction-limited PD `public_domain_us_no_restoration_origin_iran_protected_in_iran_until_2031`) |
-| Raw pinned source files | 896 verified substrates, 77,429 word records |
+| Raw pinned source files | 936 verified substrates, 77,429 word records |
 
 ### Verification (must be green before every push)
 
@@ -56,7 +56,7 @@ All numbers below come from the committed artifacts themselves
 
 | Dataset | Train | Eval | Notes |
 | --- | --- | --- | --- |
-| SFT | 864 | 32 | surah-wise split: train = 1, 2, 3, 4, 19, 36, 55, 67, 71, 72, 76, 77; eval = 6, 9, 14, 60 — **zero surah leakage** |
+| SFT | 904 | 32 | surah-wise split: train = 1, 2, 3, 4, 19, 36, 55, 67, 71, 72, 76, 77, 78; eval = 6, 9, 14, 60 — **zero surah leakage** |
 | DPO | 364 | 32 | on-policy negatives (real base-model outputs, never hand-written); judge coverage **364/364 FULL**; failure modes: wrong_root 312, fabricated_hadith 30, fake_quote 22 |
 | Hallucination probe | 228 | — | real/fake quote discrimination; every fake carries its failure mode + note |
 | Flat variants | 4 | — | `sft_flat`, `sft_eval_flat`, `dpo_flat`, `dpo_eval_flat` — verbatim-identical to canonical (QA-asserted) |
@@ -88,11 +88,15 @@ match) with the same gates as the build.
      1407 print volumes cover only surahs 1–4)
    - Tabari: 55:36, 55:51, 55:53, 72:2 — plus surah-77 upstream 404s (Tabari 77:16/17,
      Ibn Kathir 77:14/18/23, retried live twice 2026-12-09, honest)
-   - Qummi: 72 honest **no-TOC-pericope** verses dataset-wide (the Najaf
-     print's own TOC omits these pericopes): 1:2/1:5, 2:5/7/21/22/24/139/141,
-     3:20 refs, 4:7 refs, 19:9, 36:10, 55:14/15, 60:2/5/6/9, 67:9, 71:16,
-     72:5, 76:4/9/10/11/12/29/30/31 — machine-audited final (qummi_gap_audit)
-2. **Coverage is still small**: 16 surahs of 114. Every expansion is gated by
+   - Qummi: **76 honest verses without units** across the 17 ingested surahs
+     (machine-audited per `data/coverage_summary.json`), in two classes: verses
+     the Najaf print's own TOC does NOT list (1:2/1:5, 2:5/7/21/22/24/139/141,
+     19:9, 36:10, 55:14/15, 60:2/5/6/9, 67:9, 71:16, 72:5, 76:4/9-12/29-31,
+     refs inside 3/4, …) and verses the TOC DOES list whose substrate the
+     print never reproduces (77:13; 78:4/5/22 — the span override still
+     recovered 78:22's continuation context into neighboring windows without
+     fabricating a 22-window)
+2. **Coverage is still small**: 17 surahs of 114. Every expansion is gated by
    real source access + license classification, so scale grows slowly by
    design.
 3. **Quran Noor ecosystem (قران نور)**: researched and mapped
@@ -126,6 +130,7 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
 
 | Date | Session | Result |
 | --- | --- | --- |
+| 2026-12-09 | 20 | **An-Naba (78) onboarding (queue item 6 CONTINUED): 17 surahs, 936 verses, KB 5,006 → 5,243 (Sunni 2,679 → 2,799 / Imami 2,327 → 2,444; +237 units, deltas reconcile exactly: +120 Sunni [40×3 works], +40 Majma, +37 Qummi, +40 Mizan; Ayyashi/Kenz 0 = honest work-scope).** Spans pinned by bounded probe walks BEFORE any fetch (new reusable diagnostic scripts/diag_walk_s78.py): Majma' vol 10 pp.637-648 (p.637 = An-Naba head 'النبإ مكية و آياتها أربعون' = 40 ayat matching Tanzil, refs 78:1@p.639 → 78:40@p.647, p.649 = An-Nazi'at head = 46 ayat) → SPANS[78] wired; Al-Mizan vol 20 pp.158-178 (78:1@p.158, 78:39-40@pp.175-176, zero-ref بحث tail p.178, first 79:1 refs p.179) → SPANS[78] wired + NEXT_OPENER (79,1) + AYAH_COUNTS 78:40. Chain: 40 verses scaffolded (api.quran.com v4; fold-verified 40/40 vs Tanzil, zero mismatches) → metadata patched → Sunni fill 120 fetches (Tabari/IK/Qurtubi 40 each, ZERO new 404s — the five surah-77 upstream 404s unchanged) → Qummi: TOC-driven plan gave span 401-401 and anchored only 12/40 — **NEW MACHINERY: opt-in QUMMI_SPAN_OVERRIDES** — evidence walk + cached-page inspection proved the An-Naba head sits MID-p.401 (print head count '41' honestly noted vs Tanzil 40) and commentary continues onto p.402 (the الأحقاب riwaya at p.402 top continues the 78:22 variant 'لابثين فيها أحقابا' quoted at p.401 tail) up to the An-Nazi'at head line mid-p.402 → override wired (span 401-402 + exact codepoint-escaped head-line cut needle, loud-fail if absent) → rebuild: 18/40 anchored, ALL other surahs byte-identical (77 unchanged 19/50) → phase4c merged recovery: +19 = 37/40, honest gaps 78:4/5/22 → ingest → Majma fetch+ingest 40/40 (22 anchored + merged flags) → ingest_commentary Sunni rebuild (2,799) → Mizan fetch 37 anchored + 3 merged = 40/40 → full Imami restore (append-with-dedup: Qummi 860, Majma 560, Mizan 540, Ayyashi 46, Kenz 438) → morphology re-ingested (936 verse files) → coverage refreshed (936 verses, 17 surahs) → verify.py G1–G6 PASS (936 raw files) → SFT 864 → 904 (canonical composer), flats rebuilt 904/32/364/32 → QA battery re-baselined (936/904/17) ALL PASS → plugin s78 asserts, 9/9, v0.8.1 → docs refreshed → pushed + HF mirror re-synced. DPO/probe deliberately untouched (documented policy) |
 | 2026-12-09 | 19 | **Al-Mursalat (77) onboarding (queue item 6 CONTINUED): 16 surahs, 896 verses, KB 4,712 → 5,006 (Sunni 2,679 / Imami 2,327).** Span starts evidence-adjacent to session-18 boundaries; both eshia spans pinned by bounded probe walks BEFORE any fetch (new reusable diagnostic scripts/diag_walk_s77.py): Majma' vol 10 pp.628-636 (77 refs to p.636; p.637 = An-Naba head + 78:40 ref) → SPANS[77] wired; Al-Mizan vol 20 pp.144-157 (Mursalat head p.144 verified session 18; first 77 refs p.145, last 77-only page 157, first 78:1 refs p.158) → SPANS[77] wired + NEXT_OPENER (78,1) + AYAH_COUNTS 77:50. Chain: 50 verses scaffolded (api.quran.com v4; fold-verified 50/50 vs Tanzil, zero mismatches) → morphology re-ingested (896 verse files) → Qummi: TOC lists BOTH Mursalat pericopes on the single page vol 2 p.400 (78 opens 401, TOC-pinned) → 19 anchored + 30 phase4c merged recoveries = 49/50, honest gap 77:13 (pericope LISTED, substrate never reproduces it) → Majma 27 anchored + 23 merged = 50/50 → Sunni fill 145 fetches (Tabari 48, IK 47, Qurtubi 50; FIVE new upstream 404s — Tabari 77:16/17, IK 77:14/18/23 — retried live twice, honest) → MACHINE LESSON root-caused + documented: ingested_targets() keys Al-Mizan targets off the 3-digit text substrates ingest_commentary builds, so Mizan fetch before Sunni ingest yields targets=[] and 0/0 (caught by the anchored-count print; fixed by reordering: Sunni fill → ingest_commentary → Mizan rebuild → 43 anchored + 7 merged = 50/50) → full Imami restore (append-with-dedup: Qummi 823, Majma 520, Mizan 500, Ayyashi 46, Kenz 438) → +294 surah-77 units, deltas reconcile exactly → coverage refreshed (896 verses, 16 surahs) → verify.py G1–G6 PASS (896 raw files) → SFT 814 → 864 (canonical composer), flats rebuilt 864/32/364/32 → QA battery re-baselined (896/864/16) ALL PASS → plugin s77 asserts, 9/9, v0.8.0 → docs refreshed → pushed + HF mirror re-synced. DPO/probe deliberately untouched (documented policy)
 | 2026-12-09 | 18 | **Al-Insan (76) onboarding + Qummi surah-3/4 extension (queue item 6 OPENED AND EXECUTED): 15 surahs, 846 verses, KB 4,186 → 4,712 (Sunni 2,534 / Imami 2,178).** Chain: 31 verses scaffolded (api.quran.com v4; fold-verified 31/31 vs Tanzil uthmani, zero mismatches) → morphology re-ingested (846 verse files) → Qummi vol 2 pp.398-399 + full all-surah rebuild + phase4c recovery re-applied → **Qummi extended to surahs 3 (180/200) and 4 (169/176) for the first time** (Qummi 402 → 774; 72 no-TOC-pericope honest gaps dataset-wide, machine-audited) → Majma' 76 located by content probe walk (vol 10 pp.608-626; 75 ends 607, divider 627, 77 opens 628): 23 anchored + 8 merged = 31/31 (Majma 439 → 470) → Sunni fill 93 fetches (Tabari 842 / IK 846 / Qurtubi 846; the four Tabari 404s 55:36/51/53 + 72:2 retried LIVE 2026-12-09, still 404, honest) → Al-Mizan 76 located via HEAD-line probe (print titles it سورة الدهر = 31 Madani ayat; head vol 20 p.119, Mursalat p.144 pins end; ref-walk rejected in the cross-quote-dense band): 30/31 anchored, honest gap 76:16 (Al-Mizan 420 → 450) → full Imami restore chain (append-with-dedup, sha-pinned substrates) → coverage refreshed → verify.py G1–G6 PASS (846 raw files) → SFT 783 → 814 (canonical composer, flats rebuilt 814/32/364/32) → QA battery re-baselined (846 verses / 15 surahs / sft 814) ALL PASS → plugin s76 asserts, 9/9, v0.7.0 → docs refreshed → pushed + HF mirror re-synced. DPO/probe deliberately untouched (documented policy). Workspace note: session started recycle-stale behind the session-17 heads; local duplicate recovery work was discarded via documented reset-to-remote protocol before the new-surah chain began |
 | 2026-12-08 | 17 | **An-Nisa onboarding (queue item 4 CLOSED): surah 4 joins the KB — 176 verses scaffolded, 176/176 Kenz units anchored, ZERO honest gaps.** Chain: local repos recovered stale-behind-remote (data 16 commits, plugin 1) and fast-forwarded to the pushed heads (d82ce7a / c154206); tokens re-validated LIVE (GitHub PAT push-capable as bravesigma; HF token OK — both stores byte-identical, the HF trailing-pipe variant preserved as a second copy outside the repo, chmod 600, never committed; `secrets/` gitignored after discovery that the workspace root itself is a git work tree). SURAH-4 CHAIN: 176 verse records scaffolded via api.quran.com v4 (ingest_verses.py with the fixed chapters-table/page_number scaffold) → arabic_text fold-verified 176/176 against the sha256-checked Tanzil uthmani substrate, ZERO mismatches (new reusable gate tool scripts/verify_scaffold_tanzil.py, generalized to any surah; Tanzil XML uses index= attributes) → corpus morphology re-ingested (815 verse files, 77,429 word records) → Kenz vol2 pp. 335-703 rebuild cache-only over ALL wired spans (session-16 pages had been pre-fetched; all-surah rebuild avoids the only-surah report-rewrite hazard; surahs 1/2/3 unchanged 7/55/200) → ingest_kenz (Kenz 262 → 438, imami 1,569 → 1,745, total 2,882 → 3,058; 14 surahs, 815 verses) → verify.py G1–G6 PASS (815 raw files) → coverage refreshed → md rendering via the CANONICAL composer (legacy compile.py run detected — rewrote all md pages + sft.jsonl in the legacy schema — reverted wholesale, then expand_sft_surah.py used: surah 4 +176 rows AND surah 3 backfilled +200 rows for consistency with the per-surah SFT pattern; sft.jsonl 407 → 783; flats rebuilt 783/32/364/32; DPO/probe untouched — documented policy) → QA battery re-baselined (815 verses, 14 surahs, sft 783, Kenz 438, 1375 pages) ALL PASS → plugin s4 asserts added, 9/9, v0.5.0 → README/ANNOUNCEMENT/PROGRESS refreshed. SUNNI-SIDE FILL (same session): discovered surahs 3+4 had ZERO Sunni units (both onboardings were Kenz-only) → fetch_tafsir_arabic.py over all raw verse files: 1,128 new units (Tabari 200+176, Ibn Kathir 200+176, Qurtubi 200+176; the four known Tabari 404s 55:36/51/53, 72:2 remain the only Sunni honest gaps) → ingest_commentary.py REBUILT the store Sunni-only (2,441) — the 1,745 Imami units were re-restored by running every Imami ingest in sequence (append-with-dedup semantics, all from sha-pinned substrates: Qummi 402 + Majma 439 + Al-Mizan 420 + Ayyashi 46 + Kenz 438) — total KB 3,058 → 4,186 → coverage refreshed → verify.py G1–G6 PASS → s3/s4 SFT rows re-composed from the enriched KB (rows dropped and re-expanded; answers now carry the Sunni excerpts; flats rebuilt 783/32/364/32) → QA battery ALL PASS (placeholder scan refined: the bare `____` pattern removed — Arabic prints carry footnote-separator rules inside verbatim quotes, G1/G2 guarantee they are source chrome; TODO/FIXME/XXX/【 still scanned) → plugin s3/s4 asserts extended to the Sunni works, 9/9, v0.6.0 → docs refreshed → pushed 4443bcb + Sunni-fill commit → HF mirror re-synced |
@@ -165,4 +170,4 @@ Recorded in `docs/SOURCE_FINDINGS_2026-12-05.md` (addendum 2026-12-06):
    anti-fabrication guard.)
 4. ~~Kenz surahs 3–4~~ **DONE 2026-12-08 (sessions 16–17): queue item 4 CLOSED** — surah 3: 200/200 anchored, zero honest gaps; surah 4 (an-Nisa, vol2 pp. 335-703): 176/176 anchored, zero honest gaps; the riwayat compilation quotes every verse of all three hosted surahs (Kenz 62 → 438). The 1407 print's hosted scope for Kenz is now fully ingested — further Kenz volumes are not hosted (honest scope note stands).
 5. Second-witness cross-check on noorlib 143433 (rights request first — draft committed a7627b6; needs a human send).
-6. **Further surah expansion** — the standing growth queue: next candidates in the same onboarding pattern (scaffold → Tanzil gate → Qummi/Majma/Al-Mizan spans → Sunni fill). Surah 76 proves the full chain works beyond the hosted Kenz scope; each new surah is ~1 session of source-located work.
+6. **Further surah expansion** — the standing growth queue: next candidates in the same onboarding pattern (scaffold → Tanzil gate → Qummi/Majma/Al-Mizan spans → Sunni fill). Surah 76 proves the full chain works beyond the hosted Kenz scope; surah 78 (session 20) added the QUMMI_SPAN_OVERRIDES machinery for mid-page pericope heads; each new surah is ~1 session of source-located work. NEXT_OPENER per session 19's wiring: surah 79 (An-Nazi'at) — Qummi p.402 mid-page (head-line needle already proven in the session-20 cut), Majma vol 10 p.649, Mizan vol 20 p.179.

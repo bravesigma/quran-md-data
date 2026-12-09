@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:6": {
+    "id": 5678
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  أَلَمْ نَجْعَلِ الأَرْضَ مِهَادًا <span class=\"arabic qpc-hafs green\">(6)</span>.</p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره معدّدا على هؤلاء المشركين نِعَمه وأياديه عندهم، وإحسانه إليهم، وكفرانهم ما أنعم به عليهم، ومتوعدهم بما أعدّ لهم عند ورودهم عليه من صنوف عقابه، وأليم عذابه،<span class=\"blue\"> فقال لهم:</span> <span class=\"arabic qpc-hafs green\">(أَلَمْ نَجْعَلِ الأَرْضَ)</span> لكم <span class=\"arabic qpc-hafs green\">(مِهَادًا)</span> تمتدونها وتفترشونها.</p><p>حدثنا ابن حميد،<span class=\"blue\"> قال:</span> ثنا مهران، عن سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">(أَلَمْ نَجْعَلِ الأَرْضَ مِهَادًا)</span> :أي بساطا.</p>"
+ }
+}

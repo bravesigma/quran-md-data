@@ -297,6 +297,14 @@ SPANS = {
     # p.637 carries the An-Naba head (78, 'النبإ مكية و آياتها أربعون') with a
     # 78:40 ref — span pp.628-636, exclusive of the 78-head page.
     77: [(10, 628, 636)],
+    # 78 added 2026-12-09 (session 20): probe walk (scripts/diag_walk_s78.py
+    # majma 637 650) — p.637 carries the An-Naba head (78, 'النبإ مكية و
+    # آياتها أربعون' = 40 ayat, matching Tanzil) with a 78:40 ref, 78 refs run
+    # p.639 (78:1-5) through p.647 (78:38-40), p.648 tail (no refs), p.649
+    # carries the An-Nazi'at head (79, 'النازعات مكية و آياتها ست و أر' = 46
+    # ayat, matching Tanzil) — span pp.637-648, all 40 ayat represented
+    # (78:1 refs p.639, 78:40 refs p.647), exclusive of the 79-head page.
+    78: [(10, 637, 648)],
     71: [(10, 540, 549)],
     # 72 added 2026-12-05 via dense probe walk (scripts evidence in commit
     # message): 72 head at vol10 p550 (edition TOC line itself says

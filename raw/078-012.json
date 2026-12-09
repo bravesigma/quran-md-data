@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "78:12",
+  "surah_number": 78,
+  "ayah_number": 12,
+  "surah_name_en": "An-Naba",
+  "surah_name_ar": "النبإ",
+  "page": 582,
+  "revelation_type": "Meccan",
+  "revelation_order": 78,
+  "arabic_text": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا",
+  "translations": {
+    "sahih_international": "And constructed above you seven strong [heavens].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ بَنَيْ نَا",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَنَىٰ",
+      "ref": "78:12:1"
+    },
+    {
+      "word_ar": "فَوْقَ كُمْ",
+      "transliteration": "",
+      "root": "فوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَوْق",
+      "ref": "78:12:2"
+    },
+    {
+      "word_ar": "سَبْعًا",
+      "transliteration": "",
+      "root": "سبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبْع",
+      "ref": "78:12:3"
+    },
+    {
+      "word_ar": "شِدَادًا",
+      "transliteration": "",
+      "root": "شدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَدِيد",
+      "ref": "78:12:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "78:12:1",
+    "78:12:2",
+    "78:12:3",
+    "78:12:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

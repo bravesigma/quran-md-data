@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:15": {
+    "id": 5687
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( لنخرج به حبا ونباتا وجنات ألفافا )</span> أي : لنخرج بهذا الماء الكثير الطيب النافع المبارك ) حبا ) يدخر للأناسي والأنعام ، <span class=\"arabic qpc-hafs\">( ونباتا )</span> أي : خضرا يؤكل رطبا ،</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:32": {
+    "id": 5704
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">(حَدَائِقَ)</span> والحدائق: ترجمة وبيان عن المفاز، وجاز أن يترجم عنه،<span class=\"blue\"> لأن المفاز مصدر من قول القائل:</span> فاز فلان بهذا الشيء، إذا طلبه فظفر به،<span class=\"blue\"> فكأنه قيل:</span> إن للمتقين ظفرا بما طلبوا من حدائق وأعناب،<span class=\"blue\"> والحدائق:</span> جمع حديقة، وهي البساتين من النخل والأعناب والأشجار المُحَوَّط عليها الحيطان المحدقة بها، لإحداق الحيطان بها تسمى الحديقة حديقة ، فإن لم تكن الحيطان بها محدقة، لم يَقُل لها حديقة،<span class=\"blue\"> وإحداقها بها:</span> اشتمالها عليها.</p><p>وقوله: <span class=\"arabic qpc-hafs green\">(وَأَعْنَابًا)</span> يعني: وكرومَ أعناب، واستغنى بذكر الأعناب عن ذكر الكروم.</p>"
+ }
+}

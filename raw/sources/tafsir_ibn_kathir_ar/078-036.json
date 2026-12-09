@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:36": {
+    "id": 5708
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( جزاء من ربك عطاء حسابا )</span> أي : هذا الذي ذكرناه جازاهم الله به وأعطاهموه ، بفضله ومنه وإحسانه ورحمته ; <span class=\"arabic qpc-hafs\">( عطاء حسابا )</span> أي : كافيا وافرا شاملا كثيرا ; تقول العرب : <span class=\"red\">\" أعطاني فأحسبني \"</span> أي : كفاني . ومنه <span class=\"red\">\" حسبي الله \"</span> ،<span class=\"blue\"> أي :</span> الله كافي .</p>"
+ }
+}

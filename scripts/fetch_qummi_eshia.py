@@ -71,6 +71,41 @@ PERICOPE_RE = re.compile(r"\[سورة\s+[^(\]]+\((\d+)\):\s+([^]]+)\]\s+(\d{1,3}
 VRANGE_RE = re.compile(r"الآيات\s+(\d{1,3})\s+الى\s+(\d{1,3})")
 VONE_RE = re.compile(r"آية\s+(\d{1,3})")
 
+# Opt-in per-surah span overrides (same grounding class as the Mizan
+# fetcher's SPANS comments): a TOC start-page marks where a pericope BEGINS,
+# but the PREVIOUS pericope's commentary may continue INTO the next
+# pericope's TOC page, up to that pericope's own head line. The
+# content-extend rule cannot grab such a page (it requires verse-text refs;
+# here p.402 quotes NO surah-78 verse text). Each override:
+#   "hi"  -> min end page of the span (plan hi_eff extended to include it)
+#   "cut" -> exact head-line needle (codepoint-escaped to avoid
+#            diacritic-order typing traps); the blob for THIS surah is
+#            truncated at the needle's first occurrence — everything from
+#            the next surah's head onward is discarded. Wired surahs only;
+#            every other surah's plan and blob stay byte-identical.
+#            Loud SystemExit if the wired needle is absent (never guess).
+QUMMI_SPAN_OVERRIDES = {
+    78: {
+        # session 20 (2026-12-09): TOC says An-Nazi'at starts p.402 -> plan
+        # end = p.401. Evidence: diag walk (scripts/diag_walk_s78.py qummi
+        # 401 412) + cached-page inspection — the An-Naba head sits mid-p.401
+        # ('78 سُورَةُ النَّبإ...آياتها إحدى و أربعون 41' — print head count
+        # 41 vs Tanzil 40, noted honestly; scaffold gate is Tanzil),
+        # commentary continues onto p.402: the الأحقاب riwaya at p.402 top
+        # ('قال: الأحقاب السنين- و الحقب ثمانون سنة...') directly continues
+        # the 78:22 variant reading 'لِلطَّاغِينَ مَآباً لَابِثِينَ فِيهَا
+        # أَحْقَاباً' quoted at p.401 tail ('للطاغين مآبا أي منزلا لابثين
+        # فيها أحقابا [1]') — same riwaya, split by the page break — up to
+        # the An-Nazi'at head line mid-p.402 (needle below, verified on the
+        # served page; needle = head line only, the '79' print marker and
+        # the body 'النَّازِعاتِ غَرْقاً' carry different diacritic order).
+        # Span 401-402 + head-line cut keeps ALL An-Naba text and discards
+        # everything from the 79 head onward.
+        "hi": 402,
+        "cut": "79 \u0633\u064F\u0648\u0631\u064E\u0629\u064F \u0627\u0644\u0646\u0651\u064E\u0627\u0632\u0650\u0639\u064E\u0627\u062A\u0650 \u0645\u064E\u0643\u0651\u0650\u064A\u0651\u064E\u0629\u064C",
+    },
+}
+
 
 def http_get(url: str, retries: int = 3) -> str:
     for k in range(retries):
@@ -358,6 +393,9 @@ def compute_plan(pericopes: list, targets: dict, tz: dict = None,
                 hi_eff = nxt_page
                 print(f"  content-extend surah {S}: TOC bound exceeded, page {vol}:{nxt_page} "
                       f"carries surah-{S} verse-text refs -> span extended")
+        ov = QUMMI_SPAN_OVERRIDES.get(S)
+        if ov:
+            hi_eff = min(max(hi_eff, ov["hi"]), VOL_PAGES[vol][1])
         plan[S] = {"vol": vol, "lo": lo, "hi": hi_eff,
                    "missing_verses": missing,
                    "covered_verses": [v for v in ayat if v not in missing]}
@@ -421,6 +459,16 @@ def build_all(tz: dict, cache_only: bool, plan_override: dict = None,
                 "sha256": sha256(pf.read_bytes()).hexdigest(), "bytes": len(html)}
             parts.append(f"### PAGE {sp['vol']}:{p}\n{page_text(sp['vol'], p)}")
         blob = "\n".join(parts)
+        ov = QUMMI_SPAN_OVERRIDES.get(S)
+        if ov:
+            cut = blob.find(ov["cut"])
+            if cut < 0:
+                raise SystemExit(
+                    f"surah {S}: wired head-cut needle not found in blob "
+                    f"(never guess) — needle: {ov['cut'][:24]}…")
+            blob = blob[:cut]
+            print(f"  span override surah {S}: blob cut at next-pericope head "
+                  f"({len(blob)} chars kept)")
         sub = TEXT / f"{S}_pages.txt"
         sub.write_text(blob + "\n", encoding="utf-8")
         rep = segment_surah(S, blob, targets.get(S, []), tz)

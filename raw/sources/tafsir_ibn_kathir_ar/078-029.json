@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:29": {
+    "id": 5701
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي وقد علمنا أعمال العباد كلهم وكتبناهم عليهم وسنجزيهم على ذلك إن خيرا فخير وإن شرا فشر.</p>"
+ }
+}

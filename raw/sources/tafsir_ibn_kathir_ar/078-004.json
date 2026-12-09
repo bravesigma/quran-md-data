@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:4": {
+    "id": 5676
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى متوعدا لمنكري القيامة : <span class=\"arabic qpc-hafs\">( كلا سيعلمون ثم كلا سيعلمون )</span> وهذا تهديد شديد ووعيد أكيد .</p>"
+ }
+}

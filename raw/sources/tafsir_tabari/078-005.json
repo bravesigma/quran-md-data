@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:5": {
+    "id": 5677
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( ثُمَّ كَلا سَيَعْلَمُونَ )</span> المؤمنون، وكذلك كان يقرأها.</p>"
+ }
+}

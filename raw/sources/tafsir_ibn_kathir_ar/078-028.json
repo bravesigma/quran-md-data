@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:28": {
+    "id": 5700
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( إنهم كانوا لا يرجون حسابا )</span> أي : لم يكونوا يعتقدون أن ثم دارا يجازون فيها ويحاسبون ، <span class=\"arabic qpc-hafs\">( وكذبوا بآياتنا كذابا )</span> أي : وكانوا يكذبون بحجج الله ودلائله على خلقه التي أنزلها على رسله ، فيقابلونها بالتكذيب والمعاندة .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( كذابا )</span> أي : تكذيبا ، وهو مصدر من غير الفعل .<span class=\"blue\"> قالوا :</span> وقد سمع أعرابي يستفتي الفراء على المروة : الحلق أحب إليك أو القصار ؟<span class=\"blue\"> وأنشد بعضهم :</span></p><p>لقد طال ما ثبطتني عن صحابتي     وعن حوج قضاؤها من شفائيا</p>"
+ }
+}

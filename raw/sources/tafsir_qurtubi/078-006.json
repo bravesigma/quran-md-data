@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:6": {
+    "id": 5678
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "دلهم على قدرته على البعث ; أي قدرتنا على إيجاد هذه الأمور أعظم من قدرتنا على الإعادة .والمهاد : الوطاء والفراش .وقد قال تعالى : \" الذي جعل لكم الأرض فراشا \" [ البقرة : 22 ] وقرئ \" مهدا \" .ومعناه أنها لهم كالمهد للصبي , وهو ما يمهد له فينوم عليه"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:17": {
+    "id": 5689
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">(إِنَّ يَوْمَ الْفَصْلِ كَانَ مِيقَاتًا)</span> يقول تعالى ذكره: إن يوم يفصل الله فيه بين خلقه، فيأخذ فيه من بعضهم لبعض، كان ميقاتًا لما أنفذ الله لهؤلاء المكذّبين بالبعث، ولضربائهم من الخلق.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">(إِنَّ يَوْمَ الْفَصْلِ كَانَ مِيقَاتًا)</span> وهو يوم عظَّمه الله، يفصِل الله فيه بين الأوّلين والآخرين بأعمالهم.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:20": {
+    "id": 5692
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">كقوله : <span class=\"arabic qpc-hafs\">( وترى الجبال تحسبها جامدة وهي تمر مر السحاب )</span> <span class=\"reference brown\">[ النمل : 88 ]</span> وكقوله : <span class=\"arabic qpc-hafs\">( وتكون الجبال كالعهن المنفوش )</span> <span class=\"reference brown\">[ القارعة : 5 ]</span> .</p><p lang=\"ar\" class=\"ar \">وقال هاهنا : <span class=\"arabic qpc-hafs\">( فكانت سرابا )</span> أي : يخيل إلى الناظر أنها شيء ، وليست بشيء ، بعد هذا تذهب بالكلية ، فلا عين ولا أثر ،<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( ويسألونك عن الجبال فقل ينسفها ربي نسفا فيذرها قاعا صفصفا لا ترى فيها عوجا ولا أمتا )</span> <span class=\"reference brown\">[ طه : 105 - 107 ]</span> وقال : <span class=\"arabic qpc-hafs\">( ويوم نسير الجبال وترى الأرض بارزة )</span> <span class=\"reference brown\">[ الكهف : 47 ]</span> .</p>"
+ }
+}

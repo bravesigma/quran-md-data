@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "78:31": {
+    "id": 5703
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عن السعداء وما أعد لهم تعالى من الكرامة والنعيم المقيم فقال تعالى <span class=\"red\">\"إن للمتقين مفازا\"</span> قال ابن عباس والضحاك متنزها وقال مجاهد وقتادة: فازوا فنجوا من النار الأظهر هنا قول ابن عباس.</p>"
+ }
+}
