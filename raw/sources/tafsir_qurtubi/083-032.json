@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:32": {
+    "id": 5880
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وإذا رأوهم أي إذا رأى هؤلاء الكفار أصحاب محمد - صلى الله عليه وسلم - قالوا إن هؤلاء لضالون في اتباعهم محمدا - صلى الله عليه وسلم -"
+ }
+}

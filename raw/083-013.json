@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "83:13",
+  "surah_number": 83,
+  "ayah_number": 13,
+  "surah_name_en": "Al-Mutaffifin",
+  "surah_name_ar": "المطففين",
+  "page": 588,
+  "revelation_type": "Meccan",
+  "revelation_order": 83,
+  "arabic_text": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَـٰتُنَا قَالَ أَسَـٰطِيرُ ٱلْأَوَّلِينَ",
+  "translations": {
+    "sahih_international": "When Our verses are recited to him, he says, \"Legends of the former peoples.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تُتْلَىٰ",
+      "transliteration": "",
+      "root": "تلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَلَىٰ",
+      "ref": "83:13:2"
+    },
+    {
+      "word_ar": "اَايَٰتُ نَا",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "83:13:4"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "83:13:5"
+    },
+    {
+      "word_ar": "أَسَٰطِيرُ",
+      "transliteration": "",
+      "root": "سطر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسَٰطِير",
+      "ref": "83:13:6"
+    },
+    {
+      "word_ar": "ٱلْ أَوَّلِينَ",
+      "transliteration": "",
+      "root": "اول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوَّل",
+      "ref": "83:13:7"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "83:13:1",
+    "83:13:2",
+    "83:13:3",
+    "83:13:4",
+    "83:13:5",
+    "83:13:6",
+    "83:13:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

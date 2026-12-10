@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:2": {
+    "id": 5850
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( الَّذِينَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ )</span> يقول تعالى ذكره: الذين إذا اكتالوا من الناس ما لهم قبلهم من حقّ، يستوفون لأنفسهم فيكتالونه منهم وافيا، و <span class=\"red\">\" على \"</span> و <span class=\"red\">\" مِن \"</span> في هذا الموضع يتعاقبان غير أنه إذا قيل: اكتلت منك،<span class=\"blue\"> يراد:</span> استوفيت منك.</p>"
+ }
+}

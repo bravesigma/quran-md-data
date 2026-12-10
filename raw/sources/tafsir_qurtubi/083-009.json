@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:9": {
+    "id": 5857
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "كتاب مرقوم أي مكتوب كالرقم في الثوب ، لا ينسى ولا يمحى . وقال قتادة : مرقوم أي مكتوب ، رقم لهم بشر : لا يزاد فيهم أحد ولا ينقص منهم أحد . وقال الضحاك : مرقوم : مختوم ، بلغة حمير ; وأصل الرقم الكتابة ; قال :سأرقم في الماء القراح إليكم     على بعدكم إن كان للماء راقم"
+ }
+}

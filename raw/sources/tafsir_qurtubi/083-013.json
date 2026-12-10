@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:13": {
+    "id": 5861
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وقراءة العامة \" تتلى \" بتاءين , وقراءة أبي حيوة وأبي سماك وأشهب العقيلي والسلمي : \" إذا يتلى \" بالياء .وأساطير الأولين : أحاديثهم وأباطيلهم التي كتبوها وزخرفوها .واحدها أسطورة وإسطارة , وقد تقدم ."
+ }
+}

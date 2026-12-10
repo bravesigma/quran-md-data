@@ -171,6 +171,28 @@ QUMMI_SPAN_OVERRIDES = {
         # exact and p.410 (83 content, refs 83:2/83:7) is outside.
         "head": "82 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0641\u0650\u0637\u064e\u0627\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    83: {
+        # session 25 (2026-12-10): TOC plan = (410, 411) — the Mutaffifin
+        # pericope (1-36, full 36 = substrate count) starts p.410 and the
+        # Inshiqaq (84) pericope TOC-starts p.412. TWO served-text facts
+        # override the TOC plan (both extracted via folded-coordinate
+        # back-mapping, probe_s83_qummi_heads.py + probe_s83_qummi_needles.py
+        # — the typed forms count=0, the diacritic-order trap again):
+        # (1) the Mutaffifin head sits MID-p.410 (orig char 443: marker '83' +
+        # 'سُورَةُ الْمُطَفِّفِينَ مَكِّيَّةٌ [1] آيَاتُهَا سِتٌّ وَ ثَلَاثُونَ
+        # 36' = 36 ayat matching the substrate) and the 82:19-area theology
+        # tail (وَ الْإِلَهِيَّةَ لِلَّهِ وَحْدَهُ لَا شَرِيكَ لَهُ.) PRECEDES
+        # it on the same page -> "head" cut (keep-FROM-needle-onward, the
+        # session-24 class; needle count=1 in the pp.410-412 blob);
+        # (2) 83 commentary RUNS ONTO p.412 (chars 0-895: the هَلْ جُوزِيَ
+        # الْكُفَّارُ بحث tail; probe saw 83 refs there) before the Inshiqaq
+        # head at orig char 895 ('84 سُورَةُ الْإِنْشِقَاقِ مَكِّيَّةٌ' + 25
+        # ayat = substrate count) -> hi=412 + "cut" at the 84 head (keep-
+        # BEFORE-needle, so no 84 leak; needle count=1 in the blob).
+        "hi": 412,
+        "head": "83 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0645\u064f\u0637\u064e\u0641\u0651\u0650\u0641\u0650\u064a\u0646\u064e \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "cut": "84 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0634\u0650\u0642\u064e\u0627\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
 
 

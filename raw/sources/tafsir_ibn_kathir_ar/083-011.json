@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:11": {
+    "id": 5859
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>أي لا يصدقون بوقوعه ولا يعتقدون كونه ويستبعدون أمره.</p>"
+ }
+}

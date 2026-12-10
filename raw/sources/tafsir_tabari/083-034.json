@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:34": {
+    "id": 5882
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  فَالْيَوْمَ الَّذِينَ آمَنُوا مِنَ الْكُفَّارِ يَضْحَكُونَ <span class=\"arabic qpc-hafs green\">(34)</span>  .</p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">(فَالْيَوْمَ )</span> وذلك يوم القيامة <span class=\"arabic qpc-hafs green\">( الَّذِينَ آمَنُوا )</span> بالله في الدنيا <span class=\"arabic qpc-hafs green\">( مِنَ الْكُفَّارِ )</span> فيها <span class=\"arabic qpc-hafs green\">( يَضْحَكُونَ )</span> .</p>"
+ }
+}

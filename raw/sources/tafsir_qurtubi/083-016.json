@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:16": {
+    "id": 5864
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ثم إنهم لصالو الجحيم أي ملازموها ، ومحترقون فيها غير خارجين منها ، كلما نضجت جلودهم بدلناهم جلودا غيرها و كلما خبت زدناهم سعيرا . ويقال : الجحيم الباب الرابع من النار ."
+ }
+}

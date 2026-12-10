@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "83:14",
+  "surah_number": 83,
+  "ayah_number": 14,
+  "surah_name_en": "Al-Mutaffifin",
+  "surah_name_ar": "المطففين",
+  "page": 588,
+  "revelation_type": "Meccan",
+  "revelation_order": 83,
+  "arabic_text": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+  "translations": {
+    "sahih_international": "No! Rather, the stain has covered their hearts of that which they were earning.<sup foot_note=197727>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "رَانَ",
+      "transliteration": "",
+      "root": "رين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَانَ",
+      "ref": "83:14:3"
+    },
+    {
+      "word_ar": "قُلُوبِ هِم",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "83:14:5"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "83:14:7"
+    },
+    {
+      "word_ar": "يَكْسِبُ ونَ",
+      "transliteration": "",
+      "root": "كسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَسَبَ",
+      "ref": "83:14:8"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "83:14:1",
+    "83:14:2",
+    "83:14:3",
+    "83:14:4",
+    "83:14:5",
+    "83:14:6",
+    "83:14:7",
+    "83:14:8"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

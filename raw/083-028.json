@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "83:28",
+  "surah_number": 83,
+  "ayah_number": 28,
+  "surah_name_en": "Al-Mutaffifin",
+  "surah_name_ar": "المطففين",
+  "page": 588,
+  "revelation_type": "Meccan",
+  "revelation_order": 83,
+  "arabic_text": "عَيْنًا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ",
+  "translations": {
+    "sahih_international": "A spring from which those near [to Allāh] drink.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "عَيْنًا",
+      "transliteration": "",
+      "root": "عين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَيْن",
+      "ref": "83:28:1"
+    },
+    {
+      "word_ar": "يَشْرَبُ",
+      "transliteration": "",
+      "root": "شرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرِبَ",
+      "ref": "83:28:2"
+    },
+    {
+      "word_ar": "ٱلْ مُقَرَّبُونَ",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُقَرَّبُون",
+      "ref": "83:28:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "83:28:1",
+    "83:28:2",
+    "83:28:3",
+    "83:28:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

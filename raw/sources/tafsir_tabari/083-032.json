@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:32": {
+    "id": 5880
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَإِذَا رَأَوْهُمْ قَالُوا إِنَّ هَؤُلاءِ لَضَالُّونَ )</span> يقول تعالى ذكره: وإذا رأى المجرمون المؤمنين قالوا لهم: إن هؤلاء لضالون عن محجة الحقّ، وسبيل القصد .</p>"
+ }
+}

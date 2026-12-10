@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "83:24",
+  "surah_number": 83,
+  "ayah_number": 24,
+  "surah_name_en": "Al-Mutaffifin",
+  "surah_name_ar": "المطففين",
+  "page": 588,
+  "revelation_type": "Meccan",
+  "revelation_order": 83,
+  "arabic_text": "تَعْرِفُ فِى وُجُوهِهِمْ نَضْرَةَ ٱلنَّعِيمِ",
+  "translations": {
+    "sahih_international": "You will recognize in their faces the radiance of pleasure.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَعْرِفُ",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَرَفَ",
+      "ref": "83:24:1"
+    },
+    {
+      "word_ar": "وُجُوهِ هِمْ",
+      "transliteration": "",
+      "root": "وجه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجْه",
+      "ref": "83:24:3"
+    },
+    {
+      "word_ar": "نَضْرَةَ",
+      "transliteration": "",
+      "root": "نضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَضْرَة",
+      "ref": "83:24:4"
+    },
+    {
+      "word_ar": "ٱل نَّعِيمِ",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَعِيم",
+      "ref": "83:24:5"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "83:24:1",
+    "83:24:2",
+    "83:24:3",
+    "83:24:4",
+    "83:24:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

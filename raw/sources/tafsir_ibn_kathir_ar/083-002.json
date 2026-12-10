@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:2": {
+    "id": 5850
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">بقوله تعالى <span class=\"red\">\"الذين إذا اكتالوا على الناس\"</span> أي من الناس <span class=\"red\">\"يستوفون\"</span> أي يأخذون حقهم بالوافي والزائد.</p>"
+ }
+}

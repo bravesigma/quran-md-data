@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:15": {
+    "id": 5863
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّهُمْ لَصَالُو الْجَحِيمِ )</span> يقول تعالى ذكره: ثم إنهم لوَارِدُو الجحيم، فمشويُّون فيها.</p>"
+ }
+}

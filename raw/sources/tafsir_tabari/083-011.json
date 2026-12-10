@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:11": {
+    "id": 5859
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">حدثني يونس،<span class=\"blue\"> قال:</span> أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( الَّذِينَ يُكَذِّبُونَ بِيَوْمِ الدِّينِ )</span> قال: أهل الشرك يكذّبون بالدين،<span class=\"blue\"> وقرأ:</span>  وَقَالَ الَّذِينَ كَفَرُوا هَلْ نَدُلُّكُمْ عَلَى رَجُلٍ يُنَبِّئُكُمْ ...  إلى آخر الآية.</p>"
+ }
+}

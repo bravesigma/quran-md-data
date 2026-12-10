@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:7": {
+    "id": 5855
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى حقا<span class=\"red\">\" إن كتاب الفجار لفي سجين\"</span>أي أن مصيرهم ومأواهم لفي سجين فعيل من السجن وهو الضيق كما يقال فسيق وشريب وخمير وسكير ونحو ذلك.</p>"
+ }
+}

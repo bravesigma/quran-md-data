@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:12": {
+    "id": 5860
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  وَمَا يُكَذِّبُ بِهِ إِلا كُلُّ مُعْتَدٍ أَثِيمٍ <span class=\"arabic qpc-hafs green\">(12)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: وما يُكذّبُ بيوم الدين <span class=\"arabic qpc-hafs green\">( إِلا كُلُّ مُعْتَدٍ )</span> اعتدى على الله في قوله، فخالف أمره <span class=\"arabic qpc-hafs green\">( أثِيمٍ )</span> بربه.</p><p lang=\"ar\" class=\"ar \">كما حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد،<span class=\"blue\"> عن قتادة  وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ  قال الله:</span> <span class=\"arabic qpc-hafs green\">( وَمَا يُكَذِّبُ بِهِ إِلا كُلُّ مُعْتَدٍ أَثِيمٍ )</span> أي بيوم الدين، إلا كلّ معتد في قوله، أثيم بربه.</p>"
+ }
+}

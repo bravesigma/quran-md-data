@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:9": {
+    "id": 5857
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>فقال: هو <span class=\"arabic qpc-hafs green\">( كِتَابٌ مَرْقُومٌ )</span> وعنى بالمرقوم: المكتوب.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر، عن قتادة فِي <span class=\"arabic qpc-hafs green\">( كِتَابٌ مَرْقُومٌ )</span> قال: كتاب مكتوب.</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وَمَا أَدْرَاكَ مَا سِجِّينٌ * كِتَابٌ مَرْقُومٌ )</span> قال: رقم لهم بشرٍّ.</p><p lang=\"ar\" class=\"ar \">حدثني يونس،<span class=\"blue\"> قال:</span> أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( كِتَابٌ مَرْقُومٌ )</span> قال: المرقوم: المكتوب.</p>"
+ }
+}

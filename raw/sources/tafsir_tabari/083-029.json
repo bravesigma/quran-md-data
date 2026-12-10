@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:29": {
+    "id": 5877
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّ الَّذِينَ أَجْرَمُوا كَانُوا مِنَ الَّذِينَ آمَنُوا يَضْحَكُونَ )</span> يقول تعالى ذكره: إن الذين اكتسبوا المآثم، فكفروا بالله في الدنيا، كانوا فيها من الذين أقرّوا بوحدانية الله، وصدّقوا به <span class=\"arabic qpc-hafs green\">( يضحكون )</span> ، استهزاء منهم بهم.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( إِنَّ الَّذِينَ أَجْرَمُوا كَانُوا مِنَ الَّذِينَ آمَنُوا يَضْحَكُونَ )</span> في الدنيا،<span class=\"blue\"> يقولون:</span> والله إن هؤلاء لكذَبة وما هم على شيء استهزاء بهم.</p>"
+ }
+}

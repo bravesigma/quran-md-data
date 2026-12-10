@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:4": {
+    "id": 5852
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( أَلا يَظُنُّ أُولَئِكَ أَنَّهُمْ مَبْعُوثُونَ * لِيَوْمٍ عَظِيمٍ )</span> يقول تعالى ذكره: ألا يظنّ هؤلاء المطففون الناس في مكاييلهم وموازينهم أنهم مبعوثون من قبورهم بعد مماتهم.</p>"
+ }
+}

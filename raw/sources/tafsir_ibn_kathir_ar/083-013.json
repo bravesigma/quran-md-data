@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:13": {
+    "id": 5861
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs\">( إذا تتلى عليه آياتنا قال أساطير الأولين )</span> أي إذا سمع كلام الله من الرسول يكذب به ويظن به ظن السوء فيعتقد أنه مفتعل مجموع من كتب الأوائل كما قال تعالى <span class=\"arabic qpc-hafs\">( وإذا قيل لهم ماذا أنزل ربكم قالوا أساطير الأولين )</span> النحل 24 وقال <span class=\"arabic qpc-hafs\">( وقالوا أساطير الأولين اكتتبها فهي تملى عليه بكرة وأصيلا )</span> الفرقان : 5</p>"
+ }
+}

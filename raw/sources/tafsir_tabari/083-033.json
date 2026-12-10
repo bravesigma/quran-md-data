@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:33": {
+    "id": 5881
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( وَمَا أُرْسِلُوا عَلَيْهِمْ حَافِظِينَ )</span> يقول جل ثناؤه: وما بعث هؤلاء الكفار القائلون للمؤمنين <span class=\"arabic qpc-hafs green\">( إن هؤلاء لضالون )</span> حافظين عليهم أعمالهم.<span class=\"blue\"> يقول:</span> إنما كُلِّفوا الإيمان بالله، والعمل بطاعته، ولم يُجعلوا رُقباء على غيرهم يحفظون عليهم أعمالهم ويتفقدونها.</p>"
+ }
+}

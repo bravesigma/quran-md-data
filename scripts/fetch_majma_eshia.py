@@ -356,6 +356,15 @@ SPANS = {
     # Tanzil) opens p.685 with a 83:29 ref — span pp.679-683, exclusive of
     # divider + 83-head page, no cut needed.
     82: [(10, 679, 683)],
+    # 83 added 2026-12-10 (session 25): probe walk (scripts/diag_walk_s78.py
+    # majma 685 695) — Mutaffifin head 'المطففين مكية و آياتها ست و ثل(اث
+    # وثلاثون)' (= 36 ayat, matching Tanzil) at the TOP of p.685 (one 83:29
+    # ref on the head page belongs to the 83 section itself, no preceding-surah
+    # tail -> no HEAD_CUT); 83 refs run p.686 (83:3) through p.694 (83:34/
+    # 83:36 — the LAST ayah, among cross-refs 2:9); the Inshiqaq head
+    # 'انشقت مكية و آياتها خمس و عشرو' (= 25 ayat, matching Tanzil) opens
+    # p.695 — span pp.685-694, exclusive of the 84-head page, no cut needed.
+    83: [(10, 685, 694)],
 }
 
 

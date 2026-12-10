@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "83:5": {
+    "id": 5853
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>ليوم عظيم شأنه: هائل أمره، فظيع هوله.</p>"
+ }
+}

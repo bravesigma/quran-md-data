@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "83:4",
+  "surah_number": 83,
+  "ayah_number": 4,
+  "surah_name_en": "Al-Mutaffifin",
+  "surah_name_ar": "المطففين",
+  "page": 587,
+  "revelation_type": "Meccan",
+  "revelation_order": 83,
+  "arabic_text": "أَلَا يَظُنُّ أُو۟لَـٰٓئِكَ أَنَّهُم مَّبْعُوثُونَ",
+  "translations": {
+    "sahih_international": "Do they not think that they will be resurrected",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَظُنُّ",
+      "transliteration": "",
+      "root": "ظنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَنَّ",
+      "ref": "83:4:2"
+    },
+    {
+      "word_ar": "مَّبْعُوثُونَ",
+      "transliteration": "",
+      "root": "بعث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّبْعُوثُون",
+      "ref": "83:4:5"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "83:4:1",
+    "83:4:2",
+    "83:4:3",
+    "83:4:4",
+    "83:4:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}
