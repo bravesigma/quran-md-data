@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:27": {
+    "id": 5827
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  إِنْ هُوَ إِلا ذِكْرٌ لِلْعَالَمِينَ <span class=\"arabic qpc-hafs green\">(27)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( إنْ )</span> هذا القرآن،<span class=\"blue\"> وقوله:</span> <span class=\"arabic qpc-hafs green\">( هُوَ )</span> من ذكر القرآن <span class=\"arabic qpc-hafs green\">( إِلا ذِكْرٌ لِلْعَالَمِينَ )</span> يقول: إلا تذكرة وعظة للعالمين من الجنّ والإنس.</p>"
+ }
+}

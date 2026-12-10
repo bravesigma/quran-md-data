@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:3": {
+    "id": 5803
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( وَإِذَا الْجِبَالُ سُيِّرَتْ )</span> يقول: وإذا الجبال سيرها الله، فكانت سرابا، وهباء منبثا.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني محمد بن عمارة،<span class=\"blue\"> قال:</span> ثنا عبيد الله،<span class=\"blue\"> قال:</span> أخبرنا إسرائيل، عن أبي يحيى، عن مجاهد <span class=\"arabic qpc-hafs green\">( وَإِذَا الْجِبَالُ سُيِّرَتْ )</span> قال: ذهبت .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:19": {
+    "id": 5819
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ )</span> يقول تعالى ذكره: إن هذا القرآن لتنـزيل رسول كريم؛<span class=\"blue\"> يعني:</span> جبريل، نـزله على محمد بن عبد الله.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة،<span class=\"blue\"> أنه كان يقول:</span> <span class=\"arabic qpc-hafs green\">( إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ )</span> يعني: جبريل .</p><p lang=\"ar\" class=\"ar \">حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر، عن قتادة،<span class=\"blue\"> أنه كان يقول:</span> <span class=\"arabic qpc-hafs green\">( إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ )</span> قال: هو جبريل .</p>"
+ }
+}

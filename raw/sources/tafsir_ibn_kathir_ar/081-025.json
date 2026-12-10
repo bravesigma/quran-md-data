@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:25": {
+    "id": 5825
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs\">( وما هو بقول شيطان رجيم )</span> أي وما هذا القرآن بقول شيطان رجيم أي لا يقدر على حمله ولا يريده ولا ينبغي له كما قال <span class=\"arabic qpc-hafs\">( وما تنزلت به الشياطين وما ينبغي لهم وما يستطيعون إنهم عن السمع لمعزولون )</span> الشعراء 210 - 212</p>"
+ }
+}

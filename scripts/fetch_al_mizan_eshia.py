@@ -189,6 +189,23 @@ SPANS = {
     # END_CUT at the Takwir head (keeps the 80:31-42 tail on p.212, no Takwir
     # leak); NEXT_OPENER (81,1) belt-and-suspenders. First 81:1 refs p.213.
     80: [(20, 199, 212)],
+    # Surah 81 (At-Takwir, 29 ayat — Tanzil substrate count, sha256
+    # 8c5aeae20363a98f; the print's own head also says 29, verified p.407
+    # char 0 in the Qummi edition and the Majma head 'تسع و عش'). Session 22
+    # verified the Takwir head "( سورة التكوير مكية وهي تسع وعشرون آية )"
+    # at char 1013 of vol 20 p.212 MID-PAGE (so the span STARTS at p.212 and
+    # needs HEAD_CUT — the p.212 head portion is Abasa 80:31/80:37 tail, per
+    # the probe walk refs). Ayah walk (scripts/diag_walk_s78.py MIZAN 212 229):
+    # 81 refs run p.213 (81:1-5) through p.220 (81:28) with بحث tails on
+    # p.221 (81:15-18) and p.222 (81:25); the Infitar head
+    # "( سورة الانفطار مكية وهي تسع عشرة آية )" sits at p.222 (folded 'سوره'
+    # @152 / 'الانفطار' @157 / 'مكيه' @166, preceded by the '* * *' divider,
+    # print count 19 = Tanzil substrate count 19) — span pp.212-222 with
+    # END_CUT at the Infitar head; NEXT_OPENER (82,1) belt-and-suspenders.
+    # NOTE: NO formal Infitar head sits on p.223 — that page opens with the
+    # Takwir closing formula 'والسورة مكية بلا كلام' then Infitar 82:1 quotes
+    # directly; the head is on p.222 (served-text verified 2026-12-10).
+    81: [(20, 212, 222)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -308,11 +325,12 @@ NEXT_OPENER = {
     78: (79, 1),
     79: (80, 1),
     80: (81, 1),
+    81: (82, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42}
+               80: 42, 81: 29}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -330,6 +348,11 @@ AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
 HEAD_CUT = {
     72: "( سورة الجن مكية",
     55: "( سورة الرحمن",
+    # session 23 (2026-12-10): the span's first page p.212 carries the Abasa
+    # tail (80:31/80:37 refs, probe walk) up to the Takwir head at char 1013
+    # (session-22 verification); keep the head onward. Same needle as
+    # END_CUT[80] — one line, two roles (80's end / 81's start).
+    81: "( سورة التكوير",
     # Tawbah section opener on vol9 p.146 (verified on the served page
     # 2026-12-08; the print names the surah both ways in the opener itself).
     9: "( بيان ) الآيات مفتتح قبيل من الآيات سموها سورة التوبة أو سورة البراءة",
@@ -344,6 +367,11 @@ END_CUT = {
     # count=1 in the pp.199-212 blob (extracted programmatically from the
     # served text — the print's head lines are undiacritized).
     80: "( سورة التكوير",
+    # session 23 (2026-12-10): extracted from the served p.222 text — the
+    # needle occurs once in the pp.212-222 blob (count verified in the
+    # patcher output; the glossary word 'والانفطار' on p.223 is OUTSIDE the
+    # span end page and does not match this needle prefix).
+    81: "( سورة الانفطار",
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")

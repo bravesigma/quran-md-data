@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:9": {
+    "id": 5809
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فيوم القيامة تسئل الموءودة على أي ذنب قتلت ليكون ذلك تهديدا لقاتلها فإنه إذا سئل المظلوم فما ظن الظالم إذا ؟.</p>"
+ }
+}

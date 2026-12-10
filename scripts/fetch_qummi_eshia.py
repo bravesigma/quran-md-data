@@ -138,6 +138,22 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 407,
         "cut": "\u0633\u0650\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u062a\u0651\u064e\u0643\u0652\u0648\u0650\u064a\u0631\u064f \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c \u0622\u064a\u064e\u0627\u062a\u064f\u0647\u064e\u0627 \u062a\u0650\u0633\u0652\u0639\u064c \u0648\u064e",
     },
+    81: {
+        # session 23 (2026-12-10): TOC says Takwir pericopes pp.407-408
+        # (28 covered, missing=[14]). Evidence: diag walk (scripts/
+        # diag_walk_s78.py qummi 407 412) + served-page inspection —
+        # 81:22-29 commentary continues through p.409 (81:29 quote
+        # 'وَ ما تَشاؤُنَ إِلَّا أَنْ يَشاءَ اللَّهُ رَبُّ الْعالَمِينَ'
+        # at p.409 head; the Infitar head sits MID-p.409 at char ~1124,
+        # announced 19 ayat = substrate count, print marker '82' before
+        # the head). Needle extracted PROGRAMMATICALLY from the served
+        # p.409 text, verified unique (count=1) in the 407-409 blob,
+        # loud SystemExit if absent. Span 407-409 + head-line cut keeps
+        # ALL At-Takwir text and discards everything from the 82 head
+        # onward.
+        "hi": 409,
+        "cut": "82 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0641\u0650\u0637\u064e\u0627\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
 
 

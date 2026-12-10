@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:20": {
+    "id": 5820
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( ذِي قُوَّةٍ عِنْدَ ذِي الْعَرْشِ مَكِينٍ )</span> يقول تعالى ذكره: ذي قوّة،<span class=\"blue\"> يعني:</span> جبرائيل على ما كلف من أمر غير عاجز <span class=\"arabic qpc-hafs green\">( عِنْدَ ذِي الْعَرْشِ مَكِينٍ )</span> يقول: هو مكين عند ربّ العرش العظيم.</p>"
+ }
+}

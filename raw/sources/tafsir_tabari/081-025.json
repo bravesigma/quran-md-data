@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:25": {
+    "id": 5825
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَجِيمٍ )</span> يقول تعالى ذكره: وما هذا القرآن بقول شيطان ملعون مطرود، ولكنه كلام الله ووحيه.</p>"
+ }
+}

@@ -273,3 +273,25 @@ scale the other 100 the same way."
    46 and Kenz 438 unchanged = honest work-scope for 80). verify.py G1–G6 PASS (1,024 raw
    files); QA battery re-baselined (1,024/992/19) ALL PASS with a new surah-80 integrity block;
    plugin 9/9 v0.10.0. DPO/probe deliberately untouched (documented policy).
+
+   **Session 23 (2026-12-10) — At-Takwir (81) joins the KB, 20 surahs / 1,053 verses / 5,926
+   units.** The ayah count was derived from the sha256-anchored Tanzil substrate FIRST
+   (index=81 block → 29 ayat) and every print head independently agrees (Qummi 'تسع و
+   عشرون 29', Majma 'تسع و عش', Mizan 'تسع وعشرون آية') — 29/29 fold-verified scaffold.
+   Spans pinned by bounded probe walks BEFORE any fetch: Qummi TOC said pp.407-408 but the
+   walk showed 81:22-29 commentary continues through p.409 (the TOC bound would have
+   truncated it) → span override 407-409 with the Infitar head-line cut needle extracted
+   PROGRAMMATICALLY from the served page ('82 سُورَةُ الْإِنْفِطَارِ مَكِّيَّةٌ', 19-ayat
+   count = substrate; 21 anchored + 6 merged recoveries = 27/29, honest gaps 81:14
+   no-TOC-pericope + 81:26). Majma' vol 10 pp.670-678 (Infitar head opens p.679 —
+   page-aligned end, no cut needed; 8 anchored + 21 merged flags = 29/29). Al-Mizan vol 20
+   pp.212-222 (HEAD_CUT reuses the session-22 Takwir needle — one line, two roles; the
+   Infitar head sits on p.222, NOT on p.223 which opens with the Takwir closing formula
+   'والسورة مكية بلا كلام' then 82:1 quotes directly; 24 anchored + 3 merged = 27/29,
+   honest gaps 81:8 + 81:29 apparatus-split). Sunni fill 87 fetches, ONE new upstream 404
+   (Tabari 81:9 — retried, direct API 404 confirmed, recorded honest gap, never worked
+   around). KB 5,757 → 5,926 (Sunni 3,149 / Imami 2,777; +169 units, deltas reconcile
+   exactly: +86 Sunni [28 Tabari + 29 IK + 29 Qurtubi], +29 Majma, +27 Qummi, +27 Mizan;
+   Ayyashi 46 and Kenz 438 unchanged = honest work-scope for 81). verify.py G1–G6 PASS
+   (1,053 raw files); QA battery re-baselined (1,053/1,021/20) ALL PASS with a new surah-81
+   integrity block; plugin 9/9 v0.11.0. DPO/probe deliberately untouched (documented policy).

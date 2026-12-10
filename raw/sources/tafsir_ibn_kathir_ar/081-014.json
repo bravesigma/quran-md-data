@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:14": {
+    "id": 5814
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs\">( علمت نفس ما أحضرت )</span> هذا هو الجواب ، أي إذا وقعت هذه الأمور حينئذ تعلم كل نفس ما عملت وأحضر ذلك لها كما قال تعالى <span class=\"arabic qpc-hafs\">( يوم تجد كل نفس ما عملت من خير محضرا وما عملت من سوء تود لو أن بينها وبينه أمدا بعيدا )</span> آل عمران 30 وقال تعالى <span class=\"arabic qpc-hafs\">( ينبأ الإنسان يومئذ بما قدم وأخر )</span> القيامة : 13</p><p lang=\"ar\" class=\"ar \">قال ابن أبي حاتم حدثنا أبي حدثنا عبدة حدثنا ابن المبارك أخبرنا محمد بن مطرف عن زيد بن أسلم عن أبيه قال لما نزلت <span class=\"arabic qpc-hafs\">( إذا الشمس كورت )</span> قال عمر لما بلغ <span class=\"arabic qpc-hafs\">( علمت نفس ما أحضرت )</span> قال لهذا أجرى الحديث</p>"
+ }
+}

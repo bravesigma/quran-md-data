@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:28": {
+    "id": 5828
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي من أراد الهداية فعليه بهذا القرآن فإنه منجاة له وهداية ولا هداية فيما سواه.</p>"
+ }
+}

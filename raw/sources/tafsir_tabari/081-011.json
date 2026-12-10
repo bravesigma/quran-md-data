@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:11": {
+    "id": 5811
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  وَإِذَا السَّمَاءُ كُشِطَتْ <span class=\"arabic qpc-hafs green\">(11)</span></p><p>يقول تعالى ذكره: وإذا السماء نـزعت وجُذبت ثم طُويت.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني محمد بن عمرو،<span class=\"blue\"> قال:</span> ثنا أبو عاصم،<span class=\"blue\"> قال:</span> ثنا عيسى، وحدثني الحارث،<span class=\"blue\"> قال:</span> ثنا الحسن،<span class=\"blue\"> قال:</span> ثنا ورقاء، جميعا عن ابن أبي نجيح، عن مجاهد،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( كُشِطَتْ )</span> قال: جُذبت . وذُكر أن ذلك في قراءة عبد الله <span class=\"arabic qpc-hafs green\">( قشِطَتْ )</span> بالقاف، والقشْط والكَشْط بمعنى واحد وذلك تحويل من العرب الكاف قافا لتقارب مخرجيهما، كما قيل للكافور قافور، ولقُسط كُسْط، وذلك كثير في كلامهم إذا تقارب مخرج الحرفين أبدلوا من كلّ واحد منهما صاحبه،<span class=\"blue\"> كقولهم للأثافي:</span> أثاثي، وثوب فَرْقَبِيّ وثَرْقَبِيّ.</p>"
+ }
+}

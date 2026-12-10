@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "81:14",
+  "surah_number": 81,
+  "ayah_number": 14,
+  "surah_name_en": "At-Takwir",
+  "surah_name_ar": "التكوير",
+  "page": 586,
+  "revelation_type": "Meccan",
+  "revelation_order": 81,
+  "arabic_text": "عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ",
+  "translations": {
+    "sahih_international": "A soul will [then] know what it has brought [with it].<sup foot_note=197718>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "عَلِمَتْ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "81:14:1"
+    },
+    {
+      "word_ar": "نَفْسٍ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "81:14:2"
+    },
+    {
+      "word_ar": "أَحْضَرَتْ",
+      "transliteration": "",
+      "root": "حضر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْضَرَتْ",
+      "ref": "81:14:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "81:14:1",
+    "81:14:2",
+    "81:14:3",
+    "81:14:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

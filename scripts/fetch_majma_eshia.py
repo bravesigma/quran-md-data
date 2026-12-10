@@ -336,6 +336,15 @@ SPANS = {
     # "(36) سورة يس مكية و آياتها ثلاث و ثمانون (83) 646" with الصافات at
     # 681 — span (8, 646, 680), TOC-pinned both ends
     36: [(8, 646, 680)],
+    # 81 added 2026-12-10 (session 23): probe walk (scripts/diag_walk_s78.py
+    # majma 670 676) + folded-page scan — Takwir head 'التكوير مكية و آياتها
+    # تسع و عش' (= 29 ayat, matching Tanzil) at the TOP of p.670; 81 refs run
+    # p.671 (81:9) through p.676 (81:26), commentary (incl. footnoted الخنس
+    # 81:15-16 and بضنين 81:19/24 back-refs) continues through p.678 with ZERO
+    # 81/82-title hits in the folded text of pp.676-678; the Infitar head
+    # '(82) سورة انفطرت مكية و آياتها تسع عشرة (19)' (= 19 ayat, matching
+    # Tanzil) opens p.679 — span pp.670-678, exclusive of the 82-head page.
+    81: [(10, 670, 678)],
 }
 
 

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:18": {
+    "id": 5818
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : والصبح إذا تنفس أي امتد حتى يصير نهارا واضحا ; يقال للنهار إذا زاد : تنفس . وكذلك الموج إذا نضح الماء . ومعنى التنفس : خروج النسيم من الجوف . وقيل : إذا تنفس أي انشق وانفلق ; ومنه تنفست القوس أي تصدعت ."
+ }
+}

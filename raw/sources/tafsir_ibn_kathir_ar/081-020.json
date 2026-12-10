@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:20": {
+    "id": 5820
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ذي قوة )</span> كقوله <span class=\"arabic qpc-hafs\">( علمه شديد القوى ذو مرة فاستوى ] )</span> النجم 5 6 ] أي شديد الخلق شديد البطش والفعل <span class=\"arabic qpc-hafs\">( عند ذي العرش مكين )</span> أي له مكانة عند الله عز وجل ومنزلة رفيعة</p><p lang=\"ar\" class=\"ar \">قال أبو صالح في قوله <span class=\"arabic qpc-hafs\">( عند ذي العرش مكين )</span> قال : جبريل يدخل في سبعين حجابا من نور بغير إذن</p>"
+ }
+}

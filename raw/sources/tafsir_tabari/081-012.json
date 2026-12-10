@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "81:12": {
+    "id": 5812
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( وَإِذَا الْجَحِيمُ سُعِّرَتْ )</span> يقول تعالى ذكره: وإذا الجحيم أوقد عليها فأُحميت.</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وَإِذَا الْجَحِيمُ سُعِّرَتْ )</span> سعرها غضب الله، وخطايا بني آدم .</p><p lang=\"ar\" class=\"ar \">واختلفت القرّاء في قراءة ذلك فقرأته عامة قرّاء المدينة <span class=\"arabic qpc-hafs green\">( سُعِّرَتْ )</span> بتشديد عينها بمعنى أوقد عليها مرة بعد مرّة، وقرأته عامة قرّاء الكوفة بالتخفيف. والقول في ذلك أنهما قراءتان معروفتان فبأيتهما قرأ القارئ فمصيب.</p>"
+ }
+}

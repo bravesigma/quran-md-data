@@ -4051,6 +4051,129 @@
     ]
    }
   },
+  "81": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "mushaf_pages": [
+    586
+   ],
+   "name_ar": "التكوير",
+   "name_en": "At-Takwir",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 27,
+    "tafsir_al_qummi": 27,
+    "tafsir_ibn_kathir_ar": 29,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 29,
+    "tafsir_qurtubi": 29,
+    "tafsir_tabari": 28
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "tafsir_al_mizan": [
+     8,
+     29
+    ],
+    "tafsir_al_qummi": [
+     14,
+     26
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "tafsir_tabari": [
+     9
+    ]
+   }
+  },
   "9": {
    "ayahs": [
     114
@@ -4077,5 +4200,5 @@
    }
   }
  },
- "verse_count": 1024
+ "verse_count": 1053
 }

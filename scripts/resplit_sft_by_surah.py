@@ -24,7 +24,11 @@ ROOT = Path(__file__).resolve().parent.parent
 TRAIN = ROOT / "training/sft.jsonl"
 EVAL = ROOT / "training/eval/sft_eval.jsonl"
 
-TRAIN_SURAHS = {"1", "2", "19", "36", "55", "67", "71", "72"}
+# session 23 (2026-12-10): full train-surah set — grew per expansion session
+# (1, 2, 19, 36, 55, 67, 71, 72 pre-2026-12-08; +76/77 session 18/19;
+# +78/79/80 sessions 20-22; +81 session 23). Eval stays 6/9/14/60 forever.
+TRAIN_SURAHS = {"1", "2", "3", "4", "19", "36", "55", "67", "71", "72",
+                "76", "77", "78", "79", "80", "81"}
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 
