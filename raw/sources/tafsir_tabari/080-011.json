@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:11": {
+    "id": 5769
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  كَلا إِنَّهَا تَذْكِرَةٌ <span class=\"arabic qpc-hafs green\">(11)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( كَلا )</span> ما الأمر كما تفعل يا محمد من أن تعبس في وجه من جاءك يسعى وهو يخشى، وتتصدّى لمن استغنى <span class=\"arabic qpc-hafs green\">( إنَّها تَذْكِرَة )</span> يقول: إن هذه العظة وهذه السورة تذكرة: يقول: عظة وعبرة .</p>"
+ }
+}

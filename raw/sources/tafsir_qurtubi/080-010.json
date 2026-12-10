@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:10": {
+    "id": 5768
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي تعرض عنه بوجهك وتشغل بغيره .وأصله تتلهى ; يقال : لهيت عن الشيء ألهى : أي تشاغلت عنه .والتلهي : التغافل .ولهيت عنه وتليت : بمعنى ."
+ }
+}

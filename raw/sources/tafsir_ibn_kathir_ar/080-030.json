@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:30": {
+    "id": 5788
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وحدائق غلبا )</span> أي بساتين قال الحسن وقتادة : <span class=\"arabic qpc-hafs\">( غلبا )</span> نخل غلاظ كرام وقال ابن عباس ومجاهد الحدائق كل ما التف واجتمع وقال ابن عباس أيضا : <span class=\"arabic qpc-hafs\">( غلبا )</span> الشجر الذي يستظل به وقال علي بن أبي طلحة عن ابن عباس <span class=\"arabic qpc-hafs\">( وحدائق غلبا )</span> أي طوال وقال عكرمة : <span class=\"arabic qpc-hafs\">( غلبا )</span> أي غلاظ الأوساط وفي رواية غلاظ الرقاب ،<span class=\"blue\"> ألم تر إلى الرجل إذا كان غليظ الرقبة قيل والله إنه لأغلب رواه ابن أبي حاتم وأنشد ابن جرير للفرزدق :</span></p><p>عوى فأثار أغلب ضيغميا     فويل ابن المراغة ما استثارا</p>"
+ }
+}

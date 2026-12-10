@@ -120,6 +120,24 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 404,
         "cut": "80 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0639\u064e\u0628\u064e\u0633\u064e \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    80: {
+        # session 22 (2026-12-10): TOC says Abasa pericopes pp.404-405 and
+        # Takwir at p.407 -> plan end = p.406. Evidence: diag walk (scripts/
+        # diag_walk_s78.py qummi 404 410) + cached-page inspection — 80:17
+        # riwaya (قتل الانسان) at p.406 head, Abasa glossary tail (القتار);
+        # the Takwir head sits at p.407 char 0 spelled سِورَةُ التَّكْوِيرُ —
+        # kasra on س, damma-ending on التَّكْوِيرُ (print grammar
+        # irregularity) and NO '81 ' print marker, so the walk probe's
+        # surah_heads=[] on p.407 and the typed damma-form سُورَةُ does NOT
+        # match (diacritic-order trap again — extract, never type). Needle
+        # extracted PROGRAMMATICALLY from the served p.407 text, verified
+        # unique (count=1) in the 404-407 blob, loud SystemExit if absent.
+        # Span 404-407 + head-line cut keeps ALL Abasa text (p.407 carries
+        # zero Abasa content before the head at char 0) and discards
+        # everything from the Takwir head onward.
+        "hi": 407,
+        "cut": "\u0633\u0650\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u062a\u0651\u064e\u0643\u0652\u0648\u0650\u064a\u0631\u064f \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c \u0622\u064a\u064e\u0627\u062a\u064f\u0647\u064e\u0627 \u062a\u0650\u0633\u0652\u0639\u064c \u0648\u064e",
+    },
 }
 
 

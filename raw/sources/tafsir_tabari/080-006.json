@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:6": {
+    "id": 5764
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: أما من استغنى بماله فأنت له تتعرّض رجاء أن يُسلِم.</p><p lang=\"ar\" class=\"ar \">حدثنا ابن حميد،<span class=\"blue\"> قال:</span> ثنا مهران، عن سفيان <span class=\"arabic qpc-hafs green\">( أَمَّا مَنِ اسْتَغْنَى * فَأَنْتَ لَهُ تَصَدَّى )</span> قال: نـزلت في العباس.</p><p lang=\"ar\" class=\"ar \">حدثني محمد بن عمرو،<span class=\"blue\"> قال:</span> ثنا أبو عاصم،<span class=\"blue\"> قال:</span> ثنا عيسى، وحدثني الحارث،<span class=\"blue\"> ثنا الحسن قال:</span> ثنا ورقاء، جميعا عن ابن أبي نجيح، عن مجاهد،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( أَمَّا مَنِ اسْتَغْنَى )</span> قال عتبة بن ربيعة، وشيبة بن ربيعة .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:24": {
+    "id": 5782
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فيه امتنان وفيه استدلال بإحياء النبات من الأرض الهامدة على إحياء الأجسام بعدما كانت عظاما بالية وترابا متمزقا.</p>"
+ }
+}

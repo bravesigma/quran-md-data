@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:42": {
+    "id": 5800
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أولئك هم الكفرة جمع كافر الفجرة جمع فاجر ، وهو الكاذب المفتري على الله تعالى . وقيل : الفاسق ; [ يقال ] : فجر فجورا : أي فسق ، وفجر : أي كذب . وأصله : الميل ، والفاجر : المائل . وقد مضى بيانه والكلام فيه . والحمد لله وحده ."
+ }
+}

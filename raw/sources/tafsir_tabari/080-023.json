@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:23": {
+    "id": 5781
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( كَلا لَمَّا يَقْضِ مَا أَمَرَهُ )</span> يقول تعالى ذكره: كلا ليس الأمر كما يقول هذا الإنسان الكافر من أنه قد أدّى حقّ الله عليه، في نفسه وماله، <span class=\"arabic qpc-hafs green\">( لَمَّا يَقْضِ مَا أَمَرَهُ )</span> لم يؤدّ ما فرض عليه من الفرائض ربُّه.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني محمد بن عمرو،<span class=\"blue\"> قال:</span> ثنا أبو عاصم،<span class=\"blue\"> قال:</span> ثنا عيسى، وحدثني الحارث،<span class=\"blue\"> قال:</span> ثنا الحسن،<span class=\"blue\"> قال:</span> ثنا ورقاء، جميعا عن ابن أبي نجيح، عن مجاهد،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( لَمَّا يَقْضِ مَا أَمَرَهُ )</span> قال: لا يقضي أحد أبدًا ما افتُرِض عليه.<span class=\"blue\"> وقال الحارث:</span> كلّ ما افترض عليه.</p>"
+ }
+}

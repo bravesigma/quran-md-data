@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:26": {
+    "id": 5784
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( ثُمَّ شَقَقْنَا الأرْضَ شَقًّا )</span> يقول: ثم فتقنا الأرض فصدّعناها بالنبات .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:14": {
+    "id": 5772
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"red\">\"مرفوعة\"</span> أي عالية القدر <span class=\"red\">\"مطهرة\"</span> أي من الدنس والزيادة والنقص.</p>"
+ }
+}

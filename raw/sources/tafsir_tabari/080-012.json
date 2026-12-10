@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:12": {
+    "id": 5770
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( فَمَنْ شَاءَ ذَكَرَهُ )</span> يقول: فمن شاء من عباد الله ذكره،<span class=\"blue\"> يقول:</span> ذكر تنـزيل الله ووحيه والهاء في قوله: <span class=\"red\">\" إنَّها \"</span> للسورة،<span class=\"blue\"> وفي قوله:</span> <span class=\"red\">\" ذَكَرَهُ\"</span> للتنـزيل والوحي.</p>"
+ }
+}

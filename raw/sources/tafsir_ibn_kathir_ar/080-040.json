@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:40": {
+    "id": 5798
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( ووجوه يومئذ عليها غبرة ترهقها قترة )</span> أي يعلوها ويغشاها قترة أي : سواد</p><p lang=\"ar\" class=\"ar \">قال ابن أبي حاتم حدثنا أبي ، حدثنا سهل بن عثمان العسكري حدثنا أبو علي محمد مولى جعفر بن محمد عن جعفر بن محمد عن أبيه عن جده قال قال رسول الله صلى الله عليه وسلم يلجم الكافر العرق ثم تقع الغبرة على وجوههم قال فهو قوله <span class=\"arabic qpc-hafs\">( ووجوه يومئذ عليها غبرة )</span> .</p>"
+ }
+}

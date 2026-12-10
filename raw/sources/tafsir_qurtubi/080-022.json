@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:22": {
+    "id": 5780
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "ثم إذا شاء أنشره أي أحياه بعد موته . وقراءة العامة أنشره بالألف . وروى أبو حيوة عن نافع وشعيب بن أبي حمزة ( شاء نشره ) بغير ألف ، لغتان فصيحتان بمعنى ; يقال : أنشر الله الميت ونشره ; قال الأعشى :حتى يقول الناس مما رأوا     يا عجبا للميت الناشر"
+ }
+}

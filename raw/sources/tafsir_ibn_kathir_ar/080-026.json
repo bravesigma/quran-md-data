@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:26": {
+    "id": 5784
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي أسكناه فيها فيدخل في تخومها وتخلل في أجزاء الحب المودع فيها فنبت وارتفع وظهر على وجه الأرض.</p>"
+ }
+}

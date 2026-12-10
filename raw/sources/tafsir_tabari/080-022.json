@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:22": {
+    "id": 5780
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( ثُمَّ إِذَا شَاءَ أَنْشَرَهُ )</span> يقول: ثم إذا شاء الله أنشره بعد مماته وأحياه،<span class=\"blue\"> يقال:</span> أنشر الله الميت بمعنى: أحياه، ونشر الميت بمعنى حيى هو بنفسه،<span class=\"blue\"> ومنه قول الأعشى:</span></p><p>حــتى يَقُــولَ النَّــاسُ مِمَّـا رأوْا</p><p>يـــا عَجَبــا لِلْمَيِّــتِ النَّاشــرِ <span class=\"arabic qpc-hafs green\">(4)</span></p><p>---------------------------</p><p>الهوامش :</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">(4)</span> وهذا البيت أيضا للأعشى ، من تلك القصيدة <span class=\"arabic qpc-hafs green\">( ص 141 )</span> . وبعد البيت السابق بلا فاصل بينهما . وهو من شواهد أبي عبيدة في <span class=\"arabic qpc-hafs green\">( معاني القرآن ، الورقة 185 )</span> .<span class=\"blue\"> قال :</span> أنشره : أحياه ، وأنشر الميت <span class=\"arabic qpc-hafs green\">( بالرفع على الفاعلية )</span> حيى نفسه ،<span class=\"blue\"> وقال الأعشى :</span> <span class=\"red\">\" حتى يقول الناس ... \"</span> البيت .</p>"
+ }
+}

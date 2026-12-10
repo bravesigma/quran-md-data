@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:41": {
+    "id": 5799
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( تَرْهَقُهَا قَتَرَةٌ )</span> يقول: يغشى تلك الوجوه قَتَرة، وهي الغَبَرة.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني عليّ،<span class=\"blue\"> قال:</span> ثنا أبو صالح،<span class=\"blue\"> قال:</span> ثني معاوية، عن عليّ، عن ابن عباس،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( تَرْهَقُهَا قَتَرَةٌ )</span> يقول: تغشاها ذلة.</p><p lang=\"ar\" class=\"ar \">حدثني يونس،<span class=\"blue\"> قال:</span> أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( تَرْهَقُهَا قَتَرَةٌ )</span> قال: هذه وجوه أهل النار؛<span class=\"blue\"> قال:</span> والقَتَرة من الغَبَرة،<span class=\"blue\"> قال:</span> وهما واحد،<span class=\"blue\"> قال:</span> فأما في الدنيا فإن القترة: ما ارتفع، فلحق بالسماء، ورفعته الريح، تسميه العرب القترة، وما كان أسفل في الأرض فهو الغبرة.</p>"
+ }
+}

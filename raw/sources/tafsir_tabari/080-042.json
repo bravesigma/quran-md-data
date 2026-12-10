@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:42": {
+    "id": 5800
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( أُولَئِكَ هُمُ الْكَفَرَةُ الْفَجَرَةُ )</span> يقول تعالى ذكره: هؤلاء الذين هذه صفتهم يوم القيامة هم الكفرة بالله، كانوا في الدنيا الفجرة في دينهم، لا يبالون ما أتوا به من معاصي الله، وركبوا من محارمه، فجزاهم الله بسوء أعمالهم ما أخبر به عباده.</p><p>آخر تفسير سورة عبس.</p>"
+ }
+}

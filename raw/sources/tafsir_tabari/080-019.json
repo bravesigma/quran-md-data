@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:19": {
+    "id": 5777
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم بين جلّ ثناؤه الذي منه خلقه،<span class=\"blue\"> فقال:</span> <span class=\"arabic qpc-hafs green\">( مِنْ نُطْفَةٍ خَلَقَهُ فَقَدَّرَهُ )</span> أحوالا نطفة تارة، ثم عَلَقة أخرى، ثم مُضغة، إلى أن أتت عليه أحواله وهو في رحم أمه.</p>"
+ }
+}

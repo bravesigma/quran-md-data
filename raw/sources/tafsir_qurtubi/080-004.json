@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:4": {
+    "id": 5762
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أو يذكر يتعظ بما تقول فتنفعه الذكرى أي العظة . وقراءة العامة ( فتنفعه ) بضم العين ، عطفا على يزكى . وقرأ عاصم وابن أبي إسحاق وعيسى فتنفعه نصبا . وهي قراءة السلمي وزر بن حبيش ، على جواب لعل ; لأنه غير موجب ; كقوله تعالى : لعلي أبلغ الأسباب ثم قال : فأطلع ."
+ }
+}

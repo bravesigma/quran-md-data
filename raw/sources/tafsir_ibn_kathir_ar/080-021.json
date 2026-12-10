@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:21": {
+    "id": 5779
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs\">( ثم أماته فأقبره )</span> أي إنه بعد خلقه له <span class=\"arabic qpc-hafs\">( أماته فأقبره )</span> أي جعله ذا قبر والعرب تقول قبرت الرجل إذا ولي ذلك منه وأقبره الله وعضبت قرن الثور ، وأعضبه الله وبترت ذنب البعير وأبتره الله وطردت عني فلانا وأطرده الله ، أي جعله طريدا قال الأعشى</p><p>لو أسندت ميتا إلى نحرها عاش ولم ينقل إلى قابر</p>"
+ }
+}

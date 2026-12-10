@@ -172,6 +172,23 @@ SPANS = {
     # of p.199 TOP — span ends at 198, exclusive of the 80-head page;
     # NEXT_OPENER (80,1) belt-and-suspenders.
     79: [(20, 179, 198)],
+    # Surah 80 (Abasa): head "( سورة عبس مكية وهي اثنان وأربعون آية )" verified
+    # at char 0 of vol 20 p.199 TOP (session 21 saw it at char 2; the served
+    # head line is undiacritized). PRINT COUNT 42 = TANZIL SUBSTRATE COUNT 42:
+    # the local sha256-anchored Tanzil uthmani substrate splits
+    # ووجوه يومئذ عليها غبرة / ترهقها قترة as ayat 40+41 (42 total, index
+    # attributes verified programmatically 2026-12-10) — the session-21
+    # 'print 42 vs Tanzil 40' note described the standard Hafs mushaf count
+    # from memory, NOT the substrate; the scaffold gate (verify_scaffold_tanzil
+    # surah 80) passes 42/42 with zero mismatches after scaffolding 42 keys.
+    # Probe walk (scripts/diag_walk_s78.py mizan 199 224, 2026-12-10): 80 refs
+    # p.199 (80:1/80:2) through p.210 (max (80,42) — print numbering),
+    # p.205 zero refs (بحث tail), pp.211-212 80:31/80:37 tail discussion; the
+    # Takwir head "( سورة التكوير مكية وهي تسع وعشرون آية )" (print count 29 =
+    # standard) verified at char 1013 of p.212 MID-PAGE — span pp.199-212 with
+    # END_CUT at the Takwir head (keeps the 80:31-42 tail on p.212, no Takwir
+    # leak); NEXT_OPENER (81,1) belt-and-suspenders. First 81:1 refs p.213.
+    80: [(20, 199, 212)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -290,10 +307,12 @@ NEXT_OPENER = {
     9: (10, 1),
     78: (79, 1),
     79: (80, 1),
+    80: (81, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
-               6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46}
+               6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
+               80: 42}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -321,6 +340,10 @@ END_CUT = {
     # own Muzzammil ayah count: 20 — the Kufan variant; irrelevant to Jinn).
     72: "(سورة المزمل",
     55: "( سورة الواقعة",
+    # verified on the served page 2026-12-10, char 1013 of vol 20 p.212,
+    # count=1 in the pp.199-212 blob (extracted programmatically from the
+    # served text — the print's head lines are undiacritized).
+    80: "( سورة التكوير",
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")

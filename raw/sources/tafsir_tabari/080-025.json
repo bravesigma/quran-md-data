@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:25": {
+    "id": 5783
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">واختلفت القرّاء في قراءة قوله: <span class=\"arabic qpc-hafs green\">( أَنَّا صَبَبْنَا الْمَاءَ صَبًّا )</span> فقرأته عامة قرّاء المدينة والبصرة بكسر الألف من <span class=\"red\">\" أنَّا \"</span>، على وجه الاستئناف، وقرأ ذلك عامة قرّاء الكوفة <span class=\"red\">\" أنَّا \"</span> بفتح الألف،<span class=\"blue\"> بمعنى:</span> فلينظر الإنسان إلى أنا، فيجعل <span class=\"red\">\" أنَّا \"</span> في موضع خفض على نية تكرير الخافض، وقد يجوز أن يكون رفعا إذا فُتحت، بنية طعامه، <span class=\"arabic qpc-hafs green\">( أَنَّا صَبَبْنَا الْمَاءَ صَبًّا )</span>.</p><p lang=\"ar\" class=\"ar \">والصواب من القول في ذلك عندي أنهما قراءتان معروفتان: فبأيتهما قرأ القارئ فمصيب.</p><p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( أَنَّا صَبَبْنَا الْمَاءَ صَبًّا )</span> يقول: أنا أنـزلنا الغيث من السماء إنـزالا وصببناه عليها صبا.</p>"
+ }
+}

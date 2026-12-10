@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:16": {
+    "id": 5774
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( كِرَامٍ بَرَرَةٍ )</span> والبَررَة: جمع بارّ، كما الكفرة جمع كافر، والسحرة جمع ساحر،<span class=\"blue\"> غير أن المعروف من كلام العرب إذا نطقوا بواحدة أن يقولوا:</span> رجل بر، وامرأة برّة، وإذا جمعوا ردّوه إلى جمع فاعل،<span class=\"blue\"> كما قالوا:</span> رجل سري،<span class=\"blue\"> ثم قالوا في جمعه:</span> قوم سراة وكان القياس في واحده أن يكون ساريا،<span class=\"blue\"> وقد حُكي سماعا من بعض العرب:</span> قوم خِيَرَة بَرَرَة،<span class=\"blue\"> وواحد الخيرة:</span> خير،<span class=\"blue\"> والبَررَة:</span> برّ.</p>"
+ }
+}

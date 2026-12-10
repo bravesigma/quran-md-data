@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:20": {
+    "id": 5778
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ثم السبيل يسره )</span> قال العوفي عن ابن عباس ثم يسر عليه خروجه من بطن أمه وكذا قال عكرمة والضحاك وأبو صالح وقتادة والسدي واختاره ابن جرير .</p><p lang=\"ar\" class=\"ar \">وقال مجاهد هذه كقوله <span class=\"arabic qpc-hafs\">( إنا هديناه السبيل إما شاكرا وإما كفورا )</span> الإنسان 3 ] أي بينا له ووضحناه وسهلنا عليه عمله وهكذا قال الحسن وابن زيد وهذا هو الأرجح والله أعلم .</p>"
+ }
+}

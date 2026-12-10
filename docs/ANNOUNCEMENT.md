@@ -254,3 +254,22 @@ scale the other 100 the same way."
    46 and Kenz 438 unchanged = honest work-scope for 79). verify.py G1–G6 PASS (982 raw files);
    QA battery re-baselined (982/950/18) ALL PASS with a new surah-79 integrity block; plugin
    9/9 v0.9.0. DPO/probe deliberately untouched (documented policy).
+
+   **Session 22 (2026-12-10) — Abasa (80) joins the KB, 19 surahs / 1,024 verses / 5,757 units.**
+   Spans pinned by bounded probe walks BEFORE any fetch: Majma' vol 10 pp.661-669 (Abasa head
+   TOP p.661, 42-ayat print count matching the substrate; Takwir head TOP p.670 — 24 anchored +
+   merged flags = 42/42), Al-Mizan vol 20 pp.199-212 (Abasa head TOP p.199; the Takwir head
+   '( سورة التكوير مكية وهي تسع وعشرون آية )' verified at char 1013 MID-p.212 -> END_CUT keeps
+   the 80 tail — 31 anchored + 10 merged = 41/42, honest gap 80:16). Qummi span override
+   404-407 with the Takwir head-line cut needle extracted PROGRAMMATICALLY from the served
+   page (spelled سِورَةُ التَّكْوِيرُ — kasra on س, damma-ending, NO '81 ' print marker; the
+   typed damma-form does not match; needle unique, loud-fail if absent): 20 anchored + 21
+   merged recoveries = 41/42, honest gap 80:18. SUBSTRATE CORRECTION: the sha256-anchored
+   Tanzil uthmani substrate has 42 ayat for surah 80 (غبرة/قترة = separate ayat 40+41, the
+   Kufan split) — the classical prints' 42 MATCHES the substrate; the scaffold gate caught
+   the initial 40-key undercount BEFORE propagation -> 42/42 fold-verified, zero mismatches.
+   Sunni fill 126 fetches (42x3, ZERO new 404s). KB 5,507 → 5,757 (Sunni 3,063 / Imami 2,694;
+   +250 units, deltas reconcile exactly: +126 Sunni, +42 Majma, +41 Qummi, +41 Mizan; Ayyashi
+   46 and Kenz 438 unchanged = honest work-scope for 80). verify.py G1–G6 PASS (1,024 raw
+   files); QA battery re-baselined (1,024/992/19) ALL PASS with a new surah-80 integrity block;
+   plugin 9/9 v0.10.0. DPO/probe deliberately untouched (documented policy).

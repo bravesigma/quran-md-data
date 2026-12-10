@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:14": {
+    "id": 5772
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( فِي صُحُفِ )</span> يقول: إنها تذكرة <span class=\"arabic qpc-hafs green\">( فِي صُحُفٍ مُكَرَّمَةٍ * مَرْفُوعَةٍ مُطَهَّرَةٍ )</span> يعني: في اللوح المحفوظ، وهو المرفوع المطهر عند الله.</p>"
+ }
+}

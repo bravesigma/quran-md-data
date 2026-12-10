@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:10": {
+    "id": 5768
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( فَأَنْتَ عَنْهُ تَلَهَّى )</span> يقول: فأنت عنه تعرض، وتشاغل عنه بغيره وتغافل.</p>"
+ }
+}

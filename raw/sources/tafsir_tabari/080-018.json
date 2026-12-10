@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:18": {
+    "id": 5776
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  مِنْ أَيِّ شَيْءٍ خَلَقَهُ <span class=\"arabic qpc-hafs green\">(18)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: من أي شيء خلق الإنسان الكافر ربه حتي يتكبر ويتعظم عن طاعة ربه، والإقرار بتوحيده.</p>"
+ }
+}

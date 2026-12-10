@@ -312,6 +312,17 @@ SPANS = {
     # مكية و آياتها ثنتان و أربع') — span pp.649-660, exclusive of the
     # 80-head page.
     79: [(10, 649, 660)],
+    # 80 added 2026-12-10 (session 22): probe walk (scripts/diag_walk_s78.py
+    # majma 661 676) — Abasa head (80, 'عبس مكية و آياتها ثنتان و أربع' = 42
+    # ayat) at the TOP of p.661; the print's 42 COUNTS THE SUBSTRATE WAY (the
+    # sha256-anchored Tanzil uthmani substrate also has 42 ayat for surah 80:
+    # ووجوه يومئذ عليها غبرة / ترهقها قترة are separate ayat 40+41, verified
+    # programmatically via the index attributes; scaffold gate 42/42 zero
+    # mismatches); 80 refs run p.663 (80:20/23) through p.669 (80:42), p.662
+    # apparatus-only; p.670 TOP carries the Takwir head (81, 'التكوير مكية و
+    # آياتها تسع و عش' = 29 ayat, matching Tanzil) — span pp.661-669,
+    # exclusive of the 81-head page, no cut needed (head at page top).
+    80: [(10, 661, 669)],
     71: [(10, 540, 549)],
     # 72 added 2026-12-05 via dense probe walk (scripts evidence in commit
     # message): 72 head at vol10 p550 (edition TOC line itself says

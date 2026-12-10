@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:9": {
+    "id": 5767
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( وَأَمَّا مَنْ جَاءَكَ يَسْعَى * وَهُوَ يَخْشَى )</span> يقول: وأما هذا الأعمى الذي جاءك سعيا، وهو يخشى الله ويتقيه.</p>"
+ }
+}

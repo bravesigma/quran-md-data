@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:3": {
+    "id": 5761
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "نظير هذه الآية في العتاب قوله تعالى في سورة الأنعام : ولا تطرد الذين يدعون ربهم بالغداة والعشي وكذلك قوله في سورة الكهف : ولا تعد عيناك عنهم تريد زينة الحياة الدنيا وما كان مثله ، والله أعلم ."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:17": {
+    "id": 5775
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( قُتِلَ الإنْسَانُ مَا أَكْفَرَهُ )</span> يقول تعالى ذكره: لعن الإنسان الكافر ما أكفره.</p><p>وبنحو الذي قلنا في ذلك قال مجاهد.</p><p lang=\"ar\" class=\"ar \">حدثني موسى بن عبد الرحمن المسروقي،<span class=\"blue\"> قال:</span> ثنا عبد الحميد الحِماني، عن الأعمش،<span class=\"blue\"> عن مجاهد قال:</span> ما كان في القرآن قُتِلَ الإنسانُ أو فُعل بالإنسان،<span class=\"blue\"> فإنما عنِي به:</span> الكافر.</p><p>حدثنا ابن حميد،<span class=\"blue\"> قال:</span> ثنا مهران، عن سفيان <span class=\"arabic qpc-hafs green\">( قُتِلَ الإنْسَانُ مَا أَكْفَرَهُ )</span> بلغني أنه: الكافر.</p><p lang=\"ar\" class=\"ar \">وفي قوله: <span class=\"arabic qpc-hafs green\">( أكْفَرَهُ )</span> وجهان: أحدهما: التعجب من كفره مع إحسان الله إليه، وأياديه عنده.<span class=\"blue\"> والآخر:</span> ما الذي أكفره،<span class=\"blue\"> أي:</span> أيّ شيء أكفره.</p>"
+ }
+}

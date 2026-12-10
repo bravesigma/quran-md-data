@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:3": {
+    "id": 5761
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَمَا يُدْرِيكَ لَعَلَّهُ يَزَّكَّى )</span> يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: وما يدريك يا محمد لعلّ هذا الأعمى الذي عَبَست في وجهه يَزَّكَّى: يقول: يتطهَّر من ذنوبه.</p><p lang=\"ar\" class=\"ar \">وكان ابن زيد يقول في ذلك ما حدثني يونس قال: أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( لَعَلَّهُ يَزَّكَّى )</span> يسلم.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "80:42": {
+    "id": 5800
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs\">( أولئك هم الكفرة الفجرة )</span> أي الكفرة قلوبهم الفجرة في أعمالهم كما قال تعالى <span class=\"arabic qpc-hafs\">( ولا يلدوا إلا فاجرا كفارا )</span> نوح : 27</p><p>آخر تفسير سورة عبس ولله الحمد والمنة</p>"
+ }
+}
