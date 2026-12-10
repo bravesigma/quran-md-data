@@ -87,3 +87,36 @@ eshia book 12015) be recovered from a DIFFERENT online edition or portal?
   commentary entries carry noorlib book/page anchors — exactly the lead that
   located Kenz al-Daqa'iq (book 12022) in phase4d. Bulk extraction stays
   excluded (rights posture documented above); value = locator metadata only.
+
+## Re-verification 2026-12-10 (session 22): noorlib.ir formal terms fetched
+
+The 2026-12-05 probe relied on the site footer notice; the formal terms page
+(`https://noorlib.ir/en/view/terms`, fetched live 2026-12-10, 118 KB HTML) is
+now on record and CONFIRMS the exclusion with primary evidence:
+
+- Verbatim: "The content of the Website cannot be wholly or partly, online or
+  offline published, translated or edited without the written permission of
+  Computer Research Center of Islamic Sciences, as well as the owners of the
+  works (in accordance with the laws of intellectual property)."
+- Verbatim: "Attempt to infiltrate into the Website, reverse engineering,
+  implementation, assembly or processing of any software or technology of this
+  Website and its subsets is prohibited and is subject to prosecution."
+- Download quotas: "There are restrictions in the numbers of downloading
+  sources of the Website." Accounts: single-account rule, "Any violation of
+  copyright laws and the Website rules will lead to cancellation of
+  subscription." Governing law: "The Website has been designed and launched
+  based on the current laws of the Islamic Republic of Iran..."
+- Book bodies additionally login-walled (2026-12-10 probe of book 1446 HTML
+  view): «جهت مشاهده محتوای کتاب لطفا وارد سایت شوید» ("please log in to view
+  the book content").
+- Book 1446 confirmed as the Dar al-Kitab (دار الکتاب) 2-volume Qummi print,
+  878 pages (book info page metadata) — a DIFFERENT print from our registered
+  Najaf Maktabat al-Huda 1387 edition, but unusable regardless: same rights
+  holder, formal prohibition, login wall.
+
+Verdict unchanged but now evidence-backed at the formal-terms level: EXCLUDED
+for bulk extraction and redistribution. No AI/ML clause exists (silence), but
+the publication/processing clauses cover dataset construction. eshia.ir
+(Maktabat Madrasat al-Fiqahah) remains the sole frictionless host with the
+recorded use_with_notice posture; the standing permission-request +
+removal-pledge chain covers all eshia-hosted books.
