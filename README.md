@@ -86,7 +86,7 @@ training splits).
 | `data/commentary_units.jsonl` | tafsir commentary units (verbatim `quote_ar`, span, ayah citations, provenance) |
 | `data/xref_edges.jsonl` | cross-reference graph: lexical (IDF-weighted shared root/lemma), exegetical (mufassir-cited), parallel-phrase; `relation` from a closed set; `review_status` exposed |
 | `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
-| `training/sft.jsonl` | grounded SFT train — 1,021 rows, split BY SURAH: surah 1 (7), 2 (55), 3 (200), 4 (176), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28), 76 (31, session 18), 77 (50, session 19), 78 (40, session 20), 79 (46, session 21), 80 (42, session 22), 81 (29, session 23). Never split randomly. |
+| `training/sft.jsonl` | grounded SFT train — 1,040 rows, split BY SURAH: surah 1 (7), 2 (55), 3 (200), 4 (176), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28), 76 (31, session 18), 77 (50, session 19), 78 (40, session 20), 79 (46, session 21), 80 (42, session 22), 81 (29, session 23), 82 (19, session 24). Never split randomly. |
 | `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
 | `training/dpo.jsonl` | DPO train — 364 rows (surah 2: 55, 19: 98, 36: 77, 55: 78, 71: 28, 72: 28), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage FULL on all 364 rows: the single outage-pending row 72:28 (2026-12-05 endpoint degradation mid-sweep, 18 failed attempts incl. a trivial-prompt probe) was purged and re-judged to FULL the same day once the endpoint recovered, per the sweep protocol; earlier the 25 surah-36 backlog rows from the 2026-12-04 endpoint 429 outage were re-judged after endpoint recovery, with 5 stale `__ERROR__` batch entries purged and re-judged; the outage history stays documented in `training/dpo_generation_report.json`, never hand-filled); 6 Ya-Sin rows were dropped because no valid draft could be generated (same 429 outage, dropped with reason in the report — not synthesized); generation dates per row in `rejected_source`; see `training/dpo_generation_report.json` |
 | `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated pool (402 rows generated to date) |
@@ -173,7 +173,7 @@ training splits).
   trap: the typed 78-style spelling does not match the served codepoints):
   25/46 anchored + 9 phase4c merged recoveries = 34/46 (honest gaps
   79:5/15/17-22/31/37-39) — Qummi 860 -> 894.
-  Total KB: 5,926 commentary units = 3,149 Sunni (Tabari 1,046 + Ibn Kathir 1,050 + Qurtubi 1,053) + 2,777 Imami (677 Majma' + 962 Qummi + 654 Al-Mizan
+  Total KB: 6,038 commentary units = 3,205 Sunni (Tabari 1,064 + Ibn Kathir 1,069 + Qurtubi 1,072) + 2,833 Imami (696 Majma' + 980 Qummi + 673 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) + surah 6 al-An'am range 74-90 (17, 2026-12-07: vol 7 pp.165-267,
@@ -185,7 +185,12 @@ training splits).
   Takwir head mid-p.212) + surah 81 At-Takwir (27 — 24 anchored + 3 merged
   81:9/19/21, honest gaps 81:8 + 81:29 apparatus-split; span pp.212-222 with
   HEAD_CUT at the Takwir head char 1013 of p.212 and END_CUT at the Infitar
-  head p.222, session 23) + 438 Kenz al-Daqa'iq (62 Fatihah+Baqarah + 200 Ali 'Imran, session 16 + 176 An-Nisa, session 17 — all three riwayat-coverage surahs gapless), see the Kenz bullet + 46
+  head p.222, session 23) + surah 82 Al-Infitar (19 — Qummi 16 anchored + 2 merged with
+  1 honest gap; Majma 8 anchored + 11 merged; Mizan 17 anchored + 2 merged; spans: Qummi
+  (409,409) with the session-24 HEAD-cut machinery — Infitar head MID-p.409 after the 81:29
+  tail; Majma pp.679-683 head TOP p.679, p.684 divider excluded, Mutaffifin head p.685; Mizan
+  pp.222-229 HEAD_CUT '( سورة الانفطار' char 185 of p.222 (one line two roles with END_CUT[81])
+  + END_CUT '( سورة المطففين' char 547 of p.229, session 24) + 438 Kenz al-Daqa'iq (62 Fatihah+Baqarah + 200 Ali 'Imran, session 16 + 176 An-Nisa, session 17 — all three riwayat-coverage surahs gapless), see the Kenz bullet + 46
   al-Ayyashi, see the Ayyashi bullet).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the
   same pipeline (api.quran.com Sunni tafsir pages; eshia Majma' vol 10 pp. 486-491
@@ -611,6 +616,44 @@ training splits).
   1,021/32/364/32 -> QA battery re-baselined (1,053 verses, 20 surahs, sft 1,021) ALL PASS
   + new surah-81 integrity block -> plugin s81 asserts added, 9/9, v0.10.0 -> v0.11.0 ->
   README/ANNOUNCEMENT/PROGRESS refreshed. DPO/probe deliberately untouched (documented
+  policy — rejected-side generation not re-run).
+
+- Surah 82 (Al-Infitar) onboarding (2026-12-10, session 24): 19 verses scaffolded
+  (api.quran.com v4) — ayah count derived from the sha256-anchored Tanzil uthmani substrate
+  FIRST (sura index=82 block → 19 ayat; the print heads agree: Qummi '82' marker +
+  'سُورَةُ الْإِنْفِطَارِ مَكِّيَّةٌ وَ آيَاتُهَا تِسْعَ عَشْرَةَ 19' MID-p.409 (folded-coordinate
+  extraction — the bare/typed forms do not match the served diacritics, the documented trap),
+  Majma 'انفطرت مكية و آياتها تسع عشرة' TOP p.679, Mizan '( سورة الانفطار مكية وهي تسع عشرة
+  آية )' char 185 MID-p.222), fold-verified scaffold 19/19 ZERO mismatches; metadata
+  Al-Infitar/الإنفطار, mushaf page 587. Spans probe-walked BEFORE fetch (diag_walk_s78.py):
+  Qummi TOC plan (409,409) EXACT (Mutaffifin pericope starts p.410) but the 81:29-area tail
+  PRECEDES the Infitar head on p.409 → NEW session-24 "head" cut in QUMMI_SPAN_OVERRIDES
+  (keep-FROM-needle-onward, mirroring the Mizan HEAD_CUT class; same needle string as
+  OVERRIDES[81]["cut"] — one line two roles; count=1 verified, loud SystemExit if absent;
+  the ov["hi"]/ov["cut"] accesses made key-conditional so older entries stay byte-identical);
+  Majma vol 10 pp.679-683 (Infitar head TOP p.679 with nrefs=0 — no cut needed; 82 refs
+  p.680 82:19 بحث area incl. a 2:175 cross-ref through p.683 82:12/13/15/18/19; p.684 is a
+  205-byte empty divider EXCLUDED per the session-18 surah-76 divider precedent; Mutaffifin
+  head 'المطففين مكية و آياتها ست و ثل' opens p.685); Mizan vol 20 pp.222-229 (HEAD_CUT
+  '( سورة الانفطار' — same needle as END_CUT[81], one line two roles; 82 refs p.223 82:4/82:5
+  through p.229 82:19 بحث tail; Mutaffifin head '( سورة المطففين مكية أو مدنية وهي ست وثلاثون
+  آية )' char 547 MID-p.229, print count 36 = Tanzil surah-83 count; END_CUT + NEXT_OPENER
+  (83,1); BOTH needles count=1 verified by a pre-fetch gate script before any fetch). Chain:
+  Sunni fill 57 fetches (56 ok, ONE new upstream 404: Tabari 82:2 — retried + direct API 404
+  confirmed TWICE, recorded honest gap, never worked around) -> Sunni rebuild 3,149 -> 3,205.
+  Qummi 16 anchored + 2 phase4c merged recoveries = 18/19 (1 honest gap) -> 980; Majma
+  8 anchored + 11 merged flags = 19/19 -> 696; Mizan 17 anchored + 2 merged = 19/19 -> 673
+  (NOTE: the first Mizan fetch segmented 0/0 because it resolves targets from the SUNNI text
+  substrates — the rebuild had not run yet; re-ordered Sunni-rebuild-before-Imami-fetch per
+  the session-23 chain and re-fetched, 17/19); full Imami restore (Qummi 980, Majma 696,
+  Mizan 673, Ayyashi 46, Kenz 438) -> KB 5,926 -> 6,038 (Sunni 3,205 / Imami 2,833; +112
+  units, deltas reconcile exactly: Sunni 57 fetches − 1 Tabari 404, Imami 18+19+19).
+  Morphology re-ingested (1,072 verse files) -> coverage refreshed (1,072 verses, 21 surahs)
+  -> verify.py G1-G6 PASS (1,072 raw files) -> SFT +19 rows via the canonical composer
+  (1,021 -> 1,040), resplit TRAIN_SURAHS refreshed to the 17-surah set, flats rebuilt
+  1,040/32/364/32 -> QA battery re-baselined (1,072 verses, 21 surahs, sft 1,040) ALL PASS
+  + new surah-82 integrity block 2k -> plugin s82 asserts, v0.11.0 -> v0.12.0 ->
+  README/PROGRESS refreshed. DPO/probe deliberately untouched (documented
   policy — rejected-side generation not re-run).
 
 - Surah 80 (Abasa) onboarding (2026-12-10, session 22): 42 verses scaffolded (api.quran.com

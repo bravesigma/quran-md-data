@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:14": {
+    "id": 5843
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّ الأبْرَارَ لَفِي نَعِيمٍ )</span> يقول جل ثناؤه: إن الذين برّوا بأداء فرائض الله، واجتنابِ معاصيه لفي نعيم الجنان ينعمون فيها.</p><p>القول في تأويل قوله تعالى :  وَإِنَّ الْفُجَّارَ لَفِي جَحِيمٍ <span class=\"arabic qpc-hafs green\">(14)</span></p><p>يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( وَإِنَّ الْفُجَّارَ )</span> الذين كفروا بربهم <span class=\"arabic qpc-hafs green\">( لَفِي جَحِيمٍ )</span>.</p>"
+ }
+}

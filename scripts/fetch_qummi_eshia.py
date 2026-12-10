@@ -154,6 +154,23 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 409,
         "cut": "82 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0641\u0650\u0637\u064e\u0627\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    82: {
+        # session 24 (2026-12-10): TOC plan = (409, 409) — the Infitar pericope
+        # (1-19, full 19 = substrate count) starts p.409 and the Mutaffifin
+        # (83) pericope starts p.410, so the TOC span is ALREADY exact. But
+        # the Infitar head sits MID-p.409 (extracted head line: marker '82' +
+        # 'سُورَةُ الْإِنْفِطَارِ مَكِّيَّةٌ', announced 19 ayat = substrate
+        # count, folded-coordinate detection + fold_with_map back-mapping —
+        # the bare/typed forms do not match the served text, session-22/23
+        # diacritic-order lesson; needle verified count=1 in the p.409 blob)
+        # and the 81:29-area tail PRECEDES it on the same page, so surah 82
+        # needs the new "head" cut (keep-FROM-needle-onward — session-24
+        # extension of the override machinery, mirroring the Mizan HEAD_CUT;
+        # the same needle string as OVERRIDES[81]["cut"], one line two roles:
+        # 81's end / 82's start). No "cut"/"hi" needed — TOC plan end is
+        # exact and p.410 (83 content, refs 83:2/83:7) is outside.
+        "head": "82 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0641\u0650\u0637\u064e\u0627\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
 
 
@@ -444,7 +461,7 @@ def compute_plan(pericopes: list, targets: dict, tz: dict = None,
                 print(f"  content-extend surah {S}: TOC bound exceeded, page {vol}:{nxt_page} "
                       f"carries surah-{S} verse-text refs -> span extended")
         ov = QUMMI_SPAN_OVERRIDES.get(S)
-        if ov:
+        if ov and "hi" in ov:
             hi_eff = min(max(hi_eff, ov["hi"]), VOL_PAGES[vol][1])
         plan[S] = {"vol": vol, "lo": lo, "hi": hi_eff,
                    "missing_verses": missing,
@@ -510,7 +527,22 @@ def build_all(tz: dict, cache_only: bool, plan_override: dict = None,
             parts.append(f"### PAGE {sp['vol']}:{p}\n{page_text(sp['vol'], p)}")
         blob = "\n".join(parts)
         ov = QUMMI_SPAN_OVERRIDES.get(S)
-        if ov:
+        # session 24: "head" = keep-FROM-needle-onward cut (same grounding
+        # class as the Mizan HEAD_CUT): when the span's FIRST page still
+        # carries the PREVIOUS surah's tail before this surah's own head line
+        # (surah 82: the Infitar head sits MID-p.409, the 81:29 tail precedes
+        # it). Applied BEFORE the "cut" end-truncation; loud SystemExit if
+        # the needle is absent (never guess).
+        if ov and "head" in ov:
+            hidx = blob.find(ov["head"])
+            if hidx < 0:
+                raise SystemExit(
+                    f"surah {S}: wired head-cut needle not found in blob "
+                    f"(never guess) — needle: {ov['head'][:24]}…")
+            blob = blob[hidx:]
+            print(f"  span override surah {S}: blob head-cut at own head "
+                  f"({len(blob)} chars kept)")
+        if ov and "cut" in ov:
             cut = blob.find(ov["cut"])
             if cut < 0:
                 raise SystemExit(

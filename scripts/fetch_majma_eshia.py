@@ -345,6 +345,17 @@ SPANS = {
     # '(82) سورة انفطرت مكية و آياتها تسع عشرة (19)' (= 19 ayat, matching
     # Tanzil) opens p.679 — span pp.670-678, exclusive of the 82-head page.
     81: [(10, 670, 678)],
+    # 82 added 2026-12-10 (session 24): probe walk (scripts/diag_walk_s78.py
+    # majma 679 690) — Infitar head 'انفطرت مكية و آياتها تسع عشرة' (= 19
+    # ayat, matching Tanzil) at the TOP of p.679 (nrefs=0 on the head page,
+    # no preceding-surah tail -> no HEAD_CUT); 82 refs run p.680 (82:19 بحث
+    # area, with a 2:175 cross-ref) through p.683 (82:12/13/15/18/19);
+    # p.684 is a 205-byte empty divider (zero refs — excluded per the
+    # session-18 surah-76 divider precedent); the Mutaffifin head
+    # 'المطففين مكية و آياتها ست و ثل(اث وثلاثون)' (= 36 ayat, matching
+    # Tanzil) opens p.685 with a 83:29 ref — span pp.679-683, exclusive of
+    # divider + 83-head page, no cut needed.
+    82: [(10, 679, 683)],
 }
 
 

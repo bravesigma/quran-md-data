@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:4": {
+    "id": 5833
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( وَإِذَا الْبِحَارُ فُجِّرَتْ )</span> يقول: فجَّر بعضها في بعض، فملأ جميعها.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل على اختلاف منهم في بعض ذلك.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني عليّ،<span class=\"blue\"> قال:</span> ثنا أبو صالح،<span class=\"blue\"> قال:</span> ثني معاوية، عن عليّ، عن ابن عباس،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( وَإِذَا الْبِحَارُ فُجِّرَتْ )</span> يقول: بعضها في بعض.</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( وَإِذَا الْبِحَارُ فُجِّرَتْ )</span> فُجِّر عذبها في مالحها، ومالحها في عذبها.</p><p lang=\"ar\" class=\"ar \">حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر، عن الحسن <span class=\"arabic qpc-hafs green\">( وَإِذَا الْبِحَارُ فُجِّرَتْ )</span> قال: فجِّر بعضها في بعض، فذهب ماؤها.<span class=\"blue\"> وقال الكلبي:</span> ملئت.</p>"
+ }
+}

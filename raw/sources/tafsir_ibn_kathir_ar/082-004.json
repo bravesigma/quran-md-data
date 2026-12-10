@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:4": {
+    "id": 5833
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( وإذا القبور بعثرت )</span> قال ابن عباس بحثت وقال السدي تبعثر تحرك فيخرج من فيها .</p>"
+ }
+}

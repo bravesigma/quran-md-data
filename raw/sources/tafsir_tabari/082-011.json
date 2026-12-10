@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:11": {
+    "id": 5840
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( وَإِنَّ عَلَيْكُمْ لَحَافِظِينَ )</span> يقول: وإن عليكم رُقَباء حافظين يحفظون أعمالكم، ويُحْصونها عليكم.</p>"
+ }
+}

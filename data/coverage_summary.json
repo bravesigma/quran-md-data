@@ -4174,6 +4174,94 @@
     ]
    }
   },
+  "82": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "mushaf_pages": [
+    587
+   ],
+   "name_ar": "الإنفطار",
+   "name_en": "Al-Infitar",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 19,
+    "tafsir_al_qummi": 18,
+    "tafsir_ibn_kathir_ar": 19,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 19,
+    "tafsir_qurtubi": 19,
+    "tafsir_tabari": 18
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "tafsir_al_qummi": [
+     11
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "tafsir_tabari": [
+     2
+    ]
+   }
+  },
   "9": {
    "ayahs": [
     114
@@ -4200,5 +4288,5 @@
    }
   }
  },
- "verse_count": 1053
+ "verse_count": 1072
 }

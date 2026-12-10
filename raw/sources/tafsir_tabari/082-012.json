@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:12": {
+    "id": 5841
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( كِرَامًا كَاتِبِينَ )</span> يقول: كراما على الله كاتبين يكتبون أعمالكم.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني يعقوب،<span class=\"blue\"> قال:</span> ثنا ابن علية،<span class=\"blue\"> قال:</span> قال بعض أصحابنا، عن أيوب،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( وَإِنَّ عَلَيْكُمْ لَحَافِظِينَ * كِرَامًا كَاتِبِينَ )</span> قال: يكتبون ما تقولون وما تَعْنُون.</p>"
+ }
+}

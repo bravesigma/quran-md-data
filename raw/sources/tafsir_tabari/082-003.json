@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:3": {
+    "id": 5832
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( إِذَا السَّمَاءُ انْفَطَرَتْ )</span> انشقَّت، وإذا كواكبها انتثرت منها فتساقطت.</p>"
+ }
+}

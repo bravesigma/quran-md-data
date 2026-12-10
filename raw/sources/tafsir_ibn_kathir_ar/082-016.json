@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:16": {
+    "id": 5845
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي لا يغيبون عن العذاب ساعة واحدة ولا يخفف عنهم من عذابها ولا يجابون إلى ما يسألون من الموت أو الراحة ولو يوما واحدا.</p>"
+ }
+}

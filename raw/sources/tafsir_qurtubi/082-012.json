@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:12": {
+    "id": 5841
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وعن الحسن : يعلمون لا يخفى عليهم شيء من أعمالكم . وقيل : يعلمون ما ظهر منكم دون ما حدثتم به أنفسكم . والله أعلم ."
+ }
+}

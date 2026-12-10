@@ -5729,6 +5729,171 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة التكوير",
    "end_cut_at": "( سورة الانفطار"
+  },
+  "82": {
+   "verses": [
+    {
+     "ref": "82:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 156,
+     "sha256": "636809844a140af7c61ed27da8c2303b8becc40cac9d7ab92f7f4a1ff1023a7a"
+    },
+    {
+     "ref": "82:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 139,
+     "sha256": "cabf6924ea27d820de0b7058f2c5e367b0b55cab3b89f62e279644d0c68760d2"
+    },
+    {
+     "ref": "82:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 401,
+     "sha256": "b6a7aa06a395005cd3987017d4f68f20a1fa0742acd2f94cc605c06da15dce38"
+    },
+    {
+     "ref": "82:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 247,
+     "sha256": "874930c0b5cc05716e2638c1f2c7e0c24aff6430467d029bafde58bf285052d7"
+    },
+    {
+     "ref": "82:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1008,
+     "sha256": "bd6e6ed4cfcd49f2e5d1c6fc3696ee7c65d2cbd1b712f1bdb56e040167a6d610"
+    },
+    {
+     "ref": "82:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 184,
+     "sha256": "f49b49c0410ff7f3d0709f3cae036169738c168887ba7f02ee69781cb6ecd0ac"
+    },
+    {
+     "ref": "82:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 947,
+     "sha256": "bca6dc8d9dee482767b1d26bae87bfadf60e1d5406095cb384a7b2a352c71d94"
+    },
+    {
+     "ref": "82:8",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 637,
+     "sha256": "ad383f808e79c3200be7815c6968ee03ac52a72afc2660a049038848c80527af"
+    },
+    {
+     "ref": "82:9",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1017,
+     "sha256": "f6a42062c6a3956df84e477e157abfda9391435a2840bdd5b446c8468e53d0f7"
+    },
+    {
+     "ref": "82:10",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 112,
+     "sha256": "4f0732e647cd6f4d2d9f09c2fd9b68caeb76a4c96fde4c176c41dc5c00db2978"
+    },
+    {
+     "ref": "82:11",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 508,
+     "sha256": "9cf2f1bf8c0ae5046f63d442660e9cb923b960a722790b74f07b9cf9cc660639"
+    },
+    {
+     "ref": "82:12",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1555,
+     "sha256": "95c75023ef061c8adc650ecafb9615b43b71547875a384bd59159073706b6fc4"
+    },
+    {
+     "ref": "82:13",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 722,
+     "sha256": "35709272c7c874e3d973b91af6eb83578335059b67a762c13f18c959d84e94e3",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 4
+    },
+    {
+     "ref": "82:14",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 685,
+     "sha256": "6b105f5723a88c872763bc3bde23c906a1795c8c90213abb70ae9ae0e4296d91",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 4
+    },
+    {
+     "ref": "82:15",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 114,
+     "sha256": "6d9a70536e2962ad66efdc99d1b4d643e7f3b5776504a8eecc8ed35b46c26a87"
+    },
+    {
+     "ref": "82:16",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 242,
+     "sha256": "50c14b7ddfed1c48c4f3997863ab749968ba059108e163e5411e06591131092e"
+    },
+    {
+     "ref": "82:17",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 244,
+     "sha256": "1f7b311aaea69b19250b54e814693e81fce7dc887531d967e8b3c43f40a04e17"
+    },
+    {
+     "ref": "82:18",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 84,
+     "sha256": "e45707be2180702716d608c9fe3026400c6469a55ff60125ae024afd4a2e36a1"
+    },
+    {
+     "ref": "82:19",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 2907,
+     "sha256": "8add84afd5fae9cd79ff476de4c8b0d2a807ad0471ea4d0abb04d2551717c38d"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الانفطار",
+   "end_cut_at": "( سورة المطففين"
   }
  },
  "pages": {
@@ -10751,6 +10916,34 @@
   "20:222": {
    "sha256": "36ea4ef861db14c5154174324ea256f2c25afd000c48042129aaf7fafd20b90b",
    "bytes": 38470
+  },
+  "20:223": {
+   "sha256": "0d87c58500b06860f3f4026e394d724858f4cd1b2e2530be1f8caf98b8aa4af3",
+   "bytes": 39344
+  },
+  "20:224": {
+   "sha256": "c1868e60272298a90692638b9b12577d3c1dfe7398bcb0a082bf980b41e1b78b",
+   "bytes": 39171
+  },
+  "20:225": {
+   "sha256": "8d95036321d2cdf2f6658044e5f219a2d5d3b9fc9d6484777c13e34557b8e973",
+   "bytes": 39203
+  },
+  "20:226": {
+   "sha256": "96ea06c92ff316bee336940593bbc3c28c23e2d0d357802b18ab6493a89535ae",
+   "bytes": 39296
+  },
+  "20:227": {
+   "sha256": "bcd66109f0ad96e19771b08d182fa9f3fd00f51a55cc777469c7e6e11cf87982",
+   "bytes": 39526
+  },
+  "20:228": {
+   "sha256": "bd9e03606c12d7b8bbf325c5374da3ef1db5842bbe8157ce586114b7401d56a5",
+   "bytes": 39155
+  },
+  "20:229": {
+   "sha256": "ab57df57364ce1096b10391b1a89bb1c9186c94cfcb26c5fb2f459559738cda6",
+   "bytes": 38643
   }
  }
 }

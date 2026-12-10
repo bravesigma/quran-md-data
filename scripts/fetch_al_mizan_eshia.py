@@ -206,6 +206,24 @@ SPANS = {
     # Takwir closing formula 'والسورة مكية بلا كلام' then Infitar 82:1 quotes
     # directly; the head is on p.222 (served-text verified 2026-12-10).
     81: [(20, 212, 222)],
+    # Surah 82 (Al-Infitar, 19 ayat — Tanzil substrate count, sha256-anchored;
+    # the print's own head on p.222 also says تسع عشرة آية = 19, verified
+    # served 2026-12-10). Probe walk (scripts/diag_walk_s78.py MIZAN 222 232):
+    # the Infitar head "( سورة الانفطار مكية وهي تسع عشرة آية )" sits at char
+    # 185 of p.222 MID-PAGE (preceded by the Takwir 81:25 tail + '* * *'
+    # divider, session-23 evidence) — span STARTS at p.222 and needs HEAD_CUT
+    # (same needle as END_CUT[81], one line two roles: 81's end / 82's start).
+    # 82 refs run p.223 (82:4/82:5, among cross-refs 3:30/36:12/69:16/75:14/
+    # 79:35/81:6) through p.229 (82:19 بحث tail; pp.224-228 carry 82:6-82:18
+    # among documented cross-refs 7:156/8:37/14:7/17:13/21:27/45:29/50:17/
+    # 80:16/2:165-167/17:78/40:16/95:4); the Mutaffifin head
+    # "( سورة المطففين مكية أو مدنية وهي ست وثلاثون آية )" sits at char 547 of
+    # p.229 MID-PAGE (print count 36 = Tanzil substrate count for surah 83,
+    # preceded by the 82:19-area من غرر الروايات tail + '* * *' divider) —
+    # span pp.222-229 with END_CUT at the Mutaffifin head (keeps the 82 tail
+    # on p.229, no 83 leak); NEXT_OPENER (83,1) belt-and-suspenders. First
+    # 83:1/83:3 refs p.230 (outside the span).
+    82: [(20, 222, 229)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -326,11 +344,12 @@ NEXT_OPENER = {
     79: (80, 1),
     80: (81, 1),
     81: (82, 1),
+    82: (83, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29}
+               80: 42, 81: 29, 82: 19}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -353,6 +372,11 @@ HEAD_CUT = {
     # (session-22 verification); keep the head onward. Same needle as
     # END_CUT[80] — one line, two roles (80's end / 81's start).
     81: "( سورة التكوير",
+    # session 24 (2026-12-10): the span's first page p.222 carries the Takwir
+    # tail (81:25 بحث refs, probe walk) up to the Infitar head at char 185
+    # (session-23 verification of the served text); keep the head onward. Same
+    # needle as END_CUT[81] — one line, two roles (81's end / 82's start).
+    82: "( سورة الانفطار",
     # Tawbah section opener on vol9 p.146 (verified on the served page
     # 2026-12-08; the print names the surah both ways in the opener itself).
     9: "( بيان ) الآيات مفتتح قبيل من الآيات سموها سورة التوبة أو سورة البراءة",
@@ -372,6 +396,14 @@ END_CUT = {
     # patcher output; the glossary word 'والانفطار' on p.223 is OUTSIDE the
     # span end page and does not match this needle prefix).
     81: "( سورة الانفطار",
+    # session 24 (2026-12-10): extracted from the served p.229 text (char 547,
+    # probe script /home/z/my-project/scripts/probe_s82_mizan_head.py) — the
+    # full head is "( سورة المطففين مكية أو مدنية وهي ست وثلاثون آية )" (print
+    # count 36 = Tanzil substrate count for surah 83); the p.230/231 occurrences
+    # of المطففين are CROSS-REFERENCES inside the 83:1 discussion (no '( سورة'
+    # head prefix) and sit outside the span end anyway. Count=1 in the
+    # pp.222-229 blob verified before fetch (loud check below).
+    82: "( سورة المطففين",
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")

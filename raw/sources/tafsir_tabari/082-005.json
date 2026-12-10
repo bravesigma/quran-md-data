@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:5": {
+    "id": 5834
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَإِذَا الْقُبُورُ بُعْثِرَتْ )</span> يقول: وإذا القبور أُثيرت فاستخرج من فيها من الموتى أحياء،<span class=\"blue\"> يقال:</span> بعثر فلان حوض فلان: إذا جعل أسفله أعلاه،<span class=\"blue\"> يقال:</span> بعثرة وبحثرة: لغتان.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني عليّ،<span class=\"blue\"> قال:</span> ثنا أبو صالح،<span class=\"blue\"> قال:</span> ثني معاوية، عن عليّ، عن ابن عباس،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( وَإِذَا الْقُبُورُ بُعْثِرَتْ )</span> يقول: بُحثت.</p>"
+ }
+}

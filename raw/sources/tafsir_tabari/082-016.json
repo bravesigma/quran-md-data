@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "82:16": {
+    "id": 5845
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَمَا هُمْ عَنْهَا بِغَائِبِينَ )</span> يقول تعالى ذكره: وما هؤلاء الفجار من الجحيم بخارجين أبدا، فغائبين عنها، ولكنهم فيها مخلَّدون ماكثون، وكذلك الأبرار في النعيم،<span class=\"blue\"> وذلك نحو قوله:</span>  وَمَا هُمْ مِنْهَا بِمُخْرَجِينَ  .</p>"
+ }
+}
