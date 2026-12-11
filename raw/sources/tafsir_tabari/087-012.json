@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:12": {
+    "id": 5960
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( الَّذِي يَصْلَى النَّارَ الْكُبْرَى )</span> يقول: الذي يَرِد نار جهنم، وهي النار الكبرى، ويعني بالكبرى لشدّة الحرّ والألم.</p>"
+ }
+}

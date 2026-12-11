@@ -291,6 +291,24 @@ SPANS = {
     # (87,1) belt-and-suspenders. BOTH needles count=1 in the pp.257-263
     # blob (probe output, 2026-12-11).
     86: [(20, 257, 263)],
+    # Surah 87 (al-A'la, 19 ayat): head "( سورة الأعلى مكية وهي تسع عشرة آية )"
+    # verified at char 114 of vol 20 p.263 MID-PAGE (session-28 evidence,
+    # probe_s86_mizan_head.py; print count 19 = Tanzil substrate count for
+    # surah 87 derived FIRST from the sha-pinned XML) — span STARTS at p.263
+    # and needs HEAD_CUT (same needle as END_CUT[86], one line two roles:
+    # 86's end / 87's start; byte-identity asserted by the probe before
+    # wiring). 87 refs run p.264 (87:1/87:14) through p.271 (87:19 — the LAST
+    # ayah; pp.264-270 carry 87:2-87:18 among documented cross-refs); p.272
+    # head portion is still 87 tail (NO surfaced 87 refs after the Ghashiyah
+    # head — leak-check clean) then the Ghashiyah head
+    # "( سورة الغاشية مكية وهي ست وعشرون آية )" sits at char 224 of p.272
+    # MID-PAGE (probe_s87_mizan_head.py, 2026-12-11, print count 26 = Tanzil
+    # surah-88 count, wa-prefixed compound 'ست وعشرون' parsed by the probe's
+    # extended words_count) — span pp.263-272 with END_CUT at the Ghashiyah
+    # head (keeps the 87 tail on p.272, no 88 leak); NEXT_OPENER (88,1)
+    # belt-and-suspenders. BOTH needles count=1 in the pp.263-272 blob
+    # (probe output, 2026-12-11).
+    87: [(20, 263, 272)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -416,11 +434,12 @@ NEXT_OPENER = {
     84: (85, 1),
     85: (86, 1),
     86: (87, 1),
+    87: (88, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -471,6 +490,13 @@ HEAD_CUT = {
     # head onward. Same needle as END_CUT[85] — one line, two roles (85's
     # end / 86's start).
     86: "( سورة الطارق",
+    # session 29 (2026-12-11): the span's first page p.263 carries the Tariq
+    # tail (معاذ بن جبل hadith tail, zero surfaced 87 refs, probe walk) up to
+    # the A'la head at char 114 (session-28 verification of the served text);
+    # keep the head onward. Same needle as END_CUT[86] — one line, two roles
+    # (86's end / 87's start); byte-identity asserted by probe_s87_mizan_head
+    # before wiring. Count=1 in the pp.263-272 blob (pre-fetch gate).
+    87: "( سورة الأعلى",
     # Tawbah section opener on vol9 p.146 (verified on the served page
     # 2026-12-08; the print names the surah both ways in the opener itself).
     9: "( بيان ) الآيات مفتتح قبيل من الآيات سموها سورة التوبة أو سورة البراءة",
@@ -533,6 +559,16 @@ END_CUT = {
     # (loud check in the pre-fetch gate); zero 86 refs after the cut on
     # p.263 (leak-check clean).
     86: "( سورة الأعلى",
+    # session 29 (2026-12-11): extracted from the served p.272 text (char
+    # 224, probe script /home/z/my-project/scripts/probe_s87_mizan_head.py)
+    # — the full head is "( سورة الغاشية مكية وهي ست وعشرون آية )" (print
+    # count 26 = Tanzil substrate count for surah 88, wa-prefixed compound
+    # 'ست وعشرون' parsed by the probe's extended words_count); the p.272
+    # occurrence is the ONLY one in the pp.263-272 blob (p.273+ occurrences
+    # are INSIDE the 88 section, outside the span end). Count=1 verified
+    # before fetch (loud check in the pre-fetch gate); zero 87 refs after
+    # the cut on p.272 (leak-check clean).
+    87: "( سورة الغاشية",
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")

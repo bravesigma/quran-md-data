@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:9": {
+    "id": 5957
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَذَكِّرْ إِنْ نَفَعَتِ الذِّكْرَى )</span> يقول تعالى ذكره: فذكِّر عباد الله يا محمد عظمته، وعِظْهم، وحذّرهم عقوبته <span class=\"arabic qpc-hafs green\">( إِنْ نَفَعَتِ الذِّكْرَى )</span> يقول: إن نفعت الذكرى الذين قد آيستُك من إيمانهم، فلا تنفعهم الذكرى.<span class=\"blue\"> وقوله:</span> <span class=\"arabic qpc-hafs green\">( فَذَكِّرْ )</span> أمر من الله لنبيه صلى الله عليه وسلم بتذكير جميع الناس،<span class=\"blue\"> ثم قال:</span> إن نفعت الذكرى هؤلاء الذين قد آيستك من إيمانهم.</p>"
+ }
+}

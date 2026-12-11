@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:4": {
+    "id": 5952
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : والذي أخرج المرعى أي النبات والكلأ الأخضر . قال الشاعر [ زفر بن الحارث ] :وقد ينبت المرعى على دمن الثرى وتبقى حزازات النفوس كما هيا"
+ }
+}

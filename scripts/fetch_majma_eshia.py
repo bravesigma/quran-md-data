@@ -406,6 +406,21 @@ SPANS = {
     # pp.712-716, exclusive of the 87-head page, no cut needed; zero 86
     # refs beyond the span (pp.717-718 leak-check clean).
     86: [(10, 712, 716)],
+    # 87 added 2026-12-11 (session 29): probe walk
+    # (scripts/probe_s87_majma_span.py, majma 717 723) — A'la head
+    # '(87) سورة الأعلى مكية و آياتها تسع عشرة (19)' (= 19 ayat, matching
+    # Tanzil substrate count derived FIRST from the sha-pinned XML) at the
+    # TOP of p.717 (head-marker '(87)' at char 6; one 87:1 ref on the head
+    # page belongs to the 87 section itself, no preceding-surah tail -> no
+    # HEAD_CUT). 87 refs run p.719 (87:1/87:5/87:9) through p.722 (87:18 —
+    # max surfaced ref; p.718 is a 723-byte light page with zero surfaced
+    # refs inside the span, pp.720-721 carry the 87:6-87:14 discussion among
+    # cross-refs); the Ghashiyah head '(88) سورة الغاشية مكية و آياتها ست و
+    # عش(رون)' (= 26 ayat, matching Tanzil) opens p.723 (431-byte pure head
+    # page, nrefs=0, no 87 content) — span pp.717-722, exclusive of the
+    # 88-head page, no cut needed; zero 87 refs beyond the span
+    # (pp.723-724 leak-check clean).
+    87: [(10, 717, 722)],
 }
 
 

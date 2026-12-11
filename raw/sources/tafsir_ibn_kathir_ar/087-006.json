@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:6": {
+    "id": 5954
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( سنقرئك )</span> أي : يا محمد <span class=\"arabic qpc-hafs\">( فلا تنسى )</span> وهذا إخبار من الله ، - عز وجل - ووعد منه له ، بأنه سيقرئه قراءة لا ينساها ، <span class=\"arabic qpc-hafs\">( إلا ما شاء الله )</span> وهذا اختيار ابن جرير .</p><p>وقال قتادة : كان رسول الله - صلى الله عليه وسلم - لا ينسى شيئا إلا ما شاء الله .</p><p>وقيل : المراد بقوله : <span class=\"arabic qpc-hafs\">( فلا تنسى )</span> طلب ،</p>"
+ }
+}

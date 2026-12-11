@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:7": {
+    "id": 5955
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وجعلوا معنى الاستثناء على هذا ما يقع من النسخ ،<span class=\"blue\"> أي :</span> لا تنسى ما نقرئك إلا ما شاء الله رفعه ; فلا عليك أن تتركه .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إنه يعلم الجهر وما يخفى )</span> أي : يعلم ما يجهر به العباد وما يخفونه من أقوالهم وأفعالهم ، لا يخفى عليه من ذلك شيء .</p>"
+ }
+}

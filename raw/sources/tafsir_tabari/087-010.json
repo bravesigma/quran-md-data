@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:10": {
+    "id": 5958
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( سَيَذَّكَّرُ مَنْ يَخْشَى )</span> يقول جلّ ثناؤه: سَيَذَّكَّرُ يا محمد إذا ذكرت الذين أمرتك بتذكيرهم من يخشى الله، ويخاف عقابه .</p>"
+ }
+}

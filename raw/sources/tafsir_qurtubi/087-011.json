@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:11": {
+    "id": 5959
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : ويتجنبها أي ويتجنب الذكرى ويبعد عنها . الأشقى أي الشقي في علم الله . وقيل : نزلت في الوليد بن المغيرة وعتبة بن ربيعة ."
+ }
+}

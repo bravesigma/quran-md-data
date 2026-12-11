@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:5": {
+    "id": 5953
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( فجعله غثاء أحوى )</span> قال ابن عباس : هشيما متغيرا . وعن مجاهد ، وقتادة ، وابن زيد ، نحوه .</p><p lang=\"ar\" class=\"ar \">قال ابن جرير : وكان بعض أهل العلم بكلام العرب يرى أن ذلك من المؤخر الذي معناه التقديم ،<span class=\"blue\"> وأن معنى الكلام :</span> والذي أخرج المرعى أحوى ،<span class=\"blue\"> أي :</span> أخضر إلى السواد ، فجعله غثاء بعد ذلك .<span class=\"blue\"> ثم قال ابن جرير :</span> وهذا وإن كان محتملا إلا أنه غير صواب ; لمخالفته أقوال أهل التأويل .</p>"
+ }
+}

@@ -27,11 +27,11 @@ EVAL = ROOT / "training/eval/sft_eval.jsonl"
 # session 23 (2026-12-10): full train-surah set — grew per expansion session
 # (1, 2, 19, 36, 55, 67, 71, 72 pre-2026-12-08; +76/77 session 18/19;
 # +78/79/80 sessions 20-22; +81 session 23; +82 session 24; +83 session 25;
-# +84 session 26; +85 session 27; +86 session 28). Eval stays
+# +84 session 26; +85 session 27; +86 session 28; +87 session 29). Eval stays
 # 6/9/14/60 forever.
 TRAIN_SURAHS = {"1", "2", "3", "4", "19", "36", "55", "67", "71", "72",
                 "76", "77", "78", "79", "80", "81", "82", "83", "84", "85",
-                "86"}
+                "86", "87"}
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 

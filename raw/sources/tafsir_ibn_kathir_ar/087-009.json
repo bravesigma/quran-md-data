@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:9": {
+    "id": 5957
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فذكر إن نفعت الذكرى )</span> أي : ذكر حيث تنفع التذكرة . ومن هاهنا يؤخذ الأدب في نشر العلم ، فلا يضعه عند غير أهله ، كما قال أمير المؤمنين علي ،<span class=\"blue\"> رضي الله عنه :</span> ما أنت بمحدث قوما حديثا لا تبلغه عقولهم إلا كان فتنة لبعضهم .<span class=\"blue\"> وقال :</span> حدث الناس بما يعرفون ، أتحبون أن يكذب الله ورسوله ؟!</p>"
+ }
+}

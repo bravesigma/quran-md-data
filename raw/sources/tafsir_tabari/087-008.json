@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:8": {
+    "id": 5956
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  وَنُيَسِّرُكَ لِلْيُسْرَى <span class=\"arabic qpc-hafs green\">(8)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: ونسهلك يا محمد لعمل الخير وهو اليُسرَى،<span class=\"blue\"> واليُسرَى:</span> هو الفُعلى من اليسر.</p>"
+ }
+}

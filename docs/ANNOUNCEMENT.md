@@ -67,7 +67,12 @@ bug to be smoothed away.
    spans probe-walked with both needles count=1 pre-fetch; Qummi 12 anchored +
    5 merged recoveries = 17/17 ZERO honest gaps, THIRD full-Qummi surah after
    83/84; Majma 9 anchored + 8 merged; Mizan 15 anchored + 2 merged; one new
-   upstream 404 Ibn Kathir 86:16 retried honest) re-verified all 6,626 units: PASS.
+   upstream 404 Ibn Kathir 86:16 retried honest) re-verified all 6,626 units: PASS. The
+   Al-A'la onboarding (+113 units, 2026-12-11 — 19 verses, all eight works' spans
+   probe-walked pre-fetch; Qummi 13 anchored + 5 merged recoveries = 18/19 (ONE honest gap
+   87:2, the Najaf print discusses without reproducing); Majma 11 anchored + 8 merged = 19/19;
+   Mizan 19/19 anchored ZERO flags — the first fully-anchored span since 83; ZERO new Sunni
+   404s) re-verified all 6,739 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -130,9 +135,9 @@ bug to be smoothed away.
 
 ## What is NOT great (say it before a critic does)
 
-1. **Coverage is 25 surahs of 114** (1,172 verses): 1, 2 (partial: 2:1-141), 3, 4, 6
+1. **Coverage is 26 surahs of 114** (1,191 verses): 1, 2 (partial: 2:1-141), 3, 4, 6
    (74–90), 9 (1 verse), 14 (1 verse), 19, 36, 55, 60, 67, 71, 72, 76, 77, 78, 79, 80,
-   81, 82, 83, 84, 85, 86. This is a pilot-scale corpus, not
+   81, 82, 83, 84, 85, 86, 87. This is a pilot-scale corpus, not
    a whole-Quran resource. At the audited pace this is months of work.
 2. **Al-Mizan: the Arabic original is in, but the analysis has real limits.** The
    2026-12-05 no-restoration analysis puts the Arabic original in the US public
@@ -161,14 +166,14 @@ bug to be smoothed away.
 5. **Upstream API holes:** the by_ayah index 404s for 12 keys — Tabari 55:36, 55:51,
    55:53, 72:2, 77:16, 77:17, 81:9, 82:2 and Ibn Kathir 77:14, 77:18, 77:23, 86:16 (each retried
    live at least twice; recorded honest gaps, never worked around). Qurtubi is complete
-   on all 1,172 ingested verses.
+   on all 1,191 ingested verses.
 6. **The LLM supply chain is fragile.** The judge/generator endpoint hard
    rate-limited during the Ya-Sin DPO run (2026-12-04) and degraded again mid-sweep
    on 2026-12-05 (the al-Jinn judge pass left 72:28 pending for hours before the
    endpoint recovered and the sweep protocol closed it the same day); the run is
    checkpointed and retried with cooldowns rather than hand-written — which is the
    honest choice, but it makes build time unpredictable.
-7. **Data scale is small for training:** 1,140 SFT train rows / 32 held-out eval;
+7. **Data scale is small for training:** 1,159 SFT train rows / 32 held-out eval;
    364 DPO train rows / 32 held-out eval. Useful as a groundedness probe and
    a policy demonstration; not yet a full fine-tuning corpus.
 8. **Push state:** the dataset and plugin are pushed to HF and mirrored to
@@ -356,6 +361,34 @@ scale the other 100 the same way."
    exactly). verify.py G1–G6 PASS (1,172 raw files); QA battery re-baselined (1,172/1,140/25)
    ALL PASS with a new surah-86 integrity block 2o. Plugin v0.15.0 → v0.16.0 (s86 asserts,
    9/9). DPO/probe deliberately untouched (documented policy).
+
+   **Session 29 (2026-12-11) — Al-A'la (87) joins the KB, 26 surahs / 1,191 verses / 6,739 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (19; all three print heads agree —
+   Qummi '87' marker + 'سُورَةُ الْأَعْلَى مَكِّيَّةٌ آيَاتُهَا تِسْعَ عَشْرَةَ 19' MID-p.416
+   char 1123 via folded-coordinate back-mapping — the folded form spells 'سوره الاعلي', the
+   typed الاعلى count=0, the ى->ي fold trap this session; Majma '(87) سورة الأعلى مكية و
+   آياتها تسع عشرة (19)' TOP p.717 head-marker at char 6; Mizan '( سورة الأعلى مكية وهي تسع
+   عشرة آية )' char 114 MID-p.263); scaffold 19/19 fold-verified zero mismatches, metadata
+   Al-A'la/الأعلى, mushaf pages 591-592. Spans probe-walked BEFORE fetch: Majma' vol 10
+   pp.717-722 (head TOP p.717; 87 refs p.719-722 incl. 87:18 max surfaced; Ghashiyah head
+   opens p.723 431-byte pure head page — no cut, leak-check clean), Al-Mizan vol 20 pp.263-272
+   (HEAD_CUT '( سورة الأعلى' char 114 of p.263 — one line two roles with END_CUT[86];
+   END_CUT '( سورة الغاشية' char 224 of p.272, print count 26 = Tanzil surah-88 count parsed
+   from the wa-prefixed compound 'ست وعشرون'; 87 refs p.264-271 incl. 87:19 the LAST ayah;
+   NEXT_OPENER (88,1); 19/19 anchored ZERO flags — the first fully-anchored Mizan span since
+   83), Qummi (416,417) head-ONLY override (the 87 head MID-p.416 char 1123 after the 86 بحث
+   tail -> head-cut, byte-identical to OVERRIDES[86].cut; NO end cut needed — the TOC plan end
+   417 is already exact, the marker-less Ghashiyah head 'سُورَةُ الْغَاشِيَةٍ' sits at char 0
+   of p.418 outside the span, the session-22 Takwir-class marker-less head) — the needle
+   count=1 gate + leak-checks verified BEFORE any fetch. Chain: Sunni fill 57 fetches (19×3,
+   ZERO new 404s — the eleven documented keys are all pre-87, retried, honest) -> Sunni
+   3,504 -> 3,561; Qummi 13 anchored + 5 merged recoveries 87:5/10/11/16/17 = 18/19 (ONE
+   honest gap 87:2) -> 1,090; Majma 11 anchored + 8 merged = 19/19 -> 815; Mizan 19/19
+   anchored (zero honest gaps) -> 789; Ayyashi/Kenz 0 = honest work-scope. KB 6,626 → 6,739
+   (Sunni 3,561 / Imami 3,178; +113 units, deltas reconcile exactly). verify.py G1–G6 PASS
+   (1,191 raw files); QA battery re-baselined (1,191/1,159/26) ALL PASS with a new surah-87
+   integrity block 2p. Plugin v0.16.0 → v0.17.0 (s87 asserts, 9/9). DPO/probe deliberately
+   untouched (documented policy).
 
    **Session 27 (2026-12-11) — Al-Buruj (85) joins the KB, 24 surahs / 1,155 verses / 6,525 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (22; all three print heads agree).

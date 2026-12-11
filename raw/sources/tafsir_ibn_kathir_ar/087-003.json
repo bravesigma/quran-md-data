@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "87:3": {
+    "id": 5951
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( والذي قدر فهدى )</span> قال مجاهد : هدى الإنسان للشقاوة والسعادة ، وهدى الأنعام لمراتعها .</p><p lang=\"ar\" class=\"ar \">وهذه الآية كقوله تعالى إخبارا عن موسى أنه قال لفرعون : <span class=\"arabic qpc-hafs\">( ربنا الذي أعطى كل شيء خلقه ثم هدى )</span> <span class=\"reference brown\">[ طه : 5 ]</span> أي : قدر قدرا ، وهدى الخلائق إليه ، كما ثبت في صحيح مسلم ،<span class=\"blue\"> عن عبد الله بن عمرو :</span> أن رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> قال :</span> <span class=\"red\">\" إن الله قدر مقادير الخلائق قبل أن يخلق السموات والأرض بخمسين ألف سنة ، وكان عرشه على الماء \"</span> .</p>"
+ }
+}

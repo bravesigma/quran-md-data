@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "87:5",
+  "surah_number": 87,
+  "ayah_number": 5,
+  "surah_name_en": "Al-A'la",
+  "surah_name_ar": "الأعلى",
+  "page": 591,
+  "revelation_type": "Meccan",
+  "revelation_order": 87,
+  "arabic_text": "فَجَعَلَهُۥ غُثَآءً أَحْوَىٰ",
+  "translations": {
+    "sahih_international": "And [then] makes it black stubble.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ جَعَلَ هُ,",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "87:5:1"
+    },
+    {
+      "word_ar": "غُثَا^اً",
+      "transliteration": "",
+      "root": "غثو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غُثَا^ا",
+      "ref": "87:5:2"
+    },
+    {
+      "word_ar": "أَحْوَىٰ",
+      "transliteration": "",
+      "root": "حوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْوَىٰ",
+      "ref": "87:5:3"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "87:5:1",
+    "87:5:2",
+    "87:5:3"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

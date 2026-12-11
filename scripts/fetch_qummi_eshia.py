@@ -263,6 +263,29 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "86 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0637\u0651\u064e\u0627\u0631\u0650\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
         "cut": "87 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0623\u064e\u0639\u0652\u0644\u064e\u0649 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    87: {
+        # session 29 (2026-12-11): TOC plan = (416, 417) — TWO served-text
+        # facts shape the override (both extracted programmatically from the
+        # served pages, probe_s87_qummi_needles.py — the typed folded form
+        # الاعلى count=0, the ى->ي fold trap this time; the diacritic-order
+        # lesson generalizes: extract, never type):
+        # (1) the A'la head sits MID-p.416 (orig char 1123: marker '87' +
+        # 'سُورَةُ الْأَعْلَى مَكِّيَّةٌ آيَاتُهَا تِسْعَ عَشْرَةَ 19' = 19
+        # ayat matching the Tanzil surah-87 substrate count) and the 86 بحث
+        # tail PRECEDES it on the same page -> "head" cut (keep-FROM-needle-
+        # onward, the session-24 class; the needle is byte-identical to the
+        # OVERRIDES[86]["cut"] string — one line two roles: 86's end / 87's
+        # start; byte-identity asserted by the probe before wiring);
+        # (2) NO "cut"/"hi" needed: the TOC plan end is already exact — the
+        # Ghashiyah (88) pericope TOC-starts p.418 and its head line sits at
+        # char 0 of served p.418 (marker-less 'سُورَةُ الْغَاشِيَةٍ مَكِّيَّةٌ
+        # آيَاتُهَا سِتٌّ وَ عِشْرُونَ 26' = 26 ayat matching Tanzil surah-88;
+        # the session-22 Takwir-class marker-less head), so plan end = 417
+        # covers ALL 87 commentary (p.417 tail = the 87:9 Ibn-Abbas riwaya)
+        # with zero 88 leak (leak-check pp.418+ clean, head needle count=1
+        # in the pp.416-417 blob, zero 87 refs before the head on p.416).
+        "head": "87 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0623\u064e\u0639\u0652\u0644\u064e\u0649 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
 
 
