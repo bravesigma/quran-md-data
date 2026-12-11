@@ -1,0 +1,135 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "85:9",
+  "surah_number": 85,
+  "ayah_number": 9,
+  "surah_name_en": "Al-Buruj",
+  "surah_name_ar": "البروج",
+  "page": 590,
+  "revelation_type": "Meccan",
+  "revelation_order": 85,
+  "arabic_text": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ",
+  "translations": {
+    "sahih_international": "To whom belongs the dominion of the heavens and the earth. And Allāh, over all things, is Witness.<sup foot_note=197742>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "مُلْكُ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُلْك",
+      "ref": "85:9:3"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "85:9:4"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "85:9:5"
+    },
+    {
+      "word_ar": "وَ ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "85:9:6"
+    },
+    {
+      "word_ar": "كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "85:9:8"
+    },
+    {
+      "word_ar": "شَىْاٌ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "85:9:9"
+    },
+    {
+      "word_ar": "شَهِيدٍ",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِيد",
+      "ref": "85:9:10"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "85:9:1",
+    "85:9:2",
+    "85:9:3",
+    "85:9:4",
+    "85:9:5",
+    "85:9:6",
+    "85:9:7",
+    "85:9:8",
+    "85:9:9",
+    "85:9:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:5": {
+    "id": 5914
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( النَّارِ ذَاتِ الْوَقُودِ )</span> فقوله <span class=\"arabic qpc-hafs green\">( النار )</span> : ردّ على الأخدود، ولذلك خفضت، وإنما جاز ردّها عليه وهي غيره، لأنها كانت فيه، فكأنها إذ كانت فيه هو، فجرى الكلام عليه لمعرفة المخاطبين به بمعناه،<span class=\"blue\"> وكأنه قيل:</span> قتل أصحاب النار ذَاتِ الْوَقُودِ،<span class=\"blue\"> ويعني بقوله:</span>: <span class=\"arabic qpc-hafs green\">( ذَاتِ الْوَقُودِ )</span> ذات الحطب الجزل، وذلك إذا فتحت الواو، فأما الوقود بضم الواو، فهو الاتقاد.</p>"
+ }
+}

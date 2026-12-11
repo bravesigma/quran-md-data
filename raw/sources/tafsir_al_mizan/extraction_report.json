@@ -6408,6 +6408,201 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الانشقاق",
    "end_cut_at": "( سورة البروج"
+  },
+  "85": {
+   "verses": [
+    {
+     "ref": "85:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 574,
+     "sha256": "eac81ea864834608cd32ec5b181dffbb388414464a4acfc7c599be8284c29d6f"
+    },
+    {
+     "ref": "85:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 130,
+     "sha256": "97d6f2c2bb9928e17f15f9320670a63094cfe87f7b21299e11abd4c5c36f3d24"
+    },
+    {
+     "ref": "85:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 2824,
+     "sha256": "1b9477a428d782f414ec5165959214d74a7e9eaad8f94f372eb99988d53fdc5a"
+    },
+    {
+     "ref": "85:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 296,
+     "sha256": "c858ce77e81626e2b9b7d15133f9a4e40a7386475477b246aa08b68880ffc492"
+    },
+    {
+     "ref": "85:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 178,
+     "sha256": "02cf58ad3030b97f1806dac23ed004b59c004ecac8d59429a93cbfc1140cec00"
+    },
+    {
+     "ref": "85:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 105,
+     "sha256": "fc2dd7dd9e8c336dfdecff2fe7e47c44b10b0c41425ff7d6e799584abd0fc3cb"
+    },
+    {
+     "ref": "85:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 111,
+     "sha256": "d70263701fded344ca7c8a2e8ea8c627cb8f787e1dd71464b78f67dd0334573a"
+    },
+    {
+     "ref": "85:8",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 171,
+     "sha256": "573b63ba70c049831a2a32f1ddb50a425aecf903914c0974fc5c58339505b58d"
+    },
+    {
+     "ref": "85:9",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 1667,
+     "sha256": "f8d14aa897113f698a0f71f0567749d9b24be8b63917e48500c95956fca068a9"
+    },
+    {
+     "ref": "85:10",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 543,
+     "sha256": "7db0cb569c955be1b7c1a33303ddf7612522b1e757bc6c20fdb39d73423a3db0"
+    },
+    {
+     "ref": "85:11",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 226,
+     "sha256": "1b9c06fc1400ed6d8ce77f4c016d8b076ac7329991a8d5e253670f70844fd85f"
+    },
+    {
+     "ref": "85:12",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 309,
+     "sha256": "6d07ac83196d84e734f1243120c31be8ef473465f3b82d367bafa26e5863d2a8"
+    },
+    {
+     "ref": "85:13",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 1504,
+     "sha256": "2a1edaaa8203f86301fbff540108e6945eb4b03d3bd5dceaa19cb1db7b2bfef8"
+    },
+    {
+     "ref": "85:14",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 384,
+     "sha256": "5726b6f1bf158dcc7833c1d2f4511136c10431b42d335309b288b8fee8fb155c"
+    },
+    {
+     "ref": "85:15",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 1125,
+     "sha256": "d9b92ecd5f34f1403bd808833231f9f4936a8e1a694e41a1b9f6abe9e2243145",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 3
+    },
+    {
+     "ref": "85:16",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 303,
+     "sha256": "624237815ef68a3a1a5579644435e4787af840a9443531b43b4f9d0670df51c0"
+    },
+    {
+     "ref": "85:17",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 231,
+     "sha256": "5c141066cea53073ad81b4366f7d93623f57cc317dc31e01c17ea4d50d95d3fb"
+    },
+    {
+     "ref": "85:18",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 1032,
+     "sha256": "053a92cddab953459701e76853cffce233f44e012e6167d069a9f54bc0dff9c3",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 2
+    },
+    {
+     "ref": "85:19",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 397,
+     "sha256": "443cadeda108276034409dcdc7ee6f6dec327e3e143b54767d777cc51eb2d867"
+    },
+    {
+     "ref": "85:20",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 5607,
+     "sha256": "9a40664ded90a0938c018e6acb2bc3ca3f9b4f9cc12ce25e828bbd1c0f356228"
+    },
+    {
+     "ref": "85:21",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 926,
+     "sha256": "477fa994dffea893694c85f70d93cb4d4455e8cbaa0c9f484fac80e21c039812",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 4
+    },
+    {
+     "ref": "85:22",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 895,
+     "sha256": "1bbf32b11898396198b33889ce67e1fb107d8e8301ecf24d972da6641fe92eac",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 3
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة البروج",
+   "end_cut_at": "( سورة الطارق"
   }
  },
  "pages": {
@@ -11530,6 +11725,46 @@
   "20:247": {
    "sha256": "f6c04370b720c56543fb380a11f0cabf7e192603134a80f9b149e38103def637",
    "bytes": 39098
+  },
+  "20:248": {
+   "sha256": "35d02dc0016537b1b0d8a2a67708beeec382613b42a4f689f6dd3f1bfb1d6651",
+   "bytes": 38605
+  },
+  "20:249": {
+   "sha256": "f0ad0dd1bd20d63692fe6f581a866db5adc8fd0c3ef40f70d9c20cb52f22c3d5",
+   "bytes": 39220
+  },
+  "20:250": {
+   "sha256": "83b3219cefe195114248a4bd238fc86524b5b62eedaac108b8ec61102c1d44f3",
+   "bytes": 39321
+  },
+  "20:251": {
+   "sha256": "f16d10cde1688dc32d356f2708eb9ca4d65dfed46ba1ec7213c3eb664d607196",
+   "bytes": 39448
+  },
+  "20:252": {
+   "sha256": "e65bc2f4d6e6212d021c5319d2c7093a403e7cbbc61e72112f2f8c4a923c1e74",
+   "bytes": 39133
+  },
+  "20:253": {
+   "sha256": "cd0f0dd85838507409eabf9f3123addbc1f1797bfce4ab2ab0a29b64f6be58ac",
+   "bytes": 39259
+  },
+  "20:254": {
+   "sha256": "8ddfce013417e94c55d91c5f3f88a979a4bb7cc095127181a09ba077b09f7f56",
+   "bytes": 39038
+  },
+  "20:255": {
+   "sha256": "dd3a44c730ac4354b65059dbffbe56f7fc6167809ec3f38be2e2dee08594f5cf",
+   "bytes": 39206
+  },
+  "20:256": {
+   "sha256": "a5e84279fc9d39897d1a96ddb6555e67767e1b1bd50572b7ec0b8d377051effc",
+   "bytes": 39061
+  },
+  "20:257": {
+   "sha256": "c4dd555e3b1732f7e822ec45c95ec5c0cae09b1d49644038a55f410e7d7bce65",
+   "bytes": 38879
   }
  }
 }

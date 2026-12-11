@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "85:10",
+  "surah_number": 85,
+  "ayah_number": 10,
+  "surah_name_en": "Al-Buruj",
+  "surah_name_ar": "البروج",
+  "page": 590,
+  "revelation_type": "Meccan",
+  "revelation_order": 85,
+  "arabic_text": "إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ ثُمَّ لَمْ يَتُوبُوا۟ فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ",
+  "translations": {
+    "sahih_international": "Indeed, those who have tortured<sup foot_note=197743>1</sup> the believing men and believing women and then have not repented will have the punishment of Hell, and they will have the punishment of the Burning Fire.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَتَنُ وا@",
+      "transliteration": "",
+      "root": "فتن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَتَنُ",
+      "ref": "85:10:3"
+    },
+    {
+      "word_ar": "ٱلْ مُؤْمِنِينَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "85:10:4"
+    },
+    {
+      "word_ar": "يَتُوبُ وا@",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَابَ",
+      "ref": "85:10:8"
+    },
+    {
+      "word_ar": "عَذَابُ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "85:10:10"
+    },
+    {
+      "word_ar": "ٱلْ حَرِيقِ",
+      "transliteration": "",
+      "root": "حرق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرِيق",
+      "ref": "85:10:14"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "85:10:1",
+    "85:10:2",
+    "85:10:3",
+    "85:10:4",
+    "85:10:5",
+    "85:10:6",
+    "85:10:7",
+    "85:10:8",
+    "85:10:9",
+    "85:10:10",
+    "85:10:11",
+    "85:10:12",
+    "85:10:13",
+    "85:10:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:16": {
+    "id": 5925
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَعَّالٌ لِمَا يُرِيدُ )</span> يقول: هو غفار لذنوب من شاء من عباده إذا تاب وأناب منها، معاقب من أصرّ عليها وأقام، لا يمنعه مانع، مِنْ فِعْل أراد أن يفعله، ولا يحول بينه وبين ذلك حائل، لأن له مُلك السموات والأرض، وهو العزيز الحكيم.</p>"
+ }
+}

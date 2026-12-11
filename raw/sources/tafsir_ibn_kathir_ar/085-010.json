@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:10": {
+    "id": 5919
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs\">( إن الذين فتنوا المؤمنين والمؤمنات )</span> أي حرقوا قاله ابن عباس ومجاهد وقتادة والضحاك وابن أبزى</p><p><span class=\"arabic qpc-hafs\">( ثم لم يتوبوا )</span> أي لم يقلعوا عما فعلوا ويندموا على ما أسلفوا</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فلهم عذاب جهنم ولهم عذاب الحريق )</span> وذلك أن الجزاء من جنس العمل قال الحسن البصري انظروا إلى هذا الكرم والجود قتلوا أولياءه وهو يدعوهم إلى التوبة والمغفرة</p>"
+ }
+}

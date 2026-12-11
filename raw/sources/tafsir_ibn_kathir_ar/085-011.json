@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:11": {
+    "id": 5920
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عن عباده المؤمنين أن لهم جنات تجري من تحتها الأنهار خالدين فيها بخلاف ما أعـد لأعدائه من الحريق والجحيم ولهذا قال <span class=\"red\">\"ذلك الفوز الكبير\"</span>.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:16": {
+    "id": 5925
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فعال لما يريد )</span> أي مهما أراد فعله لا معقب لحكمه ولا يسأل عما يفعل لعظمته وقهره وحكمته وعدله كما روينا عن أبي بكر الصديق أنه قيل له وهو في مرض الموت هل نظر إليك الطبيب قال نعم . قالوا فما قال لك قال قال لي إني فعال لما أريد</p>"
+ }
+}

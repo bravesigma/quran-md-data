@@ -258,6 +258,23 @@ SPANS = {
     # tail on p.247, no 85 leak); NEXT_OPENER (85,1) belt-and-suspenders.
     # BOTH needles count=1 in the pp.240-248 blob (probe output, 2026-12-11).
     84: [(20, 240, 247)],
+    # Surah 85 (al-Buruj, 22 ayat): head "( سورة البروج مكية وهي اثنتان
+    # وعشرون آية )" verified at char 1479 of vol 20 p.247 MID-PAGE (session-26
+    # evidence, probe_s84_mizan_head.py; print count 22 = Tanzil substrate
+    # count for surah 85 derived FIRST from the sha-pinned XML) — span STARTS
+    # at p.247 and needs HEAD_CUT (same needle as END_CUT[84], one line two
+    # roles: 84's end / 85's start). 85 refs run p.249 (85:1/85:2/85:3)
+    # through p.254 (85:17/85:19/85:20, max 85:20; pp.248/250-253 carry
+    # 85:4-85:14 among documented cross-refs 2:8/22:11/15:16/22:78/33:45/
+    # 2:277/4:56/35:36/4:78/11:103/25:61/11:107); pp.255-257 are the بحث tail
+    # (85:1/85:4 re-refs, max-ref walk) with NO 86 refs pre-head — the Tariq
+    # head "( سورة الطارق مكية وهي سبع عشرة آية )" (print count 17 = Tanzil
+    # substrate count for surah 86) sits at char 1257 of p.257 MID-PAGE
+    # (probe_s85_mizan_head.py, 2026-12-11) — span pp.247-257 with END_CUT at
+    # the Tariq head (keeps the 85 tail on p.257, no 86 leak); NEXT_OPENER
+    # (86,1) belt-and-suspenders. BOTH needles count=1 in the pp.247-258
+    # blob (probe output, 2026-12-11).
+    85: [(20, 247, 257)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -381,11 +398,12 @@ NEXT_OPENER = {
     82: (83, 1),
     83: (84, 1),
     84: (85, 1),
+    85: (86, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -424,6 +442,12 @@ HEAD_CUT = {
     # head onward. Same needle as END_CUT[83] — one line, two roles (83's
     # end / 84's start).
     84: "( سورة الانشقاق",
+    # session 27 (2026-12-11): the span's first page p.247 carries the
+    # Inshiqaq tail (84:4/84:8/84:10/84:19 refs, probe walk) up to the Buruj
+    # head at char 1479 (session-26 verification of the served text); keep
+    # the head onward. Same needle as END_CUT[84] — one line, two roles
+    # (84's end / 85's start).
+    85: "( سورة البروج",
     # Tawbah section opener on vol9 p.146 (verified on the served page
     # 2026-12-08; the print names the surah both ways in the opener itself).
     9: "( بيان ) الآيات مفتتح قبيل من الآيات سموها سورة التوبة أو سورة البراءة",
@@ -467,6 +491,16 @@ END_CUT = {
     # the 85 section, outside the span end). Count=1 verified before fetch
     # (loud check in the pre-fetch gate).
     84: "( سورة البروج",
+    # session 27 (2026-12-11): extracted from the served p.257 text (char
+    # 1257, probe script /home/z/my-project/scripts/probe_s85_mizan_head.py)
+    # — the full head is "( سورة الطارق مكية وهي سبع عشرة آية )" (print
+    # count 17 = Tanzil substrate count for surah 86); the p.257 occurrence
+    # is the ONLY one in the pp.247-258 blob (p.258+ occurrences are INSIDE
+    # the 86 section, outside the span end). Count=1 verified before fetch
+    # (loud check in the pre-fetch gate). The session-26 queue note's
+    # "A'la head" label was a mislabel — the next head after Buruj in this
+    # print is TARIQ (86), and the 86 refs begin p.258 (86:1-4).
+    85: "( سورة الطارق",
 }
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")

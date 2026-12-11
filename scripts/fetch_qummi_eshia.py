@@ -215,6 +215,30 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "84 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0634\u0650\u0642\u064e\u0627\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
         "cut": "85 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064f\u0631\u064f\u0648\u062c\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    85: {
+        # session 27 (2026-12-11): TOC plan = (413, 415) — TWO served-text
+        # facts shape the override (both extracted programmatically from the
+        # served pages, probe_s85_qummi_needles.py — the typed forms count=0,
+        # the diacritic-order trap yet again):
+        # (1) the Buruj head sits MID-p.413 (orig char 1612: marker '85' +
+        # 'سُورَةُ الْبُرُوجِ مَكِّيَّةٌ آيَاتُهَا اثْنَتَانِ وَ عِشْرُونَ 22'
+        # = 22 ayat matching the Tanzil surah-85 substrate count) and the
+        # 84:9-area tail PRECEDES it on the same page -> "head" cut
+        # (keep-FROM-needle-onward, the session-24 class; the needle is
+        # byte-identical to the OVERRIDES[84]["cut"] string — one line two
+        # roles: 84's end / 85's start; byte-identity asserted by the probe
+        # before wiring);
+        # (2) 85 commentary runs through p.414-415 up to the TARIQ head at
+        # orig char 248 of p.415 ('86 سُورَةُ الطَّارِقِ مَكِّيَّةٌ آيَاتُهَا
+        # سَبْعَ عَشْرَةَ 17' = 17 ayat matching the Tanzil surah-86 count;
+        # the session-26 queue note's "A'la" label was a mislabel — the
+        # 86:17 ref on p.416 is Tariq commentary continuing beyond the cut)
+        # -> hi=415 + "cut" at the 86 head (keep-BEFORE-needle, so no 86
+        # leak; needle count=1 in the pp.413-415 blob).
+        "hi": 415,
+        "head": "85 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064f\u0631\u064f\u0648\u062c\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "cut": "86 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0637\u0651\u064e\u0627\u0631\u0650\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
 
 

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:21": {
+    "id": 5930
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "بل هو قرآن مجيد أي متناه في الشرف والكرم والبركة ، وهو بيان ما بالناس الحاجة إليه من أحكام الدين والدنيا ، لا كما زعم المشركون . وقيل مجيد : أي غير مخلوق ."
+ }
+}

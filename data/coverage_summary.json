@@ -4504,6 +4504,107 @@
     ]
    }
   },
+  "85": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "mushaf_pages": [
+    590
+   ],
+   "name_ar": "البروج",
+   "name_en": "Al-Buruj",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 22,
+    "tafsir_al_qummi": 14,
+    "tafsir_ibn_kathir_ar": 22,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 22,
+    "tafsir_qurtubi": 22,
+    "tafsir_tabari": 22
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "tafsir_al_qummi": [
+     6,
+     7,
+     9,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ]
+   }
+  },
   "9": {
    "ayahs": [
     114
@@ -4530,5 +4631,5 @@
    }
   }
  },
- "verse_count": 1133
+ "verse_count": 1155
 }

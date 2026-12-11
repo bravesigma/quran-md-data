@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:8": {
+    "id": 5917
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : وما نقموا منهم وقرأ أبو حيوة ( نقموا ) بالكسر ، والفصيح هو الفتح ، وقد مضى في ( براءة ) القول فيه : أي ما نقم الملك وأصحابه من الذين حرقهم . إلا أن يؤمنوا أي إلا أن يصدقوا . بالله العزيز أي الغالب المنيع . الحميد أي المحمود في كل حال ."
+ }
+}

@@ -381,6 +381,18 @@ SPANS = {
     # probe printed the full page text) — span pp.695-702, exclusive of the
     # 85-head page, no cut needed.
     84: [(10, 695, 702)],
+    # 85 added 2026-12-11 (session 27): probe walk (scripts/diag_walk_s78.py
+    # majma 703 712) — Buruj head '(85) سورة البروج مكية و آياتها ثنتان و ع
+    # (شرون)' (= 22 ayat, matching Tanzil) at the TOP of p.703 (461-byte pure
+    # head page, nrefs=0, no 84 content — already probe-verified by session
+    # 26 with the full page text printed, no preceding-surah tail -> no
+    # HEAD_CUT). 85 refs run p.704 (85:12) through p.711 (85:17/85:21/
+    # 85:22 — max 85:22, the LAST ayah; pp.706-708 carry zero surfaced refs:
+    # commentary + cross-ref blocks 2:143/24:24/33:45 inside the 85 بحث);
+    # the Tariq head '(86) سورة الطارق مكية و آياتها سبع عشرة' (= 17 ayat,
+    # matching Tanzil) opens p.712 (433-byte pure head page) — span
+    # pp.703-711, exclusive of the 86-head page, no cut needed.
+    85: [(10, 703, 711)],
 }
 
 

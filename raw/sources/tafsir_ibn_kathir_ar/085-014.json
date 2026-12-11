@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:14": {
+    "id": 5923
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي يغفر ذنب من تاب إليه وخضع لديه ولو كان الذنب من أي شيء كان والودود قال ابن عباس وغيره هو الحبيب.</p>"
+ }
+}

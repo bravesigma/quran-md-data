@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "85:4",
+  "surah_number": 85,
+  "ayah_number": 4,
+  "surah_name_en": "Al-Buruj",
+  "surah_name_ar": "البروج",
+  "page": 590,
+  "revelation_type": "Meccan",
+  "revelation_order": 85,
+  "arabic_text": "قُتِلَ أَصْحَـٰبُ ٱلْأُخْدُودِ",
+  "translations": {
+    "sahih_international": "Destroyed [i.e., cursed] were the companions of the trench<sup foot_note=197740>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قُتِلَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "85:4:1"
+    },
+    {
+      "word_ar": "أَصْحَٰبُ",
+      "transliteration": "",
+      "root": "صحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْحَٰب",
+      "ref": "85:4:2"
+    },
+    {
+      "word_ar": "ٱلْ أُخْدُودِ",
+      "transliteration": "",
+      "root": "خدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُخْدُود",
+      "ref": "85:4:3"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "85:4:1",
+    "85:4:2",
+    "85:4:3"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

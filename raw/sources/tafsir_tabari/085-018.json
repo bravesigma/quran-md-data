@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:18": {
+    "id": 5927
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فقال: <span class=\"arabic qpc-hafs green\">( فِرْعَوْنَ وَثَمُودَ )</span> يقول: <span class=\"arabic qpc-hafs green\">( فرعون )</span> ، فاجتزى بذكره، إذ كان رئيس جنده من ذكر جنده وأتباعه.<span class=\"blue\"> وإنما معنى الكلام:</span> هل أتاك حديث الجنود، فرعون وقومه وثمود، وخفض فرعون ردًّا على الجنود، على الترجمة عنهم، وإنما فتح لأنه لا يجرى وثمود.</p>"
+ }
+}

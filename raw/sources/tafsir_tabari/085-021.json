@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "85:21": {
+    "id": 5930
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( بَلْ هُوَ قُرْآنٌ مَجِيدٌ )</span> يقول - تكذيبا منه جلّ ثناؤه للقائلين للقرآن هو شعر وسجع -: ما ذلك كذلك، بل هو قرآن كريم.</p><p>حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( بَلْ هُوَ قُرْآنٌ مَجِيدٌ )</span> يقول: قرآن كريم.</p><p lang=\"ar\" class=\"ar \">حدثنا أبو كريب،<span class=\"blue\"> قال:</span> ثنا ابن يمان، عن أشعث بن إسحاق، عن جعفر، عن سعيد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( بَلْ هُوَ قُرْآنٌ مَجِيدٌ )</span> قال: كريم.</p>"
+ }
+}
