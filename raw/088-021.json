@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "88:21",
+  "surah_number": 88,
+  "ayah_number": 21,
+  "surah_name_en": "Al-Ghashiyah",
+  "surah_name_ar": "الغاشية",
+  "page": 592,
+  "revelation_type": "Meccan",
+  "revelation_order": 88,
+  "arabic_text": "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌ",
+  "translations": {
+    "sahih_international": "So remind, [O Muḥammad]; you are only a reminder.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ ذَكِّرْ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُكِّرَ",
+      "ref": "88:21:1"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "88:21:1",
+    "88:21:2",
+    "88:21:3",
+    "88:21:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

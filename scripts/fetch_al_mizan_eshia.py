@@ -309,6 +309,22 @@ SPANS = {
     # belt-and-suspenders. BOTH needles count=1 in the pp.263-272 blob
     # (probe output, 2026-12-11).
     87: [(20, 263, 272)],
+    # Surah 88 (al-Ghashiyah, 26 ayat): head "( سورة الغاشية مكية وهي ست
+    # وعشرون آية )" verified at char 224 of vol 20 p.272 MID-PAGE (session-29
+    # evidence, probe_s87_mizan_head.py; print count 26 = Tanzil substrate
+    # count for surah 88 derived FIRST from the sha-pinned XML, wa-prefixed
+    # compound 'ست وعشرون' parsed by the extended words_count) — span STARTS
+    # at p.272 and needs HEAD_CUT (same needle as END_CUT[87], one line two
+    # roles: 87's end / 88's start; byte-identity asserted by the probe
+    # before wiring). 88 refs run p.273 (88:1-5/88:9) through p.277 (88:23-
+    # 88:26 — the LAST ayah among refs; pp.273-276 carry 88:2-88:25 among
+    # documented cross-refs); the Fajr head "( سورة الفجر مكية وهي ثلاثون
+    # آية )" sits at char 951 of p.277 MID-PAGE (probe_s88_mizan_head.py,
+    # 2026-12-12, print count 30 = Tanzil surah-89 count) — span pp.272-277
+    # with END_CUT at the Fajr head (keeps the 88 tail on p.277, no 89
+    # leak); NEXT_OPENER (89,1) belt-and-suspenders. BOTH needles count=1 in
+    # the pp.272-277 blob (probe output, 2026-12-12).
+    88: [(20, 272, 277)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -435,11 +451,12 @@ NEXT_OPENER = {
     85: (86, 1),
     86: (87, 1),
     87: (88, 1),
+    88: (89, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -497,6 +514,14 @@ HEAD_CUT = {
     # (86's end / 87's start); byte-identity asserted by probe_s87_mizan_head
     # before wiring. Count=1 in the pp.263-272 blob (pre-fetch gate).
     87: "( سورة الأعلى",
+    # session 30 (2026-12-12): the span's first page p.272 carries the A'la
+    # tail (zero surfaced 88 refs before the head, probe walk) up to the
+    # Ghashiyah head at char 224 (session-29 verification of the served
+    # text); keep the head onward. Same needle as END_CUT[87] — one line,
+    # two roles (87's end / 88's start); byte-identity asserted by
+    # probe_s88_mizan_head before wiring. Count=1 in the pp.272-277 blob
+    # (pre-fetch gate).
+    88: "( سورة الغاشية",
     # Tawbah section opener on vol9 p.146 (verified on the served page
     # 2026-12-08; the print names the surah both ways in the opener itself).
     9: "( بيان ) الآيات مفتتح قبيل من الآيات سموها سورة التوبة أو سورة البراءة",
@@ -569,7 +594,17 @@ END_CUT = {
     # before fetch (loud check in the pre-fetch gate); zero 87 refs after
     # the cut on p.272 (leak-check clean).
     87: "( سورة الغاشية",
+    # session 30 (2026-12-12): extracted from the served p.277 text (char
+    # 951, probe script /home/z/my-project/scripts/probe_s88_mizan_head.py)
+    # — the full head is "( سورة الفجر مكية وهي ثلاثون آية )" (print count
+    # 30 = Tanzil substrate count for surah 89); the p.277 occurrence is the
+    # ONLY one in the pp.272-277 blob (p.278+ occurrences are INSIDE the 89
+    # section, outside the span end). Count=1 verified before fetch (loud
+    # check in the pre-fetch gate); zero 88 refs after the cut on p.277
+    # (leak-check clean).
+    88: "( سورة الفجر",
 }
+
 
 TASHKEEL = re.compile(r"[\u064B-\u0652\u0670\u0640]")
 QMARKS = re.compile(r"[\u06D6-\u06ED\u08A0-\u08FF\u08D3-\u08FF]")

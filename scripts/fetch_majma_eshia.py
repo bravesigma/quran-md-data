@@ -421,7 +421,22 @@ SPANS = {
     # 88-head page, no cut needed; zero 87 refs beyond the span
     # (pp.723-724 leak-check clean).
     87: [(10, 717, 722)],
+    # 88 added 2026-12-12 (session 30): probe walk
+    # (scripts/probe_s88_majma_span.py, majma 723 736) — Ghashiyah head
+    # '(88) سورة الغاشية مكية و آياتها ست و عش(رون)' (= 26 ayat, matching
+    # Tanzil substrate count derived FIRST from the sha-pinned XML) at the
+    # TOP of p.723 (431-byte pure head page, head-marker '(88)' at char 6,
+    # nrefs=0, no 87 content — session-29 already verified the pure-head
+    # class, no preceding-surah tail -> no HEAD_CUT). 88 refs run p.725
+    # (88:1/88:2/88:23/88:24) through p.729 (88:25/88:26 — max 88:26, the
+    # LAST ayah; p.724 is a 1490-byte light page with zero surfaced refs
+    # inside the span); the Fajr head '(89) سورة الفجر مكية و آياتها ثلاثون'
+    # (= 30 ayat, matching Tanzil surah-89) opens p.730 (671-byte pure head
+    # page, nrefs=88=0) — span pp.723-729, exclusive of the 89-head page, no
+    # cut needed; zero 88 refs beyond the span (pp.730+ leak-check clean).
+    88: [(10, 723, 729)],
 }
+
 
 
 def fetch_page_cached(v: int, p: int) -> str:

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:18": {
+    "id": 5985
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ )</span> يقول جلّ ثناؤه: أفلا ينظرون أيضا إلى السماء كيف رفعها الذي أخبركم أنه معِدّ لأوليائه ما وصف، ولأعدائه ما ذكر، فيعلموا أن قُدرته القدرة التي لا يُعجزه فعل شيء أراد فعله.</p>"
+ }
+}

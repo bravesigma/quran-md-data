@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:8": {
+    "id": 5975
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي ذات نعمة .وهي وجوه المؤمنين نعمت بما عاينت من عاقبة أمرها وعملها الصالح ."
+ }
+}

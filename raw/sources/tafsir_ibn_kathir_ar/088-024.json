@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:24": {
+    "id": 5991
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>ولهذا قال : <span class=\"arabic qpc-hafs\">( فيعذبه الله العذاب الأكبر )</span> قال الإمام أحمد :</p><p lang=\"ar\" class=\"ar \">حدثنا قتيبة ، حدثنا ليث ، عن سعيد بن أبي هلال ، عن علي بن خالد أن أبا أمامة الباهلي مر على خالد بن يزيد بن معاوية ، فسأله عن ألين كلمة سمعها من رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> فقال :</span> سمعت رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> يقول :</span> <span class=\"red\">\" ألا كلكم يدخل الجنة ، إلا من شرد على الله شراد البعير على أهله \"</span> .</p><p lang=\"ar\" class=\"ar \">تفرد بإخراجه الإمام أحمد وعلي بن خالد هذا ذكره ابن أبي حاتم عن أبيه ،<span class=\"blue\"> ولم يزد على ما هاهنا :</span> <span class=\"red\">\" روى عن أبي أمامة ، وعنه سعيد بن أبي هلال \"</span> .</p>"
+ }
+}

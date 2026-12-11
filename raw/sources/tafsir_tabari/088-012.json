@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:12": {
+    "id": 5979
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( فِيهَا عَيْنٌ جَارِيَةٌ )</span> يقول: في الجنة العالية عين جارية في غير أخدود.</p>"
+ }
+}

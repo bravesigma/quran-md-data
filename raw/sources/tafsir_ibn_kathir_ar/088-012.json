@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:12": {
+    "id": 5979
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فيها عين جارية )</span> أي : سارحة . وهذه نكرة في سياق الإثبات ، وليس المراد بها عينا واحدة ، وإنما هذا جنس ،<span class=\"blue\"> يعني :</span> فيها عيون جاريات .</p><p lang=\"ar\" class=\"ar \">وقال ابن أبي حاتم : قرئ على الربيع بن سليمان : حدثنا أسد بن موسى ، حدثنا ابن ثوبان ، عن عطاء بن قرة ، عن عبد الله بن ضمرة ،<span class=\"blue\"> عن أبي هريرة قال :</span> قال النبي - صلى الله عليه وسلم -<span class=\"blue\"> :</span> <span class=\"red\">\" أنهار الجنة تفجر من تحت تلال -<span class=\"blue\"> أو :</span> من تحت جبال - المسك \"</span> .</p>"
+ }
+}

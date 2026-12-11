@@ -286,7 +286,30 @@ QUMMI_SPAN_OVERRIDES = {
         # in the pp.416-417 blob, zero 87 refs before the head on p.416).
         "head": "87 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0623\u064e\u0639\u0652\u0644\u064e\u0649 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    88: {
+        # session 30 (2026-12-12): TOC plan = (418, 419) — TWO served-text
+        # facts shape the override (both extracted programmatically from the
+        # served pages, probe_s88_qummi_needles.py — the typed folded form
+        # الْغَاشِيَةٍ count=0, the documented extract-never-type trap):
+        # (1) the Ghashiyah head sits at CHAR 0 of served p.418, MARKER-LESS
+        # ('سُورَةُ الْغَاشِيَةٍ مَكِّيَّةٌ آيَاتُهَا سِتٌّ وَ عِشْرُونَ 26' =
+        # 26 ayat matching the Tanzil surah-88 substrate count; the
+        # session-22 Takwir-class marker-less head) — nothing precedes it on
+        # p.418, so NO "head" key is wired (the span's first page begins
+        # exactly at the head);
+        # (2) 88 commentary runs through p.419 (88:22-26 tail) up to the
+        # FAJR head at orig char 1059 of p.419 ('89 سُورَةُ الْفَجْرِ
+        # مَكِّيَّةٌ آيَاتُهَا ثَلاثُونَ 30' = 30 ayat matching Tanzil
+        # surah-89) — the Fajr pericope (1-5) TOC-starts the SAME page p.419
+        # -> "hi"=419 (belt-and-suspenders: the TOC plan end is already 419)
+        # + "cut" at the Fajr head (keep-BEFORE-needle, so no 89 leak;
+        # needle count=1 in the pp.418-419 blob; leak-check pp.420+ clean,
+        # zero 88 refs before the head on p.418 and after the cut on p.419).
+        "hi": 419,
+        "cut": "89 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0641\u064e\u062c\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 def http_get(url: str, retries: int = 3) -> str:

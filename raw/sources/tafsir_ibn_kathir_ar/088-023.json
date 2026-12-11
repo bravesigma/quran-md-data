@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:23": {
+    "id": 5990
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( إلا من تولى وكفر )</span> أي : تولى عن العمل بأركانه ، وكفر بالحق بجنانه ولسانه .<span class=\"blue\"> وهذه كقوله :</span> <span class=\"arabic qpc-hafs\">( فلا صدق ولا صلى ولكن كذب وتولى )</span> <span class=\"reference brown\">[ القيامة : 31 ، 32 ]</span></p>"
+ }
+}

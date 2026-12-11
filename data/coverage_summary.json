@@ -4770,6 +4770,112 @@
     ]
    }
   },
+  "88": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "mushaf_pages": [
+    592
+   ],
+   "name_ar": "الغاشية",
+   "name_en": "Al-Ghashiyah",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 26,
+    "tafsir_al_qummi": 25,
+    "tafsir_ibn_kathir_ar": 26,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 26,
+    "tafsir_qurtubi": 26,
+    "tafsir_tabari": 26
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "tafsir_al_qummi": [
+     10
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
+   }
+  },
   "9": {
    "ayahs": [
     114
@@ -4796,5 +4902,5 @@
    }
   }
  },
- "verse_count": 1191
+ "verse_count": 1217
 }

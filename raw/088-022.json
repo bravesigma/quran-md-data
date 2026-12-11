@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "88:22",
+  "surah_number": 88,
+  "ayah_number": 22,
+  "surah_name_en": "Al-Ghashiyah",
+  "surah_name_ar": "الغاشية",
+  "page": 592,
+  "revelation_type": "Meccan",
+  "revelation_order": 88,
+  "arabic_text": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+  "translations": {
+    "sahih_international": "You are not over them a controller.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "لَّسْ تَ",
+      "transliteration": "",
+      "root": "ليس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَّيْسَ",
+      "ref": "88:22:1"
+    },
+    {
+      "word_ar": "بِ مُصَيْطِرٌ",
+      "transliteration": "",
+      "root": "سطر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُصَيْطِر",
+      "ref": "88:22:3"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "88:22:1",
+    "88:22:2",
+    "88:22:3"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

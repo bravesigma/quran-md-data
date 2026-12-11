@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:2": {
+    "id": 5969
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( وُجُوهٌ يَوْمَئِذٍ خَاشِعَةٌ )</span> يقول تعالى ذكره: وجوه يومئذ، وهي وجوه أهل الكفر به</p><p>خاشعة،<span class=\"blue\"> يقول:</span> ذليلة.</p><p>* ذكر من قال ذلك:</p><p>حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وُجُوهٌ يَوْمَئِذٍ خَاشِعَةٌ )</span> : أي ذليلة.</p><p lang=\"ar\" class=\"ar \">حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر، عن قتادة،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( خَاشِعَةٌ )</span> قال: خاشعة في النار.</p>"
+ }
+}

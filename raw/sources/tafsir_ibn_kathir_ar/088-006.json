@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:6": {
+    "id": 5973
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( ليس لهم طعام إلا من ضريع )</span> قال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> شجر من نار .</p><p>وقال سعيد بن جبير : هو الزقوم .<span class=\"blue\"> وعنه :</span> أنها الحجارة .</p><p lang=\"ar\" class=\"ar \">وقال ابن عباس ، ومجاهد ، وعكرمة ، وأبو الجوزاء ،<span class=\"blue\"> وقتادة :</span> هو الشبرق .<span class=\"blue\"> قال قتادة :</span> قريش تسميه في الربيع الشبرق ، وفي الصيف الضريع .<span class=\"blue\"> قال عكرمة :</span> وهو شجرة ذات شوك لاطئة بالأرض .</p><p lang=\"ar\" class=\"ar \">وقال البخاري : قال مجاهد : الضريع نبت يقال له : الشبرق ، يسميه أهل الحجاز الضريع إذا يبس ، وهو سم .</p><p>وقال معمر ،<span class=\"blue\"> عن قتادة :</span> <span class=\"arabic qpc-hafs\">( إلا من ضريع )</span> هو الشبرق ، إذا يبس سمي الضريع .</p><p>وقال سعيد ،<span class=\"blue\"> عن قتادة :</span> <span class=\"arabic qpc-hafs\">( ليس لهم طعام إلا من ضريع )</span> من شر الطعام وأبشعه وأخبثه .</p>"
+ }
+}

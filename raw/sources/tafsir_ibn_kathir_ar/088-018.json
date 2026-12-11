@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:18": {
+    "id": 5985
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وإلى السماء كيف رفعت ؟<span class=\"blue\"> أي :</span> كيف رفعها الله ، - عز وجل - عن الأرض هذا الرفع العظيم ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( أفلم ينظروا إلى السماء فوقهم كيف بنيناها وزيناها وما لها من فروج )</span> <span class=\"reference brown\">[ ق : 6 ]</span></p>"
+ }
+}

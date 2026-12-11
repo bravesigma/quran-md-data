@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:13": {
+    "id": 5980
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي عالية ناعمة كثيرة الفرش مرتفعة السمك عليها الحور العين قالوا فإذا أراد ولي الله أن يجلس على تلك السرر العالية تواضعت له.</p>"
+ }
+}

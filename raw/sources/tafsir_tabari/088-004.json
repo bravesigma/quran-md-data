@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:4": {
+    "id": 5971
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( تَصْلَى نَارًا حَامِيَةً )</span> يقول تعالى ذكره: ترد هذه الوجوه نارًا حامية قد حميت واشتد حرها.</p><p lang=\"ar\" class=\"ar \">واختلفت القرّاء في قراءة ذلك، فقرأته عامة قرّاء الكوفة <span class=\"arabic qpc-hafs green\">( تَصْلَى )</span> بفتح التاء،<span class=\"blue\"> بمعنى:</span> تصلى الوجوه. وقرأ ذلك أبو عمرو <span class=\"arabic qpc-hafs green\">( تُصْلَى )</span> بضم التاء اعتبارًا بقوله: <span class=\"arabic qpc-hafs green\">( تُسْقَى مِنْ عَيْنٍ آنِيَةٍ )</span> ، والقول في ذلك أنهما قراءتان صحيحتا المعنى، فبأيتهما قرأ القارئ فمصيب.</p>"
+ }
+}

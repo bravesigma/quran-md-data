@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:21": {
+    "id": 5988
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  فَذَكِّرْ إِنَّمَا أَنْتَ مُذَكِّرٌ <span class=\"arabic qpc-hafs green\">(21)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: <span class=\"arabic qpc-hafs green\">( فَذَكِّرْ )</span> يا محمد عبادي بآياتي، وعظهم بحججي وبلِّغهم رسالتي <span class=\"arabic qpc-hafs green\">( إِنَّمَا أَنْتَ مُذَكِّرٌ )</span> يقول: إنما أرسلتك إليهم مذكرا لتذكرهم نعمتي عندهم، وتعرّفهم اللازم لهم، وتعظهم.</p>"
+ }
+}

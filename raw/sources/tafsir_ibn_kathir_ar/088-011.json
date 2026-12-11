@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:11": {
+    "id": 5978
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( لا تسمع فيها لاغية )</span> أي : لا يسمع في الجنة التي هم فيها كلمة لغو .<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( لا يسمعون فيها لغوا إلا سلاما )</span> <span class=\"reference brown\">[ مريم : 62 ]</span> وقال : <span class=\"arabic qpc-hafs\">( لا لغو فيها ولا تأثيم )</span> <span class=\"reference brown\">[ الطور : 23 ]</span> وقال : <span class=\"arabic qpc-hafs\">( لا يسمعون فيها لغوا ولا تأثيما إلا قيلا سلاما سلاما )</span> <span class=\"reference brown\">[ الواقعة : 25 ، 26 ]</span></p>"
+ }
+}

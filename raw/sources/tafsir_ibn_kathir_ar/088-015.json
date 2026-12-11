@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:15": {
+    "id": 5982
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال ابن عباس النمارق الوسائد وكذا قال عكرمة وقتادة والضحاك والسدى والثوري وغيرهم.</p>"
+ }
+}

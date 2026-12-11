@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:7": {
+    "id": 5974
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( لا يُسْمِنُ وَلا يُغْنِي مِنْ جُوعٍ )</span> يقول: لا يُسمن هذا الضريع يوم القيامة أكلته من أهل النار، <span class=\"arabic qpc-hafs green\">( ولا يُغني من جوع )</span> يقول: ولا يُشْبعهم من جوع يصيبهم.</p>"
+ }
+}

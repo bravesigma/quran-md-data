@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:13": {
+    "id": 5980
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فِيهَا سُرُرٌ مَرْفُوعَةٌ )</span> والسرر: جمع سرير، مرفوعة ليرى المؤمن إذا جلس عليها جميع ما خوّله ربه من النعيم والملك فيها، ويلحق جميع ذلك بصره.</p><p>وقيل: عُنِي بقول مرفوعة: موضونة.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني محمد بن سعد،<span class=\"blue\"> قال:</span> ثني أبي،<span class=\"blue\"> قال:</span> ثني عمي،<span class=\"blue\"> قال:</span> ثني أبي، عن أبيه،<span class=\"blue\"> عن ابن عباس:</span> <span class=\"arabic qpc-hafs green\">( فِيهَا سُرُرٌ مَرْفُوعَةٌ )</span> يعني: موضونة،<span class=\"blue\"> كقوله:</span> سُرر مصفوفة، بعضها فوق بعض.</p>"
+ }
+}

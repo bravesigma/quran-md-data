@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:8": {
+    "id": 5975
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  وُجُوهٌ يَوْمَئِذٍ نَاعِمَةٌ <span class=\"arabic qpc-hafs green\">(8)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( وُجُوهٌ يَوْمَئِذٍ )</span> يعني: يوم القيامة <span class=\"arabic qpc-hafs green\">( نَاعِمَةٌ )</span> يقول: هي ناعمة بتنعيم الله أهلها في جناته، وهم أهل الإيمان بالله.</p>"
+ }
+}

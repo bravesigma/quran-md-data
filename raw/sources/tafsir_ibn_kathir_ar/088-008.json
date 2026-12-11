@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "88:8": {
+    "id": 5975
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">لما ذكر حال الأشقياء ثنى بذكر السعداء فقال <span class=\"red\">\"وجوه يومئذ\"</span> أي يوم القيامة <span class=\"red\">\"ناعمة\"</span> أي يعرف النعيم فيها وإنما حصل لها ذلك بسعيها.</p>"
+ }
+}
