@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "89:29",
+  "surah_number": 89,
+  "ayah_number": 29,
+  "surah_name_en": "Al-Fajr",
+  "surah_name_ar": "الفجر",
+  "page": 594,
+  "revelation_type": "Meccan",
+  "revelation_order": 89,
+  "arabic_text": "فَٱدْخُلِى فِى عِبَـٰدِى",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "89:29:1",
+    "89:29:2",
+    "89:29:3"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "فَ ٱدْخُلِ ى",
+      "transliteration": "",
+      "root": "دخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَخَلَ",
+      "ref": "89:29:1"
+    },
+    {
+      "word_ar": "عِبَٰدِ ى",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبْد",
+      "ref": "89:29:3"
+    }
+  ]
+}

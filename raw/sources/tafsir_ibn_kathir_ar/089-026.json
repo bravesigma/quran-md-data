@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:26": {
+    "id": 6019
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي وليس أحد أشد قبضا ووثقا من الزبانية لمن كفر بربهم عز وجل وهذا في حق المجرمين من الخلائق والظالمين.</p>"
+ }
+}

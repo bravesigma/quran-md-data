@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "89:16",
+  "surah_number": 89,
+  "ayah_number": 16,
+  "surah_name_en": "Al-Fajr",
+  "surah_name_ar": "الفجر",
+  "page": 593,
+  "revelation_type": "Meccan",
+  "revelation_order": 89,
+  "arabic_text": "وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ رَبِّىٓ أَهَـٰنَنِ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "89:16:1",
+    "89:16:2",
+    "89:16:3",
+    "89:16:4",
+    "89:16:5",
+    "89:16:6",
+    "89:16:7",
+    "89:16:8",
+    "89:16:9",
+    "89:16:10"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "ٱبْتَلَىٰ هُ",
+      "transliteration": "",
+      "root": "بلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْتَلَىٰ^",
+      "ref": "89:16:4"
+    },
+    {
+      "word_ar": "فَ قَدَرَ",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَرَ",
+      "ref": "89:16:5"
+    },
+    {
+      "word_ar": "رِزْقَ هُ,",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِزْق",
+      "ref": "89:16:7"
+    },
+    {
+      "word_ar": "فَ يَقُولُ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "89:16:8"
+    },
+    {
+      "word_ar": "رَبِّ ى^",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "89:16:9"
+    },
+    {
+      "word_ar": "أَهَٰنَ نِ",
+      "transliteration": "",
+      "root": "هون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهَٰنَ",
+      "ref": "89:16:10"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:4": {
+    "id": 5997
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( والليل إذا يسر )</span> قال العوفي ،<span class=\"blue\"> عن ابن عباس :</span> أي إذا ذهب .</p><p>وقال عبد الله بن الزبير : <span class=\"arabic qpc-hafs\">( والليل إذا يسر )</span> حتى يذهب بعضه بعضا .</p><p lang=\"ar\" class=\"ar \">وقال مجاهد ، وأبو العالية ، وقتادة ، ومالك ،<span class=\"blue\"> عن زيد بن أسلم وابن زيد :</span> <span class=\"arabic qpc-hafs\">( والليل إذا يسر )</span> إذا سار .</p><p lang=\"ar\" class=\"ar \">وهذا يمكن حمله على ما قاله ابن عباس ،<span class=\"blue\"> أي :</span> ذهب . ويحتمل أن يكون المراد إذا سار ،<span class=\"blue\"> أي :</span> أقبل .<span class=\"blue\"> وقد يقال :</span> إن هذا أنسب ; لأنه في مقابلة قوله : <span class=\"arabic qpc-hafs\">( والفجر )</span> فإن الفجر هو إقبال النهار وإدبار الليل ،<span class=\"blue\"> فإذا حمل قوله :</span> <span class=\"arabic qpc-hafs\">( والليل إذا يسر )</span> على إقباله كان قسما بإقبال الليل وإدبار النهار ، وبالعكس ،<span class=\"blue\"> كقوله :</span> <span class=\"arabic qpc-hafs\">( والليل إذا عسعس والصبح إذا تنفس )</span> <span class=\"reference brown\">[ التكوير : 17 ، 18 ]</span> .<span class=\"blue\"> وكذا قال الضحاك :</span> <span class=\"arabic qpc-hafs\">( <span class=\"reference brown\">[ والليل ]</span> إذا يسر )</span> أي : يجري .</p><p>وقال عكرمة : <span class=\"arabic qpc-hafs\">( والليل إذا يسر )</span> يعني : ليلة جمع . رواه ابن جرير ، وابن أبي حاتم .</p><p lang=\"ar\" class=\"ar \">ثم قال ابن أبي حاتم : حدثنا أحمد بن عصام ، حدثنا أبو عامر ،<span class=\"blue\"> حدثنا كثير بن عبد الله بن عمرو قال :</span> سمعت محمد بن كعب القرظي ،<span class=\"blue\"> يقول في قوله :</span> <span class=\"arabic qpc-hafs\">( والليل إذا يسر )</span> قال : اسر يا سار ولا تبين إلا بجمع .</p>"
+ }
+}

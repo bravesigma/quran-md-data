@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:12": {
+    "id": 6005
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  فَأَكْثَرُوا فِيهَا الْفَسَادَ <span class=\"arabic qpc-hafs green\">(12)</span></p><p>يقول تعالى ذكره: فأكثروا في البلاد المعاصي، وركوب ما حرّم الله عليهم .</p>"
+ }
+}

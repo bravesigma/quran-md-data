@@ -308,7 +308,31 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 419,
         "cut": "89 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0641\u064e\u062c\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    89: {
+        # session 31 (2026-12-11): TOC plan = (419, 422) — TWO served-text
+        # facts shape the override (both extracted programmatically from the
+        # served pages, probe_s89_qummi_needles.py — typed folded forms
+        # count=0 in the head search, the documented extract-never-type trap):
+        # (1) the Fajr head sits MID-p.419 at orig char 1059 ('89 سُورَةُ
+        # الْفَجْرِ مَكِّيَّةٌ آيَاتُهَا ثَلاثُونَ 30' = 30 ayat matching the
+        # Tanzil surah-89 substrate count; the session-30 pinned evidence) —
+        # MARKER'D ('89 ' digits precede the head words) and the 88:22-26
+        # tail precedes it on the same page -> "head" key wired
+        # (keep-FROM-needle, the session-23 surah-81 class);
+        # (2) 89 commentary runs through p.422 (the 89:27-30 pericope
+        # TOC-starts p.422) up to the BALAD head at orig char 740 of p.422
+        # ('90 سُورَةُ الْبَلَدِ مَكِّيّةٌ آيَاتُهَا عِشْرُونَ 20' = 20 ayat
+        # matching Tanzil surah-90) -> "hi"=422 (belt-and-suspenders: the TOC
+        # plan end is already 422) + "cut" at the Balad head
+        # (keep-BEFORE-needle, so no 90 leak; needle count=1 in the
+        # pp.419-422 blob; leak-check p.423 clean, zero 89 refs before the
+        # head on p.419 and after the cut on p.422).
+        "head": "89 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0641\u064e\u062c\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 422,
+        "cut": "90 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u0644\u064e\u062f\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u0629\u064c",
+    },
 }
+
 
 
 

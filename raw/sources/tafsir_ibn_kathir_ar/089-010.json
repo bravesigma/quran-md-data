@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:10": {
+    "id": 6003
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وفرعون ذي الأوتاد )</span> قال العوفي ،<span class=\"blue\"> عن ابن عباس :</span> الأوتاد : الجنود الذين يشدون له أمره .<span class=\"blue\"> ويقال :</span> كان فرعون يوتد أيديهم وأرجلهم في أوتاد من حديد يعلقهم بها .<span class=\"blue\"> وكذا قال مجاهد :</span> كان يوتد الناس بالأوتاد . وهكذا قال سعيد بن جبير ، والحسن ، والسدي .<span class=\"blue\"> قال السدي :</span> كان يربط الرجل ، كل قائمة من قوائمه في وتد ثم يرسل عليه صخرة عظيمة فتشدخه .</p><p>وقال قتادة : بلغنا أنه كانت له مطال وملاعب ، يلعب له تحتها ، من أوتاد وحبال .</p><p lang=\"ar\" class=\"ar \">وقال ثابت البناني ،<span class=\"blue\"> عن أبي رافع :</span> قيل لفرعون <span class=\"arabic qpc-hafs\">( ذي الأوتاد )</span> ; لأنه ضرب لامرأته أربعة أوتاد ، ثم جعل على ظهرها رحى عظيمة حتى ماتت .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:5": {
+    "id": 5998
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( هل في ذلك قسم لذي حجر )</span> أي : لذي عقل ولب وحجا <span class=\"reference brown\">[ ودين ]</span> وإنما سمي العقل حجرا لأنه يمنع الإنسان من تعاطي ما لا يليق به من الأفعال والأقوال ، ومنه حجر البيت لأنه يمنع الطائف من اللصوق بجداره الشامي . ومنه حجر اليمامة ،<span class=\"blue\"> وحجر الحاكم على فلان :</span> إذا منعه التصرف ، <span class=\"arabic qpc-hafs\">( ويقولون حجرا محجورا )</span> <span class=\"reference brown\">[ الفرقان : 22 ]</span> ، كل هذا من قبيل واحد ، ومعنى متقارب ، وهذا القسم هو بأوقات العبادة ، وبنفس العبادة من حج وصلاة وغير ذلك من أنواع القرب التي يتقرب بها <span class=\"reference brown\">[ إليه عباده ]</span> المتقون المطيعون له ، الخائفون منه ، المتواضعون لديه ، الخاشعون لوجهه الكريم .</p>"
+ }
+}

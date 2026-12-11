@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "89:6",
+  "surah_number": 89,
+  "ayah_number": 6,
+  "surah_name_en": "Al-Fajr",
+  "surah_name_ar": "الفجر",
+  "page": 593,
+  "revelation_type": "Meccan",
+  "revelation_order": 89,
+  "arabic_text": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "89:6:1",
+    "89:6:2",
+    "89:6:3",
+    "89:6:4",
+    "89:6:5",
+    "89:6:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "تَرَ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "89:6:2"
+    },
+    {
+      "word_ar": "كَيْفَ",
+      "transliteration": "",
+      "root": "كيف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَيْف",
+      "ref": "89:6:3"
+    },
+    {
+      "word_ar": "فَعَلَ",
+      "transliteration": "",
+      "root": "فعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَعَلَ",
+      "ref": "89:6:4"
+    },
+    {
+      "word_ar": "رَبُّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "89:6:5"
+    },
+    {
+      "word_ar": "بِ عَادٌ",
+      "transliteration": "",
+      "root": "عود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَاد2",
+      "ref": "89:6:6"
+    }
+  ]
+}

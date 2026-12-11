@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:21": {
+    "id": 6014
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عما يقع يوم القيامة من الأهوال العظيمة فقال تعالى <span class=\"red\">\"كلا\"</span> أي حقا<span class=\"red\">\"إذا دكت الأرض دكا دكا\"</span> أي وطئت ومهدت وسويت الجبال وقام الخلائق من قبورهم لربهم.</p>"
+ }
+}

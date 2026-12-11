@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:16": {
+    "id": 6009
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وكذلك في الجانب الآخر إذا ابتلاه وامتحنه وضيق عليه في الرزق يعتقد أن ذلك من الله إهانة له.</p>"
+ }
+}

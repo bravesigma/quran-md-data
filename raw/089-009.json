@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "89:9",
+  "surah_number": 89,
+  "ayah_number": 9,
+  "surah_name_en": "Al-Fajr",
+  "surah_name_ar": "الفجر",
+  "page": 593,
+  "revelation_type": "Meccan",
+  "revelation_order": 89,
+  "arabic_text": "وَثَمُودَ ٱلَّذِينَ جَابُوا۟ ٱلصَّخْرَ بِٱلْوَادِ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "89:9:1",
+    "89:9:2",
+    "89:9:3",
+    "89:9:4",
+    "89:9:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "جَابُ وا@",
+      "transliteration": "",
+      "root": "جوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَابُ",
+      "ref": "89:9:3"
+    },
+    {
+      "word_ar": "ٱل صَّخْرَ",
+      "transliteration": "",
+      "root": "صخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَّخْر",
+      "ref": "89:9:4"
+    },
+    {
+      "word_ar": "بِ ٱلْ وَادِ",
+      "transliteration": "",
+      "root": "ودي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَاد",
+      "ref": "89:9:5"
+    }
+  ]
+}

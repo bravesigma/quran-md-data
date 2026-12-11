@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:11": {
+    "id": 6004
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( الَّذِينَ طَغَوْا فِي الْبِلادِ )</span> يعني بقوله جلّ ثناؤه <span class=\"arabic qpc-hafs green\">( الذين )</span> : عادًا وثمود وفرعون وجنده، ويعني بقوله <span class=\"arabic qpc-hafs green\">( طَغَوْا )</span> : تجاوزوا ما أباحه لهم ربهم، وعتوا على ربهم إلى ما حظره عليهم من الكفر به.<span class=\"blue\"> وقوله:</span> <span class=\"arabic qpc-hafs green\">( فِي الْبِلادِ )</span> : التي كانوا فيها.</p>"
+ }
+}

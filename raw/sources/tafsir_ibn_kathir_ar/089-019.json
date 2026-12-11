@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:19": {
+    "id": 6012
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"red\">\"تأكلون التراث\"</span> يعني الميراث <span class=\"red\">\"أكلا لما\"</span> أي من أي جهة حصل لهم من حلال أو حرام.</p>"
+ }
+}

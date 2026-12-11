@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "89:15",
+  "surah_number": 89,
+  "ayah_number": 15,
+  "surah_name_en": "Al-Fajr",
+  "surah_name_ar": "الفجر",
+  "page": 593,
+  "revelation_type": "Meccan",
+  "revelation_order": 89,
+  "arabic_text": "فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ رَبِّىٓ أَكْرَمَنِ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "89:15:1",
+    "89:15:2",
+    "89:15:3",
+    "89:15:4",
+    "89:15:5",
+    "89:15:6",
+    "89:15:7",
+    "89:15:8",
+    "89:15:9",
+    "89:15:10",
+    "89:15:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "ٱلْ إِنسَٰنُ",
+      "transliteration": "",
+      "root": "انس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِنسَٰن",
+      "ref": "89:15:2"
+    },
+    {
+      "word_ar": "ٱبْتَلَىٰ هُ",
+      "transliteration": "",
+      "root": "بلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْتَلَىٰ^",
+      "ref": "89:15:5"
+    },
+    {
+      "word_ar": "رَبُّ هُ,",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "89:15:6"
+    },
+    {
+      "word_ar": "فَ أَكْرَمَ هُ,",
+      "transliteration": "",
+      "root": "كرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْرَمَ",
+      "ref": "89:15:7"
+    },
+    {
+      "word_ar": "وَ نَعَّمَ هُ,",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَعَّمَ",
+      "ref": "89:15:8"
+    },
+    {
+      "word_ar": "فَ يَقُولُ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "89:15:9"
+    }
+  ]
+}

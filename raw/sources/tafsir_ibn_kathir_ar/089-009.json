@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:9": {
+    "id": 6002
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">(وثمود الذين جابوا الصخر بالواد )</span> يعني : يقطعون الصخر بالوادي .<span class=\"blue\"> قال ابن عباس :</span> ينحتونها ويخرقونها . وكذا قال مجاهد ، وقتادة ، والضحاك ، وابن زيد .<span class=\"blue\"> ومنه يقال :</span> <span class=\"red\">\" مجتابي النمار \"</span> . إذا خرقوها ،<span class=\"blue\"> واجتاب الثوب :</span> إذا فتحه . ومنه الجيب أيضا .<span class=\"blue\"> وقال الله تعالى :</span> <span class=\"arabic qpc-hafs\">( وتنحتون من الجبال بيوتا فارهين )</span> <span class=\"reference brown\">[ الشعراء : 149 ]</span> .<span class=\"blue\"> وأنشد ابن جرير وابن أبي حاتم هاهنا قول الشاعر :</span></p><p>ألا كل شيء - ما خلا الله - بائد كما باد حي من شنيف ومارد     هم ضربوا في كل صماء</p><p>صعدة بأيد شداد أيدات السواعد</p><p lang=\"ar\" class=\"ar \">وقال ابن إسحاق : كانوا عربا ، وكان منزلهم بوادي القرى . وقد ذكرنا قصة <span class=\"red\">\" عاد \"</span> مستقصاة في سورة <span class=\"red\">\" الأعراف \"</span> بما أغنى عن إعادته .</p>"
+ }
+}

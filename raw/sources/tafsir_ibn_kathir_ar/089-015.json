@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "89:15": {
+    "id": 6008
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى منكرا على الإنسان في اعتقاده إذا وسع الله عليه في الرزق ليختبره في ذلك ، فيعتقد أن ذلك من الله إكرام له وليس كذلك ، بل هو ابتلاء وامتحان .<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( أيحسبون أنما نمدهم به من مال وبنين نسارع لهم في الخيرات بل لا يشعرون )</span> <span class=\"reference brown\">[ المؤمنون : 55 ، 56 ]</span> . و</p>"
+ }
+}
