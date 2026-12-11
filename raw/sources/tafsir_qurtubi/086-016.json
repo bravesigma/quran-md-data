@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "86:16": {
+    "id": 5947
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي أجازيهم جزاء كيدهم .وقيل : هو ما أوقع الله بهم يوم بدر من القتل والأسر .وقيل : كيد الله : استدراجهم من حيث لا يعلمون .وقد مضى هذا المعنى في أول \" البقرة \" , عند قوله تعالى : \" الله يستهزئ بهم \" [ البقرة : 15 ] .مستوفى ."
+ }
+}

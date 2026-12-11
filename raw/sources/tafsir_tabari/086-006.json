@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "86:6": {
+    "id": 5937
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فقال: <span class=\"arabic qpc-hafs green\">( خُلِقَ مِنْ مَاءٍ دَافِقٍ )</span> يعني: من ماء مدفوق، وهو مما أخرجته العرب بلفظ فاعل، وهو بمعنى المفعول،<span class=\"blue\"> ويقال:</span> إن أكثر من يستعمل ذلك من أحياء العرب سكان الحجاز إذا كان في مذهب النعت،<span class=\"blue\"> كقولهم:</span> هذا سرٌّ كاتم وهمٌّ ناصب، ونحو ذلك.</p>"
+ }
+}

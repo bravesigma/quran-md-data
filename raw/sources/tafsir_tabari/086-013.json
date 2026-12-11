@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "86:13": {
+    "id": 5944
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّهُ لَقَوْلٌ فَصْلٌ )</span> يقول تعالى ذكره: إن هذا القول وهذا الخبر لقول فصل: يقول: لقول يفصل بين الحقّ والباطل ببيانه.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل على اختلاف منهم في العبارة عنه،<span class=\"blue\"> فقال بعضهم:</span> لقول حقّ.<span class=\"blue\"> وقال بعضهم:</span> لقول حكم.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني عليّ،<span class=\"blue\"> قال:</span> ثنا أبو صالح،<span class=\"blue\"> قال:</span> ثني معاوية، عن عليّ، عن ابن عباس،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( إِنَّهُ لَقَوْلٌ فَصْلٌ )</span> يقول: حقّ .</p><p>حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة،<span class=\"blue\"> قوله:</span> <span class=\"arabic qpc-hafs green\">( إِنَّهُ لَقَوْلٌ فَصْلٌ )</span> :أي حُكْم .</p>"
+ }
+}

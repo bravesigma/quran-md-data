@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "86:5": {
+    "id": 5936
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( فَلْيَنْظُرِ الإنْسَانُ مِمَّ خُلِقَ )</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: فلينظر الإنسان المكذّب بالبعث بعد الممات، المُنكر قُدرة الله على إحيائه بعد مماته، <span class=\"arabic qpc-hafs green\">( مِمَّ خُلِقَ )</span> يقول: من أيّ شيءٍ خلقه ربه، ثم أخبر جلّ ثناؤه عما خلقه منه.</p>"
+ }
+}

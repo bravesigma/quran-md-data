@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "86:2": {
+    "id": 5933
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وما أدراك ما الطارق تفخيما لشأن هذا المقسم به . وقال سفيان : كل ما في القرآن ( وما أدراك ) ؟ فقد أخبره به . وكل شيء قال فيه ( وما يدريك ) : لم يخبره به ."
+ }
+}

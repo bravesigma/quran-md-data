@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "86:3",
+  "surah_number": 86,
+  "ayah_number": 3,
+  "surah_name_en": "At-Tariq",
+  "surah_name_ar": "الطارق",
+  "page": 591,
+  "revelation_type": "Meccan",
+  "revelation_order": 86,
+  "arabic_text": "ٱلنَّجْمُ ٱلثَّاقِبُ",
+  "translations": {
+    "sahih_international": "It is the piercing star<sup foot_note=197745>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱل نَّجْمُ",
+      "transliteration": "",
+      "root": "نجم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّجْم",
+      "ref": "86:3:1"
+    },
+    {
+      "word_ar": "ٱل ثَّاقِبُ",
+      "transliteration": "",
+      "root": "ثقب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَاقِب",
+      "ref": "86:3:2"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "86:3:1",
+    "86:3:2"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

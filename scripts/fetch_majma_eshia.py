@@ -393,6 +393,19 @@ SPANS = {
     # matching Tanzil) opens p.712 (433-byte pure head page) — span
     # pp.703-711, exclusive of the 86-head page, no cut needed.
     85: [(10, 703, 711)],
+    # 86 added 2026-12-11 (session 28): probe walk
+    # (scripts/probe_s86_majma_span.py, majma 712 717) — Tariq head
+    # '(86) سورة الطارق مكية و آياتها سبع عشرة (17)' (= 17 ayat, matching
+    # Tanzil substrate count derived FIRST from the sha-pinned XML) at the
+    # TOP of p.712 (433-byte pure head page, nrefs=0, no 85 content —
+    # already probe-verified by session 27 with the full page text printed,
+    # no preceding-surah tail -> no HEAD_CUT). 86 refs run p.713 (86:4)
+    # through p.716 (86:13/86:15/86:17 — max 86:17, the LAST ayah); the
+    # A'la head '(87) سورة الأعلى مكية و آياتها تسع عشرة (19)' (= 19 ayat,
+    # matching Tanzil) opens p.717 (pure head page, top of page) — span
+    # pp.712-716, exclusive of the 87-head page, no cut needed; zero 86
+    # refs beyond the span (pp.717-718 leak-check clean).
+    86: [(10, 712, 716)],
 }
 
 

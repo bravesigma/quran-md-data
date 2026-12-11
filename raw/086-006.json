@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "86:6",
+  "surah_number": 86,
+  "ayah_number": 6,
+  "surah_name_en": "At-Tariq",
+  "surah_name_ar": "الطارق",
+  "page": 591,
+  "revelation_type": "Meccan",
+  "revelation_order": 86,
+  "arabic_text": "خُلِقَ مِن مَّآءٍ دَافِقٍ",
+  "translations": {
+    "sahih_international": "He was created from a fluid, ejected,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "خُلِقَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "86:6:1"
+    },
+    {
+      "word_ar": "مَّا^اٌ",
+      "transliteration": "",
+      "root": "موه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَا^ا",
+      "ref": "86:6:3"
+    },
+    {
+      "word_ar": "دَافِقٌ",
+      "transliteration": "",
+      "root": "دفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَافِق",
+      "ref": "86:6:4"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "86:6:1",
+    "86:6:2",
+    "86:6:3",
+    "86:6:4"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}
