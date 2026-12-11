@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "84:16",
+  "surah_number": 84,
+  "ayah_number": 16,
+  "surah_name_en": "Al-Inshiqaq",
+  "surah_name_ar": "الإنشقاق",
+  "page": 589,
+  "revelation_type": "Meccan",
+  "revelation_order": 84,
+  "arabic_text": "فَلَآ أُقْسِمُ بِٱلشَّفَقِ",
+  "translations": {
+    "sahih_international": "So I swear by the twilight glow",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أُقْسِمُ",
+      "transliteration": "",
+      "root": "قسم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْسَمُ",
+      "ref": "84:16:2"
+    },
+    {
+      "word_ar": "بِ ٱل شَّفَقِ",
+      "transliteration": "",
+      "root": "شفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَّفَق",
+      "ref": "84:16:3"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "84:16:1",
+    "84:16:2",
+    "84:16:3"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

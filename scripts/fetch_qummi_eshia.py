@@ -193,6 +193,28 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "83 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0645\u064f\u0637\u064e\u0641\u0651\u0650\u0641\u0650\u064a\u0646\u064e \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
         "cut": "84 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0634\u0650\u0642\u064e\u0627\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    84: {
+        # session 26 (2026-12-11): TOC plan pericope-start = p.412 (the
+        # Inshiqaq pericope) — TWO served-text facts shape the override
+        # (both extracted programmatically from the served pages,
+        # probe_s84_qummi_needles.py — the typed forms count=0, the
+        # diacritic-order trap yet again):
+        # (1) the Inshiqaq head sits MID-p.412 (orig char 892: marker '84' +
+        # 'سُورَةُ الْإِنْشِقَاقِ مَكِّيَّةٌ آيَاتُهَا خَمْسٌ وَ عِشْرُونَ 25'
+        # = 25 ayat matching the substrate) and the 83:29-area tail PRECEDES
+        # it on the same page -> "head" cut (keep-FROM-needle-onward, the
+        # session-24 class; the needle is byte-identical to the
+        # OVERRIDES[83]["cut"] string — one line two roles: 83's end / 84's
+        # start; byte-identity asserted by the probe before wiring);
+        # (2) 84 commentary runs through p.413 up to the Buruj head at orig
+        # char 1612 ('85 سُورَةُ الْبُرُوجِ مَكِّيَّةٌ آيَاتُهَا اثْنَتَانِ
+        # وَ عِشْرُونَ 22' = 22 ayat matching the Tanzil surah-85 substrate
+        # count) -> hi=413 + "cut" at the 85 head (keep-BEFORE-needle, so no
+        # 85 leak; needle count=1 in the pp.412-413 blob).
+        "hi": 413,
+        "head": "84 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0634\u0650\u0642\u064e\u0627\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "cut": "85 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064f\u0631\u064f\u0648\u062c\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
 
 

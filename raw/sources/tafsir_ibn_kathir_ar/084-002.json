@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:2": {
+    "id": 5886
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وأذنت لربها )</span> أي استمعت لربها وأطاعت أمره فيما أمرها به من الانشقاق <span class=\"arabic qpc-hafs\">( وحقت )</span> أي وحق لها أن تطيع أمره لأنه العظيم الذي لا يمانع ولا يغالب بل قد قهر كل شيء وذل له كل شيء</p>"
+ }
+}

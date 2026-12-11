@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:24": {
+    "id": 5908
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَبَشِّرْهُمْ بِعَذَابٍ أَلِيمٍ )</span> يقول جلّ ثناؤه: فبشر يا محمد هؤلاء المكذّبين بآيات الله بعذاب أليم لهم عند الله موجع .</p>"
+ }
+}

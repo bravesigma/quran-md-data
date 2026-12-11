@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:24": {
+    "id": 5908
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>أي فأخبرهم يا محمد بأن الله عز وجل قد أعد لهم عذابا أليما.</p>"
+ }
+}

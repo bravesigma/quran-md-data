@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:13": {
+    "id": 5897
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي فرحا لا يفكر في العواقب ولا يخاف مما أمامه فأعقبه ذلك الفرح اليسير الحزن الطويل.</p>"
+ }
+}

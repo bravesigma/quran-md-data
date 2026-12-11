@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:20": {
+    "id": 5904
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : فما لهم لا يؤمنون يعني : أي شيء يمنعهم من الإيمان بعدما وضحت لهم الآيات وقامت الدلالات . وهذا استفهام إنكار . وقيل : تعجب أي اعجبوا منهم في ترك الإيمان مع هذه الآيات ."
+ }
+}

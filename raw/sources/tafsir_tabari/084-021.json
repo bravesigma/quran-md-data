@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:21": {
+    "id": 5905
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لا يَسْجُدُونَ )</span> يقول تعالى ذكره: وإذا قُرئ عليهم كتاب ربهم لا يخضعون ولا يستكينون، وقد بيَّنا معنى السجود قبلُ بشواهده، فأغنى ذلك عن إعادته.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:22": {
+    "id": 5906
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : بل الذين كفروا يكذبون محمدا - صلى الله عليه وسلم - وما جاء به . وقال مقاتل : نزلت في بني عمرو بن عمير وكانوا أربعة ، فأسلم اثنان منهم . وقيل : هي في جميع الكفار ."
+ }
+}

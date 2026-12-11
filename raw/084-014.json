@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "84:14",
+  "surah_number": 84,
+  "ayah_number": 14,
+  "surah_name_en": "Al-Inshiqaq",
+  "surah_name_ar": "الإنشقاق",
+  "page": 589,
+  "revelation_type": "Meccan",
+  "revelation_order": 84,
+  "arabic_text": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+  "translations": {
+    "sahih_international": "Indeed, he had thought he would never return [to Allāh].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ظَنَّ",
+      "transliteration": "",
+      "root": "ظنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَنَّ",
+      "ref": "84:14:2"
+    },
+    {
+      "word_ar": "يَحُورَ",
+      "transliteration": "",
+      "root": "حور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَحُورَ",
+      "ref": "84:14:5"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "84:14:1",
+    "84:14:2",
+    "84:14:3",
+    "84:14:4",
+    "84:14:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

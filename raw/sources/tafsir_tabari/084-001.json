@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:1": {
+    "id": 5885
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  إِذَا السَّمَاءُ انْشَقَّتْ <span class=\"arabic qpc-hafs green\">(1)</span></p><p>يقول تعالى ذكره: إذا السماء تصدّعت وتقطَّعت فكانت أبوابًا.</p>"
+ }
+}

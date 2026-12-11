@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:14": {
+    "id": 5898
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي كان يعتقد أنه لا يرجع إلى الله ولا يعيده بعد موته قاله ابن عباس وقتادة وغيرهما والحور هو الرجوع.</p>"
+ }
+}

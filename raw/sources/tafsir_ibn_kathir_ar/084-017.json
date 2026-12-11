@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:17": {
+    "id": 5901
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وإنما حمله على هذا قرنه بقوله تعالى <span class=\"arabic qpc-hafs\">( والليل وما وسق )</span> أي : جمع كأنه أقسم بالضياء والظلام</p><p lang=\"ar\" class=\"ar \">وقال ابن جرير أقسم الله بالنهار مدبرا وبالليل مقبلا . وقال ابن جرير وقال آخرون الشفق اسم للحمرة والبياض . وقالوا هو من الأضداد .</p><p lang=\"ar\" class=\"ar \">قال ابن عباس ومجاهد والحسن وقتادة : <span class=\"arabic qpc-hafs\">( وما وسق )</span> وما جمع قال قتادة وما جمع من نجم ودابة واستشهد ابن عباس بقول الشاعر :</p><p>مستوسقات لو تجدن سائقا</p><p lang=\"ar\" class=\"ar \">قد قال عكرمة <span class=\"arabic qpc-hafs\">( والليل وما وسق )</span> يقول ما ساق من ظلمة إذا كان الليل ذهب كل شيء إلى مأواه</p>"
+ }
+}

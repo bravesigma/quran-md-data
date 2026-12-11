@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:20": {
+    "id": 5904
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَمَا لَهُمْ لا يُؤْمِنُونَ )</span> يقول تعالى ذكره: فما لهؤلاء المشركين لا يصدّقون بتوحيد الله، ولا يقرّون بالبعث بعد الموت، وقد أقسم لهم ربهم بأنهم راكبون طبقًا عن طبق مع ما قد عاينوا من حججه بحقيقة توحيده.</p><p lang=\"ar\" class=\"ar \">وقد حدثني يونس،<span class=\"blue\"> قال:</span> أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( فَمَا لَهُمْ لا يُؤْمِنُونَ )</span> قال: بهذا الحديث، وبهذا الأمر .</p>"
+ }
+}

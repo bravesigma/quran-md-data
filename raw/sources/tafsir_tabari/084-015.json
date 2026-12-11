@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:15": {
+    "id": 5899
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( بَلَى )</span> يقول تعالى ذكره: بلى لَيَحُورَنَّ وَلَيَرْجِعَنّ إلى ربه حيا كما كان قبل مماته.</p><p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّ رَبَّهُ كَانَ بِهِ بَصِيرًا )</span> يقول جلّ ثناؤه: إن ربّ هذا الذي ظن أن لن يحور، كان به بصيرا، إذ هو في الدنيا بما كان يعمل فيها من المعاصي، وما إليه يصير أمره في الآخرة، عالم بذلك كلِّه.</p>"
+ }
+}

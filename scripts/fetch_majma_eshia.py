@@ -365,6 +365,22 @@ SPANS = {
     # 'انشقت مكية و آياتها خمس و عشرو' (= 25 ayat, matching Tanzil) opens
     # p.695 — span pp.685-694, exclusive of the 84-head page, no cut needed.
     83: [(10, 685, 694)],
+    # 84 added 2026-12-11 (session 26): probe walk (scripts/diag_walk_s78.py
+    # majma 695 712 + probe_s84_majma_head.py) — Inshiqaq head 'انشقت مكية و
+    # آياتها خمس و عشرون (25)' (= 25 ayat, matching Tanzil) at the TOP of
+    # p.695 (char 16 of 426 bytes; one 17:71 cross-ref on the head page, no
+    # preceding-surah tail -> no HEAD_CUT). The print's own apparatus notes
+    # the count variant (عدد آيها ثلاث و عشرون بصري شامي و خمس في الباقي =
+    # 22 Basri-Shami / 25 in the rest) — the substrate (Kufan) count 25
+    # governs, print head count agrees. 84 refs run p.696-698 (84:6/84:14)
+    # through p.702 (84:15/84:20/84:22, max 84:22; the 84:23-25 tail refs sit
+    # in بحث blocks the ref parser does not surface — anchoring is
+    # QUOTE_RE-based, discovered honestly at fetch time); the Buruj head
+    # '(85) سورة البروج مكية و آياتها ثنتان و عشرون (22)' (= 22 ayat, matching
+    # Tanzil) opens p.703 (461-byte pure head page, nrefs=0, no 84 content —
+    # probe printed the full page text) — span pp.695-702, exclusive of the
+    # 85-head page, no cut needed.
+    84: [(10, 695, 702)],
 }
 
 

@@ -125,9 +125,9 @@ bug to be smoothed away.
 
 ## What is NOT great (say it before a critic does)
 
-1. **Coverage is 22 surahs of 114** (1,108 verses): 1, 2 (partial: 2:1-141), 3, 4, 6
+1. **Coverage is 23 surahs of 114** (1,133 verses): 1, 2 (partial: 2:1-141), 3, 4, 6
    (74–90), 9 (1 verse), 14 (1 verse), 19, 36, 55, 60, 67, 71, 72, 76, 77, 78, 79, 80,
-   81, 82, 83. This is a pilot-scale corpus, not
+   81, 82, 83, 84. This is a pilot-scale corpus, not
    a whole-Quran resource. At the audited pace this is months of work.
 2. **Al-Mizan: the Arabic original is in, but the analysis has real limits.** The
    2026-12-05 no-restoration analysis puts the Arabic original in the US public
@@ -147,20 +147,21 @@ bug to be smoothed away.
    recorded, never worked around.
 4. **92 verses have no Qummi unit** (the 2026-12-05 154-verse gap was decomposed by the
    phase4c audit — 117 recovered via pericope-bounded merged segments, 37 confirmed genuine;
-   the count now stands at 92 honest-gap verses across 18 of the 22 covered surahs, and
-   surah 83 is gapless: 36/36 via 24 anchors + 12 merged recoveries). The
+   the count now stands at 92 honest-gap verses across 18 of the 23 covered surahs, and
+   surahs 83 AND 84 are gapless: 36/36 via 24 anchors + 12 merged recoveries, 25/25 via
+   15 anchors + 10 merged recoveries). The
    audit proves the gap is genuine; it is still a gap.
 5. **Upstream API holes:** the by_ayah index 404s for 11 keys — Tabari 55:36, 55:51,
    55:53, 72:2, 77:16, 77:17, 81:9, 82:2 and Ibn Kathir 77:14, 77:18, 77:23 (each retried
    live at least twice; recorded honest gaps, never worked around). Qurtubi is complete
-   on all 1,108 ingested verses.
+   on all 1,133 ingested verses.
 6. **The LLM supply chain is fragile.** The judge/generator endpoint hard
    rate-limited during the Ya-Sin DPO run (2026-12-04) and degraded again mid-sweep
    on 2026-12-05 (the al-Jinn judge pass left 72:28 pending for hours before the
    endpoint recovered and the sweep protocol closed it the same day); the run is
    checkpointed and retried with cooldowns rather than hand-written — which is the
    honest choice, but it makes build time unpredictable.
-7. **Data scale is small for training:** 1,076 SFT train rows / 32 held-out eval;
+7. **Data scale is small for training:** 1,101 SFT train rows / 32 held-out eval;
    364 DPO train rows / 32 held-out eval. Useful as a groundedness probe and
    a policy demonstration; not yet a full fine-tuning corpus.
 8. **Push state:** the dataset and plugin are pushed to HF and mirrored to
@@ -323,4 +324,25 @@ scale the other 100 the same way."
    = honest work-scope. KB 6,038 → 6,252 (Sunni 3,313 / Imami 2,939; +214 units, deltas reconcile
    exactly). verify.py G1–G6 PASS (1,108 raw files); QA battery re-baselined (1,108/1,076/22) ALL
    PASS with a new surah-83 integrity block 2l. DPO/probe deliberately untouched (documented
+   policy).
+
+   **Session 26 (2026-12-11) — Al-Inshiqaq (84) joins the KB, 23 surahs / 1,133 verses / 6,401 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (25; all three print heads agree —
+   Majma's print apparatus transparently notes the 22/25 Basri-Shami count variant; the
+   substrate count governs). Spans probe-walked BEFORE fetch: Majma' vol 10 pp.695-702 (head
+   TOP p.695 char 16, 25 ayat = substrate; Buruj head opens p.703 — a 461-byte PURE head page,
+   zero 84 content, verified by printing the full page), Al-Mizan vol 20 pp.240-247 (HEAD_CUT
+   '( سورة الانشقاق' char 1241 of p.240 — one line two roles with END_CUT[83]; END_CUT
+   '( سورة البروج' char 1479 of p.247, 22 ayat = substrate; p.247 pre-head content verified
+   84 tail with NO 85 refs; NEXT_OPENER (85,1)), Qummi (412,413) (the 84 head MID-p.412 after
+   the 83 بحث tail -> head-cut, byte-identical to OVERRIDES[83].cut; 84 commentary runs through
+   p.413 up to the Buruj head char 1612 -> hi=413 + cut) — BOTH needles extracted programmatically
+   via folded-coordinate back-mapping (typed forms count=0, the documented diacritic-order trap);
+   pre-fetch gate verified every needle count=1 before any fetch. Chain: Sunni fill 75 fetches
+   (25×3, ZERO new 404s) -> Sunni 3,313 -> 3,388; Qummi 15 anchored + 10 merged = 25/25 (ZERO
+   honest gaps — SECOND full-Qummi surah after 83) -> 1,041; Majma 12 anchored + 13 merged =
+   25/25 -> 757; Mizan 23 anchored + 1 merged = 24/25 (honest gap 84:11) -> 731; Ayyashi/Kenz 0
+   = honest work-scope. KB 6,252 → 6,401 (Sunni 3,388 / Imami 3,013; +149 units, deltas reconcile
+   exactly). verify.py G1–G6 PASS (1,133 raw files); QA battery re-baselined (1,133/1,101/23) ALL
+   PASS with a new surah-84 integrity block 2m. DPO/probe deliberately untouched (documented
    policy).

@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-10",
+ "generated_on": "2026-12-11",
  "surahs": {
   "1": {
    "ayahs": [
@@ -4401,6 +4401,109 @@
     ]
    }
   },
+  "84": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "mushaf_pages": [
+    589
+   ],
+   "name_ar": "الإنشقاق",
+   "name_en": "Al-Inshiqaq",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 24,
+    "tafsir_al_qummi": 25,
+    "tafsir_ibn_kathir_ar": 25,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 25,
+    "tafsir_qurtubi": 25,
+    "tafsir_tabari": 25
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "tafsir_al_mizan": [
+     11
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
   "9": {
    "ayahs": [
     114
@@ -4427,5 +4530,5 @@
    }
   }
  },
- "verse_count": 1108
+ "verse_count": 1133
 }

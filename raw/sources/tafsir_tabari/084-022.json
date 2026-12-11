@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:22": {
+    "id": 5906
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  بَلِ الَّذِينَ كَفَرُوا يُكَذِّبُونَ <span class=\"arabic qpc-hafs green\">(22)</span></p><p>قوله: <span class=\"arabic qpc-hafs green\">( بَلِ الَّذِينَ كَفَرُوا يُكَذِّبُونَ )</span> يقول تعالى ذكره: بل الذين كفروا يكذبون بآيات الله وتنـزيله.</p>"
+ }
+}

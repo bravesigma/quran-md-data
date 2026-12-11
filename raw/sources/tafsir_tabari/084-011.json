@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "84:11": {
+    "id": 5895
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( فَسَوْفَ يَدْعُو ثُبُورًا )</span> يقول: فسوف ينادي بالهلاك،<span class=\"blue\"> وهو أن يقول:</span> واثبوراه، واويلاه،<span class=\"blue\"> وهو من قولهم:</span> دعا فلان لهفه: إذا قال: والهفاه.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>وقد ذكرنا معنى الثبور فيما مضى بشواهده، وما فيه من الرواية.</p><p lang=\"ar\" class=\"ar \">حُدثت عن الحسين،<span class=\"blue\"> قال:</span> سمعت أبا معاذ يقول: ثنا عبيد،<span class=\"blue\"> قال:</span> سمعت الضحاك يقول في قوله: <span class=\"arabic qpc-hafs green\">( يَدْعُو ثُبُورًا )</span> قال: يدعو بالهلاك .</p>"
+ }
+}
