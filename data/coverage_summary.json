@@ -5182,7 +5182,104 @@
      15
     ]
    }
+  },
+  "92": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "mushaf_pages": [
+    595,
+    596
+   ],
+   "name_ar": "الليل",
+   "name_en": "Al-Layl",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 21,
+    "tafsir_al_qummi": 15,
+    "tafsir_ibn_kathir_ar": 21,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 21,
+    "tafsir_qurtubi": 21,
+    "tafsir_tabari": 21
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "tafsir_al_qummi": [
+     4,
+     6,
+     9,
+     13,
+     18,
+     21
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
   }
  },
- "verse_count": 1282
+ "verse_count": 1303
 }

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:1": {
+    "id": 6059
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى جل جلاله وتقدست أسماؤه:  وَاللَّيْلِ إِذَا يَغْشَى <span class=\"arabic qpc-hafs green\">(1)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره مقسما بالليل إذا غشَّى النهار بظلمته، فأذهب ضوءه،<span class=\"blue\"> وجاءت ظُلمته:</span> <span class=\"arabic qpc-hafs green\">( وَاللَّيْلِ إِذَا يَغْشَى )</span> النهار .</p>"
+ }
+}

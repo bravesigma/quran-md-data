@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:16": {
+    "id": 6074
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>ثم فسره فقال : <span class=\"arabic qpc-hafs\">( الذي كذب )</span> أي : بقلبه ، <span class=\"arabic qpc-hafs\">( وتولى )</span> أي : عن العمل بجوارحه وأركانه .</p><p lang=\"ar\" class=\"ar \">قال الإمام أحمد : حدثنا حسن بن موسى ، حدثنا ابن لهيعة ، حدثنا عبد ربه بن سعيد ، عن المقبري ،<span class=\"blue\"> عن أبي هريرة قال :</span> قال رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> :</span> <span class=\"red\">\" لا يدخل النار إلا شقي \"</span> .<span class=\"blue\"> قيل :</span> ومن الشقي ؟<span class=\"blue\"> قال :</span> <span class=\"red\">\" الذي لا يعمل بطاعة ، ولا يترك لله معصية \"</span> .</p><p lang=\"ar\" class=\"ar \">وقال الإمام أحمد : حدثنا يونس وسريج قالا حدثنا فليح ، عن هلال بن علي ، عن عطاء بن يسار ،<span class=\"blue\"> عن أبي هريرة قال :</span> قال رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> :</span> <span class=\"red\">\" كل أمتي تدخل الجنة يوم القيامة إلا من أبى \"</span> .<span class=\"blue\"> قالوا :</span> ومن يأبى يا رسول الله ؟<span class=\"blue\"> قال :</span> <span class=\"red\">\" من أطاعني دخل الجنة ، ومن عصاني فقد أبى \"</span> .</p><p>ورواه البخاري عن محمد بن سنان ، عن فليح ، به</p>"
+ }
+}

@@ -382,7 +382,30 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 425,
         "cut": "92 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0644\u0651\u064e\u064a\u0652\u0644\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    92: {
+        # session 34 (2026-12-13): TOC plan = (425, 426) — THREE served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s92_qummi_needles.py — typed folded forms
+        # count=0 in the head search, the documented extract-never-type trap):
+        # (1) the Layl head is MARKER'D ('92 سُورَةُ اللَّيْلِ مَكِّيَّةٌ
+        # آيَاتُهَا إِحْدَى وَ عِشْرُونَ 21' = 21 ayat matching the Tanzil
+        # surah-92 substrate count) and sits MID-p.425 at orig char 146 —
+        # the needle is BYTE-IDENTICAL to OVERRIDES[91].cut (one line two
+        # roles: 91's end / 92's start — asserted by the probe before
+        # wiring) -> "head" key wired (keep-FROM-needle, the session-23
+        # surah-81 class);
+        # (2) 92 commentary runs through p.426 (92:20 refs surfaced there;
+        # the TOC's next pericope (93) TOC-starts p.427);
+        # (3) NO "hi" override and NO end cut: the MARKER-LESS Dhuha head
+        # ('سُورَةُ الضُّحَى مَكِّيَّةٌ آيَاتُهَا إِحْدَى عَشْرَةَ 11' = 11
+        # ayat matching the Tanzil surah-93 substrate count) sits at CHAR 0
+        # of p.427 OUTSIDE the TOC plan end 426 — the session-32 surah-90
+        # class (head-only override, no end cut). Leak-checks clean (zero 92
+        # refs before the head on p.425 and beyond the span on p.427).
+        "head": "92 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0644\u0651\u064e\u064a\u0652\u0644\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

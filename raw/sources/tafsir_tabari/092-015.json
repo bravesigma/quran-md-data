@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:15": {
+    "id": 6073
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  لا يَصْلاهَا إِلا الأَشْقَى <span class=\"arabic qpc-hafs green\">(15)</span></p><p>وقوله: <span class=\"arabic qpc-hafs green\">( لا يَصْلاهَا إِلا الأشْقَى )</span> يقول جلّ ثناؤه: لا يدخلها فيصلى بسعيرها إلا الأشقى.</p>"
+ }
+}

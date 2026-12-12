@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:4": {
+    "id": 6062
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( إن سعيكم لشتى )</span> أي : أعمال العباد التي اكتسبوها متضادة أيضا ومتخالفة ، فمن فاعل خيرا ومن فاعل شرا .</p>"
+ }
+}

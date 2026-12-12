@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:8": {
+    "id": 6066
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال تعالى <span class=\"red\">\"وأما من بخل\"</span> أي بما عنده <span class=\"red\">\"واستغنى\"</span> قال عكرمة عن ابن عباس أي بخل بماله واستغنى عن ربه عز وجل.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:18": {
+    "id": 6076
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قوله <span class=\"red\">\"الذي يؤتى ماله يتزكى\"</span> أي يصرف ماله في طاعة ربه ليزكي نفسه وماله وما وهبه الله من دين ودنيا.</p>"
+ }
+}

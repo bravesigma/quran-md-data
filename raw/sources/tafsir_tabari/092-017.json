@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:17": {
+    "id": 6075
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَسَيُجَنَّبُهَا الأشْقَى )</span> يقول: وسيوقَّى صِلِيَّ النار التي تلظَّى التقيُّ، ووضع أفعل موضع فعيل،<span class=\"blue\"> كما قال طرَفة:</span></p><p>تَمَنَّـى رِجـالٌ أنْ أمُـوتَ وَإنْ أَمُـتْ</p><p>فَتِلــكَ سَـبيلٌ لَسْـتُ فيهـا بـأَوْحَدِ <span class=\"arabic qpc-hafs green\">(1)</span></p>"
+ }
+}

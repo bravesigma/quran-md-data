@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:21": {
+    "id": 6079
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَلَسَوْفَ يَرْضَى )</span> يقول: ولسوف يرضى هذا المؤتي ماله في حقوق الله عزّ وجلّ، يتزكى بما يثيبه الله في الآخرة عوضًا مما أتى في الدنيا في سبيله، إذا لقي ربه تبارك وتعالى.</p><p>آخر تفسير سورة والليل إذا يغشى</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "92:12": {
+    "id": 6070
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال قتادة : <span class=\"arabic qpc-hafs\">( إن علينا للهدى )</span> أي : نبين الحلال والحرام .<span class=\"blue\"> وقال غيره :</span> من سلك طريق الهدى وصل إلى الله .<span class=\"blue\"> وجعله كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( وعلى الله قصد السبيل )</span> <span class=\"reference brown\">[ النحل : 9 ]</span> . حكاه ابن جرير .</p>"
+ }
+}

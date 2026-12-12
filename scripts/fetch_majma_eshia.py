@@ -477,7 +477,20 @@ SPANS = {
     # print anomaly (Tanzil surah-92 = 21); informational only, the span
     # does not depend on the next surah's count.
     91: [(10, 752, 756)],
+    # 92 added 2026-12-13 (session 34): probe walk
+    # (scripts/probe_s92_majma_span.py, majma 757 762) — Layl head
+    # '(92) سورة الليل مكية و آياتها إحدى و عشر' opens p.757 (session-33
+    # evidence: 313-byte pure head page, head-marker '(92)' at char 6, zero
+    # 91 refs; NOTE the print's own head-line says 'إحدى و عشر' (11) — an
+    # upstream print anomaly, Tanzil surah-92 = 21, informational only). 92
+    # refs run p.759 (92:4) through p.761 (92:20 — the LAST ayah surfaced
+    # there); the Dhuha head '(93) سورة الضحى مكية و آياتها إحدى عشرة'
+    # opens p.762 (510-byte pure head page, zero 92 refs) — span pp.757-761,
+    # exclusive of the 93-head page, no cut needed; zero 92 refs beyond the
+    # span (pp.762+ leak-check clean).
+    92: [(10, 757, 761)],
 }
+
 
 
 

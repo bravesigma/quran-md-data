@@ -7700,6 +7700,193 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الشمس",
    "end_cut_at": "( سورة الليل"
+  },
+  "92": {
+   "verses": [
+    {
+     "ref": "92:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 181,
+     "sha256": "eac1d2aeb05877a12e711b8de1066241256c7a8f25e6823fa0176627b2167b5e"
+    },
+    {
+     "ref": "92:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 221,
+     "sha256": "c9d892c3d28d2a3779d0467500ae26537f992fb45c9100475fc7e3826575e6b6"
+    },
+    {
+     "ref": "92:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 470,
+     "sha256": "a57fd1b5fe5919bdfc64ccdc4ce5e3d59c4887c0326d75a53e4b0413d55ee6ac"
+    },
+    {
+     "ref": "92:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 571,
+     "sha256": "ecccb23759a774440e34631624f82466122194cea8007ea03e84aa913344bc3c"
+    },
+    {
+     "ref": "92:5",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 916,
+     "sha256": "5421f6fec8285da24fb34f0ddb53012a5dbf205857fb9493c7f7b381eb24d86b",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 4
+    },
+    {
+     "ref": "92:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 255,
+     "sha256": "6b2ff5b2e27593a8f3c5ca18aa5313a80ef87faf3bad5a09474c81e4759ac136"
+    },
+    {
+     "ref": "92:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 794,
+     "sha256": "5c6027b23ad5711fa39d307dafd94d173b945be36506de67f3d20b93e1808fa1"
+    },
+    {
+     "ref": "92:8",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 825,
+     "sha256": "9916fb3dbd9d3b1d4fb1b09708cee8ce01bfa5e1bf2070216a88903430faae34",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 4
+    },
+    {
+     "ref": "92:9",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 788,
+     "sha256": "e8f6d82868f88ad959f3c2a8bb67c20ccca50b9481dc335203c89e41693c7a5a",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 2
+    },
+    {
+     "ref": "92:10",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 762,
+     "sha256": "b9a142f845c2c5d256dca0610cb7dbac42ef39c11595199a8f3bdc8bc9d663d5",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 2
+    },
+    {
+     "ref": "92:11",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1587,
+     "sha256": "31fc243d8421c289839b9da951853664feb5845c3d90561c1ad002e546ea35ff"
+    },
+    {
+     "ref": "92:12",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 3051,
+     "sha256": "7916524049f09b77a83e6c0db96064d3adac08c182759e4ec815a47b3f4be403"
+    },
+    {
+     "ref": "92:13",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 4655,
+     "sha256": "843acad3672ae7306e427ca0e2c27df18fd067d9f38c48b1908dcb21fba62606"
+    },
+    {
+     "ref": "92:14",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 150,
+     "sha256": "97d12c95dbcd878a0868b3abb2e8221f9037d9e25c4e7590f31fd62d5e6829b9"
+    },
+    {
+     "ref": "92:15",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 848,
+     "sha256": "c9cb5c77d66e7dcef99b809b802c6d07642babbd3defd481800d880790cf528c"
+    },
+    {
+     "ref": "92:16",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 1209,
+     "sha256": "4ade17e7977c4c31a4614d3136b30429b5ef51dc000499ccb0a00101de53928b"
+    },
+    {
+     "ref": "92:17",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 756,
+     "sha256": "62058da03e92b2711075d15f10889406493429ac51ade4dda6f7dc5ced096487"
+    },
+    {
+     "ref": "92:18",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 687,
+     "sha256": "2f61a7cbdc62af0af7ccd390b03cce167200e38c410ca83e1595b3ebd4d06036"
+    },
+    {
+     "ref": "92:19",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 195,
+     "sha256": "1dfe50ccce15d7c64b8ee5904fc923210a35244140a20b63b892e2f39defa31a"
+    },
+    {
+     "ref": "92:20",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 370,
+     "sha256": "3b8bcf3a066fcf0e74e2d79a10ff5454e859a7ff134c532c95cb3ad465cb4287"
+    },
+    {
+     "ref": "92:21",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 4556,
+     "sha256": "9ebb207ce4f7c0118347c5d9d5195f31d5d9a01f7edd459277117d92df892de3"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الليل",
+   "end_cut_at": "( سورة الضحى"
   }
  },
  "pages": {
@@ -13038,6 +13225,38 @@
   "20:301": {
    "sha256": "833edb119c35ca795c1ef5b082283307b8184035a3054641faf8706604838f82",
    "bytes": 38633
+  },
+  "20:302": {
+   "sha256": "7c64a2b2841764257763042d07b2fdd04bc4f5f6189b8dcbba6095bd25d05ca5",
+   "bytes": 39126
+  },
+  "20:303": {
+   "sha256": "135d72fc57d19c7cdc94b71df0fc39e5c1ebeb6e0d920f025cb219ad330c7134",
+   "bytes": 39102
+  },
+  "20:304": {
+   "sha256": "579b365794efd9df2d6f317466085e80e18e82626595ba4b39cc2289036c5b98",
+   "bytes": 39700
+  },
+  "20:305": {
+   "sha256": "1cb24b4082f1511e41b39a0c33c58a7cd34d670d42869c34db88984261aa26e7",
+   "bytes": 39343
+  },
+  "20:306": {
+   "sha256": "498c09f20e431c355d9a996f30c05c4d3643afa20a68c7ef8309b22bfc2f0358",
+   "bytes": 38990
+  },
+  "20:307": {
+   "sha256": "281195718b96ba9ecdf4da5b98435776e0aefe4fd0768676ea4e787af29725e4",
+   "bytes": 39484
+  },
+  "20:308": {
+   "sha256": "8948a0447abe30d7680c28406e91352cf6e6bff615d077501e92bab4f933e49c",
+   "bytes": 39771
+  },
+  "20:309": {
+   "sha256": "d41cee016dba5562f36311d284030fd13aa885fd2af989e74c108828a775b275",
+   "bytes": 38678
   }
  }
 }
