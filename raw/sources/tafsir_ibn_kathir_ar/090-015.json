@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:15": {
+    "id": 6038
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( يتيما )</span> أي : أطعم في مثل هذا اليوم يتيما ، <span class=\"arabic qpc-hafs\">( ذا مقربة )</span> أي : ذا قرابة منه . قاله ابن عباس ، وعكرمة ، والحسن ، والضحاك ، والسدي .<span class=\"blue\"> كما جاء في الحديث الذي رواه الإمام أحمد :</span></p><p lang=\"ar\" class=\"ar \">حدثنا يزيد ، أخبرنا هشام ، عن حفصة بنت سيرين ،<span class=\"blue\"> عن سليمان بن عامر قال :</span> سمعت رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> يقول :</span> <span class=\"red\">\" الصدقة على المسكين صدقة ، وعلى ذي الرحم اثنتان ، صدقة وصلة \"</span> .</p><p>وقد رواه الترمذي والنسائي وهذا إسناد صحيح .</p>"
+ }
+}

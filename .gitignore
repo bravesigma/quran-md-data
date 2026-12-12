@@ -7,3 +7,9 @@ training/.dpo_work/
 # regenerated locally from the shards for QA and must never be committed
 # (also unblocks the HF mirror orphan checkout).
 data/xref_edges.jsonl
+
+# data/words.jsonl (single regenerated morphology file, >10 MiB):
+# the canonical tree carries the deterministic shards
+# data/words_00/01/02.jsonl; the single file is rebuilt locally from
+# the shards for QA and must never be committed.
+data/words.jsonl

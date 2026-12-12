@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-11",
+ "generated_on": "2026-12-12",
  "surahs": {
   "1": {
    "ayahs": [
@@ -5022,7 +5022,92 @@
      114
     ]
    }
+  },
+  "90": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "mushaf_pages": [
+    594
+   ],
+   "name_ar": "البلد",
+   "name_en": "Al-Balad",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 20,
+    "tafsir_al_qummi": 20,
+    "tafsir_ibn_kathir_ar": 20,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 20,
+    "tafsir_qurtubi": 20,
+    "tafsir_tabari": 20
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
   }
  },
- "verse_count": 1247
+ "verse_count": 1267
 }

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:16": {
+    "id": 6039
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( أو مسكينا ذا متربة )</span> أي : فقيرا مدقعا لاصقا بالتراب ، وهو الدقعاء أيضا .</p><p lang=\"ar\" class=\"ar \">قال ابن عباس : <span class=\"arabic qpc-hafs\">( ذا متربة )</span> هو المطروح في الطريق الذي لا بيت له ، ولا شيء يقيه من التراب -<span class=\"blue\"> وفي رواية :</span> هو الذي لصق بالدقعاء من الفقر والحاجة ، ليس له شيء -<span class=\"blue\"> وفي رواية عنه :</span> هو البعيد التربة .</p><p>قال ابن أبي حاتم : يعني الغريب عن وطنه .</p><p>وقال عكرمة : هو الفقير المديون المحتاج .</p><p>وقال سعيد بن جبير : هو الذي لا أحد له .</p><p>وقال ابن عباس ، وسعيد ، وقتادة ،<span class=\"blue\"> ومقاتل بن حيان :</span> هو ذو العيال .</p><p>وكل هذه قريبة المعنى .</p>"
+ }
+}

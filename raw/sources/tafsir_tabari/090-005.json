@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:5": {
+    "id": 6028
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( أَيَحْسَبُ أَنْ لَنْ يَقْدِرَ عَلَيْهِ أَحَدٌ )</span> ذُكر أن ذلك نـزل في رجل بعينه من بني جُمح، كان يُدعى أبا الأشدّ، وكان شديدًا،<span class=\"blue\"> فقال جلّ ثناؤه:</span> أيحسب هذا القويّ بجَلَده وقوّته، أن لن يقهره أحد ويغلبه، فالله غالبه وقاهره.</p>"
+ }
+}

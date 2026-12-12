@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:19": {
+    "id": 6042
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>قال <span class=\"red\">\"والذين كفروا بآياتنا هم أصحاب المشئمة\"</span> أي أصحاب الشمال.</p>"
+ }
+}

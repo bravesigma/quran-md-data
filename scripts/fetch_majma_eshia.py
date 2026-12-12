@@ -449,7 +449,22 @@ SPANS = {
     # the head page) — span pp.730-742, exclusive of the 90-head page, no
     # cut needed; zero 89 refs beyond the span (pp.743+ leak-check clean).
     89: [(10, 730, 742)],
+    # 90 added 2026-12-12 (session 32): probe walk
+    # (scripts/probe_s90_majma_span.py, majma 743 752) — Balad head
+    # '(90) سورة البلد مكية و آياتها عشرون' (= 20 ayat, matching Tanzil
+    # substrate count derived FIRST from the sha-pinned XML) at the TOP of
+    # p.743 (495-byte pure head page, head-marker '(90)' at char 6,
+    # session-31 already verified the pure-head class, no preceding-surah
+    # tail -> no HEAD_CUT). 90 refs run p.744 (90:11/13/17) through p.751
+    # (90:15/17/18/19/20 — the LAST ayah surfaced there; the walk extended
+    # once past p.749 to find the Shams head); the Shams head '(91) سورة
+    # الشمس مكية و آياتها خمس عشرة' (= 15 ayat, matching Tanzil surah-91)
+    # opens p.752 (792-byte page, head at char 11, nrefs 90 = 0 on the head
+    # page) — span pp.743-751, exclusive of the 91-head page, no cut needed;
+    # zero 90 refs beyond the span (pp.752+ leak-check clean).
+    90: [(10, 743, 751)],
 }
+
 
 
 

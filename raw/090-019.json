@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "90:19",
+  "surah_number": 90,
+  "ayah_number": 19,
+  "surah_name_en": "Al-Balad",
+  "surah_name_ar": "البلد",
+  "page": 594,
+  "revelation_type": "Meccan",
+  "revelation_order": 90,
+  "arabic_text": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِنَا هُمْ أَصْحَـٰبُ ٱلْمَشْـَٔمَةِ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "90:19:1",
+    "90:19:2",
+    "90:19:3",
+    "90:19:4",
+    "90:19:5",
+    "90:19:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "90:19:2"
+    },
+    {
+      "word_ar": "بِ _#َايَٰتِ نَا",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "90:19:3"
+    },
+    {
+      "word_ar": "أَصْحَٰبُ",
+      "transliteration": "",
+      "root": "صحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْحَٰب",
+      "ref": "90:19:5"
+    },
+    {
+      "word_ar": "ٱلْ مَشْ_#َمَةِ",
+      "transliteration": "",
+      "root": "شام",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَشْ_#َمَة",
+      "ref": "90:19:6"
+    }
+  ]
+}

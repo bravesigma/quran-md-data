@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed after the al-Jinn and Al-Mizan expansions)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Balad expansion, 2026-12-12)
 
 ## What this project is
 
@@ -80,6 +80,14 @@ bug to be smoothed away.
    three Imami spans probe-walked pre-fetch; Qummi 22 anchored + 4 merged recoveries = 26/30
    (FOUR honest gaps 89:11/89:12/89:13/89:24); Majma 30/30; Mizan 22 anchored + 4 merged =
    30/30; Sunni 30×3 with ZERO new upstream 404s) re-verified all 7,070 units: PASS.
+   The Al-Balad onboarding (+120 units, 2026-12-12 — 20 verses, all three Imami spans
+   probe-walked pre-fetch; Qummi 16 anchored + 4 pericope-bounded merged recoveries = 20/20
+   (ZERO honest gaps — the FOURTH full-Qummi surah after 83/84/86, head-ONLY override with
+   the head byte-identical to OVERRIDES[89].cut, one line two roles); Majma 11 anchored +
+   9 merged = 20/20 (90:20 the LAST ayah on p.751, the Shams head opens p.752 — no cut);
+   Mizan 18 anchored + 2 merged = 20/20 (HEAD_CUT one line two roles with END_CUT[89],
+   END_CUT '( سورة الشمس' p.295 MID-PAGE, NEXT_OPENER (91,1)); Sunni 20×3 with ZERO new
+   upstream 404s) re-verified all 7,190 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.

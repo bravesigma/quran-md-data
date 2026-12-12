@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:15": {
+    "id": 6038
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( يَتِيمًا ذَا مَقْرَبَةٍ )</span> يقول: أو أطعم في يوم مجاعة صغيرًا لا أب له من قرابته، وهو اليتيم ذو المقرَبة؛<span class=\"blue\"> وعُنِي بذي المقربة:</span> ذا القرابة.</p><p lang=\"ar\" class=\"ar \">كما حدثني يونس،<span class=\"blue\"> قال:</span> أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد في قوله: <span class=\"arabic qpc-hafs green\">( يَتِيمًا ذَا مَقْرَبَةٍ )</span> قال: ذَا قرابة.</p>"
+ }
+}

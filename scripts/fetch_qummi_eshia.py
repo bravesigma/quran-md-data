@@ -331,7 +331,31 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 422,
         "cut": "90 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u0644\u064e\u062f\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u0629\u064c",
     },
+    90: {
+        # session 32 (2026-12-12): TOC plan = (422, 423) — TWO served-text
+        # facts shape the override (both extracted programmatically from the
+        # served pages, probe_s90_qummi_needles.py — typed folded forms
+        # count=0 in the head search, the documented extract-never-type trap):
+        # (1) the Balad head sits MID-p.422 at orig char 740 ('90 سُورَةُ
+        # الْبَلَدِ مَكِّيّةٌ آيَاتُهَا عِشْرُونَ 20' = 20 ayat matching the
+        # Tanzil surah-90 substrate count; the session-31 pinned evidence) —
+        # MARKER'D ('90 ' digits precede the head words) and the 89:27-28
+        # tail precedes it on the same page -> "head" key wired
+        # (keep-FROM-needle, the session-23 surah-81 class); the needle is
+        # BYTE-IDENTICAL to OVERRIDES[89].cut (one line, two roles: 89's end
+        # / 90's start — asserted by the probe before wiring);
+        # (2) NO "hi" override and NO end cut: 90 commentary runs through
+        # p.423 (the 90:18-20 region: أصحاب الميمنة glosses through نار
+        # مؤصدة = 90:20), the TOC's next pericope (91:1-4) TOC-starts p.424
+        # and the marker-less Shams head sits at CHAR 0 of p.424 OUTSIDE the
+        # TOC plan end 423 — the session-29 surah-87 class (head-only
+        # override, no end cut); leak-checks clean (zero 90 refs before the
+        # head on p.422 and beyond the span on p.424; Shams head print count
+        # 15 = Tanzil surah-91).
+        "head": "90 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u0644\u064e\u062f\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u0629\u064c",
+    },
 }
+
 
 
 

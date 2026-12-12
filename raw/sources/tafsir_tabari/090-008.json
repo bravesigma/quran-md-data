@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:8": {
+    "id": 6031
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  أَلَمْ نَجْعَلْ لَهُ عَيْنَيْنِ <span class=\"arabic qpc-hafs green\">(8)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: ألم نجعل لهذا القائل  أَهْلَكْتُ مَالا لُبَدًا  عينين يبصر بهما حجج الله عليه، ولسانا يعبر به عن نفسه ما أراد، وشفتين، نعمة منا بذلك عليه.</p>"
+ }
+}

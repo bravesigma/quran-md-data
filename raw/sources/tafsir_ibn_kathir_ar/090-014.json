@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:14": {
+    "id": 6037
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( أو إطعام في يوم ذي مسغبة )</span> قال ابن عباس : ذي مجاعة . وكذا قال عكرمة ، ومجاهد ، والضحاك ، وقتادة ، وغير واحد .<span class=\"blue\"> والسغب :</span> هو الجوع .</p><p>وقال إبراهيم النخعي : في يوم الطعام فيه عزيز .</p><p>وقال قتادة : في يوم يشتهى فيه الطعام .</p>"
+ }
+}

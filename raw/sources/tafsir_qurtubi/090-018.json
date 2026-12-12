@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:18": {
+    "id": 6041
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أولئك أصحاب الميمنة أي الذين يؤتون كتبهم بأيمانهم قاله محمد بن كعب القرظي وغيره . وقال يحيى بن سلام : لأنهم ميامين على أنفسهم . ابن زيد : لأنهم أخذوا من شق آدم الأيمن . وقيل : لأن منزلتهم عن اليمين قاله ميمون بن مهران ."
+ }
+}

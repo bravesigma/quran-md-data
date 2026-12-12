@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:18": {
+    "id": 6041
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( أُولَئِكَ أَصْحَابُ الْمَيْمَنَةِ )</span> يقول: الذين فعلوا هذه الأفعال التي ذكرتها، من فكّ الرقاب، وإطعام اليتيم، وغير ذلك، أصحاب اليمين، الذين يؤخذ بهم يوم القيامة ذات اليمين إلى الجنة.</p>"
+ }
+}

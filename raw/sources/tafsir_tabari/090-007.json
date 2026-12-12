@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:7": {
+    "id": 6030
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( أَيَحْسَبُ أَنْ لَمْ يَرَهُ أَحَدٌ )</span> يقول تعالى ذكره: أيظن هذا القائل <span class=\"arabic qpc-hafs green\">( أَهْلَكْتُ مَالا لُبَدًا )</span> أن لم يره أحد في حال إنفاقه يزعم أنه أنفقه.</p><p lang=\"ar\" class=\"ar \">حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( أَيَحْسَبُ أَنْ لَمْ يَرَهُ أَحَدٌ )</span> ابن آدم إنك مسئول عن هذا المال، من أين اكتسبته، وأين أنفقته.</p><p>حدثنا ابن عبد الأعلى،<span class=\"blue\"> قال:</span> ثنا ابن ثور، عن معمر، عن قتادة، مثله.</p>"
+ }
+}

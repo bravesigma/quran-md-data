@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:8": {
+    "id": 6031
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أى يبصر بهما فانظر بعينيك إلى ما أحللت لك وإن رأيت ما حرمت عليك فأطبق عليهما غطاءهما.</p>"
+ }
+}

@@ -340,6 +340,23 @@ SPANS = {
     # belt-and-suspenders. BOTH needles count=1 in the pp.277-288 blob
     # (probe output, 2026-12-11).
     89: [(20, 277, 288)],
+    # Surah 90 (al-Balad, 20 ayat): head "( سورة البلد مكية وهي عشرون آية
+    # )" verified at char 444 of vol 20 p.288 MID-PAGE (session-31 evidence,
+    # probe_s89_mizan_head.py; print count 20 = Tanzil substrate count for
+    # surah 90 derived FIRST from the sha-pinned XML) — span STARTS at p.288
+    # and needs HEAD_CUT (same needle as END_CUT[89], one line two roles:
+    # 89's end / 90's start; byte-identity asserted by probe_s90_mizan_head
+    # before wiring). 90 refs run p.289 (90:1-3) through p.295's span-side
+    # (90:20 surfaced p.294 + 90:10/11/16 بحث tail on p.295; the (91,8)
+    # quote on p.292 is a Balad-discussion cross-reference «وَنَفْسٍ وَما
+    # سَوَّاها» الشمس:٨, informational); the Shams head "( سورة الشمس مكية
+    # وهي خمس عشرة آية )" sits at char 1194 of p.295 MID-PAGE
+    # (probe_s90_mizan_head.py, 2026-12-12, print count 15 = Tanzil
+    # surah-91 count) — span pp.288-295 with END_CUT at the Shams head
+    # (keeps the 90 tail on p.295, no 91 leak); NEXT_OPENER (91,1)
+    # belt-and-suspenders. BOTH needles count=1 in the pp.288-295 blob
+    # (probe output, 2026-12-12).
+    90: [(20, 288, 295)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -468,11 +485,12 @@ NEXT_OPENER = {
     87: (88, 1),
     88: (89, 1),
     89: (90, 1),
+    90: (91, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -546,6 +564,14 @@ HEAD_CUT = {
     # probe_s89_mizan_head before wiring. Count=1 in the pp.277-288 blob
     # (pre-fetch gate).
     89: "( سورة الفجر",
+    # session 32 (2026-12-12): the span's first page p.288 carries the
+    # Fajr tail (zero surfaced 90 refs before the head, probe walk) up
+    # to the Balad head at char 444 (session-31 verification of the served
+    # text); keep the head onward. Same needle as END_CUT[89] — one line,
+    # two roles (89's end / 90's start); byte-identity asserted by
+    # probe_s90_mizan_head before wiring. Count=1 in the pp.288-295 blob
+    # (pre-fetch gate).
+    90: "( سورة البلد",
     # Tawbah section opener on vol9 p.146 (verified on the served page
     # 2026-12-08; the print names the surah both ways in the opener itself).
     9: "( بيان ) الآيات مفتتح قبيل من الآيات سموها سورة التوبة أو سورة البراءة",
@@ -636,7 +662,16 @@ END_CUT = {
     # check in the pre-fetch gate); zero 89 refs after the cut on p.288
     # (leak-check clean).
     89: "( سورة البلد",
+    # session 32 (2026-12-12): extracted from the served p.295 text (char
+    # 1194, probe script /home/z/my-project/scripts/probe_s90_mizan_head.py)
+    # — the full head is "( سورة الشمس مكية وهي خمس عشرة آية )" (print count
+    # 15 = Tanzil substrate count for surah 91); the p.295 occurrence is the
+    # ONLY one in the pp.288-295 blob. Count=1 verified before fetch (loud
+    # check in the pre-fetch gate); zero 90 refs after the cut on p.295
+    # (leak-check clean).
+    90: "( سورة الشمس",
 }
+
 
 
 

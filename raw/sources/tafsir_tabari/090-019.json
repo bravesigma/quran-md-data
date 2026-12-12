@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "90:19": {
+    "id": 6042
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَالَّذِينَ كَفَرُوا بِآيَاتِنَا )</span> يقول: والذين كفروا بأدلتنا وأعلامنا وحججنا من الكتب والرُّسل وغير ذلك <span class=\"arabic qpc-hafs green\">( هُمْ أَصْحَابُ الْمَشْأَمَةِ )</span> يقول: هم أصحاب الشمال يوم القيامة الذين يؤخذ بهم ذات الشمال. وقد بيَّنا معنى المشأمة، ولم قيل لليسار المشأمة فيما مضى، بما أغنى عن إعادته في هذا الموضع.</p>"
+ }
+}
