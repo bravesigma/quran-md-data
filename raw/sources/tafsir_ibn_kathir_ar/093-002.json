@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "93:2": {
+    "id": 6081
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( والليل إذا سجى )</span> أي : سكن فأظلم وادلهم . قاله مجاهد ، وقتادة ، والضحاك ، وابن زيد ، وغيرهم . وذلك دليل ظاهر على قدرة خالق هذا وهذا .<span class=\"blue\"> كما قال :</span> <span class=\"arabic qpc-hafs\">( والليل إذا يغشى والنهار إذا تجلى )</span> <span class=\"reference brown\">[ الليل : 1 ، 2 ]</span> ،<span class=\"blue\"> وقال :</span> <span class=\"arabic qpc-hafs\">( فالق الإصباح وجعل الليل سكنا والشمس والقمر حسبانا ذلك تقدير العزيز العليم )</span> <span class=\"reference brown\">[ الأنعام : 96 ]</span> .</p>"
+ }
+}

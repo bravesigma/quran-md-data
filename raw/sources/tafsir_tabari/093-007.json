@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "93:7": {
+    "id": 6086
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( وَوَجَدَكَ ضَالا فَهَدَى )</span> ووجدك على غير الذي أنت عليه اليوم.</p><p lang=\"ar\" class=\"ar \">وقال السديّ في ذلك ما حدثنا ابن حميد،<span class=\"blue\"> قال:</span> ثنا مهران، عن السديّ<span class=\"arabic qpc-hafs green\">( وَوَجَدَكَ ضَالا )</span> قال: كان على أمر قومه أربعين عاما.<span class=\"blue\"> وقيل:</span> عُنِيَ بذلك: ووجدك في قوم ضلال فهداك.</p>"
+ }
+}

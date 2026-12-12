@@ -489,7 +489,19 @@ SPANS = {
     # exclusive of the 93-head page, no cut needed; zero 92 refs beyond the
     # span (pp.762+ leak-check clean).
     92: [(10, 757, 761)],
+    # 93 added 2026-12-13 (session 35): probe walk
+    # (scripts/probe_s93_majma_span.py, majma 762 769) — Dhuha head
+    # '(93) سورة الضحى مكية و آياتها إحدى عشرة' opens p.762 (session-34
+    # evidence: 510-byte pure head page, head-marker '(93)' at char 6, zero
+    # 92 refs; print count 11 = Tanzil surah-93, NO upstream anomaly this
+    # time). 93 refs run p.764 (93:9/11) through p.768 (93:4 — the LAST ayah
+    # surfaced there); the Sharh head '(94) سورة الشرح مكية و آياتها ثمان'
+    # opens p.769 (760-byte pure head page, zero 93 refs) — span pp.762-768,
+    # exclusive of the 94-head page, no cut needed; zero 93 refs beyond the
+    # span (pp.769+ leak-check clean).
+    93: [(10, 762, 768)],
 }
+
 
 
 

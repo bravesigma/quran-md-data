@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "93:7": {
+    "id": 6086
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ووجدك ضالا فهدى )</span> كقوله <span class=\"arabic qpc-hafs\">( وكذلك أوحينا إليك روحا من أمرنا ما كنت تدري ما الكتاب ولا الإيمان ولكن جعلناه نورا نهدي به من نشاء من عبادنا وإنك لتهدي إلى صراط مستقيم )</span> <span class=\"reference brown\">[ الشورى : 52 ]</span> ومنهم من قال <span class=\"reference brown\">[ إن ]</span> المراد بهذا أنه ، عليه السلام ، ضل في شعاب مكة وهو صغير ، ثم رجع .<span class=\"blue\"> وقيل :</span> إنه ضل وهو مع عمه في طريق الشام ، وكان راكبا ناقة في الليل ، فجاء إبليس يعدل بها عن الطريق ، فجاء جبريل ، فنفخ إبليس نفخة ذهب منها إلى الحبشة ، ثم عدل بالراحلة إلى الطريق . حكاهما البغوي .</p>"
+ }
+}

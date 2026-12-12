@@ -404,7 +404,33 @@ QUMMI_SPAN_OVERRIDES = {
         # refs before the head on p.425 and beyond the span on p.427).
         "head": "92 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0644\u0651\u064e\u064a\u0652\u0644\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    93: {
+        # session 35 (2026-12-13): TOC plan = (427, 427) UNDER-COUNTS — THREE
+        # served-text facts shape the override (all extracted programmatically
+        # from the served pages, probe_s93_qummi_needles.py — typed folded
+        # forms count=0 in head searches, the documented extract-never-type
+        # trap):
+        # (1) the Dhuha head is MARKER-LESS ('سُورَةُ الضُّحَى مَكِّيَّةٌ
+        # آيَاتُهَا إِحْدَى عَشْرَةَ 11' = 11 ayat matching the Tanzil
+        # surah-93 substrate count) and sits at CHAR 0 of p.427 (session-34
+        # pinned evidence re-verified by the probe) — the span's first page
+        # STARTS with the head, so NO "head" key is needed (no start
+        # truncation);
+        # (2) the Sharh head is MARKER'D ('94 سُورَةُ الْإِنْشِرَاحِ
+        # مَكِّيَّةٌ وَ هِيَ ثَمَانُ آيَاتٍ 8' = 8 ayat matching the Tanzil
+        # surah-94 substrate count; the print's Inshirah spelling) and sits
+        # MID-p.428 at orig char 585 — the 93 tail (the Abu Jarud riwaya on
+        # 'ما وَدَّعَكَ رَبُّكَ وَ ما قَلى' = 93:3) SPILLS onto p.428 ->
+        # "hi": 428 + "cut" at the Sharh head needle (keep-TO, the
+        # session-20 surah-78 class: tail + next head share p.428);
+        # (3) leak-checks clean: zero 93 refs after the cut on p.428; the
+        # cut needle count=1 in the pp.427-428 blob (loud check before
+        # fetch).
+        "hi": 428,
+        "cut": "94 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u0646\u0652\u0634\u0650\u0631\u064e\u0627\u062d\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

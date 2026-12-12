@@ -7887,6 +7887,101 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الليل",
    "end_cut_at": "( سورة الضحى"
+  },
+  "93": {
+   "verses": [
+    {
+     "ref": "93:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 36,
+     "sha256": "b8181feb4ec0253b042355cded116f7a4b9e910e86f3d0a15e4faf6ec214cce4"
+    },
+    {
+     "ref": "93:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 166,
+     "sha256": "0db44163491b172b832bbc6e912872ef50adefb1128d3fd8476b659f299566bd"
+    },
+    {
+     "ref": "93:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 176,
+     "sha256": "98ba31615605099b8357f9a3b8736d0a21a430c425cba85cca8568fd001e8479"
+    },
+    {
+     "ref": "93:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 285,
+     "sha256": "45088d631dd04d6a9118eb5d885ff72febec31592303cfb7f3eabaf4f9b812d7"
+    },
+    {
+     "ref": "93:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 226,
+     "sha256": "4cc3f25f578644694657992b580dd92db24371868cd97cbcb00dd7b896e4797e"
+    },
+    {
+     "ref": "93:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 376,
+     "sha256": "13cef82ecdb3de27fe087c758404368222cb358df94ab8235faeaba4e3d29c3a"
+    },
+    {
+     "ref": "93:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1105,
+     "sha256": "8b061f34cfe71d6d0e412af568a555345c378000ec36551347f2d34e6b398ac5"
+    },
+    {
+     "ref": "93:8",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 236,
+     "sha256": "a3f696230e38438bd87c3419ff9c5fe0825ad867612f1cf55d9b9f8cd9078d07"
+    },
+    {
+     "ref": "93:9",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 123,
+     "sha256": "de4c0c52723805d0c3fba79b76888d884d32e17178ec0017b90255a50ff5affb"
+    },
+    {
+     "ref": "93:10",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 78,
+     "sha256": "4921276a506938323a684e9bd45c8d1b82923c096722528e40cf62172abf5b75"
+    },
+    {
+     "ref": "93:11",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 3115,
+     "sha256": "a5723a850893efbf79197cbca1679fb1d827424c759fa44bf53347e341d15e63"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الضحى",
+   "end_cut_at": "( سورة ألم نشرح"
   }
  },
  "pages": {
@@ -13257,6 +13352,22 @@
   "20:309": {
    "sha256": "d41cee016dba5562f36311d284030fd13aa885fd2af989e74c108828a775b275",
    "bytes": 38678
+  },
+  "20:310": {
+   "sha256": "752da0ca82a6a89fef2377718600141beee12faf7e03f26b1a80d0077246b1b1",
+   "bytes": 39524
+  },
+  "20:311": {
+   "sha256": "5ff19d3bad666afddc6c1c72bdd4e45e80f78c141d778b755130cad30df3c671",
+   "bytes": 39096
+  },
+  "20:312": {
+   "sha256": "d294afb0d5f0ccb080de34c0b4311657b502bedf6f768e867a2e24ade2628f1d",
+   "bytes": 39303
+  },
+  "20:313": {
+   "sha256": "34cda489844b2bd1b10d5d9d0fe31bca40aa6376cba3ab13e9ae10194ac2c77b",
+   "bytes": 38610
   }
  }
 }

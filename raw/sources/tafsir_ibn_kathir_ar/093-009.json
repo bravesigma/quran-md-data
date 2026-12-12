@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "93:9": {
+    "id": 6088
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( فأما اليتيم فلا تقهر )</span> أي : كما كنت يتيما فآواك الله فلا تقهر اليتيم ،<span class=\"blue\"> أي :</span> لا تذله وتنهره وتهنه ، ولكن أحسن إليه ، وتلطف به .</p><p>قال قتادة : كن لليتيم كالأب الرحيم .</p>"
+ }
+}

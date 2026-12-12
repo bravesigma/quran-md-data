@@ -28,11 +28,12 @@ EVAL = ROOT / "training/eval/sft_eval.jsonl"
 # (1, 2, 19, 36, 55, 67, 71, 72 pre-2026-12-08; +76/77 session 18/19;
 # +78/79/80 sessions 20-22; +81 session 23; +82 session 24; +83 session 25;
 # +84 session 26; +85 session 27; +86 session 28; +87 session 29;
-# +88 session 30; +89 session 31; +90 session 32; +91 session 33).
+# +88 session 30; +89 session 31; +90 session 32; +91 session 33;
+# +92 session 34; +93 session 35).
 # Eval stays 6/9/14/60 forever.
 TRAIN_SURAHS = {"1", "2", "3", "4", "19", "36", "55", "67", "71", "72",
                 "76", "77", "78", "79", "80", "81", "82", "83", "84", "85",
-                "86", "87", "88", "89", "90", "91"}
+                "86", "87", "88", "89", "90", "91", "92", "93"}
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 

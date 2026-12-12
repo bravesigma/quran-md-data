@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "93:10": {
+    "id": 6089
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَأَمَّا السَّائِلَ فَلا تَنْهَرْ )</span> يقول: وأما من سألك من ذي حاجة فلا تنهره، ولكن أطعمه واقض له حاجته .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "93:1": {
+    "id": 6080
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله جل جلاله وتقدست أسماؤه  وَالضُّحَى <span class=\"arabic qpc-hafs green\">(1)</span></p><p lang=\"ar\" class=\"ar \">أقسم ربنا جلّ ثناؤه بالضحى، وهو النهار كله،<span class=\"blue\"> وأحسب أنه من قولهم:</span> ضَحِيَ فلان للشمس: إذا ظهر منه؛<span class=\"blue\"> ومنه قوله:</span>  وَأَنَّكَ لا تَظْمَأُ فِيهَا وَلا تَضْحَى  : أي لا يصيبك فيها الشمس.</p><p lang=\"ar\" class=\"ar \">وقد ذكرت اختلاف أهل العلم في معناه في قوله:  وَالشَّمْسِ وَضُحَاهَا  مع ذكري اختيارنا فيه.<span class=\"blue\"> وقيل:</span> عُنِي به وقت الضحى.</p><p>* ذكر من قال ذلك:</p><p>حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وَالضُّحَى )</span> ساعة من ساعات النهار.</p>"
+ }
+}

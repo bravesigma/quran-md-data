@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "93:10": {
+    "id": 6089
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وأما السائل فلا تنهر )</span> أي : وكما كنت ضالا فهداك الله ، فلا تنهر السائل في العلم المسترشد .</p><p lang=\"ar\" class=\"ar \">قال ابن إسحاق : <span class=\"arabic qpc-hafs\">( وأما السائل فلا تنهر )</span> أي : فلا تكن جبارا ، ولا متكبرا ، ولا فحاشا ، ولا فظا على الضعفاء من عباد الله .</p><p>وقال قتادة : يعني رد المسكين برحمة ولين .</p>"
+ }
+}

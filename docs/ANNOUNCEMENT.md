@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Layl expansion, 2026-12-13)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Ad-Duhaa expansion, 2026-12-13)
 
 ## What this project is
 
@@ -98,7 +98,16 @@ bug to be smoothed away.
    recovery was attempted and none of the six pericopes is inside the cached
    pp.425-426 span; Majma 9 anchored + 12 merged = 21/21; Mizan 17 anchored +
    4 merged = 21/21; Sunni 21×3 with ZERO new upstream 404s) re-verified all
-   7,397 units: PASS.
+   7,397 units: PASS. The Ad-Duhaa onboarding (+66 units, 2026-12-13 — 11
+   verses, all three Imami spans probe-walked pre-fetch; Qummi 10 anchored +
+   ONE cat2 merged recovery of 93:1 = 11/11 ZERO honest gaps — the FIFTH
+   full-Qummi surah after 83/84/86/90, via the session-20 surah-78 hi+cut
+   class: the MARKER'D Sharh head '94 سُورَةُ الْإِنْشِرَاحِ مَكِّيَّةٌ' (print
+   count 8 = Tanzil surah-94, Inshirah spelling) sits MID-p.428 so the 93 tail
+   spills onto p.428; Majma 3 anchored + 8 merged = 11/11; Mizan 11/11 ALL
+   anchored — zero merged, zero honest gaps, END_CUT '( سورة ألم نشرح' (the
+   print's Alam-Nashrah spelling, TWO name words); Sunni 11×3 with ZERO new
+   upstream 404s) re-verified all 7,463 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
