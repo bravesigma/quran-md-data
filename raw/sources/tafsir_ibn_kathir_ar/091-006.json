@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:6": {
+    "id": 6049
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وهكذا قوله : <span class=\"arabic qpc-hafs\">( والأرض وما طحاها )</span> قال مجاهد : <span class=\"arabic qpc-hafs\">( طحاها )</span> دحاها . وقال العوفي ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( وما طحاها )</span> أي : خلق فيها .</p><p>وقال علي بن أبي طلحة ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( طحاها )</span> قسمها .</p><p>وقال مجاهد ، وقتادة والضحاك ، والسدي ، والثوري ، وأبو صالح ،<span class=\"blue\"> وابن زيد :</span> <span class=\"arabic qpc-hafs\">( طحاها )</span> بسطها .</p><p lang=\"ar\" class=\"ar \">وهذا أشهر الأقوال ، وعليه الأكثر من المفسرين ، وهو المعروف عند أهل اللغة ،<span class=\"blue\"> قال الجوهري :</span> طحوته مثل دحوته ،<span class=\"blue\"> أي :</span> بسطته .</p>"
+ }
+}

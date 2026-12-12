@@ -463,7 +463,22 @@ SPANS = {
     # page) — span pp.743-751, exclusive of the 91-head page, no cut needed;
     # zero 90 refs beyond the span (pp.752+ leak-check clean).
     90: [(10, 743, 751)],
+    # 91 added 2026-12-13 (session 33): probe walk
+    # (scripts/probe_s91_majma_span.py, majma 752 757) — Shams head
+    # '(91) سورة الشمس مكية و آياتها خمس عشرة' (= 15 ayat, matching Tanzil
+    # substrate count derived FIRST from the sha-pinned XML) opens p.752
+    # (session-32 evidence: head-marker '(91)' at char 6, no preceding-surah
+    # tail -> no HEAD_CUT). 91 refs run p.753 (91:1-4) through p.756
+    # (91:13/14 — the LAST ayah surfaced there); the Layl head '(92) سورة
+    # الليل مكية و آياتها إحدى و عشر' opens p.757 (313-byte pure head page,
+    # zero 91 refs) — span pp.752-756, exclusive of the 92-head page, no cut
+    # needed; zero 91 refs beyond the span (pp.757+ leak-check clean). NOTE:
+    # the print's own Layl head-line says 'إحدى و عشر' (11) — an upstream
+    # print anomaly (Tanzil surah-92 = 21); informational only, the span
+    # does not depend on the next surah's count.
+    91: [(10, 752, 756)],
 }
+
 
 
 

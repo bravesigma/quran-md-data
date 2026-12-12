@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "91:6",
+  "surah_number": 91,
+  "ayah_number": 6,
+  "surah_name_en": "Ash-Shams",
+  "surah_name_ar": "الشمس",
+  "page": 595,
+  "revelation_type": "Meccan",
+  "revelation_order": 91,
+  "arabic_text": "وَٱلْأَرْضِ وَمَا طَحَىٰهَا",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "91:6:1",
+    "91:6:2",
+    "91:6:3"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "وَ ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "91:6:1"
+    },
+    {
+      "word_ar": "طَحَىٰ هَا",
+      "transliteration": "",
+      "root": "طحو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَحَىٰ",
+      "ref": "91:6:3"
+    }
+  ]
+}

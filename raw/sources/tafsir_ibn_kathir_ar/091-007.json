@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:7": {
+    "id": 6050
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ونفس وما سواها )</span> أي : خلقها سوية مستقيمة على الفطرة القويمة ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( فأقم وجهك للدين حنيفا فطرة الله التي فطر الناس عليها لا تبديل لخلق الله )</span> <span class=\"reference brown\">[ الروم : 30 ]</span> وقال رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> :</span> <span class=\"red\">\" كل مولود يولد على الفطرة ، فأبواه يهودانه أو ينصرانه أو يمجسانه ، كما تولد البهيمة بهيمة جمعاء هل تحسون فيها من جدعاء ؟ \"</span> .</p><p>أخرجاه من رواية أبي هريرة</p><p lang=\"ar\" class=\"ar \">وفي صحيح مسلم من رواية عياض بن حمار المجاشعي ، عن رسول الله - صلى الله عليه وسلم -<span class=\"blue\"> قال :</span> <span class=\"red\">\" يقول الله - عز وجل -<span class=\"blue\"> :</span> إني خلقت عبادي حنفاء فجاءتهم الشياطين فاجتالتهم عن دينهم \"</span> .</p>"
+ }
+}

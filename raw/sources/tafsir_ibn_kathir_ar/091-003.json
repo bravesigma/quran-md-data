@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:3": {
+    "id": 6046
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( والنهار إذا جلاها )</span> قال مجاهد : أضاء .<span class=\"blue\"> وقال قتادة :</span> <span class=\"arabic qpc-hafs\">( والنهار إذا جلاها )</span> إذا غشيها النهار .</p><p lang=\"ar\" class=\"ar \">قال ابن جرير : وكان بعض أهل العربية يتأول ذلك بمعنى : والنهار إذا جلا الظلمة ، لدلالة الكلام عليها .</p><p lang=\"ar\" class=\"ar \">قلت : ولو أن هذا القائل تأول <span class=\"reference brown\">[ ذلك ]</span> بمعنى <span class=\"arabic qpc-hafs\">( والنهار إذا جلاها )</span> أي : البسيطة ، لكان أولى ، ولصح <span class=\"reference brown\">[ تأويله في ]</span> قول الله <span class=\"arabic qpc-hafs\">( والليل إذا يغشاها )</span> فكان أجود وأقوى ، والله أعلم .<span class=\"blue\"> ولهذا قال مجاهد :</span> <span class=\"arabic qpc-hafs\">( والنهار إذا جلاها )</span> إنه كقوله : <span class=\"arabic qpc-hafs\">( والنهار إذا تجلى )</span> <span class=\"reference brown\">[ الليل : 2 ]</span> . وأما ابن جرير فاختار عود الضمير في ذلك كله على الشمس ، لجريان ذكرها .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:4": {
+    "id": 6047
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : والليل إذا يغشاهاأي يغشى الشمس ، فيذهب بضوئها عند سقوطها قاله مجاهد وغيره . وقيل : يغشى الدنيا بالظلم ، فتظلم الآفاق . فالكناية ترجع إلى غير مذكور ."
+ }
+}

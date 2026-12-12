@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:4": {
+    "id": 6047
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقالوا في قوله : <span class=\"arabic qpc-hafs\">( والليل إذا يغشاها )</span> يعني : إذا يغشى الشمس حين تغيب ، فتظلم الآفاق .</p><p lang=\"ar\" class=\"ar \">وقال بقية بن الوليد ، عن صفوان ،<span class=\"blue\"> حدثني يزيد بن ذي حمامة قال :</span> إذا جاء الليل قال الرب جل جلاله : غشي عبادي خلقي العظيم ، فالليل يهابه ، والذي خلقه أحق أن يهاب . رواه ابن أبي حاتم .</p>"
+ }
+}

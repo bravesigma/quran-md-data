@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:9": {
+    "id": 6052
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( قد أفلح من زكاها  )</span> يحتمل أن يكون المعنى : قد أفلح من زكى نفسه ،<span class=\"blue\"> أي :</span> بطاعة الله - كما قال قتادة - وطهرها من الأخلاق الدنيئة والرذائل . ويروى نحوه عن مجاهد ، وعكرمة ، وسعيد بن جبير .<span class=\"blue\"> وكقوله :</span> <span class=\"arabic qpc-hafs\">( قد أفلح من تزكى وذكر اسم ربه فصلى )</span> <span class=\"reference brown\">[ الأعلى : 14 ، 15 ]</span> .</p>"
+ }
+}

@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Balad expansion, 2026-12-12)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Ash-Shams expansion, 2026-12-13)
 
 ## What this project is
 
@@ -87,7 +87,12 @@ bug to be smoothed away.
    9 merged = 20/20 (90:20 the LAST ayah on p.751, the Shams head opens p.752 — no cut);
    Mizan 18 anchored + 2 merged = 20/20 (HEAD_CUT one line two roles with END_CUT[89],
    END_CUT '( سورة الشمس' p.295 MID-PAGE, NEXT_OPENER (91,1)); Sunni 20×3 with ZERO new
-   upstream 404s) re-verified all 7,190 units: PASS.
+   upstream 404s) re-verified all 7,190 units: PASS. The Ash-Shams onboarding (+87 units,
+   2026-12-13 — 15 verses, all three Imami spans probe-walked pre-fetch; Qummi 12 anchored
+   with 3 honest gaps 91:5/91:6/91:13 kept — the cat2 merged recovery was attempted and
+   none of the three is recoverable from the cached pp.424-425 span; Majma 5 anchored +
+   10 merged = 15/15; Mizan 13 anchored + 2 merged = 15/15; Sunni 15×3 with ZERO new
+   upstream 404s) re-verified all 7,277 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -440,6 +445,58 @@ scale the other 100 the same way."
    verify.py G1–G6 PASS (1,217 raw files); QA battery re-baselined (1,217/1,185/27) ALL
    PASS with a new surah-88 integrity block 2q. Plugin v0.17.0 → v0.18.0 (s88 asserts,
    9/9). DPO/probe deliberately untouched (documented policy).
+
+   **Session 33 (2026-12-13) — Ash-Shams (91) joins the KB, 30 surahs / 1,282 verses / 7,277 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (15; all three print heads
+   agree: Qummi marker-less 'سُورَةُ الشَّمْسِ مَكِّيَّةٌ آيَاتُهَا خَمْسَ عَشْرَةَ 15' at
+   CHAR 0 of p.424 — the session-32 pinned evidence re-verified by the probe; Majma
+   '(91) سورة الشمس مكية و آياتها خمس عشرة' TOP p.752 char 6; Mizan '( سورة الشمس مكية
+   وهي خمس عشرة آية )' char 1194 of p.295 MID-PAGE), scaffold 15/15 fold-verified zero
+   mismatches, metadata Ash-Shams/الشمس mushaf page 595. Spans probe-walked BEFORE fetch:
+   Qummi (424,425) — the 91:14-15 tail spills onto p.425 up to the MARKER'D Layl head
+   '92 سُورَةُ اللَّيْلِ مَكِّيَّةٌ آيَاتُهَا إِحْدَى وَ عِشْرُونَ 21' at orig char 146
+   (print 21 = Tanzil surah-92 count) -> head+cut override, hi=425, keep-TO at the Layl
+   needle (byte-identical to the future OVERRIDES[92].head, one line two roles) — the
+   session-23 surah-81 class with a spill twist: the TOC plan (424,424) under-counts the
+   spill, both needles count=1 in the pp.424-425 blob, leak-checks clean
+   (probe_s91_qummi_needles.py); Majma vol 10 pp.752-756 (head TOP p.752, refs pp.753-756
+   incl. 91:13/14 the LAST ayahs surfaced p.756, Layl head opens p.757 a 313-byte pure
+   head page — no cut; NOTE the print's own Layl head-line says 'إحدى و عشر' (11) — an
+   upstream print anomaly, Tanzil surah-92 = 21, informational only;
+   probe_s91_majma_span.py); Mizan vol 20 pp.295-301 (HEAD_CUT[91] = '( سورة الشمس' same
+   needle as END_CUT[90] one line two roles byte-identity asserted, END_CUT[91] =
+   '( سورة الليل' char 694 of p.301 MID-PAGE, NEXT_OPENER (92,1), AYAH_COUNTS[91]=15;
+   91 refs pp.296-300; probe_s91_mizan_head.py, both needles count=1 in the pp.295-301
+   blob); consolidated pre-fetch gate 24/24 PASS (prefetch_gate_s91.py) BEFORE any fetch.
+   Chain: Sunni fill 45 fetches (15×3, ZERO new 404s — the twelve documented 404/empty
+   keys are all pre-91, retried, honest) -> Sunni rebuild 3,729 -> 3,834 BEFORE the eshia
+   fetches (the Mizan fetcher self-seeds its per-verse targets from the Sunni text/
+   substrates); Qummi 12 anchored = 12/15 (3 honest gaps 91:5/91:6/91:13 kept — the cat2
+   merged recovery attempted 2026-12-13, none recoverable: the print's TOC pericope for
+   these verses is not inside the cached span; the documented fetch-re-segmentation GOTCHA
+   hit and was handled: 314 drifted segments reverted via git checkout raw/, only the
+   surah-91 report/plan entries re-merged, recovery script recover_s91_qummi.py persisted)
+   -> 1,173; Majma 5 anchored + 10 merged = 15/15 (zero honest gaps) -> 906; Mizan
+   13 anchored + 2 merged 91:5/91:6 = 15/15 (zero honest gaps) -> 880; Ayyashi/Kenz 0 =
+   honest work-scope. KB 7,190 → 7,277 (Sunni 3,834 / Imami 3,443; +87 units, deltas
+   reconcile exactly). verify.py G1–G6 PASS (1,282 raw files); QA battery re-baselined
+   (1,282/1,250/30) ALL PASS with a new surah-91 integrity block 2s. Plugin v0.20.0 →
+   v0.21.0 (s91 asserts, 9/9). DPO/probe deliberately untouched (documented policy).
+
+   **Session 32 (2026-12-12, recovered 2026-12-13) — Al-Balad (90) joins the KB, 29 surahs / 1,267 verses / 7,190 units.**
+   Onboarded by the parallel workstream; its DATA commit 56451419 was never pushed to
+   GitHub, so this workspace recovered the exact tree from the published HF orphan
+   snapshot 5d2327e (de-sharded commentary_units 4 shards -> 7,190 rows, xref_edges
+   3 shards -> 75,650 rows byte-identical to the session-31 blob, words layer verified
+   UNCHANGED — all 3 tracked shards + manifest byte-equal to the session-31 blobs) and
+   recommitted it on the canonical line as f7b2062b (recovery provenance in the commit
+   message; scripts recover_s32_from_hf.py + recover_s32_stage2.py persisted). Content:
+   20 verses; Qummi 16 anchored + 4 pericope-bounded merged recoveries = 20/20 (ZERO
+   honest gaps — the FOURTH full-Qummi surah after 83/84/86); Majma 11 anchored + 9
+   merged = 20/20; Mizan 18 anchored + 2 merged 90:14/90:15 = 20/20; Sunni 20×3 with
+   ZERO new upstream 404s. KB 7,070 → 7,190 (Sunni 3,789 / Imami 3,401; +120 units =
+   60 Sunni 20×3 + 60 Imami 20 Majma + 20 Mizan + 20 Qummi).
+   Plugin v0.19.0 → v0.20.0 (s90 asserts, 9/9 — unblocked by this recovery).
 
    **Session 31 (2026-12-11) — Al-Fajr (89) joins the KB, 28 surahs / 1,247 verses / 7,070 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (30; all three print heads agree —

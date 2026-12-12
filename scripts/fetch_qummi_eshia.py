@@ -354,7 +354,36 @@ QUMMI_SPAN_OVERRIDES = {
         # 15 = Tanzil surah-91).
         "head": "90 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u0644\u064e\u062f\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u0629\u064c",
     },
+    91: {
+        # session 33 (2026-12-13): TOC plan = (424, 424) — THREE served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s91_qummi_needles.py — typed folded forms
+        # count=0 in the head search, the documented extract-never-type trap):
+        # (1) the Shams head sits at CHAR 0 of p.424 ('سُورَةُ الشَّمْسِ
+        # مَكِّيَّةٌ آيَاتُهَا خَمْسَ عَشْرَةَ 15' = 15 ayat matching the
+        # Tanzil surah-91 substrate count; session-32 pinned evidence that the
+        # marker-less head opens p.424) — MARKER-LESS (no '91 ' digits), the
+        # session-29 surah-87 head class;
+        # (2) the 91:14-15 tail ('قَالَ أَخَذَهُمْ بَغْتَةً وَ غَفْلَةً
+        # بِاللَّيْلِ وَ لا يَخافُ عُقْباها قَالَ: مِنْ بَعْدِ هَؤُلَاءِ
+        # الَّذِينَ أَهْلَكْنَاهُمْ لَا يَخَافُونَ.') SPILLS onto p.425's
+        # pre-head region — the TOC plan end 424 under-counts the spill;
+        # (3) the Layl head is MARKER'D ('92 سُورَةُ اللَّيْلِ مَكِّيَّةٌ
+        # آيَاتُهَا إِحْدَى وَ عِشْرُونَ 21' = 21 ayat matching the Tanzil
+        # surah-92 substrate count) and sits MID-p.425 at orig char 146 ->
+        # "head" key wired (keep-FROM-needle: char 0 head = whole span) +
+        # "hi": 425 + "cut" at the Layl head needle (keep-TO, the session-23
+        # surah-81 class: tail + next head share p.425); the cut needle is
+        # BYTE-IDENTICAL to the future OVERRIDES[92].head (one line two
+        # roles — asserted by the probe before wiring). Leak-checks clean
+        # (zero 91 refs before the head on p.424 and after the cut on
+        # p.425; both needles count=1 in the pp.424-425 blob).
+        "head": "\u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0634\u0651\u064e\u0645\u0652\u0633\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 425,
+        "cut": "92 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0644\u0651\u064e\u064a\u0652\u0644\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

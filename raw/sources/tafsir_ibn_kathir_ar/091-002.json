@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:2": {
+    "id": 6045
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( والقمر إذا تلاها )</span> قال مجاهد : تبعها . وقال العوفي ،<span class=\"blue\"> عن ابن عباس :</span> <span class=\"arabic qpc-hafs\">( والقمر إذا تلاها )</span> قال : يتلو النهار .<span class=\"blue\"> وقال قتادة :</span> <span class=\"arabic qpc-hafs\">( إذا تلاها )</span> ليلة الهلال ، إذا سقطت الشمس رؤي الهلال .</p><p>وقال ابن زيد : هو يتلوها في النصف الأول من الشهر ، ثم هي تتلوه . وهو يتقدمها في النصف الأخير من الشهر .</p><p>وقال مالك ،<span class=\"blue\"> عن زيد بن أسلم :</span> إذا تلاها ليلة القدر .</p>"
+ }
+}

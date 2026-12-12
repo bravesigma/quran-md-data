@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "91:4": {
+    "id": 6047
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( وَاللَّيْلِ إِذَا يَغْشَاهَا )</span> يقول تعالى ذكره: والليل إذا يغشي الشمس، حتى تغيب فَتُظْلِمُ الآفَاقُ.</p><p lang=\"ar\" class=\"ar \">وكان قتادة يقول في ذلك ما حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( وَاللَّيْلِ إِذَا يَغْشَاهَا )</span> : إذا غَشَّاها الليل.</p>"
+ }
+}
