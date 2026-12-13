@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "94:3": {
+    "id": 6093
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs\">( الذي أنقض ظهرك )</span> الإنقاض : الصوت .<span class=\"blue\"> وقال غير واحد من السلف في قوله :</span> <span class=\"arabic qpc-hafs\">( الذي أنقض ظهرك )</span> أي : أثقلك حمله .</p>"
+ }
+}

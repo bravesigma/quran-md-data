@@ -7982,6 +7982,86 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الضحى",
    "end_cut_at": "( سورة ألم نشرح"
+  },
+  "94": {
+   "verses": [
+    {
+     "ref": "94:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 332,
+     "sha256": "f2a792c56ae748ef6104f048e5fcdebb4116d1a2a7feffa907be3f73b7e2976c"
+    },
+    {
+     "ref": "94:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 971,
+     "sha256": "aa2898bc98facca032a8351be7a7647c4f63346c051366fc795e53e004dbcbcc"
+    },
+    {
+     "ref": "94:3",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 520,
+     "sha256": "7b82f72bfcdc1d4ea0c4628d77353463318e38d995ce15af2f9b6126ce4b3dc6",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 3
+    },
+    {
+     "ref": "94:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 327,
+     "sha256": "14ed2ea3d7d430d42f41c9beedb569cfb973a6c4b5cbe67e10c92b5a7001078a"
+    },
+    {
+     "ref": "94:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1950,
+     "sha256": "d2b073be958db0da000b5dd6072f546dd5de2e3f0e209126d705d2ad6b5d9769"
+    },
+    {
+     "ref": "94:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 6798,
+     "sha256": "fd3630d61eda3f8f095646600fbc40abbb8b2b701ada3811ed9161006a2e4084"
+    },
+    {
+     "ref": "94:7",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 393,
+     "sha256": "24c126c933ffcf35847a82c62f1fbe72e9eb01b1f2d65276cfda47f2eabde969",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 3
+    },
+    {
+     "ref": "94:8",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 363,
+     "sha256": "11eeaa58cec99a82c9baf66379f36269663a06d89c59da2dbaf0285315b4e79d",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 3
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة ألم نشرح",
+   "end_cut_at": "( سورة التين"
   }
  },
  "pages": {
@@ -13368,6 +13448,26 @@
   "20:313": {
    "sha256": "34cda489844b2bd1b10d5d9d0fe31bca40aa6376cba3ab13e9ae10194ac2c77b",
    "bytes": 38610
+  },
+  "20:314": {
+   "sha256": "5dcbafd9f57f5e596c9f075f4b91a774d72d8da89df317ec1ac9159c12039006",
+   "bytes": 39306
+  },
+  "20:315": {
+   "sha256": "fe3e0ed9e6d1bd0e92131ee5701a1124bf5d38d7af559d63667c7682d13a8749",
+   "bytes": 39116
+  },
+  "20:316": {
+   "sha256": "ccf13a650da705c5c234c021d6405140f82942fc331eec826bfdaa436abfe340",
+   "bytes": 39311
+  },
+  "20:317": {
+   "sha256": "c87f9866f1e88b65192e80dc337daa7b9d58b270b248113ac90eae615bb3cdc2",
+   "bytes": 38751
+  },
+  "20:318": {
+   "sha256": "f190ad2cc87d14a0e8051a55e71beb916e9d610799749f4588f65cc14315339a",
+   "bytes": 38652
   }
  }
 }

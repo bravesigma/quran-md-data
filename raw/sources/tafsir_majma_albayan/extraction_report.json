@@ -6685,6 +6685,66 @@
      "sha256": "3c44b8d97757bd032a90c3a35ebc00f33b08077893b9d0900aa6f4fc0c3fde11"
     }
    ]
+  },
+  "94": {
+   "verses": [
+    {
+     "ref": "94:1",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 2216,
+     "sha256": "505636b2d12f587132c7d8522e6cc96c0bf602024438242d08c5249ead711079"
+    },
+    {
+     "ref": "94:2",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 2216,
+     "sha256": "505636b2d12f587132c7d8522e6cc96c0bf602024438242d08c5249ead711079"
+    },
+    {
+     "ref": "94:3",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 2051,
+     "sha256": "79bcf537a73bdf87b0d0378e3b45c59983533b16cb7c28abdba2dbe100f4a712"
+    },
+    {
+     "ref": "94:4",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 2051,
+     "sha256": "79bcf537a73bdf87b0d0378e3b45c59983533b16cb7c28abdba2dbe100f4a712"
+    },
+    {
+     "ref": "94:5",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 3561,
+     "sha256": "17972b54e3425713ff6aa9b393bdcde3c1861b76e728f2f541daf6583beea3b2"
+    },
+    {
+     "ref": "94:6",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 5613,
+     "sha256": "8627e6ad74c81b2a135f466faf494be550f9686525b007f65eb9639911870f93"
+    },
+    {
+     "ref": "94:7",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 5613,
+     "sha256": "8627e6ad74c81b2a135f466faf494be550f9686525b007f65eb9639911870f93"
+    },
+    {
+     "ref": "94:8",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 5613,
+     "sha256": "8627e6ad74c81b2a135f466faf494be550f9686525b007f65eb9639911870f93"
+    }
+   ]
   }
  },
  "pages": {
@@ -8843,6 +8903,26 @@
   "10:768": {
    "sha256": "ff24eeada913355cbb4ef8d44768d49475902dcb21b651aaed249343668a03f5",
    "bytes": 37470
+  },
+  "10:769": {
+   "sha256": "08e720eee18aafd44a895d73110d142400448e8cf70ff85f0564d0e62ab3cdc3",
+   "bytes": 36934
+  },
+  "10:770": {
+   "sha256": "825cf17ca3d2082a22fcf715312b59ce37b5c3ac5c4f8d34dd6a99040c7ff147",
+   "bytes": 38163
+  },
+  "10:771": {
+   "sha256": "69b13c1bbc26e424cd0254335dcadb50f7bbc3cb2fc96e67a5fbbf82c68aa470",
+   "bytes": 38338
+  },
+  "10:772": {
+   "sha256": "e29edd8be913cd4a8e4c4502078b24f93527ec2c44a8b3227eb381ade1c12d05",
+   "bytes": 38155
+  },
+  "10:773": {
+   "sha256": "c0ffd4725a3a86c9c64a806ee50d01c9d2c6d7ef9e74039975b6d8e1e233758d",
+   "bytes": 36501
   }
  }
 }

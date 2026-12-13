@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "94:3": {
+    "id": 6093
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي أثقله وأوهنه .قال : وإنما وصفت ذنوب , الأنبياء بهذا الثقل , مع كونها مغفورة , لشدة اهتمامهم بها , وندمهم منها , وتحسرهم عليها ."
+ }
+}

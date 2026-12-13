@@ -500,7 +500,19 @@ SPANS = {
     # exclusive of the 94-head page, no cut needed; zero 93 refs beyond the
     # span (pp.769+ leak-check clean).
     93: [(10, 762, 768)],
+    # 94 added 2026-12-13 (session 36): probe walk
+    # (scripts/probe_s94_majma_span.py, majma 769 774) — Sharh head
+    # '(94) سورة الشرح مكية و آياتها ثمان' opens p.769 (session-35
+    # evidence: 760-byte pure head page, '(94)' head-marker at char 6, zero
+    # 93 refs; print count 8 = Tanzil surah-94). 94 refs run p.770 (94:3)
+    # through p.772 (94:5); p.773 (752B pericope tail) carries zero surfaced
+    # ref markers but sits inside the span; the Tin head '(95) سورة التين
+    # مكية و آياتها ثمان' opens p.774 (614-byte pure head page, zero 94
+    # refs) — span pp.769-773, exclusive of the 95-head page, no cut needed;
+    # zero 94 refs beyond the span (pp.774+ leak-check clean).
+    94: [(10, 769, 773)],
 }
+
 
 
 
