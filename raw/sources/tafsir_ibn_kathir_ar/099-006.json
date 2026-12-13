@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "99:6": {
+    "id": 6144
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( يومئذ يصدر الناس أشتاتا )</span> أي : يرجعون عن مواقف الحساب <span class=\"arabic qpc-hafs\">( أشتاتا )</span> أي : أنواعا وأصنافا ، ما بين شقي وسعيد ، مأمور به إلى الجنة ، ومأمور به إلى النار .</p><p>قال ابن جريج : يتصدعون أشتاتا فلا يجتمعون آخر ما عليهم .</p><p>وقال السدي : <span class=\"arabic qpc-hafs\">( أشتاتا )</span> فرقا .</p><p>وقوله تعالى : <span class=\"arabic qpc-hafs\">( ليروا أعمالهم )</span> أي : ليعملوا ويجازوا بما عملوه في الدنيا ، من خير وشر .</p>"
+ }
+}

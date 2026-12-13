@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "99:2": {
+    "id": 6140
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وأخرجت الأرض أثقالها )</span> يعني : ألقت ما فيها من الموتى . قاله غير واحد من السلف .<span class=\"blue\"> وهذه كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( يا أيها الناس اتقوا ربكم إن زلزلة الساعة شيء عظيم )</span> <span class=\"reference brown\">[ الحج : 1 ]</span> وكقوله <span class=\"arabic qpc-hafs\">( وإذا الأرض مدت وألقت ما فيها وتخلت )</span> <span class=\"reference brown\">[ الانشقاق : 3 ، 4 ]</span> .</p><p lang=\"ar\" class=\"ar \">وقال مسلم في صحيحه : حدثنا واصل بن عبد الأعلى ، حدثنا محمد بن فضيل ، عن أبيه ، عن أبي حازم ،<span class=\"blue\"> عن أبي هريرة قال :</span> قال رسول الله صلى الله عليه وسلم : <span class=\"red\">\" تقيء الأرض أفلاذ كبدها أمثال الأسطوان من الذهب والفضة ،<span class=\"blue\"> فيجيء القاتل فيقول :</span> في هذا قتلت ،<span class=\"blue\"> ويجيء القاطع فيقول :</span> في هذا قطعت رحمي ،<span class=\"blue\"> ويجيء السارق فيقول :</span> في هذا قطعت يدي ، ثم يدعونه فلا يأخذون منه شيئا \"</span> .</p>"
+ }
+}

@@ -549,7 +549,18 @@ SPANS = {
     # span pp.791-795, exclusive of the 99-head page, no cut needed; zero
     # 98 refs beyond the span (pp.796+ leak-check clean).
     98: [(10, 791, 795)],
+    # 99 added 2026-12-14 (session 41): probe walk
+    # (scripts/probe_s99_majma_span.py, majma 796 801) — Zalzalah head
+    # '(99) سورة الزلزلة مدنية و آياتها ثمان' opens p.796 TOP char 6
+    # (session-40 evidence: '(99)' head-marker at char 6, zero 98 refs;
+    # print count 8 = Tanzil surah-99). 99 refs run pp.796-800 (max
+    # surfaced 7); the Adiyat head '(100) سورة العاديات مكية و آياتها إحدى
+    # عشرة' opens p.801 — span pp.796-800, exclusive of the 100-head page,
+    # no cut needed; zero 99 refs beyond the span (pp.801+ leak-check
+    # clean).
+    99: [(10, 796, 800)],
 }
+
 
 
 

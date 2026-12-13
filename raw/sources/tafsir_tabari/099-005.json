@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "99:5": {
+    "id": 6143
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقيل: عنى بقوله: <span class=\"arabic qpc-hafs green\">( أَوْحَى لَهَا )</span> : أوحى إليها.</p><p>ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني ابن سنان القزّاز,<span class=\"blue\"> قال:</span> ثنا أبو عاصم, عن شبيب, عن عكرِمة, عن ابن عباس <span class=\"arabic qpc-hafs green\">( أَوْحَى لَهَا )</span> قال: أوحى إليها.</p>"
+ }
+}

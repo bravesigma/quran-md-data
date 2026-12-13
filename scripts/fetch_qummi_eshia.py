@@ -559,7 +559,30 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "98 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u064a\u0651\u0650\u0646\u064e\u0629\u0650 \u0645\u064e\u062f\u064e\u0646\u0650\u064a\u0651\u064e\u0629\u064c",
         "hi": 432,
     },
+    99: {
+        # session 41 (2026-12-14): TOC plan = (433, 433) — TWO served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s99_qummi_needles.py — typed folded forms
+        # count=0 in head searches, the documented extract-never-type trap):
+        # (1) the Zalzalah head is UNNUMBERED ('سُورَةُ الزِّلْزَالِ
+        # مَدَنِيَّةٌ' — print count 8 = Tanzil surah-99; no '99' marker
+        # digits, the unnumbered-head class discovered in session 40) and
+        # sits at CHAR 0 of p.433 PAGE-TOP (session-40 pinned evidence
+        # re-verified by the probe) — the span starts NATURALLY at p.433
+        # (TOC plan start 433 agrees) -> NO "head" key;
+        # (2) the MARKER'D Adiyat head '100 سُورَةُ الْعَادِيَاتِ
+        # مَكِّيَّةٌ' (print count 11 = Tanzil surah-100, the [1]-digit
+        # apparatus form) sits MID-p.434 at orig char 255 with the 99:8
+        # tail preceding — the s91 spill-twist class (the TOC plan end 433
+        # under-counts) -> "hi": 434 + "cut" keep-TO at the Adiyat needle
+        # (BYTE-EXACT from the probe, count=1 in the pp.433-434 blob);
+        # (3) leak-checks clean: zero 99 refs on p.432 (98 territory) and
+        # after the cut needle on p.434 (loud check before fetch).
+        "hi": 434,
+        "cut": "100 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0639\u064e\u0627\u062f\u0650\u064a\u064e\u0627\u062a\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 
