@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Ash-Sharh expansion, 2026-12-13)
+# quran.md — honest project announcement (2026-12-05, refreshed through the At-Tin expansion, 2026-12-13)
 
 ## What this project is
 
@@ -113,7 +113,14 @@ bug to be smoothed away.
    COMPOSITE head+hi+cut override class; Majma 2 anchored + 6 merged = 8/8; Mizan
    5 anchored + 3 merged 94:3/7/8 = 8/8; Sunni 8×3 with ZERO new upstream 404s —
    the first surah gapless on every fetched work) re-verified all
-   7,511 units: PASS.
+   7,511 units: PASS. The At-Tin onboarding (+48 units, 2026-12-13 — 8
+   verses, the SECOND consecutive gapless surah: Qummi 7 anchored + ONE cat2
+   merged recovery of 95:2 = 8/8 — the SEVENTH full-Qummi surah; Majma
+   4 anchored + 4 merged = 8/8; Mizan 6 anchored + 2 merged 95:1/95:2 = 8/8;
+   Sunni 8×3 with ZERO new upstream 404s; upstream TOC quirk recorded and
+   handled: the print's surah-95 pericope covers ayahs 1-7 only, 95:8 still
+   anchored via content-grounded extension) re-verified all
+   7,559 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -466,6 +473,50 @@ scale the other 100 the same way."
    verify.py G1–G6 PASS (1,217 raw files); QA battery re-baselined (1,217/1,185/27) ALL
    PASS with a new surah-88 integrity block 2q. Plugin v0.17.0 → v0.18.0 (s88 asserts,
    9/9). DPO/probe deliberately untouched (documented policy).
+
+   **Session 37 (2026-12-13) — At-Tin (95) joins the KB, 34 surahs / 1,330 verses / 7,559 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (8; all three print heads
+   agree: Qummi marker'd '95 سُورَةُ التِّينِ مَكِّيَّةٌ وَ هِيَ ثَمَانُ آيَاتٍ 8'
+   MID-p.429 char 247 — the session-36 pinned evidence re-verified by the probe, the
+   needle BYTE-IDENTICAL to OVERRIDES[94].cut one line two roles; Majma '(95) سورة
+   التين مكية و آياتها ثمان' TOP p.774 — a 614-byte pure head page; Mizan '( سورة
+   التين مكية وهي ثمان آيات )' char 761 of p.318 MID-PAGE), scaffold 8/8 fold-verified
+   zero mismatches, metadata At-Tin/التين, mushaf page 597. Spans probe-walked BEFORE
+   fetch: Qummi (429,430) — the COMPOSITE head+hi+cut class: MARKER'D Tin head
+   MID-p.429 (keep-FROM-needle head key STARTS the span with the 94 tail preceding) +
+   MARKER'D Alaq head '96 سُورَةُ الْعَلَقِ مَكِّيَّةٌ' MID-p.430 char 281 (print
+   count 19 = Tanzil surah-96; the 95 tail spills onto p.430, TOC plan end 429
+   under-counts -> hi=430 + cut); head and cut needles count=1 each in the pp.429-430
+   blob, leak-checks clean (probe_s95_qummi_needles.py); Majma vol 10 pp.774-777 (head
+   TOP p.774, refs pp.775-777 incl. 95:4-95:7, Alaq head opens p.778 — a 490-byte pure
+   head page — no cut, leak-check clean; probe_s95_majma_span.py); Mizan vol 20
+   pp.318-322 (HEAD_CUT[95] = '( سورة التين' same needle as END_CUT[94] one line two
+   roles byte-identity asserted, END_CUT[95] = '( سورة العلق' char 316 of p.322
+   MID-PAGE print count 19 via the s36-fixed wa-compound words_count, NEXT_OPENER
+   (96,1), AYAH_COUNTS[95] = 8; both needles count=1 in the pp.318-322 blob;
+   probe_s95_mizan_head.py); consolidated pre-fetch gate 24/24 PASS
+   (prefetch_gate_s95.py) BEFORE any fetch. Chain: Sunni fill 24 fetches (8×3, ZERO
+   new 404s — the twelve documented 404/empty keys are all pre-95, retried, honest)
+   -> Sunni rebuild 3,954 -> 3,978 BEFORE the eshia fetches -> Qummi 7 anchored + ONE
+   cat2 merged recovery of 95:2 = 8/8 (the SEVENTH full-Qummi surah after
+   83/84/86/90/93/94; the recovery needed TWO grounded refinements, both persisted in
+   recover_qummi_merged_s95.py: (a) head-key spans carry NO page marker for the
+   blob's first page (the head-cut removed it) — the lo page start is synthesized
+   from the plan span; (b) when the next pericope starts INSIDE the span, the window
+   runs to the blob end — the cut IS the true end — instead of truncating at the
+   shared page's marker; UPSTREAM QUIRK recorded: the print's TOC pericope for
+   surah 95 covers ayahs 1-7 ONLY (b=7 vs Tanzil 8), 95:8 was still anchored via
+   content-grounded extension and carries a unit) -> 1,215; Majma 4 anchored + 4
+   merged 95:1/2/3/8 = 8/8 (zero honest gaps) -> 954; Mizan 6 anchored + 2 merged
+   95:1/95:2 = 8/8 (zero honest gaps) -> 928; Ayyashi/Kenz 0 = honest work-scope.
+   The documented fetch-re-segmentation GOTCHA hit and was handled (drift reverted
+   via git checkout raw/, only the surah-95 report/plan entries re-merged, recovery
+   script recover_s95_eshia.py persisted, covering ALL THREE eshia sources).
+   KB 7,511 → 7,559 (Sunni 3,978 / Imami 3,581; +48 units, deltas reconcile
+   exactly). verify.py G1–G6 PASS (1,330 raw files); QA battery re-baselined
+   (1,330/1,298/34) ALL PASS with a new surah-95 integrity block. SFT train
+   1,290 -> 1,298 (+8, surah 95 = TRAIN split), flats 1,298/32/364/32. DPO/probe
+   deliberately untouched (documented policy).
 
    **Session 36 (2026-12-13) — Ash-Sharh (94) joins the KB, 33 surahs / 1,322 verses / 7,511 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (8; all three print heads

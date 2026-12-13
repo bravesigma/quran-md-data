@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "95:5": {
+    "id": 6103
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( ثم رددناه أسفل سافلين )</span> أي : إلى النار . قاله مجاهد وأبو العالية والحسن وابن زيد ، وغيرهم .<span class=\"blue\"> ثم بعد هذا الحسن والنضارة مصيره إلى النار إن لم يطع الله ويتبع الرسل ; ولهذا قال :</span></p>"
+ }
+}

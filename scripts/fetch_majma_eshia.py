@@ -511,7 +511,18 @@ SPANS = {
     # refs) — span pp.769-773, exclusive of the 95-head page, no cut needed;
     # zero 94 refs beyond the span (pp.774+ leak-check clean).
     94: [(10, 769, 773)],
+    # 95 added 2026-12-13 (session 37): probe walk
+    # (scripts/probe_s95_majma_span.py, majma 774 778) — Tin head
+    # '(95) سورة التين مكية و آياتها ثمان' opens p.774 (session-36
+    # evidence: 614-byte pure head page, '(95)' head-marker at char 6, zero
+    # 94 refs; print count 8 = Tanzil surah-95). 95 refs run p.775 (95:4)
+    # through p.777 (95:7); the Alaq head '(96) سورة العلق مكية و آياتها
+    # تسع عشرة' opens p.778 (490-byte pure head page, zero 95 refs) —
+    # span pp.774-777, exclusive of the 96-head page, no cut needed; zero
+    # 95 refs beyond the span (pp.778+ leak-check clean).
+    95: [(10, 774, 777)],
 }
+
 
 
 

@@ -8062,6 +8062,80 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة ألم نشرح",
    "end_cut_at": "( سورة التين"
+  },
+  "95": {
+   "verses": [
+    {
+     "ref": "95:1",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 610,
+     "sha256": "60108a51c7ea17550890e2695360e064faf32282c99a483983d58e6e95e73c6c"
+    },
+    {
+     "ref": "95:2",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 580,
+     "sha256": "f3cc00e82e06758afeab9de0046e815b81e1a1ea91cdec81417e9611b5b2467b",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 2
+    },
+    {
+     "ref": "95:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 1251,
+     "sha256": "57b5baccad89953598fdefbcd0abf776865844bb3a8c7964aea2efbb82312a60"
+    },
+    {
+     "ref": "95:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 318,
+     "sha256": "007390e9af5470403fcd0608a3bb12335d171ad3f0477f0dfcf4a91edbb6dac9"
+    },
+    {
+     "ref": "95:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 825,
+     "sha256": "39c757af34603f5b283ef8a0686af1ab5d4750daa7f0a9cebda5356bece4189c"
+    },
+    {
+     "ref": "95:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 648,
+     "sha256": "0d8770ccb7d1f0bfe602451a2cf362ec04d985e90e894673741b6676af34744a"
+    },
+    {
+     "ref": "95:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 78,
+     "sha256": "52c363a1bf054cc86df2354198a593f21ab66a887410036e0215f1cbee2da9e4"
+    },
+    {
+     "ref": "95:8",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 2177,
+     "sha256": "ce2870a3b8c5c9ef056028bce5c47d8ab5e96ccfe425817f20d0f444449334ca"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة التين",
+   "end_cut_at": "( سورة العلق"
   }
  },
  "pages": {
@@ -13468,6 +13542,22 @@
   "20:318": {
    "sha256": "f190ad2cc87d14a0e8051a55e71beb916e9d610799749f4588f65cc14315339a",
    "bytes": 38652
+  },
+  "20:319": {
+   "sha256": "91afd74359abf8e476eb8587727f8009c86732fb3e36e5ba64d686439ea930df",
+   "bytes": 39477
+  },
+  "20:320": {
+   "sha256": "00853e0a2e5b4ad939b5c7307662b8d8aabbf779810ef7db254863ef7e952212",
+   "bytes": 39382
+  },
+  "20:321": {
+   "sha256": "3093f3e630b8dbe2c8a9e1591a3e46ad96a0aadbc4fc345311a482da6aeafedc",
+   "bytes": 39102
+  },
+  "20:322": {
+   "sha256": "2d38b1ba3078f8291067da76cc9de8b879c8a9f8ddf6f58c4459050d2c32203e",
+   "bytes": 38702
   }
  }
 }

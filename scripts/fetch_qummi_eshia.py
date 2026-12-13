@@ -455,7 +455,34 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 429,
         "cut": "95 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u062a\u0651\u0650\u064a\u0646\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    95: {
+        # session 37 (2026-12-13): TOC plan = (429, 429) — TWO served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s95_qummi_needles.py — typed folded forms
+        # count=0 in head searches, the documented extract-never-type trap):
+        # (1) the Tin head is MARKER'D ('95 سُورَةُ التِّينِ مَكِّيَّةٌ وَ
+        # هِيَ ثَمَانُ آيَاتٍ 8' = 8 ayat matching the Tanzil surah-95
+        # substrate count) and sits MID-p.429 at orig char 247 (session-36
+        # pinned evidence re-verified by the probe) — the needle is
+        # BYTE-IDENTICAL to OVERRIDES[94].cut (one line two roles: 94's end /
+        # 95's start, asserted before wiring) -> "head" key (keep-FROM-needle,
+        # the session-32 surah-90 class) STARTS the span there with the 94
+        # tail preceding;
+        # (2) the Alaq head is MARKER'D ('96 سُورَةُ الْعَلَقِ مَكِّيَّةٌ
+        # آيَاتُهَا تِسْعَ عَشْرَةَ 19' = 19 ayat matching the Tanzil
+        # surah-96 substrate count) and sits MID-p.430 at orig char 281 — the
+        # 95 tail SPILLS onto p.430 (TOC plan end 429 under-counts) ->
+        # "hi": 430 + "cut" at the Alaq head needle (keep-TO, the session-20
+        # surah-78 class: tail + next head share p.430);
+        # (3) leak-checks clean: zero 95 refs before the head on p.429 and
+        # after the cut on p.430; head and cut needles count=1 each in the
+        # pp.429-430 blob (loud check before fetch).
+        "head": "95 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u062a\u0651\u0650\u064a\u0646\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 430,
+        "cut": "96 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0639\u064e\u0644\u064e\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 
