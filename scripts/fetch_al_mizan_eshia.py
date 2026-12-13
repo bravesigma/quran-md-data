@@ -443,6 +443,22 @@ SPANS = {
     # keep); NEXT_OPENER (97,1) belt-and-suspenders. BOTH needles count=1 in
     # the pp.322-330 blob (probe output, 2026-12-13).
     96: [(20, 322, 330)],
+    # Surah 97 (al-qadr, 5 ayat): head "( سورة القدر مكية وهي خمس آيات )"
+    # verified at CHAR 0 of vol 20 p.330 PAGE-TOP (session-38 evidence,
+    # probe_s96_mizan_head.py located it via END_CUT[96]; print count 5 =
+    # Tanzil substrate) — span STARTS at p.330 and needs NO HEAD_CUT: the
+    # head is already at the page top (the fetcher's `if S in HEAD_CUT`
+    # guard is optional; session-39 is the first page-top-head span since
+    # the Mizan walk entered these ajz). The head needle is byte-identical
+    # to END_CUT[96] — one line two roles (96's end / 97's start), asserted
+    # by probe_s97_mizan_head before wiring. 97 refs run pp.331 (97:3/4)
+    # through p.335 (97:4); the Bayyinah head "( سورة البينة مدنية وهي ثمان
+    # آيات )" sits at char 961 of p.335 MID-PAGE (probe_s97_mizan_head.py,
+    # 2026-12-13, print count 8 = Tanzil surah-98) — span pp.330-335 with
+    # END_CUT at the Bayyinah head (mid-page tail of the 97 pericope before
+    # it is kept); NEXT_OPENER (98,1) belt-and-suspenders. BOTH needles
+    # count=1 in the pp.330-335 blob (probe output, 2026-12-13).
+    97: [(20, 330, 335)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -578,11 +594,12 @@ NEXT_OPENER = {
     94: (95, 1),
     95: (96, 1),
     96: (97, 1),
+    97: (98, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -860,7 +877,19 @@ END_CUT = {
     # pre-fetch gate); zero 96 refs after the cut on p.330 (leak-check
     # clean).
     96: "( سورة القدر",
+    # session 39 (2026-12-13): extracted from the served p.335 text (char
+    # 961, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_s97_mizan_head.py) — the full head is
+    # "( سورة البينة مدنية وهي ثمان آيات )" (print count 8 = Tanzil substrate
+    # count for surah 98); the p.335 occurrence is the ONLY one in the
+    # pp.330-335 blob. Count=1 verified before fetch (loud check in the
+    # pre-fetch gate); zero 97 refs after the cut on p.335 (leak-check
+    # clean). NOTE: no HEAD_CUT[97] entry — the Qadr head sits at CHAR 0 of
+    # p.330 PAGE-TOP (session-38 pinned, re-verified), so the span opens
+    # directly at the head.
+    97: "( سورة البينة",
 }
+
 
 
 

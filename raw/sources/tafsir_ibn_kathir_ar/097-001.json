@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "97:1": {
+    "id": 6126
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>تفسير سورة القدر وهي مكية .</p><p lang=\"ar\" class=\"ar \">ر الله تعالى أنه أنزل القرآن ليلة القدر ،<span class=\"blue\"> وهي الليلة المباركة التي قال الله عز وجل :</span> <span class=\"arabic qpc-hafs\">( إنا أنزلناه في ليلة مباركة )</span> <span class=\"reference brown\">[ الدخان : 3 ]</span> وهي ليلة القدر ، وهي من شهر رمضان ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( شهر رمضان الذي أنزل فيه القرآن )</span> <span class=\"reference brown\">[ البقرة : 185 ]</span> .</p><p lang=\"ar\" class=\"ar \">قال ابن عباس وغيره : أنزل الله القرآن جملة واحدة من اللوح المحفوظ إلى بيت العزة من السماء الدنيا ، ثم نزل مفصلا بحسب الوقائع في ثلاث وعشرين سنة على رسول الله صلى الله عليه وسلم .</p>"
+ }
+}

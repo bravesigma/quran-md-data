@@ -6942,6 +6942,45 @@
      "sha256": "818bec71cc4b49072f5e8839da71c2e52c5b80aa30a5472443900a000bfe8f4a"
     }
    ]
+  },
+  "97": {
+   "verses": [
+    {
+     "ref": "97:1",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 7421,
+     "sha256": "5e3191a80942747b85367d40100fb73f9818acf6b510d14541e2570b2bd50d93"
+    },
+    {
+     "ref": "97:2",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "97:3",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 753,
+     "sha256": "a6c679a34bc4d7b8f0d0eff07617409a7685d4b055e909e659335bde8af811ba"
+    },
+    {
+     "ref": "97:4",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 9310,
+     "sha256": "09f540e1f61649ce5e29419bf93b02c8981b926df1daed09f4f8abc9b95790d0"
+    },
+    {
+     "ref": "97:5",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 716,
+     "sha256": "98ada69d4f4b9731c558295e2646ecc8aabd85fcdb7d33b88e57c2026024d1cb"
+    }
+   ]
   }
  },
  "pages": {
@@ -9160,6 +9199,34 @@
   "10:783": {
    "sha256": "61a01b90cb5431623576318928cfa2d7b70623ea78c4b7108fea9ee5cee81db9",
    "bytes": 37981
+  },
+  "10:784": {
+   "sha256": "d66299c7d2aad6b49722beea1a11c0688316b7f2c43504c2818f62cf17cd05f3",
+   "bytes": 37451
+  },
+  "10:785": {
+   "sha256": "344f1810290f3b2580ecfa45aec9ef6283138d3cc57c1a4ae420ae3562d4b4d1",
+   "bytes": 37996
+  },
+  "10:786": {
+   "sha256": "6a16f1e4f43634f05eea45cb5e9dae90f3e8776df2d44a50cca78596dfa5fd5a",
+   "bytes": 38346
+  },
+  "10:787": {
+   "sha256": "12e967a8d6a2c174532cee088a09393a382c8084f7885a066d065ad78bd5a96d",
+   "bytes": 38517
+  },
+  "10:788": {
+   "sha256": "c4322273b8160930222551de9893712ce5cb1fa9370cb49056e2ab594baef904",
+   "bytes": 37387
+  },
+  "10:789": {
+   "sha256": "3700120b7456cb917511cb8d6b3dda0371fb788a6cf7d8a790796df8b37c1485",
+   "bytes": 38174
+  },
+  "10:790": {
+   "sha256": "226e08d5cd22df5d3a3e71dea439ebdb97135c21fe56ab11665d06d495faca1b",
+   "bytes": 37663
   }
  }
 }

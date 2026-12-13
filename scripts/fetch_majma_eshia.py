@@ -531,7 +531,17 @@ SPANS = {
     # exclusive of the 97-head page, no cut needed; zero 96 refs beyond the
     # span (pp.784+ leak-check clean).
     96: [(10, 778, 783)],
+    # 97 added 2026-12-13 (session 39): probe walk
+    # (scripts/probe_s97_majma_span.py, majma 784 791) — Qadr head
+    # '(97) سورة القدر مكية و آياتها خمس' opens p.784 (session-37
+    # evidence: 900-byte pure head page, '(97)' head-marker at char 6, zero
+    # 96 refs; print count 5 = Tanzil surah-97). 97 refs run pp.785-790
+    # (max surfaced 5); the Bayyinah head '(98) سورة البينة مدنية و آياتها
+    # ثمان' opens p.791 — span pp.784-790, exclusive of the 98-head page,
+    # no cut needed; zero 97 refs beyond the span (pp.791+ leak-check clean).
+    97: [(10, 784, 790)],
 }
+
 
 
 

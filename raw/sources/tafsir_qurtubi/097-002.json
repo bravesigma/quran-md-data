@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "97:2": {
+    "id": 6127
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : وما أدراك ما ليلة القدرقال الفراء : كل ما في القرآن من قوله تعالى : وما أدراك فقد أدراه . وما كان من قوله : وما يدريك فلم يدره . وقاله سفيان ، وقد تقدم ."
+ }
+}

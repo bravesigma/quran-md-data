@@ -8313,6 +8313,52 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة العلق",
    "end_cut_at": "( سورة القدر"
+  },
+  "97": {
+   "verses": [
+    {
+     "ref": "97:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 2094,
+     "sha256": "886a9ae8af558894270328fe437e0641d4ef2d0ac7a139682ed5088664b382c7"
+    },
+    {
+     "ref": "97:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 221,
+     "sha256": "31cb73722346cb551da64a3bd355786ad2edcf7cbced1a3d6046146a544cdcde"
+    },
+    {
+     "ref": "97:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 509,
+     "sha256": "391963542ef0e36117d2f6a044d7f9db8e70a24f4c30e57d3062e0f4e4f53b82"
+    },
+    {
+     "ref": "97:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 851,
+     "sha256": "091a91e91762bff43952ae0a15527c918cb2651946a0e3768f054bd4e77229cb"
+    },
+    {
+     "ref": "97:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 4518,
+     "sha256": "aab6fbfe07eb5f1ce2980fb1cccfc90209a7884573784c25e13eef29539cff6e"
+    }
+   ],
+   "next_surah_cut": null,
+   "end_cut_at": "( سورة البينة"
   }
  },
  "pages": {
@@ -13767,6 +13813,26 @@
   "20:330": {
    "sha256": "1c2d686bb96eab62bf98fc31e279f115eabcf7f9f0104769c1973ae463023e9f",
    "bytes": 39026
+  },
+  "20:331": {
+   "sha256": "830dcfea8b43daffd21d6a128cc5fe00e658849b224801a3b09fa1348f3c5002",
+   "bytes": 39047
+  },
+  "20:332": {
+   "sha256": "b326f6b95c7532264b645f4f60a4417a09e66dc703d726dc401b5a807c915bc1",
+   "bytes": 39398
+  },
+  "20:333": {
+   "sha256": "6a935778a23cd619fae59887425cca21718743a87b2c7ca8cd61fbc3ed7c1faa",
+   "bytes": 38967
+  },
+  "20:334": {
+   "sha256": "e3f58e14287666cdd1109fc54a9ec20910738b9f19e63fc39d0d53436f25326e",
+   "bytes": 39128
+  },
+  "20:335": {
+   "sha256": "80400726b267b1f33181f4b69840b2dc701a29b652a7016ad00b271d66775b11",
+   "bytes": 38747
   }
  }
 }

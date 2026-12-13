@@ -508,7 +508,35 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 431,
         "cut": "97 \u0633\u064f\u0648\u0652\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0642\u064e\u062f\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    97: {
+        # session 39 (2026-12-13): TOC plan = (431, 431) — TWO served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s97_qummi_needles.py — typed folded forms
+        # count=0 in head searches, the documented extract-never-type trap):
+        # (1) the Qadr head is MARKER'D but with the print's sukun-on-waw
+        # spelling ('97 سُوْرَةُ الْقَدْرِ مَكِّيَّةٌ' — the documented
+        # diacritic-composition trap, session-34 Dhuha class sibling; print
+        # count 5 = Tanzil surah-97) and sits MID-p.431 at orig char 650
+        # (session-38 pinned evidence re-verified by the probe) — the needle
+        # is BYTE-IDENTICAL to OVERRIDES[96].cut (one line two roles: 96's
+        # end / 97's start, asserted before wiring) -> "head" key
+        # (keep-FROM-needle, the session-32 surah-90 class) STARTS the span
+        # there with the 96 tail preceding;
+        # (2) the Bayyinah head is MARKER'D ('98 سُورَةُ الْبَيِّنَةِ
+        # مَدَنِيَّةٌ' — print count 8 = Tanzil surah-98) and sits MID-p.432
+        # at orig char 143 — the 97 tail SPILLS onto p.432 (TOC plan end 431
+        # under-counts) -> "hi": 432 + "cut" at the Bayyinah head needle
+        # (keep-TO, the session-20 surah-78 class: tail + next head share
+        # p.432);
+        # (3) leak-checks clean: zero 97 refs before the head on p.431 and
+        # after the cut on p.432; head and cut needles count=1 each in the
+        # pp.431-432 blob (loud check before fetch).
+        "head": "97 \u0633\u064f\u0648\u0652\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0642\u064e\u062f\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 432,
+        "cut": "98 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u064a\u0651\u0650\u0646\u064e\u0629\u0650 \u0645\u064e\u062f\u064e\u0646\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 
