@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "100:9": {
+    "id": 6155
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( أَفَلا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ )</span></p><p lang=\"ar\" class=\"ar \">يقول: أفلا يعلم هذا الإنسان الذي هذه صفته, إذا أثير ما في القبور, وأخرج ما فيها من الموتى وبحث.</p><p>وذكر أنها في مصحف عبد الله: <span class=\"red\">\" إذا بحث ما في القبور \"</span>, وكذلك تأول ذلك أهل التأويل.</p><p>*ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني علي,<span class=\"blue\"> قال:</span> ثنا أبو صالح,<span class=\"blue\"> قال:</span> ثني معاوية, عن علي, عن ابن عباس,<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( بُعْثِرَ مَا فِي الْقُبُورِ )</span> بحث. وللعرب في <span class=\"arabic qpc-hafs green\">( بُعْثِرَ )</span> لغتان: تقول: بعثر, وبحثر, ومعناهما واحد.</p>"
+ }
+}

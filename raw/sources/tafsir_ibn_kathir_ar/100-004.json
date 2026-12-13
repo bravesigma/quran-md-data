@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "100:4": {
+    "id": 6150
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>يعني غبارا فى مكان معترك الخيول.</p><p lang=\"ar\" class=\"ar \">وقالوا كلهم في قوله : <span class=\"arabic qpc-hafs\">( فأثرن به نقعا )</span> هو : المكان الذي إذا حلت فيه أثارت به الغبار ، إما في حج أو غزو .</p>"
+ }
+}

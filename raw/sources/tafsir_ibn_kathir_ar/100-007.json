@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "100:7": {
+    "id": 6153
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وإنه على ذلك لشهيد )</span> قال قتادة وسفيان الثوري : وإن الله على ذلك لشهيد . ويحتمل أن يعود الضمير على الإنسان ، قاله محمد بن كعب القرظي ،<span class=\"blue\"> فيكون تقديره :</span> وإن الإنسان على كونه كنودا لشهيد ،<span class=\"blue\"> أي :</span> بلسان حاله ،<span class=\"blue\"> أي :</span> ظاهر ذلك عليه في أقواله وأفعاله ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( ما كان للمشركين أن يعمروا مساجد الله شاهدين على أنفسهم بالكفر )</span> <span class=\"reference brown\">[ التوبة : 17 ]</span></p>"
+ }
+}

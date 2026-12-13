@@ -494,6 +494,24 @@ SPANS = {
     # it is kept); NEXT_OPENER (100,1) belt-and-suspenders. BOTH needles
     # count=1 in the pp.341-344 blob (probe output, 2026-12-14).
     99: [(20, 341, 344)],
+    # Surah 100 (al-adiyat, 11 ayat): head "( سورة العاديات مدنية وهي إحدى
+    # عشرة آية )" verified at char 1563 of vol 20 p.344 MID-PAGE (session-41
+    # evidence, probe_s99_mizan_head.py located it via END_CUT[99]; print
+    # count 11 = Tanzil substrate; NOTE the print titles Al-Adiyat مدنية —
+    # an upstream print anomaly, informational only: standard view Makkan,
+    # count 11 agrees — extracted, never typed; probe_s100_mizan_head.py
+    # re-verified 2026-12-14) — the needle is byte-identical to END_CUT[99]:
+    # one line two roles (99's end / 100's start), asserted before wiring.
+    # Because the head sits MID-PAGE with the 99:8 tail preceding it on
+    # p.344, HEAD_CUT[100] IS wired (keep-FROM). 100 refs run p.345
+    # (100:1-3) through p.348 (100:9 surfaced); the Qari'ah head
+    # "( سورة القارعة مكية وهي إحدى عشرة آية )" sits at char 412 of p.348
+    # MID-PAGE (probe_s100_mizan_head.py, 2026-12-14, print count 11 =
+    # Tanzil surah-101 — extracted, never typed) — span pp.344-348 with
+    # END_CUT at the Qari'ah head (mid-page tail of the 100 pericope before
+    # it is kept); NEXT_OPENER (101,1) belt-and-suspenders. BOTH needles
+    # count=1 in the pp.344-348 blob (probe output, 2026-12-14).
+    100: [(20, 344, 348)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -632,11 +650,12 @@ NEXT_OPENER = {
     97: (98, 1),
     98: (99, 1),
     99: (100, 1),
+    100: (101, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -791,7 +810,20 @@ HEAD_CUT = {
     # before fetch (loud check in the pre-fetch gate); zero 99 refs before
     # the head on p.341 (leak-check clean).
     99: "( سورة الزلزال",
+    # session 42 (2026-12-14): extracted from the served p.344 text (char
+    # 1563, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_s100_mizan_head.py) — the full head is
+    # "( سورة العاديات مدنية وهي إحدى عشرة آية )" (print count 11 = Tanzil
+    # substrate count for surah 100; NOTE the print titles Al-Adiyat مدنية —
+    # an upstream print anomaly, informational only: standard view Makkan,
+    # count 11 agrees — extracted, never typed); the p.344 occurrence is the
+    # ONLY one in the pp.344-348 blob. Byte-identical to END_CUT[99] — one
+    # line two roles (99's end / 100's start), asserted before wiring.
+    # Count=1 verified before fetch (loud check in the pre-fetch gate); zero
+    # 100 refs before the head on p.344 (leak-check clean).
+    100: "( سورة العاديات",
 }
+
 
 
 END_CUT = {
@@ -969,7 +1001,17 @@ END_CUT = {
     # check in the pre-fetch gate); zero 99 refs after the cut on p.344
     # (leak-check clean).
     99: "( سورة العاديات",
+    # session 42 (2026-12-14): extracted from the served p.348 text (char
+    # 412, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_s100_mizan_head.py) — the full head is
+    # "( سورة القارعة مكية وهي إحدى عشرة آية )" (print count 11 = Tanzil
+    # substrate count for surah 101 — extracted, never typed); the p.348
+    # occurrence is the ONLY one in the pp.344-348 blob. Count=1 verified
+    # before fetch (loud check in the pre-fetch gate); zero 100 refs after
+    # the cut on p.348 (leak-check clean).
+    100: "( سورة القارعة",
 }
+
 
 
 

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "100:3": {
+    "id": 6149
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يعني الإغارة وقت الصباح كما كان رسول الله صلى الله عليه وسلم يغير صباحا ويستمع الأذان فإن سمع أذانا وإلا أغار.</p><p lang=\"ar\" class=\"ar \">وقوله <span class=\"arabic qpc-hafs\">( فالمغيرات صبحا )</span> قال ابن عباس ومجاهد وقتادة : يعني إغارة الخيل صبحا في سبيل الله .</p><p>وقال من فسرها بالإبل : هو الدفع صبحا من المزدلفة إلى منى .</p>"
+ }
+}

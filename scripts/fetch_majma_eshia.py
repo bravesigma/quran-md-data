@@ -559,7 +559,17 @@ SPANS = {
     # no cut needed; zero 99 refs beyond the span (pp.801+ leak-check
     # clean).
     99: [(10, 796, 800)],
+    # 100 added 2026-12-14 (session 42): probe walk
+    # (scripts/probe_s100_majma_span.py, majma 801 806) — Adiyat head
+    # '(100) سورة العاديات مكية و آياتها إحدى عشرة' opens p.801 (session-41
+    # evidence: '(100)' head-marker at char 6, zero 99 refs; print count 11
+    # = Tanzil surah-100). 100 refs run pp.801-805 (max surfaced 11); the
+    # Qari'ah head '(101) سورة القارعة مكية و آياتها إحدى عشر' opens p.806 —
+    # span pp.801-805, exclusive of the 101-head page, no cut needed; zero
+    # 100 refs beyond the span (pp.806+ leak-check clean).
+    100: [(10, 801, 805)],
 }
+
 
 
 

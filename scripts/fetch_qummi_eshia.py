@@ -581,7 +581,33 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 434,
         "cut": "100 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0639\u064e\u0627\u062f\u0650\u064a\u064e\u0627\u062a\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    100: {
+        # session 42 (2026-12-14): TOC plan = (434, 439) — TWO served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s100_qummi_needles.py — typed folded forms
+        # count=0 in head searches, the documented extract-never-type trap):
+        # (1) the Adiyat head is MARKER'D ('100 سُورَةُ الْعَادِيَاتِ
+        # مَكِّيَّةٌ' — print count 11 = Tanzil surah-100, the [1]-digit
+        # apparatus form) and sits MID-p.434 at orig char 255 (session-41
+        # pinned evidence re-verified by the probe) — the needle is
+        # BYTE-IDENTICAL to OVERRIDES[99].cut (one line two roles: 99's end
+        # / 100's start, asserted before wiring) -> "head" key
+        # (keep-FROM-needle, the session-32 surah-90 class) STARTS the span
+        # there with the 99:8 tail preceding;
+        # (2) the Qari'ah head is UNNUMBERED ('سُورَةُ الْقَارِعَةِ
+        # مَكِّيَّةٌ' — print count 11 = Tanzil surah-101; no '101' marker
+        # digits, the SECOND unnumbered-head occurrence after the
+        # session-40 Zalzalah head) and sits at CHAR 0 of p.440 PAGE-TOP —
+        # the 100 span ends cleanly at p.439 -> "hi": 439, NO "cut" (TOC
+        # plan end 439 agrees);
+        # (3) leak-checks clean: zero 100 refs before the head on p.434 and
+        # beyond p.440 top; head needle count=1 in the pp.434-439 blob
+        # (loud check before fetch).
+        "head": "100 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0639\u064e\u0627\u062f\u0650\u064a\u064e\u0627\u062a\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 439,
+    },
 }
+
 
 
 

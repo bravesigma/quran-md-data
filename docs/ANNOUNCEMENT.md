@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Az-Zalzalah expansion, 2026-12-14)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Al-'Adiyat expansion, 2026-12-14)
 
 ## What this project is
 
@@ -149,7 +149,16 @@ bug to be smoothed away.
    starts naturally — and the MARKER'D Adiyat head sits MID-p.434 after the
    99:8 tail, the s91 spill-twist class); Sunni 8×3 with ZERO new 404s)
    re-verified all
-   7,798 units: PASS.
+   7,798 units: PASS. The Al-'Adiyat onboarding (+33 units, 2026-12-14 — 11
+   verses, the Chargers: Qummi 11/11 ALL anchored on FIRST fetch — the
+   TWELFTH full-Qummi surah after 83/84/86/90/93/94/95/96/97/98/99, zero
+   honest gaps, ZERO merged recoveries needed, the unnumbered-head class
+   recurring (the Qari'ah head carries no '101' marker digits);
+   UPSTREAM QUIRK: the print's TOC pericope covers ayahs 1-10 only — 100:11
+   anchored via content-grounded matching; Majma 8 anchored + 3 merged =
+   11/11; Mizan 9 anchored + 2 merged = 11/11; Sunni 11×3 with ZERO new
+   404s) re-verified all
+   7,864 units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -502,6 +511,54 @@ scale the other 100 the same way."
    verify.py G1–G6 PASS (1,217 raw files); QA battery re-baselined (1,217/1,185/27) ALL
    PASS with a new surah-88 integrity block 2q. Plugin v0.17.0 → v0.18.0 (s88 asserts,
    9/9). DPO/probe deliberately untouched (documented policy).
+
+   **Session 42 (2026-12-14) — Al-'Adiyat (100) joins the KB, 39 surahs / 1,381 verses / 7,864 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (11; all three print
+   heads agree: Qummi MARKER'D '100 سُورَةُ الْعَادِيَاتِ مَكِّيَّةٌ [1] 11'
+   MID-p.434 char 255 — the session-41 pinned evidence re-verified by the probe,
+   the needle BYTE-IDENTICAL to OVERRIDES[99].cut one line two roles, the
+   [1]-digit apparatus form; Majma '(100) سورة العاديات مكية و آياتها إحدى
+   عشرة' TOP p.801 char 6; Mizan '( سورة العاديات مدنية وهي إحدى عشرة آية )'
+   char 1563 of p.344 MID-PAGE — the print titles Al-Adiyat مدنية, an upstream
+   print anomaly, informational only: standard view Makkan, count 11 agrees),
+   scaffold 11/11 fold-verified zero mismatches, metadata Al-'Adiyat/العاديات
+   Meccan, mushaf pages 599-600. Spans probe-walked BEFORE fetch: Qummi
+   (434,439) — the head+hi override class (NO cut): MARKER'D Adiyat head
+   (keep-FROM-needle head key STARTS the span with the 99:8 tail preceding) +
+   the UNNUMBERED Qari'ah head 'سُورَةُ الْقَارِعَةِ مَكِّيَّةٌ' (print count
+   11 = Tanzil surah-101; NO '101' marker digits — the SECOND unnumbered-head
+   occurrence after the session-40 Zalzalah head) at CHAR 0 of p.440 PAGE-TOP
+   -> hi=439, NO cut (TOC plan end 439 agrees); head needle count=1 in the
+   pp.434-439 blob, leak-checks clean (probe_s100_qummi_needles.py); Majma
+   vol 10 pp.801-805 (head TOP p.801, refs pp.801-805 max surfaced 11,
+   Qari'ah head opens p.806 — no cut, leak-check clean;
+   probe_s100_majma_span.py); Mizan vol 20 pp.344-348 (HEAD_CUT[100] =
+   '( سورة العاديات' — the Adiyat head sits MID-p.344 char 1563 with the 99:8
+   tail preceding, byte-identical to END_CUT[99] one line two roles;
+   END_CUT[100] = '( سورة القارعة' char 412 of p.348 MID-PAGE print count 11
+   = Tanzil surah-101 (extracted, never typed), NEXT_OPENER (101,1),
+   AYAH_COUNTS[100] = 11; both needles count=1 in the pp.344-348 blob;
+   probe_s100_mizan_head.py); consolidated pre-fetch gate 27/27 PASS
+   (prefetch_gate_s100.py) BEFORE any fetch. Chain: Sunni fill 33 fetches
+   (11×3 — ZERO new upstream 404s) -> Sunni rebuild 4,097 -> 4,130 BEFORE the
+   eshia fetches -> Qummi 11/11 ALL anchored on FIRST fetch (the TWELFTH
+   full-Qummi surah after 83/84/86/90/93/94/95/96/97/98/99; UPSTREAM QUIRK:
+   the print's TOC pericope covers ayahs 1-10 ONLY (b=10 vs Tanzil 11, the
+   session-37/95 class) — 100:11 still anchored via content-grounded matching
+   inside the span, the plan entry faithfully records missing=[11]) -> 1,266;
+   Majma 8 anchored + 3 merged 100:1/100:7/100:10 'short/unmatchable ayah'
+   detection limit = 11/11 (zero honest gaps) -> 1,005; Mizan 9 anchored + 2
+   merged 100:10/100:11 = 11/11 (zero honest gaps) -> 979; Ayyashi/Kenz 0 =
+   honest work-scope. The documented fetch-re-segmentation GOTCHA hit and was
+   handled (drift reverted via git checkout raw/, the surah-100 report/plan
+   entries re-merged from the captured s100_recovery_entry_*.json artifacts
+   recover_s100_eshia.py; the expected 8-file modified set matched exactly).
+   KB 7,798 -> 7,864 (Sunni 4,130 / Imami 3,734; +66 units, deltas reconcile
+   exactly). verify.py G1–G6 PASS (1,381 raw files); QA battery re-baselined
+   (1,381/1,349/39) ALL PASS with a new surah-100 integrity block. SFT train
+   1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
+   registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
+   (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
 
    **Session 41 (2026-12-14) — Az-Zalzalah (99) joins the KB, 38 surahs / 1,370 verses / 7,798 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (8; all three print heads

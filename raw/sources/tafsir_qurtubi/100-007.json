@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "100:7": {
+    "id": 6153
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : وإنه على ذلك لشهيد[ ص: 144 ] أي وإن الله - عز وجل - ثناؤه على ذلك من ابن آدم لشهيد . كذا روى منصور عن مجاهد ; وهو قول أكثر المفسرين ، وهو قول ابن عباس . وقال الحسن وقتادة ومحمد بن كعب : وإنه أي وإن الإنسان لشاهد على نفسه بما يصنع ; وروي عن مجاهد أيضا ."
+ }
+}

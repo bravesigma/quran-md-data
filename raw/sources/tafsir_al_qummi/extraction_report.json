@@ -12481,6 +12481,109 @@
      "sha256": "a0c776c786d9a8065676be22586328c6110a976d5afbfba7e9f5bd5707137d14"
     }
    ]
+  },
+  "100": {
+   "verses": [
+    {
+     "ref": "100:1",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 22,
+     "sha256": "eda5b4b95b91f6f10e8564b29c1ad6b72a1ab0579acc067542e77b3c334ee3aa"
+    },
+    {
+     "ref": "100:2",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 23,
+     "sha256": "18c938fc83d6a7a84febfdf3c9057ea5bc37fcb7068611c0105c6e2f7e6bb3e7"
+    },
+    {
+     "ref": "100:3",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 11799,
+     "sha256": "d2254f4ec6139c833090267aa8f719b8bafd20d1ce0d60622782b0a1bc585a8e"
+    },
+    {
+     "ref": "100:4",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 75,
+     "sha256": "087dfe28ad165c47fd9e1aa87cbb308767cd26c13b523456919ae448c5f541c0"
+    },
+    {
+     "ref": "100:5",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 43,
+     "sha256": "762ebba9054481194ff05db9b1c42ec73be8dc9af95393443e0e04de49e22cf4"
+    },
+    {
+     "ref": "100:6",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 57,
+     "sha256": "386f2ade1b3009bfd241d08b55f74e082a71a31ff3cd82614a1c06093c3b4108"
+    },
+    {
+     "ref": "100:7",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 167,
+     "sha256": "efcb655c02da39aa3054e9c6ce3202a375490f91ba09a038d2967be3b28861e4"
+    },
+    {
+     "ref": "100:8",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 134,
+     "sha256": "7be87e6376758a558be976403308b05c9fc61432946a50110e283ce1c4f0d17e"
+    },
+    {
+     "ref": "100:9",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 48,
+     "sha256": "5956c7d77675016cfbd21b768180978d3fe3f9b63be985c415f9e71d9fb7619d"
+    },
+    {
+     "ref": "100:10",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 28,
+     "sha256": "8600573cf9a4018e9265b836036ed507037be2e065da69b276bc07d09bed1b9f"
+    },
+    {
+     "ref": "100:11",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 319,
+     "sha256": "6842e8f9acd50a3af06bfee7ec7c8a89d025c3a2a1ee04be18aac0febb2e17dc"
+    }
+   ]
   }
  },
  "pages": {
@@ -13251,6 +13354,26 @@
   "2:434": {
    "sha256": "4af5cbf4dbeb6a1132b66764a4a88920bafe7791c820480b1d68bc9d527176b1",
    "bytes": 37281
+  },
+  "2:435": {
+   "sha256": "336db191b25e5ca8b2f81e1ca93983a164b6d7a49e4983dcdab317205c5f8a78",
+   "bytes": 37209
+  },
+  "2:436": {
+   "sha256": "5b1b903642c472cf511d62c18f3b56f92039c25b765fce194953d164767c029d",
+   "bytes": 37292
+  },
+  "2:437": {
+   "sha256": "02f49519a695900b59048adc83f9992a85faa91c7d14f73eeacb56b6f7e9e2c8",
+   "bytes": 37269
+  },
+  "2:438": {
+   "sha256": "1da21afd6a7c4308ddef735e0e49042d1662b0f6114d9e96ec382b1124dd3c29",
+   "bytes": 37171
+  },
+  "2:439": {
+   "sha256": "eb8bfb9cc795835cd9ff3dde4a2894d5b170aa4e76974374f21c44d19547d531",
+   "bytes": 37570
   }
  },
  "uncovered_verses": {
