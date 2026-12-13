@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "98:3": {
+    "id": 6133
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( فِيهَا كُتُبٌ قَيِّمَةٌ )</span> يقول: في الصحف المطهرة كتب من الله قيمة عادلة مستقيمة, ليس فيها خطأ, لأنها من عند الله.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك.</p><p lang=\"ar\" class=\"ar \">حدثنا بشر,<span class=\"blue\"> قال:</span> ثنا يزيد,<span class=\"blue\"> قال:</span> ثنا سعيد, عن قتادة <span class=\"arabic qpc-hafs green\">( رَسُولٌ مِنَ اللَّهِ يَتْلُو صُحُفًا مُطَهَّرَةً )</span> يذكر القرآن بأحسن الذكر, ويثني عليه بأحسن الثناء.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "98:7": {
+    "id": 6137
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وكذا [ ص: 129 ] خير البرية : إما على التعميم ، أو خير برية عصرهم . وقد استدل بقراءة الهمز من فضل بني آدم على الملائكة ، وقد مضى في سورة ( البقرة ) القول فيه . وقال أبو هريرة - رضي الله عنه - : المؤمن أكرم على الله - عز وجل - من بعض الملائكة الذين عنده ."
+ }
+}

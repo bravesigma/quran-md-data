@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "98:7": {
+    "id": 6137
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم أخبر تعالى عن الأبرار الذين آمنوا بقلوبهم وعملوا الصالحات بأبدانهم بأنهم خير البرية وقد استدل بهذه الآية أبو هريرة وطائفة من العلماء على تفضيل المؤمنين من البرية على الملائكة لقوله <span class=\"red\">\"أولئك هم خير البرية\"</span>.</p>"
+ }
+}

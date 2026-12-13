@@ -540,7 +540,17 @@ SPANS = {
     # ثمان' opens p.791 — span pp.784-790, exclusive of the 98-head page,
     # no cut needed; zero 97 refs beyond the span (pp.791+ leak-check clean).
     97: [(10, 784, 790)],
+    # 98 added 2026-12-14 (session 40): probe walk
+    # (scripts/probe_s98_majma_span.py, majma 791 796) — Bayyinah head
+    # '(98) سورة البينة مدنية و آياتها ثمان' opens p.791 (session-39
+    # evidence: '(98)' head-marker at char 6, zero 97 refs; print count 8 =
+    # Tanzil surah-98). 98 refs run pp.792-795 (max surfaced 8); the
+    # Zalzalah head '(99) سورة الزلزلة مدنية و آياتها ثمان' opens p.796 —
+    # span pp.791-795, exclusive of the 99-head page, no cut needed; zero
+    # 98 refs beyond the span (pp.796+ leak-check clean).
+    98: [(10, 791, 795)],
 }
+
 
 
 

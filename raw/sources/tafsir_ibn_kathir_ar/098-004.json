@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "98:4": {
+    "id": 6134
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وما تفرق الذين أوتوا الكتاب إلا من بعد ما جاءتهم البينة )</span> كقوله : <span class=\"arabic qpc-hafs\">( ولا تكونوا كالذين تفرقوا واختلفوا من بعد ما جاءهم البينات وأولئك لهم عذاب عظيم )</span> <span class=\"reference brown\">[ آل عمران : 105 ]</span> يعني بذلك أهل الكتب المنزلة على الأمم قبلنا ، بعد ما أقام الله عليهم الحجج والبينات تفرقوا واختلفوا في الذي أراده الله من كتبهم ، واختلفوا اختلافا كثيرا ،<span class=\"blue\"> كما جاء في الحديث المروي من طرق :</span> <span class=\"red\">\" إن اليهود اختلفوا على إحدى وسبعين فرقة ، وإن النصارى اختلفوا على اثنتين وسبعين فرقة وستفترق هذه الأمة على ثلاث وسبعين فرقة ، كلها في النار إلا واحدة \"</span> .<span class=\"blue\"> قالوا :</span> من هم يا رسول الله ؟<span class=\"blue\"> قال :</span> <span class=\"red\">\" ما أنا عليه وأصحابي \"</span> .</p>"
+ }
+}

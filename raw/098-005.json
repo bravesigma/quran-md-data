@@ -1,0 +1,171 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "98:5",
+  "surah_number": 98,
+  "ayah_number": 5,
+  "surah_name_en": "Al-Bayyinah",
+  "surah_name_ar": "البينة",
+  "page": 598,
+  "revelation_type": "Medinan",
+  "revelation_order": 98,
+  "arabic_text": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "98:5:1",
+    "98:5:2",
+    "98:5:3",
+    "98:5:4",
+    "98:5:5",
+    "98:5:6",
+    "98:5:7",
+    "98:5:8",
+    "98:5:9",
+    "98:5:10",
+    "98:5:11",
+    "98:5:12",
+    "98:5:13",
+    "98:5:14",
+    "98:5:15",
+    "98:5:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "أُمِرُ و^ا@",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "98:5:2"
+    },
+    {
+      "word_ar": "لِ يَعْبُدُ وا@",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "98:5:4"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "98:5:5"
+    },
+    {
+      "word_ar": "مُخْلِصِينَ",
+      "transliteration": "",
+      "root": "خلص",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُخْلِص",
+      "ref": "98:5:6"
+    },
+    {
+      "word_ar": "ٱل دِّينَ",
+      "transliteration": "",
+      "root": "دين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دِين",
+      "ref": "98:5:8"
+    },
+    {
+      "word_ar": "حُنَفَا^اَ",
+      "transliteration": "",
+      "root": "حنف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَنِيف",
+      "ref": "98:5:9"
+    },
+    {
+      "word_ar": "وَ يُقِيمُ وا@",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقَامَ",
+      "ref": "98:5:10"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةَ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "98:5:11"
+    },
+    {
+      "word_ar": "وَ يُؤْتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "98:5:12"
+    },
+    {
+      "word_ar": "ٱل زَّكَوٰةَ",
+      "transliteration": "",
+      "root": "زكو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَكَوٰة",
+      "ref": "98:5:13"
+    }
+  ]
+}

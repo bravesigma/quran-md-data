@@ -1,0 +1,196 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "98:8",
+  "surah_number": 98,
+  "ayah_number": 8,
+  "surah_name_en": "Al-Bayyinah",
+  "surah_name_ar": "البينة",
+  "page": 599,
+  "revelation_type": "Medinan",
+  "revelation_order": 98,
+  "arabic_text": "جَزَآؤُهُمْ عِندَ رَبِّهِمْ جَنَّـٰتُ عَدْنٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَآ أَبَدًا ۖ رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ ۚ ذَٰلِكَ لِمَنْ خَشِىَ رَبَّهُۥ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "98:8:1",
+    "98:8:2",
+    "98:8:3",
+    "98:8:4",
+    "98:8:5",
+    "98:8:6",
+    "98:8:7",
+    "98:8:8",
+    "98:8:9",
+    "98:8:10",
+    "98:8:11",
+    "98:8:12",
+    "98:8:13",
+    "98:8:14",
+    "98:8:15",
+    "98:8:16",
+    "98:8:17",
+    "98:8:18",
+    "98:8:19",
+    "98:8:20",
+    "98:8:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "جَزَا^ؤُ هُمْ",
+      "transliteration": "",
+      "root": "جزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَزَا^ا",
+      "ref": "98:8:1"
+    },
+    {
+      "word_ar": "عِندَ",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "98:8:2"
+    },
+    {
+      "word_ar": "رَبِّ هِمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "98:8:3"
+    },
+    {
+      "word_ar": "جَنَّٰتُ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "98:8:4"
+    },
+    {
+      "word_ar": "تَجْرِى",
+      "transliteration": "",
+      "root": "جري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَرَيْ",
+      "ref": "98:8:6"
+    },
+    {
+      "word_ar": "تَحْتِ هَا",
+      "transliteration": "",
+      "root": "تحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْت",
+      "ref": "98:8:8"
+    },
+    {
+      "word_ar": "ٱلْ أَنْهَٰرُ",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَر",
+      "ref": "98:8:9"
+    },
+    {
+      "word_ar": "خَٰلِدِينَ",
+      "transliteration": "",
+      "root": "خلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰلِد",
+      "ref": "98:8:10"
+    },
+    {
+      "word_ar": "أَبَدًا",
+      "transliteration": "",
+      "root": "ابد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبَدًا",
+      "ref": "98:8:12"
+    },
+    {
+      "word_ar": "رَّضِىَ",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّضِىَ",
+      "ref": "98:8:13"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "98:8:14"
+    },
+    {
+      "word_ar": "خَشِىَ",
+      "transliteration": "",
+      "root": "خشي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَشِىَ",
+      "ref": "98:8:20"
+    }
+  ]
+}

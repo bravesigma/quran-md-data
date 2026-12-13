@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "98:3": {
+    "id": 6133
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله تعالى <span class=\"red\">\"فيها كتب قيمة\"</span> قال ابن جرير أى في الصحف المطهرة كتب من كتب الله قيمة عادلة مستقيمة ليس فيها خطأ لأنها من عند الله عز وجل قال قتادة <span class=\"red\">\"رسول من الله يتلوا صحفا مطهرة\"</span> يذكر القرآن بأحسن الذكر وثني عليه بأن الثناء وقال ابن زيد <span class=\"red\">\"فيها كتب قيمة \"</span> مستقيمة معتدلة.</p>"
+ }
+}

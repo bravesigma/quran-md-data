@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "98:2": {
+    "id": 6132
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم فسر البينة بقوله <span class=\"red\">\"رسول من الله يتلوا صحف مطهرة\"</span> يعني محمدا وما يتلوه من القرآن العظيم الذي هو مكتتب في الملأ الأعلى في صحف مطهرة كقوله <span class=\"red\">\" في صحف مكرمة مرفوعة مطهرة بأيدي سفرة كرام بررة\"</span> <span class=\"reference brown\">[ عبس : 13 - 16 ]</span> .</p><p>.</p>"
+ }
+}

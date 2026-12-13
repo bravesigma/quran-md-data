@@ -535,7 +535,32 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 432,
         "cut": "98 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u064a\u0651\u0650\u0646\u064e\u0629\u0650 \u0645\u064e\u062f\u064e\u0646\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    98: {
+        # session 40 (2026-12-14): TOC plan = (432, 432) — TWO served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s98_qummi_needles.py — typed folded forms
+        # count=0 in head searches, the documented extract-never-type trap):
+        # (1) the Bayyinah head is MARKER'D ('98 سُورَةُ الْبَيِّنَةِ
+        # مَدَنِيَّةٌ' — print count 8 = Tanzil surah-98) and sits MID-p.432
+        # at orig char 143 (session-39 pinned evidence re-verified by the
+        # probe) — the needle is BYTE-IDENTICAL to OVERRIDES[97].cut (one
+        # line two roles: 97's end / 98's start, asserted before wiring) ->
+        # "head" key (keep-FROM-needle, the session-32 surah-90 class)
+        # STARTS the span there with the 97 tail preceding;
+        # (2) the Zalzalah head is UNNUMBERED ('سُورَةُ الزِّلْزَالِ
+        # مَدَنِيَّةٌ' — print count 8 = Tanzil surah-99; no '99' marker
+        # digits, the unnumbered-head class) and sits at CHAR 0 of p.433
+        # PAGE-TOP — the 98 span ends cleanly at p.432 -> "hi": 432, NO
+        # "cut" (TOC plan (432,432) agrees; the session-39 s97-style
+        # mid-page tail-spill does NOT occur);
+        # (3) leak-checks clean: zero 98 refs before the head on p.432 and
+        # after p.433 top; head needle count=1 in the pp.432 blob (loud
+        # check before fetch).
+        "head": "98 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0628\u064e\u064a\u0651\u0650\u0646\u064e\u0629\u0650 \u0645\u064e\u062f\u064e\u0646\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 432,
+    },
 }
+
 
 
 

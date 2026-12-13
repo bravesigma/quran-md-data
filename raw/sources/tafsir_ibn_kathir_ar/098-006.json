@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "98:6": {
+    "id": 6136
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى عن مآل الفجار من كفرة أهل الكتاب والمشركين المخالفين لكتب الله المنزلة وأنبياء الله المرسلة أنهم يوم القيامة في نار جهنم خالدين فيها أي ماكثين لا يحولون عنها ولا يزولون <span class=\"red\">\" أولئك هم شر البرية \"</span> أي شر الخليقة التي برأها الله وذرأها.</p>"
+ }
+}
