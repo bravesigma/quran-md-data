@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:16": {
+    "id": 6122
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( نَاصِيَةٍ كَاذِبَةٍ خَاطِئَةٍ )</span> فخفض ناصية ردّا على الناصية الأولى بالتكرير، ووصف الناصية بالكذب والخطيئة، والمعنى لصاحبها.</p>"
+ }
+}

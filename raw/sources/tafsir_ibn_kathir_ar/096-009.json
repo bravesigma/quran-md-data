@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:9": {
+    "id": 6115
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">نزلت في أبي جهل لعنه الله توعد النبي صلى الله عليه وسلم على الصلاة عند البيت فوعظه تعالى بالتي هي أحسن أولا.</p>"
+ }
+}

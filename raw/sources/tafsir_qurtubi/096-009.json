@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:9": {
+    "id": 6115
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : أرأيت الذي ينهىقوله تعالى : أرأيت الذي ينهى وهو أبو جهل"
+ }
+}

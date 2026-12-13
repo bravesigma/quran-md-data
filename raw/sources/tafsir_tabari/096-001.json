@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:1": {
+    "id": 6107
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله جل جلاله وتقدست أسماؤه:  اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ <span class=\"arabic qpc-hafs green\">(1)</span></p><p lang=\"ar\" class=\"ar \">يعني جل ثناؤه بقوله: <span class=\"arabic qpc-hafs green\">( اقْرَأْ بِاسْمِ رَبِّكَ )</span> محمدا صلى الله عليه وسلم يقول: اقرأ يا محمد بذكر ربك <span class=\"arabic qpc-hafs green\">( الَّذِي خَلَقَ )</span> .</p>"
+ }
+}

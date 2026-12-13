@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:11": {
+    "id": 6117
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله تعالى :  أَرَأَيْتَ إِنْ كَانَ عَلَى الْهُدَى <span class=\"arabic qpc-hafs green\">(11)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( أَرَأَيْتَ إِنْ كَانَ )</span> محمد <span class=\"arabic qpc-hafs green\">( عَلَى الْهُدَى )</span> يعني: على استقامة وسَدَاد في صلاته لربه.</p>"
+ }
+}

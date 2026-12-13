@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:13": {
+    "id": 6119
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>* القول في تأويل قوله تعالى :  أَرَأَيْتَ إِنْ كَذَّبَ وَتَوَلَّى <span class=\"arabic qpc-hafs green\">(13)</span>  .</p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره: <span class=\"arabic qpc-hafs green\">( أَرَأَيْتَ إِنْ كَذَّبَ )</span> أبو جهل بالحق الذي بعث به محمدًا<span class=\"arabic qpc-hafs green\">( وَتَوَلَّى )</span> يقول: وأدبر عنه، فلم يصدِّّق به.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p>حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( أَرَأَيْتَ إِنْ كَذَّبَ وَتَوَلَّى )</span> يعني: أبا جهل.</p>"
+ }
+}

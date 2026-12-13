@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:8": {
+    "id": 6114
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "قوله تعالى : إن إلى ربك الرجعىأي مرجع من هذا وصفه ، فنجازيه . والرجعى والمرجع والرجوع : مصادر ; يقال : رجع إليه رجوعا ومرجعا ورجعى على وزن فعلى ."
+ }
+}

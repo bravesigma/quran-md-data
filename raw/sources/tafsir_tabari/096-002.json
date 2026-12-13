@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:2": {
+    "id": 6108
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم بين الذي خلق فقال: <span class=\"arabic qpc-hafs green\">( خَلَقَ الإنْسَانَ مِنْ عَلَقٍ )</span> يعني: من الدم،<span class=\"blue\"> وقال:</span> من علق؛ والمراد به من علقة، لأنه ذهب إلى الجمع،<span class=\"blue\"> كما يقال:</span> شجرة وشجر، وقصَبة وَقصَب، وكذلك علقة وعَلَق.<span class=\"blue\"> وإنما قال:</span> من علق والإنسان في لفظ واحد، لأنه في معنى جمع، وإن كان في لفظ واحد،<span class=\"blue\"> فلذلك قيل:</span> من عَلَق.</p>"
+ }
+}

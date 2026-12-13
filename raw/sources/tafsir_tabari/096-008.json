@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:8": {
+    "id": 6114
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( إِنَّ إِلَى رَبِّكَ الرُّجْعَى )</span> : يقول: إن إلى ربك يا محمد مَرْجِعَه، فذائق من ليم عقابه ما لا قبل له به.</p>"
+ }
+}

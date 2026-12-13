@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:5": {
+    "id": 6111
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( عَلَّمَ الإنْسَانَ مَا لَمْ يَعْلَمْ )</span> يقول تعالى ذكره: علَّم الإنسان الخطّ بالقلم، ولم يكن يَعْلَمُهُ، مع أشياء غير ذلك، مما علمه ولم يكن يعلمه.</p><p>وبنحو الذي قلنا في ذلك قال أهل التأويل.</p><p>* ذكر من قال ذلك:</p><p lang=\"ar\" class=\"ar \">حدثني يونس،<span class=\"blue\"> قال:</span> أخبرنا ابن وهب،<span class=\"blue\"> قال:</span> قال ابن زيد،<span class=\"blue\"> في قوله:</span> <span class=\"arabic qpc-hafs green\">( عَلَّمَ الإنْسَانَ مَا لَمْ يَعْلَمْ )</span> قال: علَّم الإنسان خطا بالقلم.</p>"
+ }
+}

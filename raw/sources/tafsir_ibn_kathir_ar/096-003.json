@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:3": {
+    "id": 6109
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وأن من كرمه تعالى أن علم الإنسان ما لم يعلم ، فشرفه وكرمه بالعلم ، وهو القدر الذي امتاز به أبو البرية آدم على الملائكة والعلم تارة يكون في الأذهان ، وتارة يكون في اللسان ، وتارة يكون في الكتابة بالبنان ، ذهني ولفظي ورسمي ، والرسمي يستلزمهما من غير عكس ،<span class=\"blue\"> فلهذا قال :</span> <span class=\"arabic qpc-hafs\">( اقرأ وربك الأكرم الذي علم بالقلم علم الإنسان ما لم يعلم )</span> وفي الأثر : قيدوا العلم بالكتابة .<span class=\"blue\"> وفيه أيضا :</span> \" من عمل بما علم رزقه الله علم ما لم يكن <span class=\"reference brown\">[ يعلم ]</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:7": {
+    "id": 6113
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>إذا رأى نفسه قد استغنى وكثر ماله ثم تهدده وتوعده ووعظه.</p>"
+ }
+}

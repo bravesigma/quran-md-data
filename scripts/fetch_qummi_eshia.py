@@ -481,7 +481,35 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 430,
         "cut": "96 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0639\u064e\u0644\u064e\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    96: {
+        # session 38 (2026-12-13): TOC plan = (430, 430) — TWO served-text
+        # facts shape the override (all extracted programmatically from the
+        # served pages, probe_s96_qummi_needles.py — typed folded forms
+        # count=0 in head searches, the documented extract-never-type trap):
+        # (1) the Alaq head is MARKER'D ('96 سُورَةُ الْعَلَقِ مَكِّيَّةٌ وَ
+        # آيَاتُهَا تِسْعَ عَشْرَةَ 19' = 19 ayat matching the Tanzil
+        # surah-96 substrate count) and sits MID-p.430 at orig char 281
+        # (session-37 pinned evidence re-verified by the probe) — the needle
+        # is BYTE-IDENTICAL to OVERRIDES[95].cut (one line two roles: 95's
+        # end / 96's start, asserted before wiring) -> "head" key
+        # (keep-FROM-needle, the session-32 surah-90 class) STARTS the span
+        # there with the 95 tail preceding;
+        # (2) the Qadr head is MARKER'D but with the print's sukun-on-waw
+        # spelling ('97 سُوْرَةُ الْقَدْرِ مَكِّيَّةٌ' — the documented
+        # diacritic-composition trap, session-34 Dhuha class sibling; print
+        # count 5 = Tanzil surah-97) and sits MID-p.431 at orig char 650 —
+        # the 96 tail SPILLS onto p.431 (TOC plan end 430 under-counts) ->
+        # "hi": 431 + "cut" at the Qadr head needle (keep-TO, the session-20
+        # surah-78 class: tail + next head share p.431);
+        # (3) leak-checks clean: zero 96 refs before the head on p.430 and
+        # after the cut on p.431; head and cut needles count=1 each in the
+        # pp.430-431 blob (loud check before fetch).
+        "head": "96 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0639\u064e\u0644\u064e\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 431,
+        "cut": "97 \u0633\u064f\u0648\u0652\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0642\u064e\u062f\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

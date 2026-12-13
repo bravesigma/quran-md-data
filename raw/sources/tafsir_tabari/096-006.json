@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "96:6": {
+    "id": 6112
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( كَلا )</span> يقول تعالى ذكره: ما هكذا ينبغي أن يكون الإنسان أن يُنْعِم عليه ربُّه بتسويته خَلقه، وتعليمه ما لم يكن يعلم، وإنعامه بما لا كُفءَ له، ثم يكفر بربه الذي فعل به ذلك، ويطغى عليه، أن رآه استغنى.</p><p>وقوله: <span class=\"arabic qpc-hafs green\">(إِنَّ الإِنْسَانَ لَيَطْغَى * أ( أَرَأَيْتَ الَّذِي يَنْهَى *عَبْدًا إِذَا صَلَّى)</span> ...</p>"
+ }
+}
