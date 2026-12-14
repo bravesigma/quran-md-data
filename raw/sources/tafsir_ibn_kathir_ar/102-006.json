@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "102:6": {
+    "id": 6174
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال <span class=\"red\">\" لترون الجحيم ثم لترونها عين اليقين \"</span> هذا تفسير الوعيد المتقدم وهو قوله <span class=\"red\">\" كلا سوف تعلمون ثم كلا سوف تعلمون \"</span> توعدهم بهذا الحال وهو رؤية أهل النار التي إذا زفرت زفرة واحدة خر كل ملك مقرب ونبي مرسل على ركبتييه من المهابة ولعظمه ومعاينة الأهوال على ما جاء به الأثر المروي في ذلك.</p>"
+ }
+}

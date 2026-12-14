@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "102:6": {
+    "id": 6174
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( لَتَرَوُنَّ الْجَحِيمَ )</span> اختلفت القراء في قراءة ذلك؛<span class=\"blue\"> فقرأته قراء الأمصار:</span> <span class=\"arabic qpc-hafs green\">( لَتَرَوُنَّ الْجَحِيمَ )</span> بفتح التاء من <span class=\"arabic qpc-hafs green\">( لَتَرَوُنَّ )</span> في الحرفين كليهما، وقرأ ذلك الكسائي بضم التاء من الأولى، وفتحها من الثانية.</p><p lang=\"ar\" class=\"ar \">والصواب عندنا في ذلك الفتح فيهما كليهما، لإجماع الحجة عليه. وإذا كان ذلك كذلك،<span class=\"blue\"> فتأويل الكلام:</span> لترونّ أيها المشركون جهنم يوم القيامة، ثم لترونها عيانا لا تغيبون عنها.</p>"
+ }
+}

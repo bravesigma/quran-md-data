@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "102:7": {
+    "id": 6175
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">حدثني محمد بن سعد،<span class=\"blue\"> قال:</span> ثني أبي،<span class=\"blue\"> قال:</span> ثني عمي،<span class=\"blue\"> قال:</span> ثني أبي، عن أبيه،<span class=\"blue\"> عن ابن عباس قوله:</span> <span class=\"arabic qpc-hafs green\">( ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ )</span> يعني: أهل الشرك.</p>"
+ }
+}

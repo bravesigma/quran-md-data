@@ -8700,6 +8700,78 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة القارعة",
    "end_cut_at": "( سورة التكاثر"
+  },
+  "102": {
+   "verses": [
+    {
+     "ref": "102:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 183,
+     "sha256": "e3d74ae0c31db8c25c5e40f5428bc6afa57d559b251db9bcf126e1e0ae4fa7f2"
+    },
+    {
+     "ref": "102:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 615,
+     "sha256": "ac1899c4b9843311fab662052bedaf330cddec87b34edf6096f5a19881596357"
+    },
+    {
+     "ref": "102:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 151,
+     "sha256": "c0b7af9e01b73b18ce1f12fe8c95742fd3b9ad969c0fe3ce45d78c8291f4d94f"
+    },
+    {
+     "ref": "102:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 151,
+     "sha256": "c0b7af9e01b73b18ce1f12fe8c95742fd3b9ad969c0fe3ce45d78c8291f4d94f"
+    },
+    {
+     "ref": "102:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 277,
+     "sha256": "91195b70646a4d6353197776a04cb61d726db5f0018de04aee0a7d06b3f06a7b"
+    },
+    {
+     "ref": "102:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 748,
+     "sha256": "f3aee1892deb418cd7dcc47529d71e510cc980aa5990d32290af37ee4f2a2b27"
+    },
+    {
+     "ref": "102:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 5816,
+     "sha256": "7fb9a15f2b6ca2891e86890a529d5d5ceb9830bf5898f55fda9f921b9db08f2f"
+    },
+    {
+     "ref": "102:8",
+     "anchored": false,
+     "skipped": true,
+     "flag": "ayah run located but full ayah text not printable contiguously in-span (print splits it with apparatus); unit not produced (honest work gap)",
+     "anchor_candidates": 0,
+     "segment_chars": 0,
+     "sha256": null
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة التكاثر",
+   "end_cut_at": "( سورة العصر"
   }
  },
  "pages": {
@@ -14234,6 +14306,26 @@
   "20:350": {
    "sha256": "699c5bbe382a02a72ec41a4cf1204bc20fbeffbb2c30c14dee2c68767c957a47",
    "bytes": 38583
+  },
+  "20:351": {
+   "sha256": "4df430f05f35f06c8f9634d6704c783da0b85ed338e6bb2b792aeaa9a94c81ed",
+   "bytes": 39178
+  },
+  "20:352": {
+   "sha256": "28133ba57c2bf14fa3ddace0b372392ae2ea09da05268149a07847138cbe5bbb",
+   "bytes": 39256
+  },
+  "20:353": {
+   "sha256": "b82865a7c0e4d01ac4f8ee11acb29348ec111b5d2720483520958964611aac23",
+   "bytes": 38978
+  },
+  "20:354": {
+   "sha256": "e7af0ccaf606c063069d25f7b5c748332cc3911299ab5cb32a975f7927bd7e74",
+   "bytes": 39106
+  },
+  "20:355": {
+   "sha256": "ea569b9cf44def042bc2e782a75387953de82774ead902767c1de7880f34964a",
+   "bytes": 38817
   }
  }
 }

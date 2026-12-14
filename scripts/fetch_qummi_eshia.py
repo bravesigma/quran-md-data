@@ -632,7 +632,36 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 440,
         "cut": "102 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u062a\u0651\u064e\u0643\u064e\u0627\u062b\u064f\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    102: {
+        # session 44 (2026-12-14): TOC plan = (440, 440) — the print's TOC
+        # lists the 'Asr pericope on p.441 so plan end 440 agrees with the
+        # actual span end. THREE served-text facts shape the override (all
+        # extracted programmatically from the served pages,
+        # probe_s102_qummi_needles.py — typed folded forms count=0 in head
+        # searches, the documented extract-never-type trap):
+        # (1) the Takathur head is MARKER'D ('102 سُورَةُ التَّكَاثُرِ
+        # مَكِّيَّةٌ' — print count 8 = Tanzil surah-102, the [1]-digit
+        # apparatus form) and sits MID-p.440 at orig char 657 (session-43
+        # pinned evidence re-verified by the probe) — the needle is
+        # BYTE-IDENTICAL to OVERRIDES[101].cut (one line two roles: 101's
+        # end / 102's start, asserted before wiring) -> "head" key
+        # (keep-FROM-needle, the session-32 surah-90 class) STARTS the span
+        # there with the 101:11 tail preceding;
+        # (2) the 'Asr head carries the print's PARENTHESIZED marker form
+        # ('(103) سُورَةُ الْعَصْرِ مَكِّيَّةٌ' — print count 3 = Tanzil
+        # surah-103; a NEW apparatus-form discovery: the print mixes the
+        # bare-digit marker '102 ' with the paren marker '(103)') and sits
+        # at CHAR 0 of p.441 PAGE-TOP — the 102 span ends cleanly at p.440
+        # -> "hi": 440, NO "cut" (TOC plan end 440 agrees — the clean
+        # session-40/95 end class);
+        # (3) leak-checks clean: zero 102 refs before the head on p.440
+        # (101 territory) and on p.441 (beyond the span); head needle
+        # count=1 in the p.440 blob (loud check before fetch).
+        "head": "102 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u062a\u0651\u064e\u0643\u064e\u0627\u062b\u064f\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 440,
+    },
 }
+
 
 
 
