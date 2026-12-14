@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "103:3": {
+    "id": 6179
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فاستثنى من جنس الإنسان عن الخسران الذين آمنوا بقلوبهم وعملوا الصالحات بجوارحهم <span class=\"red\">\" وتواصوا بالحق \"</span> وهو أداء الطاعات وترك المحرمات.</p>"
+ }
+}

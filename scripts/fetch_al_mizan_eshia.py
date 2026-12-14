@@ -544,6 +544,22 @@ SPANS = {
     # is kept); NEXT_OPENER (103,1) belt-and-suspenders. BOTH needles
     # count=1 in the pp.350-355 blob (probe output, 2026-12-14).
     102: [(20, 350, 355)],
+    # Surah 103 (al-'asr, 3 ayat): head "( سورة العصر مكية وهي ثلاث آيات )"
+    # verified at char 789 of vol 20 p.355 MID-PAGE (session-44 evidence,
+    # probe_s102_mizan_head.py located it via END_CUT[102]; print count 3 =
+    # Tanzil substrate; probe_s103_mizan_head.py re-verified 2026-12-14) —
+    # the needle is byte-identical to END_CUT[102]: one line two roles
+    # (102's end / 103's start), asserted before wiring. Because the head
+    # sits MID-PAGE with the 102:8 tail preceding it on p.355,
+    # HEAD_CUT[103] IS wired (keep-FROM). 103 refs run p.355 (103:1)
+    # through p.357 (103:2/3); the Humazah head "( سورة الهمزة مكية وهي تسع
+    # آيات )" sits MID-PAGE on p.358 (probe_s103_mizan_head.py,
+    # 2026-12-14, print count 9 = Tanzil surah-104 — extracted, never
+    # typed) — span pp.355-358 with END_CUT at the Humazah head (mid-page
+    # tail of the 103 pericope before it is kept); NEXT_OPENER (104,1)
+    # belt-and-suspenders. BOTH needles count=1 in the pp.355-358 blob
+    # (probe output, 2026-12-14).
+    103: [(20, 355, 358)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -685,11 +701,12 @@ NEXT_OPENER = {
     100: (101, 1),
     101: (102, 1),
     102: (103, 1),
+    103: (104, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -878,7 +895,19 @@ HEAD_CUT = {
     # pre-fetch gate); zero 102 refs before the head on p.350 (leak-check
     # clean).
     102: "( سورة التكاثر",
+    # session 45 (2026-12-14): extracted from the served p.355 text (char
+    # 789, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_s103_mizan_head.py) — the full head is
+    # "( سورة العصر مكية وهي ثلاث آيات )" (print count 3 = Tanzil
+    # substrate count for surah 103, extracted, never typed); the p.355
+    # occurrence is the ONLY one in the pp.355-358 blob. Byte-identical to
+    # END_CUT[102] — one line two roles (102's end / 103's start), asserted
+    # before wiring. Count=1 verified before fetch (loud check in the
+    # pre-fetch gate); zero 103 refs before the head on p.355 (leak-check
+    # clean).
+    103: "( سورة العصر",
 }
+
 
 
 
@@ -1086,7 +1115,17 @@ END_CUT = {
     # (loud check in the pre-fetch gate); zero 102 refs after the cut on
     # p.355 (leak-check clean).
     102: "( سورة العصر",
+    # session 45 (2026-12-14): extracted from the served p.358 text (MID-PAGE
+    # boundary, probe script
+    # /home/z/my-project/scripts/probe_s103_mizan_head.py) — the full head is
+    # "( سورة الهمزة مكية وهي تسع آيات )" (print count 9 = Tanzil substrate
+    # count for surah 104 — extracted, never typed); the p.358 occurrence is
+    # the ONLY one in the pp.355-358 blob. Count=1 verified before fetch
+    # (loud check in the pre-fetch gate); zero 103 refs after the cut on
+    # p.358 (leak-check clean).
+    103: "( سورة الهمزة",
 }
+
 
 
 

@@ -8772,6 +8772,37 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة التكاثر",
    "end_cut_at": "( سورة العصر"
+  },
+  "103": {
+   "verses": [
+    {
+     "ref": "103:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 704,
+     "sha256": "93dd94d952824e622e56843504396cd8553d54d65678160d057c355e373a5866"
+    },
+    {
+     "ref": "103:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 67,
+     "sha256": "c54158f7a873e986c853a157d0d4c1eb15569e513c8c0186ac7a03a81ec77ce2"
+    },
+    {
+     "ref": "103:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 6,
+     "segment_chars": 3685,
+     "sha256": "d8b55a4cbec90d5a665785dd573c3026febb258c114d858329aa02513fe8bcbe"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة العصر",
+   "end_cut_at": "( سورة الهمزة"
   }
  },
  "pages": {
@@ -14326,6 +14357,18 @@
   "20:355": {
    "sha256": "ea569b9cf44def042bc2e782a75387953de82774ead902767c1de7880f34964a",
    "bytes": 38817
+  },
+  "20:356": {
+   "sha256": "5e32e53d7792caa2a83a56fc2f2a68d4008d3927173e22d820251f07a373d8cf",
+   "bytes": 39485
+  },
+  "20:357": {
+   "sha256": "46a10feb87260d952c1e1133f6bbb5e5a69837646bd8ac8b8341e88babdb791a",
+   "bytes": 38995
+  },
+  "20:358": {
+   "sha256": "6b44602c60d27c7a8ce97a648abff7d1167e8ad1cef758398041bf1da6e243e5",
+   "bytes": 38759
   }
  }
 }

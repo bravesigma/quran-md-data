@@ -587,7 +587,18 @@ SPANS = {
     # 103-head page, no cut needed; zero 102 refs beyond the span
     # (pp.814+ leak-check clean).
     102: [(10, 810, 813)],
+    # 103 added 2026-12-14 (session 45): probe walk
+    # (scripts/probe_s103_majma_span.py, majma 814 816) — 'Asr head
+    # '(103) سورة العصر مكية و آياتها ثلاث' opens p.814 (session-44
+    # evidence: '(103)' head-marker at char 6, zero 102 refs; print count 3
+    # = Tanzil surah-103). 103 refs run pp.814-815 (max surfaced 2); the
+    # Humazah head '(104) سورة الهمزة مكية و آياتها تسع' opens p.816 (the
+    # session-44 walk pin re-verified) — span pp.814-815, exclusive of the
+    # 104-head page, no cut needed; zero 103 refs beyond the span
+    # (pp.816+ leak-check clean).
+    103: [(10, 814, 815)],
 }
+
 
 
 
