@@ -33,12 +33,12 @@ EVAL = ROOT / "training/eval/sft_eval.jsonl"
 # +96 session 38 (registration reconciled in session 39 — session 38
 # expanded sft.jsonl but skipped the resplit registration, the documented
 # session-34-class gap); +97 session 39; +98 session 40; +99 session 41;
-# +100 session 42).
+# +100 session 42; +101 session 43).
 # Eval stays 6/9/14/60 forever.
 TRAIN_SURAHS = {"1", "2", "3", "4", "19", "36", "55", "67", "71", "72",
                 "76", "77", "78", "79", "80", "81", "82", "83", "84", "85",
                 "86", "87", "88", "89", "90", "91", "92", "93", "94", "95",
-                "96", "97", "98", "99", "100"}
+                "96", "97", "98", "99", "100", "101"}
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 

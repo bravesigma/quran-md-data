@@ -606,7 +606,34 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "100 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0639\u064e\u0627\u062f\u0650\u064a\u064e\u0627\u062a\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
         "hi": 439,
     },
+    101: {
+        # session 43 (2026-12-14): TOC plan = (440, 439) — the print's TOC
+        # lists the Takathur pericope ALSO on p.440 (the Takathur head sits
+        # MID-p.440) so the plan end 439 under-counts (the session-41 s99
+        # class). TWO served-text facts shape the override (all extracted
+        # programmatically from the served pages,
+        # probe_s101_qummi_needles.py — typed folded forms count=0 in head
+        # searches, the documented extract-never-type trap):
+        # (1) the Qari'ah head is UNNUMBERED ('سُورَةُ الْقَارِعَةِ
+        # مَكِّيَّةٌ' — print count 11 = Tanzil surah-101; no '101' marker
+        # digits, the SECOND unnumbered-head occurrence after the
+        # session-40 Zalzalah head) and sits at CHAR 0 of p.440 PAGE-TOP
+        # (session-42 pinned evidence re-verified by the probe) — the span
+        # starts NATURALLY at p.440 (TOC plan start 440 agrees) -> NO
+        # "head" key;
+        # (2) the MARKER'D Takathur head '102 سُورَةُ التَّكَاثُرِ
+        # مَكِّيَّةٌ' (print count 8 = Tanzil surah-102) sits MID-p.440 at
+        # orig char 657 — the session-20/78 cut class -> "hi": 440 + "cut"
+        # keep-TO at the Takathur needle (BYTE-EXACT from the probe,
+        # count=1 in the p.440 blob);
+        # (3) leak-checks clean: zero 101 refs on p.439 (100 territory)
+        # and after the cut needle on p.440 / on p.441 (loud check before
+        # fetch).
+        "hi": 440,
+        "cut": "102 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u062a\u0651\u064e\u0643\u064e\u0627\u062b\u064f\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

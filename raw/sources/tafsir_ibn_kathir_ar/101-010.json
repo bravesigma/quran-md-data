@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:10": {
+    "id": 6167
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>ولهذا قال تعالى مفسرا للهاوية : <span class=\"arabic qpc-hafs\">( وما أدراك ما هيه نار حامية )</span></p><p lang=\"ar\" class=\"ar \">قال ابن جرير : حدثنا ابن عبد الأعلى : حدثنا ابن ثور ، عن معمر ،<span class=\"blue\"> عن الأشعث بن عبد الله الأعمى قال :</span> إذا مات المؤمن ذهب بروحه إلى أرواح المؤمنين ،<span class=\"blue\"> فيقولون :</span> روحوا أخاكم ، فإنه كان في غم الدنيا .<span class=\"blue\"> قال :</span> ويسألونه : وما فعل فلان ؟<span class=\"blue\"> فيقول :</span> مات ، أوما جاءكم ؟<span class=\"blue\"> فيقولون :</span> ذهب به إلى أمه الهاوية</p><p lang=\"ar\" class=\"ar \">وقد رواه ابن مردويه من طريق أنس بن مالك مرفوعا ، بأبسط من هذا . وقد أوردناه في كتاب صفة النار ، أجارنا الله منها بمنه وكرمه .</p>"
+ }
+}

@@ -512,6 +512,22 @@ SPANS = {
     # it is kept); NEXT_OPENER (101,1) belt-and-suspenders. BOTH needles
     # count=1 in the pp.344-348 blob (probe output, 2026-12-14).
     100: [(20, 344, 348)],
+    # Surah 101 (al-qari'ah, 11 ayat): head "( سورة القارعة مكية وهي إحدى
+    # عشرة آية )" verified at char 412 of vol 20 p.348 MID-PAGE (session-42
+    # evidence, probe_s100_mizan_head.py located it via END_CUT[100];
+    # print count 11 = Tanzil substrate; probe_s101_mizan_head.py
+    # re-verified 2026-12-14) — the needle is byte-identical to END_CUT[100]:
+    # one line two roles (100's end / 101's start), asserted before wiring.
+    # Because the head sits MID-PAGE with the 100:11 tail preceding it on
+    # p.348, HEAD_CUT[101] IS wired (keep-FROM). 101 refs run p.348
+    # (101:2-3) through p.350 (101:5/8/9 surfaced before the cut); the
+    # Takathur head "( سورة التكاثر مكية وهي ثمان آيات )" sits at char 761
+    # of p.350 MID-PAGE (probe_s101_mizan_head.py, 2026-12-14, print count 8
+    # = Tanzil surah-102 — extracted, never typed) — span pp.348-350 with
+    # END_CUT at the Takathur head (mid-page tail of the 101 pericope before
+    # it is kept); NEXT_OPENER (102,1) belt-and-suspenders. BOTH needles
+    # count=1 in the pp.348-350 blob (probe output, 2026-12-14).
+    101: [(20, 348, 350)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -651,11 +667,12 @@ NEXT_OPENER = {
     98: (99, 1),
     99: (100, 1),
     100: (101, 1),
+    101: (102, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -822,7 +839,19 @@ HEAD_CUT = {
     # Count=1 verified before fetch (loud check in the pre-fetch gate); zero
     # 100 refs before the head on p.344 (leak-check clean).
     100: "( سورة العاديات",
+    # session 43 (2026-12-14): extracted from the served p.348 text (char
+    # 412, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_s101_mizan_head.py) — the full head is
+    # "( سورة القارعة مكية وهي إحدى عشرة آية )" (print count 11 = Tanzil
+    # substrate count for surah 101, extracted, never typed); the p.348
+    # occurrence is the ONLY one in the pp.348-350 blob. Byte-identical to
+    # END_CUT[100] — one line two roles (100's end / 101's start), asserted
+    # before wiring. Count=1 verified before fetch (loud check in the
+    # pre-fetch gate); zero 101 refs before the head on p.348 (leak-check
+    # clean).
+    101: "( سورة القارعة",
 }
+
 
 
 
@@ -1010,7 +1039,17 @@ END_CUT = {
     # before fetch (loud check in the pre-fetch gate); zero 100 refs after
     # the cut on p.348 (leak-check clean).
     100: "( سورة القارعة",
+    # session 43 (2026-12-14): extracted from the served p.350 text (char
+    # 761, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_s101_mizan_head.py) — the full head is
+    # "( سورة التكاثر مكية وهي ثمان آيات )" (print count 8 = Tanzil substrate
+    # count for surah 102 — extracted, never typed); the p.350 occurrence is
+    # the ONLY one in the pp.348-350 blob. Count=1 verified before fetch
+    # (loud check in the pre-fetch gate); zero 101 refs after the cut on
+    # p.350 (leak-check clean).
+    101: "( سورة التكاثر",
 }
+
 
 
 

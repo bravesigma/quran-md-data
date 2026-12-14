@@ -568,7 +568,17 @@ SPANS = {
     # span pp.801-805, exclusive of the 101-head page, no cut needed; zero
     # 100 refs beyond the span (pp.806+ leak-check clean).
     100: [(10, 801, 805)],
+    # 101 added 2026-12-14 (session 43): probe walk
+    # (scripts/probe_s101_majma_span.py, majma 806 810) — Qari'ah head
+    # '(101) سورة القارعة مكية و آياتها إحدى عشر' opens p.806 (session-42
+    # evidence: '(101)' head-marker at char 6, zero 100 refs; print count 11
+    # = Tanzil surah-101). 101 refs run pp.807-809 (max surfaced 11 — the
+    # full count); the Takathur head '(102) سورة التكاثر مكية و آياتها ثمان'
+    # opens p.810 — span pp.806-809, exclusive of the 102-head page, no cut
+    # needed; zero 101 refs beyond the span (pp.810+ leak-check clean).
+    101: [(10, 806, 809)],
 }
+
 
 
 

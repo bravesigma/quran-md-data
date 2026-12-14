@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:7": {
+    "id": 6164
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">حدثنا بذلك أبو كُرَيب،<span class=\"blue\"> قال:</span> ثنا وكيع، عن سفيان، عن ابن أبي نجيح، عن مجاهد <span class=\"arabic qpc-hafs green\">( فَهُوَ فِي عِيشَةٍ رَاضِيَةٍ )</span> يقول: في عيشة قد رضيها في الجنة.</p><p lang=\"ar\" class=\"ar \">كما حدثنا بشر،<span class=\"blue\"> قال:</span> ثنا يزيد،<span class=\"blue\"> قال:</span> ثنا سعيد، عن قتادة <span class=\"arabic qpc-hafs green\">( فَهُوَ فِي عِيشَةٍ رَاضِيَةٍ )</span> يعني: في الجنة.</p>"
+ }
+}

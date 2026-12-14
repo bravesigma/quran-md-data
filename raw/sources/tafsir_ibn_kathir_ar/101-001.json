@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:1": {
+    "id": 6158
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>مكية</p><p>القارعة من أسماء القيامة كالحاقة والطامة والصاخة والغاشية وغير ذلك.</p>"
+ }
+}

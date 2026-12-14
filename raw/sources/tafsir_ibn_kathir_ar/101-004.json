@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:4": {
+    "id": 6161
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"red\">\"ثم فسر ذلك بقوله \"</span>يوم يكون الناس كالفراش المبثوث<span class=\"red\">\" أي في انتشارهم وتفرقهم وذهابهم ومجيئهم من حيرتهم مما هم فيه كأنهم فراش مبثوث كما قال تعالى في الآية الأخرى \"</span>كأنهم جراد منتشر\".</p>"
+ }
+}

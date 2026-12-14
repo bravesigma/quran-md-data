@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:10": {
+    "id": 6167
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "وما أدراك ما هيه الأصل ( ما هي ) فدخلت الهاء للسكت . وقرأ حمزة والكسائي ويعقوب وابن محيصن ( ما هي نار ) بغير هاء في الوصل ، ووقفوا بها . وقد مضى في سورة الحاقة بيانه ."
+ }
+}

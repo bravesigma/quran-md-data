@@ -8602,6 +8602,104 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة العاديات",
    "end_cut_at": "( سورة القارعة"
+  },
+  "101": {
+   "verses": [
+    {
+     "ref": "101:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 128,
+     "sha256": "416aebc58527554ec3c9224f0544336e63f2a7247991f3ee675214a3bbf511b9"
+    },
+    {
+     "ref": "101:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 349,
+     "sha256": "3b638c31855a172ad2ead9f4bca28360faf5098c5d96a3334d21d35c5fcf29af"
+    },
+    {
+     "ref": "101:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 48,
+     "sha256": "52292f1d10dff179057f44488668a165a1bbe82993d19d20c2504d491857728b"
+    },
+    {
+     "ref": "101:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 414,
+     "sha256": "45f28051dce251486dcc1a36cc73e66e3e6e68a96603a39d38ff56dc49bd14f8"
+    },
+    {
+     "ref": "101:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 596,
+     "sha256": "9f2fcee75528d66da0f5e2a0a059341bd9cf35150de074734cbb617c42ef213e"
+    },
+    {
+     "ref": "101:6",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 265,
+     "sha256": "d28003c798aad7fa0a6c7ca3321ebee519d7fc3a21fb3b138bc2a8a14c5e6a5a",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 4
+    },
+    {
+     "ref": "101:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 153,
+     "sha256": "a07d5c9f3531148219a63eb64e816dbf4b11acc99a6bd10a34140d3ec5a8596d"
+    },
+    {
+     "ref": "101:8",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 543,
+     "sha256": "98034933d0b805123048a5857e52499fa07dd1a32847e51b881766b3ec4e9b68"
+    },
+    {
+     "ref": "101:9",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 587,
+     "sha256": "565cbcf20309d2ca5c1ed77d3286b16429d876bcafc258050a57eadcd6d3d602"
+    },
+    {
+     "ref": "101:10",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 128,
+     "sha256": "2506e816f19de562862a3270a3c76b023034a5b57c416be45cca9d4427b752c9"
+    },
+    {
+     "ref": "101:11",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 852,
+     "sha256": "e864839fd67f8a57af0d2afce186d3c848047b7e4e53d2935e89cf53be3c698c"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة القارعة",
+   "end_cut_at": "( سورة التكاثر"
   }
  },
  "pages": {
@@ -14128,6 +14226,14 @@
   "20:348": {
    "sha256": "2e16dd50faedc2dae0aaa88641c2371be0762fd541daf16d6619ef54689187f4",
    "bytes": 38655
+  },
+  "20:349": {
+   "sha256": "376a4414e0d5989d4500ef2b3298c7196573547fe242a743284b0e0bb7d87ba6",
+   "bytes": 39369
+  },
+  "20:350": {
+   "sha256": "699c5bbe382a02a72ec41a4cf1204bc20fbeffbb2c30c14dee2c68767c957a47",
+   "bytes": 38583
   }
  }
 }

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:2": {
+    "id": 6159
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "استفهام ; أي أي شيء هي القارعة ؟"
+ }
+}

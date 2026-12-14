@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:11": {
+    "id": 6168
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>ثم بَيَّن ما هي،<span class=\"blue\"> فقال:</span> <span class=\"arabic qpc-hafs green\">( نَارٌ حَامِيَةٌ )</span>,<span class=\"blue\"> يعني بالحامية:</span> التي قد حميت من الوقود عليها.</p>"
+ }
+}

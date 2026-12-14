@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:10": {
+    "id": 6167
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله: <span class=\"arabic qpc-hafs green\">( وَمَا أَدْرَاكَ مَا هِيَهْ )</span> يقول جلّ ثناؤه لنبيه محمد صلى الله عليه وسلم: وما أشعرك يا محمد ما الهاوية.</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:9": {
+    "id": 6166
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( فأمه هاوية )</span> قيل : معناه : فهو ساقط هاو بأم رأسه في نار جهنم . وعبر عنه بأمه - يعني دماغه - روي نحو هذا عن ابن عباس ، وعكرمة ، وأبي صالح ، وقتادة -<span class=\"blue\"> قال قتادة :</span> يهوي في النار على رأسه ،<span class=\"blue\"> وكذا قال أبو صالح :</span> يهوون في النار على رءوسهم .</p><p lang=\"ar\" class=\"ar \">وقيل : معناه : <span class=\"arabic qpc-hafs\">( فأمه )</span> التي يرجع إليها ، ويصير في المعاد إليها <span class=\"arabic qpc-hafs\">( هاوية )</span> وهي اسم من أسماء النار .</p><p>قال ابن جرير : وإنما قيل : للهاوية أمه ; لأنه لا مأوى له غيرها .</p><p lang=\"ar\" class=\"ar \">وقال ابن زيد : الهاوية : النار ، هي أمه ومأواه التي يرجع إليها ويأوي إليها ،<span class=\"blue\"> وقرأ :</span> <span class=\"arabic qpc-hafs\">( ومأواهم النار )</span> <span class=\"reference brown\">[ آل عمران : 151 ]</span> .</p><p>قال ابن أبي حاتم : وروي عن قتادة أنه قال : هي النار ، وهي مأواهم</p>"
+ }
+}

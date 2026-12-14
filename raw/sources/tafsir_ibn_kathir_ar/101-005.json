@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "101:5": {
+    "id": 6162
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يعني قد صارت كأنها الصوف المنفوش الذي قد شرع في الذهاب والتمزق قال مجاهد وعكرمة وسعيد بن جبير والحسن وقتادة وعطاء الخراساني والضحاك والسدي <span class=\"red\">\" العهن \"</span> الصوف ثم أخبر تعالى عما يئول آليه عمل العاملين وما يصيرون إليه من الكرامة والإهانة بحسب أعماله فقال.</p>"
+ }
+}

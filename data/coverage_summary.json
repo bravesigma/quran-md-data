@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-13",
+ "generated_on": "2026-12-14",
  "surahs": {
   "1": {
    "ayahs": [
@@ -75,6 +75,67 @@
      8,
      9,
      10,
+     11
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  "101": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "mushaf_pages": [
+    600
+   ],
+   "name_ar": "القارعة",
+   "name_en": "Al-Qari'ah",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 11,
+    "tafsir_al_qummi": 10,
+    "tafsir_ibn_kathir_ar": 11,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 11,
+    "tafsir_qurtubi": 11,
+    "tafsir_tabari": 11
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "tafsir_al_qummi": [
      11
     ],
     "tafsir_kenz_al_daqaiq": [
@@ -5720,5 +5781,5 @@
    }
   }
  },
- "verse_count": 1381
+ "verse_count": 1392
 }
