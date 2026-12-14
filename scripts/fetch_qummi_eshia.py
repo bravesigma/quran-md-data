@@ -749,7 +749,38 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 444,
         "cut": "(106) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0642\u064f\u0631\u064e\u064a\u0652\u0634\u064d \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    106: {
+        # session 48 (2026-12-14): TOC plan = (444, 443) — the print's TOC
+        # lists the Ma'un pericope ALSO on p.444 (the Ma'un head sits
+        # MID-p.444) so the plan end 443 under-counts (the s91 spill class).
+        # THREE served-text facts shape the override (all extracted
+        # programmatically from the served pages via the GENERIC probe
+        # scripts/probe_qummi_generic.py — typed folded forms count=0 in
+        # head searches, the documented extract-never-type trap):
+        # (1) the Quraysh head is PAREN-MARKER'D ('(106) سُورَةُ قُرَيْشٍ
+        # مَكِّيَّةٌ' — print count 4 = Tanzil surah-106) and sits MID-p.444
+        # at orig char 129 (session-47 pinned evidence re-verified) — the
+        # needle is BYTE-IDENTICAL to OVERRIDES[105].cut (one line two
+        # roles: 105's end / 106's start, asserted before wiring) -> "head"
+        # key (keep-FROM-needle, the session-32 surah-90 class) STARTS the
+        # span there with the 105 tail preceding;
+        # (2) the Ma'un head is ALSO paren-marker'd ('(107) سُورَةُ
+        # الْمَاعُونِ مَكِّيَّةٌ' — print count 7 = Tanzil surah-107) and
+        # sits MID-p.444 at orig char 1095 with the 106 tail preceding —
+        # the session-20/78 cut class -> "hi": 444 + "cut" keep-TO at the
+        # Ma'un needle (BYTE-EXACT from the probe, count=1 in the p.444
+        # blob);
+        # (3) leak-checks clean: zero 106 refs before the head on p.444
+        # (105 territory), after the cut needle on p.444, and on p.445
+        # (loud check before fetch). The paren-marker apparatus form
+        # continues through the whole pp.441-444 stretch ('(103)' '(104)'
+        # '(105)' '(106)' '(107)' — extracted never typed).
+        "head": "(106) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0642\u064f\u0631\u064e\u064a\u0652\u0634\u064d \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 444,
+        "cut": "(107) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0645\u064e\u0627\u0639\u064f\u0648\u0646\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

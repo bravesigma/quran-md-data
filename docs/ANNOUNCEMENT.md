@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Fil expansion, 2026-12-14)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Quraysh expansion, 2026-12-14)
 
 ## What this project is
 
@@ -180,7 +180,11 @@ bug to be smoothed away.
    verses, the Elephant: Qummi 4 anchored + 1 cat2 merged recovery = 5/5 ZERO
    honest gaps (the FIFTEENTH full-Qummi surah); Majma 3 anchored + 2 merged
    = 5/5; Mizan 5/5 ALL anchored; Sunni 5×3 with ZERO new 404s) re-verified
-   all 8,078 units: PASS.
+   all 8,078 units: PASS. The Quraysh onboarding (+24 units, 2026-12-14 — 4
+   verses: Qummi 2 anchored + 2 cat2 merged recoveries = 4/4 ZERO honest gaps
+   (the SIXTEENTH full-Qummi surah); Majma 3 anchored + 1 merged = 4/4; Mizan
+   4/4 ALL anchored; Sunni 4×3 with ZERO new 404s) re-verified all 8,102
+   units: PASS.
 2. **The verbatim contract is now a live API.** Plugin v0.3.0 ships `verify_quote`:
    any agent can re-check a citation (verbatim substring + sha256 stamp match)
    before repeating it — the same contract as the build gate, exposed over MCP.
@@ -581,6 +585,53 @@ scale the other 100 the same way."
    1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
+
+   **Session 48 (2026-12-14) — Quraysh (106) joins the KB, 45 surahs / 1,421 verses / 8,102 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (4; all three
+   print heads agree: Qummi PAREN-MARKER'D '(106) سُورَةُ قُرَيْشٍ مَكِّيَّةٌ
+   آيَاتُهَا أَرْبَعٌ (4)' MID-p.444 char 129 — the session-47 pinned
+   evidence re-verified by the probe, the needle BYTE-IDENTICAL to
+   OVERRIDES[105].cut one line two roles; Majma '(106) سورة قريش مكية و
+   آياتها أربع' TOP p.827 char 6; Mizan '( سورة قريش مكية وهي أربع آيات )'
+   char 107 of p.364 MID-PAGE), scaffold 4/4 fold-verified zero mismatches,
+   metadata Quraysh/قريش Meccan, mushaf page 602. Spans probe-walked BEFORE
+   fetch via the GENERIC probe scripts: Qummi (444,444) — the COMPOSITE
+   head+hi+cut override class: the PAREN-MARKER'D Quraysh head sits MID-p.444
+   char 129 so the span STARTS there (keep-FROM-needle) with the 105 tail
+   preceding, and the ALSO-paren-marker'd Ma'un head '(107) سُورَةُ الْمَاعُونِ
+   مَكِّيَّةٌ' (print count 7 = Tanzil surah-107) sits MID-p.444 char 1095 ->
+   hi=444 + cut keep-TO (the s91 spill class; TOC plan end 443 under-counts);
+   head + cut needles count=1 in the p.444 blob, leak-checks clean; Majma vol
+   10 pp.827-831 (head TOP p.827, refs max surfaced 4 — the full count, Ma'un
+   head opens p.832 — no cut, leak-check clean; the p.828 105:5 xref — the
+   ilaf discourse citing the Fil year — is INSIDE this span, faithfully part
+   of the 106 commentary); Mizan vol 20 pp.364-367 (HEAD_CUT[106] = '(
+   سورة قريش' — the Quraysh head sits MID-p.364 char 107 with the 105 tail
+   preceding, byte-identical to END_CUT[105] one line two roles; END_CUT[106]
+   = '( سورة الماعون' char 785 of p.367 MID-PAGE print count 7 = Tanzil
+   surah-107 (extracted, never typed), NEXT_OPENER (107,1), AYAH_COUNTS[106]
+   = 4; both needles count=1 in the pp.364-367 blob); consolidated pre-fetch
+   gate ALL PASS (prefetch_gate_s106.py) BEFORE any fetch. Chain: Sunni fill
+   12 fetches (4×3 — ZERO new upstream 404s) -> Sunni rebuild 4,238 -> 4,250
+   BEFORE the eshia fetches -> Qummi 2 anchored (106:3/106:4 'ns'
+   fold-tolerant) + TWO cat2 merged recoveries of 106:1/106:2
+   (recover_qummi_merged_s106.py, windows bounded by anchored-ayah boundaries
+   inside the single-page pericope, page-fallback variant NOT needed) = 4/4
+   ZERO honest gaps (the SIXTEENTH full-Qummi surah after
+   83/84/86/90/93/94/95/96/97/98/99/100/102/104/105) -> 1,305; Majma 3
+   anchored + 1 merged 106:2 'short/unmatchable ayah' detection limit = 4/4
+   (zero honest gaps) -> 1,045; Mizan 4/4 ALL anchored (zero merged, zero
+   honest gaps) -> 1,018; Ayyashi/Kenz 0 = honest work-scope. The documented
+   fetch-re-segmentation GOTCHA hit and was handled (drift reverted via git
+   checkout raw/, the surah-106 report/plan entries re-merged from the
+   captured s106_recovery_entry_*.json artifacts recover_s106_eshia.py; the
+   expected 8-file modified set matched exactly). KB 8,078 -> 8,102 (Sunni
+   4,250 / Imami 3,852; +24 units, deltas reconcile exactly). verify.py G1–G6
+   PASS (1,421 raw files); QA battery re-baselined (1,421/1,389/45) ALL PASS
+   with a new surah-106 integrity block. SFT train 1,385 -> 1,389 (+4, surah
+   106 = TRAIN split; resplit TRAIN_SURAHS +106 registered), flats
+   1,389/32/364/32. DPO/probe deliberately untouched (documented policy).
+   Plugin v0.35.0 → v0.36.0 (s106 asserts, 9/9) next.
 
    **Session 47 (2026-12-14) — Al-Fil (105) joins the KB, 44 surahs / 1,417 verses / 8,078 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (5; all three print

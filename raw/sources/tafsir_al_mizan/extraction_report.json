@@ -8929,6 +8929,45 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الفيل",
    "end_cut_at": "( سورة قريش"
+  },
+  "106": {
+   "verses": [
+    {
+     "ref": "106:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 568,
+     "sha256": "95bb671a02c579cbce4a63a5f40b6cc185fae73afb5fba0ae6c85c79a5a1849f"
+    },
+    {
+     "ref": "106:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1062,
+     "sha256": "ee1b5cc1ad418e0826db39ef71c223f9e5546a46a3f25c154934e7ad9d69306e"
+    },
+    {
+     "ref": "106:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 1018,
+     "sha256": "180ca4fb80a22d5270809d6c5157d87b604e7e3e8b9bb25cf6f502c018a6d801"
+    },
+    {
+     "ref": "106:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1025,
+     "sha256": "187b3c6cf5f8cf3c334c546b8ef9a5f15bf49aa1c9e188ff5a1d8d8c6278b114"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة قريش",
+   "end_cut_at": "( سورة الماعون"
   }
  },
  "pages": {
@@ -14519,6 +14558,18 @@
   "20:364": {
    "sha256": "b16cf0bc07ce6b2cdf1f92d7cf2ba78b614e8ebfb47e8e5a00f6e954979e6f92",
    "bytes": 38694
+  },
+  "20:365": {
+   "sha256": "338ae4459a1e0ae34a98e5912e6f825ac9155d681de7982d26097c5bfc615408",
+   "bytes": 39185
+  },
+  "20:366": {
+   "sha256": "d3fc4fbba7ab284b075bafa69d92e00419a82193a069e9262db0347ce6956275",
+   "bytes": 39121
+  },
+  "20:367": {
+   "sha256": "8900671ea057a01ce5123db6e6973ab3ca425f4dcbd349f7bc4cca0a6acac138",
+   "bytes": 38624
   }
  }
 }

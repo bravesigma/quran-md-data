@@ -619,7 +619,20 @@ SPANS = {
     # refs), documented in the probe output (xref_pages_beyond_span), NOT
     # a span leak; zero true leaks beyond the span.
     105: [(10, 820, 826)],
+    # 106 added 2026-12-14 (session 48): probe walk via the GENERIC
+    # probe (scripts/probe_majma_generic.py, majma 827 832) — Quraysh head
+    # '(106) سورة قريش مكية و آياتها أربع' opens p.827 (session-47 probe
+    # evidence: '(106)' head-marker at char 6, zero 105-span refs; print
+    # count 4 = Tanzil surah-106). 106 refs run pp.827-831 (max surfaced 4
+    # — the full count); the Ma'un head '(107) سورة الماعون مكية و آياتها
+    # سبع' opens p.832 (the session-47 walk pin) — span pp.827-831,
+    # exclusive of the 107-head page, no cut needed; zero 106 refs beyond
+    # the span (pp.832+ leak-check clean; the p.828 105:5 xref inside
+    # Quraysh's own pericope is INSIDE this span — the ilaf discourse,
+    # faithfully part of the 106 commentary text).
+    106: [(10, 827, 831)],
 }
+
 
 
 

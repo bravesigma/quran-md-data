@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "106:3": {
+    "id": 6196
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم أرشدهم إلى شكر هذه النعمة العظيمة فقال : <span class=\"arabic qpc-hafs\">( فليعبدوا رب هذا البيت )</span> أي : فليوحدوه بالعبادة ، كما جعل لهم حرما آمنا وبيتا محرما ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( إنما أمرت أن أعبد رب هذه البلدة الذي حرمها وله كل شيء وأمرت أن أكون من المسلمين )</span> <span class=\"reference brown\">[ النمل : 91 ]</span></p>"
+ }
+}

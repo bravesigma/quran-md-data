@@ -86,7 +86,7 @@ training splits).
 | `data/commentary_units.jsonl` | tafsir commentary units (verbatim `quote_ar`, span, ayah citations, provenance) |
 | `data/xref_edges.jsonl` | cross-reference graph: lexical (IDF-weighted shared root/lemma), exegetical (mufassir-cited), parallel-phrase; `relation` from a closed set; `review_status` exposed |
 | `data/hadith.jsonl`, `data/narrators.jsonl`, `data/audits.jsonl` | rijal/audit MVP — per-criteria-set checks, no numeric trust score, `unresolved` is a valid state |
-| `training/sft.jsonl` | grounded SFT train — 1,385 rows, split BY SURAH: surah 1 (7), 2 (55), 3 (200), 4 (176), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28), 76 (31, session 18), 77 (50, session 19), 78 (40, session 20), 79 (46, session 21), 80 (42, session 22), 81 (29, session 23), 82 (19, session 24), 83 (36, session 25), 84 (25, session 26), 85 (22, session 27), 86 (17, session 28), 87 (19, session 29), 88 (26, session 30), 89 (30, session 31), 90 (20, session 32), 91 (15, session 33), 92 (21, session 34), 93 (11, session 35), 94 (8, session 36), 95 (8, session 37), 96 (19, session 38), 97 (5, session 39), 98 (8, session 40), 99 (8, session 41), 100 (11, session 42), 101 (11, session 43), 102 (8, session 44), 103 (3, session 45), 104 (9, session 46), 105 (5, session 47). Never split randomly. |
+| `training/sft.jsonl` | grounded SFT train — 1,389 rows, split BY SURAH: surah 1 (7), 2 (55), 3 (200), 4 (176), 19 (98), 36 (83), 55 (78), 67 (30), 71 (28), 72 (28), 76 (31, session 18), 77 (50, session 19), 78 (40, session 20), 79 (46, session 21), 80 (42, session 22), 81 (29, session 23), 82 (19, session 24), 83 (36, session 25), 84 (25, session 26), 85 (22, session 27), 86 (17, session 28), 87 (19, session 29), 88 (26, session 30), 89 (30, session 31), 90 (20, session 32), 91 (15, session 33), 92 (21, session 34), 93 (11, session 35), 94 (8, session 36), 95 (8, session 37), 96 (19, session 38), 97 (5, session 39), 98 (8, session 40), 99 (8, session 41), 100 (11, session 42), 101 (11, session 43), 102 (8, session 44), 103 (3, session 45), 104 (9, session 46), 105 (5, session 47), 106 (4, session 48). Never split randomly. |
 | `training/eval/sft_eval.jsonl` | held-out SFT eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — the 6:74 "ab" hadith-grounded anti-hallucination cases stay held out |
 | `training/dpo.jsonl` | DPO train — 364 rows (surah 2: 55, 19: 98, 36: 77, 55: 78, 71: 28, 72: 28), split BY SURAH, held-out eval in `training/eval/dpo_eval.jsonl`; chosen = grounded answers; rejected = REAL on-policy base-model outputs (glm-4-plus, no stored context supplied), never hand-written; `failure_mode` from a closed set, every label verified (deterministic substrate checks on every row + LLM judge with evidence-substring enforcement — judge coverage FULL on all 364 rows: the single outage-pending row 72:28 (2026-12-05 endpoint degradation mid-sweep, 18 failed attempts incl. a trivial-prompt probe) was purged and re-judged to FULL the same day once the endpoint recovered, per the sweep protocol; earlier the 25 surah-36 backlog rows from the 2026-12-04 endpoint 429 outage were re-judged after endpoint recovery, with 5 stale `__ERROR__` batch entries purged and re-judged; the outage history stays documented in `training/dpo_generation_report.json`, never hand-filled); 6 Ya-Sin rows were dropped because no valid draft could be generated (same 429 outage, dropped with reason in the report — not synthesized); generation dates per row in `rejected_source`; see `training/dpo_generation_report.json` |
 | `training/eval/dpo_eval.jsonl` | held-out DPO eval — 32 rows: surah 6 (17), 9 (1), 14 (1), 60 (13) — same held-out surahs as the SFT eval, so preference-behavior generalization is measured on the anti-hallucination set; rows moved verbatim from the generated pool (402 rows generated to date) |
@@ -173,7 +173,7 @@ training splits).
   trap: the typed 78-style spelling does not match the served codepoints):
   25/46 anchored + 9 phase4c merged recoveries = 34/46 (honest gaps
   79:5/15/17-22/31/37-39) — Qummi 860 -> 894.
-  Total KB: 8,078 commentary units = 4,238 Sunni (Tabari 1,408 + Ibn Kathir 1,413 + Qurtubi 1,417) + 3,840 Imami (1,041 Majma' + 1,301 Qummi + 1,014 Al-Mizan
+  Total KB: 8,102 commentary units = 4,250 Sunni (Tabari 1,412 + Ibn Kathir 1,417 + Qurtubi 1,421) + 3,852 Imami (1,045 Majma' + 1,305 Qummi + 1,018 Al-Mizan
   = 14:41 + surah 36 Ya-Sin (83) + surah 55 ar-Rahman (78) + surah 67 al-Mulk (30)
   + surah 71 Nuh (28) + surah 72 al-Jinn (28) + surah 1 Fatihah (7) + surah 60
   Mumtahinah (13) + surah 6 al-An'am range 74-90 (17, 2026-12-07: vol 7 pp.165-267,
@@ -494,7 +494,22 @@ training splits).
   p.828 105:5 ref = xref inside Quraysh's own pericope, documented, NOT a
   leak), Mizan 5/5 ALL anchored pp.361-364 (HEAD_CUT[105] = '( سورة الفيل'
   one line two roles with END_CUT[104] + END_CUT '( سورة قريش' MID-PAGE
-  p.364 print count 4 = Tanzil surah-106), session 47) + 438
+  p.364 print count 4 = Tanzil surah-106), session 47) + surah 106 quraysh (4 — Qummi 4/4 ZERO honest gaps (2 anchored
+  [106:3/106:4 'ns' fold-tolerant] + TWO cat2 merged recoveries 106:1/106:2 —
+  recover_qummi_merged_s106.py, windows bounded by anchored-ayah boundaries
+  inside the single-page pericope, page-fallback variant NOT needed; the
+  SIXTEENTH full-Qummi surah) via the COMPOSITE head+hi+cut override class:
+  the PAREN-MARKER'D Quraysh head '(106) سُورَةُ قُرَيْشٍ مَكِّيَّةٌ' (print
+  count 4 = Tanzil surah-106) sits MID-p.444 char 129 (byte-identical to
+  OVERRIDES[105].cut one line two roles) and the ALSO-paren-marker'd Ma'un
+  head '(107) سُورَةُ الْمَاعُونِ مَكِّيَّةٌ' (print count 7 = Tanzil
+  surah-107) sits MID-p.444 char 1095 -> hi=444 + cut keep-TO (the s91 spill
+  class, TOC plan end 443 under-counts), Majma 3 anchored + 1 merged 106:2 =
+  4/4 pp.827-831 refs max surfaced 4 (the p.828 105:5 xref — the ilaf
+  discourse citing the Fil year — is INSIDE this span, faithfully part of the
+  106 commentary), Mizan 4/4 ALL anchored pp.364-367 (HEAD_CUT[106] = '(
+  سورة قريش' one line two roles with END_CUT[105] + END_CUT '( سورة الماعون'
+  MID-PAGE p.367 char 785 print count 7 = Tanzil surah-107), session 48) + 438
   Kenz al-Daqa'iq (62 Fatihah+Baqarah + 200 Ali 'Imran, session 16 + 176 An-Nisa, session 17 — all three riwayat-coverage surahs gapless), see the Kenz bullet + 46
   al-Ayyashi, see the Ayyashi bullet).
 - Sura 67 (al-Mulk) full-surah expansion (2026-12-04): 30 verses ingested through the

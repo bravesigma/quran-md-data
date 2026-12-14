@@ -12928,6 +12928,46 @@
      "sha256": "149b0114561515eb576b30a0c7f42da427574ae68b67188378da79c15dffce89"
     }
    ]
+  },
+  "106": {
+   "verses": [
+    {
+     "ref": "106:1",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 169,
+     "sha256": "41aa6f49560e6f85e9a39ec466503cb39559596275f5ec9202fc37f7a6816f45"
+    },
+    {
+     "ref": "106:2",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 169,
+     "sha256": "41aa6f49560e6f85e9a39ec466503cb39559596275f5ec9202fc37f7a6816f45"
+    },
+    {
+     "ref": "106:3",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 35,
+     "sha256": "56969a83fc691682f7e52a91c091629001003cc2bcf5c670a00284be603b71af"
+    },
+    {
+     "ref": "106:4",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 133,
+     "sha256": "13cf2daf16067670fad1f7ca6ca013ba44ff6097559a65b8c2cdaf10aecc32ce"
+    }
+   ]
   }
  },
  "pages": {

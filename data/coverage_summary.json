@@ -331,6 +331,43 @@
     ]
    }
   },
+  "106": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "mushaf_pages": [
+    602
+   ],
+   "name_ar": "قريش",
+   "name_en": "Quraysh",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 4,
+    "tafsir_al_qummi": 4,
+    "tafsir_ibn_kathir_ar": 4,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 4,
+    "tafsir_qurtubi": 4,
+    "tafsir_tabari": 4
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
   "14": {
    "ayahs": [
     41
@@ -5959,5 +5996,5 @@
    }
   }
  },
- "verse_count": 1417
+ "verse_count": 1421
 }
