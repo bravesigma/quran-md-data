@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "105:1": {
+    "id": 6189
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله جل ثناؤه وتقدست أسماؤه:  أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ <span class=\"arabic qpc-hafs green\">(1)</span></p><p lang=\"ar\" class=\"ar \">يقول تعالى ذكره لنبيه محمد صلى الله عليه وسلم: ألم تنظر يا محمد بعين قلبك, فترى بها<span class=\"arabic qpc-hafs green\">( كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ )</span> الذين قَدِموا من اليمن يريدون تخريب الكعبة من الحبشة ورئيسهم أبرهة الحبشيّ الأشرم .</p>"
+ }
+}

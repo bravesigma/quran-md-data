@@ -607,7 +607,20 @@ SPANS = {
     # exclusive of the 105-head page, no cut needed; zero 104 refs beyond
     # the span (pp.820+ leak-check clean).
     104: [(10, 816, 819)],
+    # 105 added 2026-12-14 (session 47): probe walk via the GENERIC
+    # probe (scripts/probe_majma_generic.py, majma 820 827) — Fil head
+    # '(105) سورة الفيل مكية و آياتها خمس' opens p.820 (session-44/46
+    # evidence: '(105)' head-marker at char 6, zero 104 refs; print count 5
+    # = Tanzil surah-105). 105 refs run pp.820-826 (max surfaced 5); the
+    # Quraysh head '(106) سورة قريش مكية و آياتها أربع' opens p.827 — span
+    # pp.820-826, exclusive of the 106-head page, no cut needed; the p.828
+    # 105:5 ref is a CROSS-REFERENCE inside Quraysh's own pericope (the
+    # ilaf discourse cites the Fil year — the page also carries 106:1
+    # refs), documented in the probe output (xref_pages_beyond_span), NOT
+    # a span leak; zero true leaks beyond the span.
+    105: [(10, 820, 826)],
 }
+
 
 
 

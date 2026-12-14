@@ -8882,6 +8882,53 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الهمزة",
    "end_cut_at": "( سورة الفيل"
+  },
+  "105": {
+   "verses": [
+    {
+     "ref": "105:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 227,
+     "sha256": "e73fd2c75d88707a066db50963948bebab298822f4fa9a42f1f96d7caf2b6555"
+    },
+    {
+     "ref": "105:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 262,
+     "sha256": "f3f2e9e7aecaa69b9f616ecf446e523f50bd7ef0df6ff99365cf91901f6752bc"
+    },
+    {
+     "ref": "105:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 250,
+     "sha256": "2f1a1dd56cc1939ad5c8bd8c991f49a41aaf2328b24b508f07dd5ea69023b1cf"
+    },
+    {
+     "ref": "105:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 146,
+     "sha256": "45d11ccfafd8229638803f350e0f9785c3aeee4a9e597b5612aa1cb24c9b7732"
+    },
+    {
+     "ref": "105:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 3178,
+     "sha256": "7236852223a74f3dece4fd4026413d6f5c1c97f23fb6ef84bca8659d60b2c531"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الفيل",
+   "end_cut_at": "( سورة قريش"
   }
  },
  "pages": {
@@ -14460,6 +14507,18 @@
   "20:361": {
    "sha256": "90c26b6b3bc505e98edffb71cb9977bdc351cb33858d32b250cb1c4fe384f416",
    "bytes": 38717
+  },
+  "20:362": {
+   "sha256": "8d0bdd583469236a5a14a4feb113440b42f11d42fae97ea5c946638e4e9e36bf",
+   "bytes": 38929
+  },
+  "20:363": {
+   "sha256": "e2100dc0d739054976290ce41da3a3da2cac6a04e11d41504e7b87186280b6cf",
+   "bytes": 38952
+  },
+  "20:364": {
+   "sha256": "b16cf0bc07ce6b2cdf1f92d7cf2ba78b614e8ebfb47e8e5a00f6e954979e6f92",
+   "bytes": 38694
   }
  }
 }

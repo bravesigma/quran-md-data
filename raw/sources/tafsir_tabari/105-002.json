@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "105:2": {
+    "id": 6190
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p><span class=\"arabic qpc-hafs green\">( أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ )</span></p><p lang=\"ar\" class=\"ar \">يقول: ألم يجعل سعي الحبشة أصحاب الفيل في تخريب الكعبة <span class=\"arabic qpc-hafs green\">( فِي تَضْلِيلٍ )</span> يعني: في تضليلهم عما أرادوا وحاولوا من تخريبها.</p>"
+ }
+}

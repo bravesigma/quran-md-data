@@ -12879,6 +12879,55 @@
      "sha256": "db9380bda9d3dc059208e0b3a69f39e6f78334f51ccc2a1e074ea0df705e1965"
     }
    ]
+  },
+  "105": {
+   "verses": [
+    {
+     "ref": "105:1",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 3531,
+     "sha256": "7f41d81c5eb7d792167eda1ce2ef82bd60739a60184575aa0cf75074477410c4"
+    },
+    {
+     "ref": "105:2",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 4158,
+     "sha256": "b4f1c6b55bdc623fcf7603b9fa5d46041379091174d1bb90a4fcac52e21e5e4d"
+    },
+    {
+     "ref": "105:3",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 64,
+     "sha256": "f4bbfaef913f689520147e690fa5c5a7073f0f07c37b8135523f268b96c254ca"
+    },
+    {
+     "ref": "105:4",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 336,
+     "sha256": "837db19491e703088ef8862406931fd8e3406f4644553a749c7f966ed7d5c116"
+    },
+    {
+     "ref": "105:5",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 224,
+     "sha256": "149b0114561515eb576b30a0c7f42da427574ae68b67188378da79c15dffce89"
+    }
+   ]
   }
  },
  "pages": {
@@ -13681,6 +13730,14 @@
   "2:442": {
    "sha256": "a69fc2fe76613e361b798fae96054f4740a813ad87b9ff8057de37736c4b6d9b",
    "bytes": 38590
+  },
+  "2:443": {
+   "sha256": "6cca058d09e48e6350876eaebb2f175ad6c1e84f80b0af7c38fcad978ecdeb98",
+   "bytes": 35587
+  },
+  "2:444": {
+   "sha256": "5f466db3d3512a15b9118858a4f81611037877a06ef60d57e8f2cd7091b9c337",
+   "bytes": 36927
   }
  },
  "uncovered_verses": {
