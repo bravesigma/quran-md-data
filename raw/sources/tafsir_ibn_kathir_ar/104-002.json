@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "104:2": {
+    "id": 6181
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( الذي جمع مالا وعدده )</span> أي : جمعه بعضه على بعض ،<span class=\"blue\"> وأحصى عدده كقوله :</span> <span class=\"arabic qpc-hafs\">( وجمع فأوعى )</span> <span class=\"reference brown\">[ المعارج : 18 ]</span> قاله السدي وابن جرير .</p><p lang=\"ar\" class=\"ar \">وقال محمد بن كعب في قوله : <span class=\"arabic qpc-hafs\">( جمع مالا وعدده )</span> ألهاه ماله بالنهار ، هذا إلى هذا ، فإذا كان الليل ، نام كأنه جيفة .</p>"
+ }
+}

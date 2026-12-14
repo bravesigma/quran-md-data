@@ -597,7 +597,18 @@ SPANS = {
     # 104-head page, no cut needed; zero 103 refs beyond the span
     # (pp.816+ leak-check clean).
     103: [(10, 814, 815)],
+    # 104 added 2026-12-14 (session 46): probe walk
+    # (scripts/probe_s104_majma_span.py, majma 816 820) — Humazah head
+    # '(104) سورة الهمزة مكية و آياتها تسع' opens p.816 (session-45
+    # evidence: '(104)' head-marker at char 6, zero 103 refs; print count 9
+    # = Tanzil surah-104). 104 refs run pp.816-819 (max surfaced 9 — the
+    # full count); the Fil head '(105) سورة الفيل مكية و آياتها خمس' opens
+    # p.820 (the session-44 walk pin re-verified) — span pp.816-819,
+    # exclusive of the 105-head page, no cut needed; zero 104 refs beyond
+    # the span (pp.820+ leak-check clean).
+    104: [(10, 816, 819)],
 }
+
 
 
 

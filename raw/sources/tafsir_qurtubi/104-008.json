@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "104:8": {
+    "id": 6187
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي مطبقة ; قاله الحسن والضحاك .وقد تقدم في سورة \" البلد \" القول فيه .وقيل : مغلقة ; بلغة قريش .يقولون : آصدت الباب إذا أغلقته ; قاله مجاهد .ومنه قول عبيد الله بن قيس الرقيات : إن في القصر لو دخلنا غزالا مصفقا موصدا عليه الحجاب"
+ }
+}

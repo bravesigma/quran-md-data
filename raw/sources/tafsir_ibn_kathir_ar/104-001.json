@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "104:1": {
+    "id": 6180
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>فسير سورة ويل لكل همزة لمزة وهي مكية .</p><p lang=\"ar\" class=\"ar \">الهماز : بالقول ،<span class=\"blue\"> واللماز :</span> بالفعل .<span class=\"blue\"> يعني :</span> يزدري بالناس وينتقص بهم .<span class=\"blue\"> وقد تقدم بيان ذلك في قوله :</span> <span class=\"arabic qpc-hafs\">( هماز مشاء بنميم )</span> <span class=\"reference brown\">[ القلم : 11 ]</span> .</p><p lang=\"ar\" class=\"ar \">قال ابن عباس : <span class=\"arabic qpc-hafs\">( همزة لمزة )</span> طعان معياب .<span class=\"blue\"> وقال الربيع بن أنس :</span> الهمزة ، يهمزه في وجه ، واللمزة من خلفه .<span class=\"blue\"> وقال قتادة :</span> يهمزه ويلمزه بلسانه وعينه ، ويأكل لحوم الناس ، ويطعن عليهم .</p><p lang=\"ar\" class=\"ar \">وقال مجاهد : الهمزة : باليد والعين ،<span class=\"blue\"> واللمزة :</span> باللسان . وهكذا قال ابن زيد . وقال مالك ،<span class=\"blue\"> عن زيد بن أسلم :</span> همزة : لحوم الناس .</p><p>ثم قال بعضهم : المراد بذلك الأخنس بن شريق . وقيل غيره .<span class=\"blue\"> وقال مجاهد :</span> هي عامة .</p>"
+ }
+}

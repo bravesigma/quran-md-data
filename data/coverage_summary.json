@@ -239,6 +239,58 @@
     ]
    }
   },
+  "104": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mushaf_pages": [
+    601
+   ],
+   "name_ar": "الهمزة",
+   "name_en": "Al-Humazah",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 9,
+    "tafsir_al_qummi": 9,
+    "tafsir_ibn_kathir_ar": 9,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 9,
+    "tafsir_qurtubi": 9,
+    "tafsir_tabari": 9
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
   "14": {
    "ayahs": [
     41
@@ -5867,5 +5919,5 @@
    }
   }
  },
- "verse_count": 1403
+ "verse_count": 1412
 }

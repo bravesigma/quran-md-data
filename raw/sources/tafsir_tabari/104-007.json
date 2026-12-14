@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "104:7": {
+    "id": 6186
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم أخبره عنها ما هي,<span class=\"blue\"> فقال جل ثناؤه:</span> هي <span class=\"arabic qpc-hafs green\">( نَارُ اللَّهِ الْمُوقَدَةُ * الَّتِي تَطَّلِعُ عَلَى الأفْئِدَةِ )</span> يقول: التي يطلع ألمها ووهجها القلوب; والاطلاع والبلوغ قد يكونان بمعنى،<span class=\"blue\"> حُكي عن العرب سماعا:</span> متى طلعت أرضنا; وطلعت أرضي: بلغت.</p>"
+ }
+}

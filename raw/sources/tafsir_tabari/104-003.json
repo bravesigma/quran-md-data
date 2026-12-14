@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "104:3": {
+    "id": 6182
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( يَحْسَبُ أَنَّ مَالَهُ أَخْلَدَهُ )</span></p><p lang=\"ar\" class=\"ar \">يقول: يحسب أن ماله الذي جمعه وأحصاه, وبخل بإنفاقه, مخلده في الدنيا, فمزيل عنه الموت.<span class=\"blue\"> وقيل:</span> أخلده,<span class=\"blue\"> والمعنى:</span> يخلده,<span class=\"blue\"> كما يقال للرجل الذي يأتي الأمر الذي يكون سببا لهلاكه:</span> عطب والله فلان, هلك والله فلان,<span class=\"blue\"> بمعنى:</span> أنه يعطب من فعله ذلك,<span class=\"blue\"> ولما يهلك بعد ولم يعطب; وكالرجل يأتي الموبقة من الذنوب:</span> دخل والله فلان النار.</p>"
+ }
+}
