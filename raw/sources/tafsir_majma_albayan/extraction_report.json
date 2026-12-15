@@ -7674,6 +7674,38 @@
      "sha256": "6cbb40e5b8f5a55ebe18ebe8c4bd8e2a5fdbc9c24113f19c86509ee58ef967b5"
     }
    ]
+  },
+  "112": {
+   "verses": [
+    {
+     "ref": "112:1",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 3457,
+     "sha256": "79989cd8b24b84c690815f45b626916d8277dcbf4931b0a1adaf3f1afdd61c3a"
+    },
+    {
+     "ref": "112:2",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 836,
+     "sha256": "35e46022482dc239747294674290b55e9a7217605059834b3b0b97e654199cfa"
+    },
+    {
+     "ref": "112:3",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 4294,
+     "sha256": "5d646057ac34c942b88808125b75311c5444cf9857ce4b0c34bca14ba84ddaf5"
+    },
+    {
+     "ref": "112:4",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 10774,
+     "sha256": "dd8e82bf0f8544d976d6ffaf7ea5dc668c6d20122bd7990e4d88003ec400be44"
+    }
+   ]
   }
  },
  "pages": {
@@ -10172,6 +10204,46 @@
   "10:853": {
    "sha256": "10695191d6d56cf118c794ef686e107f5936506b895bfc1655f844480a07e8d1",
    "bytes": 37293
+  },
+  "10:854": {
+   "sha256": "105db03f3490613bf1ba20c8b8b6858f39983d5017de3602cf0ff8e9b9ab3ace",
+   "bytes": 37838
+  },
+  "10:855": {
+   "sha256": "8dc7e542d51aa0577b17b1dc3fd919889546a58eb834d361d968e27cb2a6a4a9",
+   "bytes": 37959
+  },
+  "10:856": {
+   "sha256": "1c63765c90d5a3671251c47a93f4b1bfe3c543037d2825832a58dda982044ba6",
+   "bytes": 37964
+  },
+  "10:857": {
+   "sha256": "7b9c7a6ae71b7423f12bcd3cc30d20647b06fff495973c43f89bfed22c4dcde1",
+   "bytes": 37335
+  },
+  "10:858": {
+   "sha256": "4a330b4d1ecec7553222f4d3115e09b914446bd981a31330d1e033e61dd6dfff",
+   "bytes": 38162
+  },
+  "10:859": {
+   "sha256": "32a07c50df980f3037ec80bf686642a9eaf4c12e64bd496c69001fb75d4ff9e7",
+   "bytes": 38099
+  },
+  "10:860": {
+   "sha256": "f76f3dfa76b1335c5cc9f4a126401d980369d882fe3d5b636f010558515a14de",
+   "bytes": 38530
+  },
+  "10:861": {
+   "sha256": "3f718f4f47a4dad1d54589f3ab9e63d5d38420b678601f0bf5ed9018fc1566cd",
+   "bytes": 38471
+  },
+  "10:862": {
+   "sha256": "3f4e6839fdcb147fdd37ef4e1df0db6cbb9e5fadd603055d67ec12472dcfc2ba",
+   "bytes": 38230
+  },
+  "10:863": {
+   "sha256": "a0dd1279ef200517b2c36a477ed9473c24d81f53256b90411e5710d53d13c982",
+   "bytes": 36883
   }
  },
  "uncovered_verses": {}

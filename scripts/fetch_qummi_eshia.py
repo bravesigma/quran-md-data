@@ -926,7 +926,42 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 448,
         "cut": "(112) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u062e\u0652\u0644\u064e\u0627\u0635\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064f",
     },
+    112: {
+        # session 54 (2026-12-15): TOC plan = (448, 448) — the plan end
+        # under-counts by 1 (the s91 spill class): the Ikhlas pericope and
+        # the Falaq head share p.449. TWO served-text facts shape the
+        # override (all extracted programmatically from the served pages via
+        # the GENERIC probe scripts/probe_qummi_generic.py — typed folded
+        # forms count=0 in head searches, the documented extract-never-type
+        # trap):
+        # (1) the Ikhlas head is PAREN-MARKER'D ('(112) سُورَةُ الْإِخْلَاصِ
+        # مَكِّيَّةُ') and sits MID-p.448 at orig char 777 with the Lahab
+        # tail preceding -> keep-FROM at the own-head needle (the session-32
+        # surah-90 class; the needle is BYTE-IDENTICAL to OVERRIDES[111].cut
+        # — one line two roles: 111's end / 112's start — asserted by the
+        # probe and post-wire);
+        # (2) the Falaq head is BARE-marker'd ('113 سُورَةُ الْفَلَقِ
+        # مَكِّيَّةٌ' — print count 5 = Tanzil surah-113) and sits MID-p.449
+        # at orig char 1107 — the session-20/78 cut class -> "hi": 449 +
+        # "cut" keep-TO at the Falaq needle (BYTE-EXACT from the probe,
+        # count=1 in the pp.448-449 blob);
+        # (3) DOCUMENTED PRINT-COUNT QUIRK: the print apparatus counts
+        # surah-112 Al-Ikhlas ITSELF as 'آيَاتُهَا خَمْسٌ 5' (5 ayat) vs the
+        # Tanzil substrate 4 — the classic basmala-counted Ikhlas apparatus,
+        # the SAME quirk session-53 documented from the other side as
+        # print_count_quirk_N; recorded verbatim in qummi_s112_needles.json
+        # (print_count_quirk_S) via ALLOW_PRINT_COUNT_QUIRK_S=112:5; the
+        # ayah count still derives from Tanzil FIRST (the standing rule),
+        # never from the print;
+        # (4) leak-checks clean: zero 112 refs before the head on p.448 (the
+        # Lahab pericope territory), after the cut needle on p.449, and on
+        # p.450 (loud check before fetch).
+        "head": "(112) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u062e\u0652\u0644\u064e\u0627\u0635\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064f",
+        "hi": 449,
+        "cut": "113 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0641\u064e\u0644\u064e\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

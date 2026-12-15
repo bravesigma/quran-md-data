@@ -677,7 +677,16 @@ SPANS = {
     # carries the 5-count quirk) opens p.854 -> span exclusive of it, no
     # cut; leak-checks clean.
     111: [(10, 850, 853)],
+    # session 54 (2026-12-15): الإخلاص head '(112) سورة الإخلاص مكية و
+    # آياتها أربع' (print count 4 = Tanzil — the Majma print AGREES with the
+    # substrate, only the Qummi print carries the 5-count quirk) opens
+    # p.854 TOP char 6; 112 refs run pp.854-863 (surfaced 1/2/4, max 4);
+    # the Falaq head '(113) سورة الفلق مكية و آياتها خمس' (print count 5 =
+    # Tanzil) opens p.864 -> span exclusive of it, no cut; leak-checks
+    # clean.
+    112: [(10, 854, 863)],
 }
+
 
 
 

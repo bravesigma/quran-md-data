@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "112:3": {
+    "id": 6224
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( لَمْ يَلِدْ )</span> يقول: ليس بفانٍ, لأنه لا شيء يلد إلا هو فانٍ بائد</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">( وَلَمْ يُولَدْ )</span> يقول: وليس بمحدث لم يكن فكان, لأن كل مولود فإنما وجد بعد أن لم يكن, وحدث بعد أن كان غير موجود, ولكنه تعالى ذكره قديم لم يزل, ودائم لم يبد, ولا يزول ولا يفنى.</p>"
+ }
+}

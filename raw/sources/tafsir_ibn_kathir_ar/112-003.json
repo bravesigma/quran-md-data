@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "112:3": {
+    "id": 6224
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله : <span class=\"arabic qpc-hafs\">( لم يلد ولم يولد ولم يكن له كفوا أحد )</span> أي : ليس له ولد ولا والد ولا صاحبة .</p>"
+ }
+}

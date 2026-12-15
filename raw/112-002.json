@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "112:2",
+  "surah_number": 112,
+  "ayah_number": 2,
+  "surah_name_en": "Al-Ikhlas",
+  "surah_name_ar": "الإخلاص",
+  "page": 604,
+  "revelation_type": "Meccan",
+  "revelation_order": 112,
+  "arabic_text": "ٱللَّهُ ٱلصَّمَدُ",
+  "translations": {
+    "sahih_international": "Allāh, the Eternal Refuge.<sup foot_note=197830>1</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "112:2:1"
+    },
+    {
+      "word_ar": "ٱل صَّمَدُ",
+      "transliteration": "",
+      "root": "صمد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَّمَد",
+      "ref": "112:2:2"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "112:2:1",
+    "112:2:2"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

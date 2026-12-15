@@ -9199,6 +9199,48 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة تبت",
    "end_cut_at": "( سورة الإخلاص"
+  },
+  "112": {
+   "verses": [
+    {
+     "ref": "112:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1031,
+     "sha256": "27f2b9b51737de679af8b7c72e1a90870d9be8636950b003503dc679271e3974"
+    },
+    {
+     "ref": "112:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1483,
+     "sha256": "1dfe3654a72239267ae146bb770e5e438f3e530e11123fd2faf72a715ab7183f"
+    },
+    {
+     "ref": "112:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 5897,
+     "sha256": "b1431e8f818844255b6215597fa8a2d354ab9e759186995252a52ac401ef59bf"
+    },
+    {
+     "ref": "112:4",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 460,
+     "sha256": "8b848069d80cba93b6d6d615110b895b8a7d6a4fd329368a1a69d39396dfb761",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 5
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الإخلاص",
+   "end_cut_at": "( سورة الفلق"
   }
  },
  "pages": {
@@ -14881,7 +14923,26 @@
   "20:387": {
    "sha256": "631f3cf59497a9a44bdf472e6fcb29fdc98894e7c5a41431ff8173be0b0a99c6",
    "bytes": 38869
+  },
+  "20:388": {
+   "sha256": "0219266ff9c575721b5d77d3b7a22cba1d574fddee2f1129b08c642c83e2e55c",
+   "bytes": 39192
+  },
+  "20:389": {
+   "sha256": "fc7626a90d38c403676fe6b2764b57e6e01513c535230f4b21f158587c5ff6f9",
+   "bytes": 39028
+  },
+  "20:390": {
+   "sha256": "23eea65321f504271494c320f5c943f2c4a3801f47b5bd3eab316637558bf66d",
+   "bytes": 39375
+  },
+  "20:391": {
+   "sha256": "9b0c93ebe20d25ff302490db4b3309ea6832a88ebeab15f409a9ed9e3ea8df16",
+   "bytes": 39226
+  },
+  "20:392": {
+   "sha256": "ce1d2bc67ce74a368be450020190b6a672e7686aa6fe7a08bc3dfd4495914428",
+   "bytes": 38839
   }
- },
- "uncovered_verses": {}
+ }
 }
