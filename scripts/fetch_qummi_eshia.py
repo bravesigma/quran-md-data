@@ -865,7 +865,38 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 446,
         "cut": "(110) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0646\u0651\u064e\u0635\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    110: {
+        # session 52 (2026-12-15): TOC plan = (446, 447) — the plan end
+        # agrees exactly this time (no spill): the Lahab head opens
+        # PAGE-TOP p.448. TWO served-text facts shape the override (all
+        # extracted programmatically from the served pages via the GENERIC
+        # probe scripts/probe_qummi_generic.py — typed folded forms count=0
+        # in head searches, the documented extract-never-type trap):
+        # (1) the Nasr head is PAREN-MARKER'D ('(110) سُورَةُ النَّصْرِ
+        # مَكِّيَّةٌ' — print count 3 = Tanzil surah-110; the print
+        # apparatus carries a BRACKETED '[مَدَنِيَّةٌ]' right after
+        # مَكِّيَّةٌ — the revelation-place dispute documented IN THE
+        # PRINT ITSELF, ayah count still agrees) and sits MID-p.446 at orig
+        # char 328 (session-51 pinned evidence re-verified) — the needle is
+        # BYTE-IDENTICAL to OVERRIDES[109].cut (one line two roles: 109's
+        # end / 110's start, asserted before wiring) -> "head" key
+        # (keep-FROM-needle, the session-32 surah-90 class) STARTS the span
+        # there with the 109 tail preceding;
+        # (2) the Lahab head is ALSO paren-marker'd ('(111) سُورَةُ اللَّهَبِ
+        # مَكِّيَّةٌ' — print count 5 = Tanzil surah-111; the Qummi print
+        # titles surah-111 اللَّهَب while Majma titles it المسد and Mizan
+        # تبت — THREE different print titles for the same surah, all
+        # extracted byte-exactly, documented) and sits PAGE-TOP p.448 char
+        # 0 -> the session-90/92/107 head-only class: "hi": 447, NO cut;
+        # (3) leak-checks clean: zero 110 refs before the head on p.446
+        # (109 territory) and beyond the span on p.448 (loud check before
+        # fetch). The paren-marker apparatus form continues through the
+        # whole pp.441-448 stretch (extracted never typed).
+        "head": "(110) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0646\u0651\u064e\u0635\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 447,
+    },
 }
+
 
 
 

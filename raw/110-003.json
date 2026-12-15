@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "110:3",
+  "surah_number": 110,
+  "ayah_number": 3,
+  "surah_name_en": "An-Nasr",
+  "surah_name_ar": "النصر",
+  "page": 603,
+  "revelation_type": "Medinan",
+  "revelation_order": 110,
+  "arabic_text": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "110:3:1",
+    "110:3:2",
+    "110:3:3",
+    "110:3:4",
+    "110:3:5",
+    "110:3:6",
+    "110:3:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "فَ سَبِّحْ",
+      "transliteration": "",
+      "root": "سبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبَّحَ",
+      "ref": "110:3:1"
+    },
+    {
+      "word_ar": "بِ حَمْدِ",
+      "transliteration": "",
+      "root": "حمد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَمْد",
+      "ref": "110:3:2"
+    },
+    {
+      "word_ar": "رَبِّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "110:3:3"
+    },
+    {
+      "word_ar": "وَ ٱسْتَغْفِرْ هُ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَغْفَرَ",
+      "ref": "110:3:4"
+    },
+    {
+      "word_ar": "كَانَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "110:3:6"
+    },
+    {
+      "word_ar": "تَوَّابً[ا",
+      "transliteration": "",
+      "root": "توب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَّاب",
+      "ref": "110:3:7"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Kafirun expansion, 2026-12-15)
+# quran.md — honest project announcement (2026-12-05, refreshed through the An-Nasr expansion, 2026-12-15)
 
 ## What this project is
 
@@ -585,6 +585,60 @@ scale the other 100 the same way."
    1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
+
+   **Session 52 (2026-12-15) — An-Nasr (110) joins the KB, 49 surahs / 1,440 verses / 8,214 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (3; all three
+   print heads agree: Qummi PAREN-MARKER'D '(110) سُورَةُ النَّصْرِ
+   مَكِّيَّةٌ آيَاتُهَا ثَلَاثٌ (3)' MID-p.446 char 328 with the BRACKETED
+   '[مَدَنِيَّةٌ]' apparatus — the session-51 pinned evidence re-verified
+   by the probe, the needle BYTE-IDENTICAL to OVERRIDES[109].cut one line
+   two roles; Majma '(110) سورة النصر مدنية و آياتها ثلاث' TOP p.843 char
+   6; Mizan '( سورة النصر مدنية وهي ثلاث آيات )' CHAR 0 of p.376
+   PAGE-TOP), scaffold 3/3 fold-verified zero mismatches, metadata
+   An-Nasr/النصر Medinan (api.quran.com — agrees with Majma/Mizan's
+   مدنية; the Qummi apparatus brackets the dispute مَكِّيَّةٌ
+   [مَدَنِيَّةٌ], all documented), mushaf page 603. Spans probe-walked
+   BEFORE fetch via the GENERIC probe scripts (probe_qummi_generic.py /
+   probe_majma_generic.py / probe_mizan_generic.py): Qummi (446,447) — the
+   head-only override class (the session-32 surah-90/92/107 class): the
+   PAREN-MARKER'D Nasr head sits MID-p.446 char 328 so the span STARTS
+   there (keep-FROM-needle) with the 109 tail preceding, and the
+   ALSO-paren-marker'd Lahab head '(111) سُورَةُ اللَّهَبِ مَكِّيَّةٌ'
+   (print count 5 = Tanzil surah-111; the Qummi print titles surah-111
+   اللَّهَب while Majma titles it المسد and Mizan تبت — THREE different
+   print titles for the same surah, all extracted byte-exactly,
+   documented) sits PAGE-TOP p.448 char 0 -> hi=447, NO cut (TOC plan end
+   447 agrees exactly); head needle count=1 in the pp.446-447 blob,
+   leak-checks clean; Majma vol 10 pp.843-849 (head TOP p.843, refs
+   surfaced 3, المسد head opens p.850 — no cut, leak-check clean); Mizan
+   vol 20 pp.376-383 (HEAD_CUT[110] = '( سورة النصر' — the Nasr head sits
+   at CHAR 0 of p.376 with the 109 tail ending exactly there,
+   byte-identical to END_CUT[109] one line two roles — the span STARTS at
+   the page top; END_CUT[110] = '( سورة تبت' MID-PAGE on p.383 char 1283
+   print count 5 = Tanzil surah-111 (extracted, never typed; the print
+   titles surah-111 تبت — the THIRD print title variant, documented),
+   NEXT_OPENER (111,1), AYAH_COUNTS[110] = 3; both needles count=1 in the
+   pp.376-383 blob); consolidated pre-fetch gate ALL PASS
+   (prefetch_gate_s110.py) BEFORE any fetch. Chain: Sunni fill 9 fetches
+   (3×3 — ZERO new upstream 404s) -> Sunni rebuild 4,298 -> 4,307 BEFORE
+   the eshia fetches -> Qummi 2 anchored (110:1/110:2 'ns' fold-tolerant) +
+   1 honest gap 110:3 (the cat2 merged recovery ran with an EMPTY window —
+   recover_qummi_merged_s110.py recovered 0, the verse stays a documented
+   honest gap, never guessed) -> 1,323; Majma 1 anchored + 2 merged
+   110:1/110:2 'short/unmatchable ayah' detection limit = 3/3 (zero honest
+   gaps) -> 1,064; Mizan 3/3 ALL anchored (zero merged, zero honest gaps)
+   -> 1,036; Ayyashi/Kenz 0 = honest work-scope. The documented
+   fetch-re-segmentation GOTCHA hit and was handled (drift reverted via
+   git checkout raw/, the surah-110 report/plan entries re-merged from the
+   captured s110_recovery_entry_*.json artifacts recover_s110_eshia.py;
+   the expected 8-file modified set matched exactly). KB 8,197 -> 8,214
+   (Sunni 4,307 / Imami 3,907; +17 units, deltas reconcile exactly).
+   verify.py G1–G6 PASS (1,440 raw files); QA battery re-baselined
+   (1,440/1,408/49) ALL PASS with a new surah-110 integrity block. SFT
+   train 1,405 -> 1,408 (+3, surah 110 = TRAIN split; resplit
+   TRAIN_SURAHS +110 registered), flats 1,408/32/364/32. DPO/probe
+   deliberately untouched (documented policy). Plugin v0.39.0 → v0.40.0
+   (s110 asserts, 9/9) next.
 
    **Session 51 (2026-12-15) — Al-Kafirun (109) joins the KB, 48 surahs / 1,437 verses / 8,197 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (6; all three

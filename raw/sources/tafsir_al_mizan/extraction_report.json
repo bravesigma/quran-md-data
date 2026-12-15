@@ -9121,6 +9121,37 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الكافرون",
    "end_cut_at": "( سورة النصر"
+  },
+  "110": {
+   "verses": [
+    {
+     "ref": "110:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 497,
+     "sha256": "ef6b28c3cd2cb25faddb12800d6d305658fdb4e809f4dad48b787c56773ce28f"
+    },
+    {
+     "ref": "110:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 1393,
+     "sha256": "c73d4a0396eb10e25c0f0eeab986622f0842c10eccb08fb0e0aa29f88fbe670e"
+    },
+    {
+     "ref": "110:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 12144,
+     "sha256": "256dcf0aaccd779de1c717909726effd5c9ca807b8ec4a5eb8487c4eafc6fb3e"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة النصر",
+   "end_cut_at": "( سورة تبت"
   }
  },
  "pages": {
@@ -14759,6 +14790,34 @@
   "20:376": {
    "sha256": "31e281afabb21eb4e820870e2eb356ce86e363d3ff4e86584c8dba6e7a86c48d",
    "bytes": 39133
+  },
+  "20:377": {
+   "sha256": "1ffaa002b1c1b9ab9cc4dd7305043322363b2f9ced904a901d8f1658e31152d8",
+   "bytes": 39265
+  },
+  "20:378": {
+   "sha256": "9bb5848a3b1fc9b8382f95d7ef3b90ba68655fcc87c22fbbe0da70b7858ef0c9",
+   "bytes": 39621
+  },
+  "20:379": {
+   "sha256": "57d3b4c14cc6fbdc6429b9377975e6beffefd34048aa0a0fbe94afe33bbfc437",
+   "bytes": 39105
+  },
+  "20:380": {
+   "sha256": "296504ec8c6f1956cd829bd1820ba04b4cf1003ffdfb10e76bb7324bd969035f",
+   "bytes": 39263
+  },
+  "20:381": {
+   "sha256": "142c374f068fc9f45273090d60a6e7a9211a10cf7f0e515638ee9b43a8478715",
+   "bytes": 39306
+  },
+  "20:382": {
+   "sha256": "358696c9926fe40951f679d7a3d542724b571ac5c4824e15e9a491963fb730ad",
+   "bytes": 39593
+  },
+  "20:383": {
+   "sha256": "e8a44bfdf5aa6e77d3f84c2ff24ee3edfbf00a2fd2df499d68e7425a4b41d426",
+   "bytes": 39542
   }
  },
  "uncovered_verses": {}

@@ -13124,6 +13124,37 @@
      "sha256": "974a7bed38eb42136b0ec0c1274d9a783c4a7cdcf8820bcc34069a0cb57d6963"
     }
    ]
+  },
+  "110": {
+   "verses": [
+    {
+     "ref": "110:1",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 273,
+     "sha256": "b1941cc830497684fe11f51c9e83a96ee4c60482b34814e206f46dd2127d49a5"
+    },
+    {
+     "ref": "110:2",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 2347,
+     "sha256": "f66bb9c649968ad4397b78b4f6b25d4ad6f276c1105829916c6b3d12ded0c205"
+    },
+    {
+     "ref": "110:3",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    }
+   ]
   }
  },
  "pages": {
@@ -13942,6 +13973,10 @@
   "2:446": {
    "sha256": "98085ddfcc56abdc5c455aa3c717296d393e39ec19be34a4f59dec1d7e946227",
    "bytes": 37986
+  },
+  "2:447": {
+   "sha256": "7e6c847e46bcfb91057e720269fb1566c0d94cc0a5751fd825ab80c4c9006067",
+   "bytes": 35741
   }
  },
  "uncovered_verses": {
@@ -14131,6 +14166,9 @@
    12,
    13,
    24
+  ],
+  "110": [
+   3
   ]
  },
  "_plan": {

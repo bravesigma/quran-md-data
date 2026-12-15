@@ -658,7 +658,17 @@ SPANS = {
     # 110-head page, no cut needed; zero 109 refs beyond the span (pp.843+
     # leak-check clean).
     109: [(10, 839, 842)],
+    # 110 added 2026-12-15 (session 52): probe walk via the GENERIC
+    # probe (scripts/probe_majma_generic.py, majma 843 0) — Nasr head
+    # '(110) سورة النصر مدنية و آياتها ثلاث' opens p.843 TOP char 6
+    # (session-51 probe evidence re-verified; print count 3 = Tanzil
+    # surah-110). 110 refs run pp.843-849 (surfaced 3); the المسد head
+    # '(111) سورة المسد' opens p.850 — span pp.843-849, exclusive of the
+    # 111-head page, no cut needed; zero 110 refs beyond the span (pp.850+
+    # leak-check clean).
+    110: [(10, 843, 849)],
 }
+
 
 
 
