@@ -779,7 +779,35 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 444,
         "cut": "(107) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0645\u064e\u0627\u0639\u064f\u0648\u0646\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    107: {
+        # session 49 (2026-12-15): TOC plan = (444, 444) — the plan end
+        # agrees exactly this time (no spill): the Kawthar head opens
+        # PAGE-TOP p.445. TWO served-text facts shape the override (all
+        # extracted programmatically from the served pages via the GENERIC
+        # probe scripts/probe_qummi_generic.py — typed folded forms count=0
+        # in head searches, the documented extract-never-type trap):
+        # (1) the Ma'un head is PAREN-MARKER'D ('(107) سُورَةُ الْمَاعُونِ
+        # مَكِّيَّةٌ' — print count 7 = Tanzil surah-107) and sits MID-p.444
+        # at orig char 1095 (session-48 pinned evidence re-verified) — the
+        # needle is BYTE-IDENTICAL to OVERRIDES[106].cut (one line two
+        # roles: 106's end / 107's start, asserted before wiring) -> "head"
+        # key (keep-FROM-needle, the session-32 surah-90 class) STARTS the
+        # span there with the 106 tail preceding;
+        # (2) the Kawthar head is ALSO paren-marker'd ('(108) سُورَةُ
+        # الْكَوْثَرِ مَكِّيَّةٌ' — print count 3 = Tanzil surah-108) and
+        # sits PAGE-TOP p.445 at orig char 0 -> the session-90/92 head-only
+        # class: "hi": 444, NO cut (span = the p.444 tail, exclusive of the
+        # 107-head page);
+        # (3) leak-checks clean: zero 107 refs before the head on p.444
+        # (106 territory) and beyond the span on p.445 (loud check before
+        # fetch). The paren-marker apparatus form continues through the
+        # whole pp.441-445 stretch ('(103)' '(104)' '(105)' '(106)' '(107)'
+        # '(108)' — extracted never typed).
+        "head": "(107) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0645\u064e\u0627\u0639\u064f\u0648\u0646\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 444,
+    },
 }
+
 
 
 

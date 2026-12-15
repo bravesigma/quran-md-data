@@ -631,7 +631,17 @@ SPANS = {
     # Quraysh's own pericope is INSIDE this span — the ilaf discourse,
     # faithfully part of the 106 commentary text).
     106: [(10, 827, 831)],
+    # 107 added 2026-12-15 (session 49): probe walk via the GENERIC
+    # probe (scripts/probe_majma_generic.py, majma 832 0) — Ma'un head
+    # '(107) سورة الماعون مكية و آياتها سبع' opens p.832 TOP char 6
+    # (session-48 probe evidence re-verified; print count 7 = Tanzil
+    # surah-107). 107 refs run pp.832-834 (surfaced 1/2/4/5, max 5); the
+    # Kawthar head '(108) سورة الكوثر' opens p.835 — span pp.832-834,
+    # exclusive of the 108-head page, no cut needed; zero 107 refs beyond
+    # the span (pp.835+ leak-check clean).
+    107: [(10, 832, 834)],
 }
+
 
 
 

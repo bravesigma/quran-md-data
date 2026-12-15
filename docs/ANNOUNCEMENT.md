@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Quraysh expansion, 2026-12-14)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Ma'un expansion, 2026-12-15)
 
 ## What this project is
 
@@ -585,6 +585,46 @@ scale the other 100 the same way."
    1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
+
+   **Session 49 (2026-12-15) — Al-Ma'un (107) joins the KB, 46 surahs / 1,428 verses / 8,143 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (7; all three print
+   heads agree: Qummi PAREN-MARKER'D '(107) سُورَةُ الْمَاعُونِ مَكِّيَّةٌ
+   آيَاتُهَا سَبْعٌ (7)' MID-p.444 char 1095 — the session-48 pinned evidence
+   re-verified live by the probe walk, the needle BYTE-IDENTICAL to
+   OVERRIDES[106].cut one line two roles; Majma '(107) سورة الماعون مكية و
+   آياتها سبع' TOP p.832 char 6; Mizan '( سورة الماعون مدنية أو مكية وهي سبع
+   آيات )' char 785 of p.367 MID-PAGE — the Mizan print's revelation-place
+   variant documented, ayah count agrees). Scaffold 7/7 fold-verified zero
+   mismatches, metadata Al-Ma'un/الماعون Meccan, mushaf page 602. Spans
+   probe-walked BEFORE fetch (live served-text re-verification 2026-12-15;
+   every needle re-derived from the served pages — extracted, never typed):
+   Qummi (444,444) HEAD-ONLY override (keep-FROM the Ma'un head; the Kawthar
+   head PAGE-TOP p.445 char 0 -> hi=444 NO cut, TOC plan agrees exactly); Majma
+   vol 10 pp.832-834 (Kawthar head opens p.835 — no cut); Mizan vol 20
+   pp.367-369 with HEAD_CUT[107] + END_CUT[107] = '( سورة الكوثر' MID-p.369
+   char 1457, NEXT_OPENER (108,1) belt-and-suspenders. Consolidated pre-fetch
+   gate ALL PASS (prefetch_gate_s107.py — rewritten fresh this session) BEFORE
+   any fetch. Chain: Sunni fill 21 fetches -> Sunni rebuild 4,250 -> 4,271
+   (ZERO new 404s) BEFORE the eshia fetches -> fetch 107 (Qummi 5 / Majma 4 /
+   Mizan 5 anchored, Mizan cuts fired) -> cat2 merged recovery RECOVERED
+   107:4/107:6 (recover_qummi_merged_s107.py) -> the documented fetch
+   re-segmentation GOTCHA handled (drift reverted via git checkout raw/, only
+   the surah-107 report/plan entries re-merged from the captured
+   s107_recovery_entry_*.json artifacts — recover_s107_eshia.py + all THREE
+   eshia sources, expected 8-file modified set matched exactly) -> ingest
+   chain (Qummi 1,305 -> 1,312 [7/7 ZERO honest gaps — the SEVENTEENTH
+   full-Qummi surah], Majma 1,045 -> 1,052 [4 anchored + 3 merged = 7/7], Mizan
+   1,018 -> 1,024 [5 anchored + 1 merged 107:4 + honest gap 107:6 "no >=2-word
+   printable run of the ayah in-span" — never guessed], Ayyashi 46, Kenz 438 ->
+   Imami 3,872) -> morphology 1,428 verse files -> coverage 1,428/46 -> verify.py
+   G1-G6 PASS (1,428 raw files) -> SFT 1,389 -> 1,396 expansion (surah 107 =
+   TRAIN split; resplit TRAIN_SURAHS +107 registered), flats 1,396/32/364/32 ->
+   QA battery re-baselined (1,428/1,396/46) ALL PASS + new surah-107 integrity
+   block (the battery's phantom sessions 50-52 — parallel-sandbox work that
+   never landed on any remote — REMOVED, baselines returned to the canonical
+   walk). KB 8,102 -> 8,143 (+41 units, deltas reconcile exactly: +21 Sunni +
+   7 Qummi + 7 Majma + 6 Mizan). DPO/probe deliberately untouched (documented
+   policy). Plugin v0.36.0 -> v0.37.0 (s107 asserts, 9/9) next.
 
    **Session 48 (2026-12-14) — Quraysh (106) joins the KB, 45 surahs / 1,421 verses / 8,102 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (4; all three

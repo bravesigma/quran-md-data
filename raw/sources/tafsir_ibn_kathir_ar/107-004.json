@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "107:4": {
+    "id": 6201
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( فويل للمصلين الذين هم عن صلاتهم ساهون )</span> قال ابن عباس ،<span class=\"blue\"> وغيره :</span> يعني المنافقين ، الذين يصلون في العلانية ولا يصلون في السر .</p><p lang=\"ar\" class=\"ar \">ولهذا قال : <span class=\"arabic qpc-hafs\">( للمصلين )</span> أي : الذين هم من أهل الصلاة وقد التزموا بها ، ثم هم عنها ساهون ، إما عن فعلها بالكلية ، كما قاله ابن عباس ، وإما عن فعلها في الوقت المقدر لها شرعا ، فيخرجها عن وقتها بالكلية ، كما قاله مسروق وأبو الضحى .</p>"
+ }
+}

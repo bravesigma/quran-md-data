@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-14",
+ "generated_on": "2026-12-15",
  "surahs": {
   "1": {
    "ayahs": [
@@ -365,6 +365,55 @@
      2,
      3,
      4
+    ]
+   }
+  },
+  "107": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mushaf_pages": [
+    602
+   ],
+   "name_ar": "الماعون",
+   "name_en": "Al-Ma'un",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 6,
+    "tafsir_al_qummi": 7,
+    "tafsir_ibn_kathir_ar": 7,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 7,
+    "tafsir_qurtubi": 7,
+    "tafsir_tabari": 7
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "tafsir_al_mizan": [
+     6
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
     ]
    }
   },
@@ -5996,5 +6045,5 @@
    }
   }
  },
- "verse_count": 1421
+ "verse_count": 1428
 }

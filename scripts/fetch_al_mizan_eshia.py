@@ -607,6 +607,24 @@ SPANS = {
     # NEXT_OPENER (107,1) belt-and-suspenders. BOTH needles count=1 in the
     # pp.364-367 blob (probe output, 2026-12-14).
     106: [(20, 364, 367)],
+    # Surah 107 (maun, 7 ayat): head "( سورة الماعون مدنية أو مكية وهي سبع
+    # آيات )" verified at char 785 of vol 20 p.367 MID-PAGE (session-48
+    # evidence, probe_mizan_generic.py located it via END_CUT[106]; print
+    # count 7 = Tanzil substrate — note the print says 'مدنية أو مكية',
+    # revelation place disputed in this print, ayah count still agrees;
+    # probe_mizan_generic.py re-verified 2026-12-15 for surah 107) — the
+    # needle is byte-identical to END_CUT[106]: one line two roles (106's
+    # end / 107's start), asserted before wiring. Because the head sits
+    # MID-PAGE with the 106 tail preceding it on p.367, HEAD_CUT[107] IS
+    # wired (keep-FROM). 107 refs run p.368 (107:1/2/5/7) through p.369
+    # (107:5/7); the Kawthar head "( سورة الكوثر مكية وهي ثلاث آيات )" sits
+    # at char 1457 of p.369 MID-PAGE (probe_mizan_generic.py, 2026-12-15,
+    # print count 3 = Tanzil surah-108 — extracted, never typed) — span
+    # pp.367-369 with END_CUT at the Kawthar head (mid-page tail of the
+    # 107 pericope before it is kept); NEXT_OPENER (108,1)
+    # belt-and-suspenders. BOTH needles count=1 in the pp.367-369 blob
+    # (probe output, 2026-12-15).
+    107: [(20, 367, 369)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -752,11 +770,12 @@ NEXT_OPENER = {
     104: (105, 1),
     105: (106, 1),
     106: (107, 1),
+    107: (108, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -989,6 +1008,17 @@ HEAD_CUT = {
     # pre-fetch gate); zero 106 refs before the head on p.364 (leak-check
     # clean).
     106: "( سورة قريش",
+    # session 49 (2026-12-15): extracted from the served p.367 text (char
+    # 785, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_mizan_generic.py) — the full head is
+    # "( سورة الماعون مدنية أو مكية وهي سبع آيات )" (print count 7 = Tanzil
+    # substrate count for surah 107, extracted, never typed); the p.367
+    # occurrence is the ONLY one in the pp.367-369 blob. Byte-identical to
+    # END_CUT[106] — one line two roles (106's end / 107's start), asserted
+    # before wiring. Count=1 verified before fetch (loud check in the
+    # pre-fetch gate); zero 107 refs before the head on p.367 (leak-check
+    # clean).
+    107: "( سورة الماعون",
 }
 
 
@@ -1236,6 +1266,15 @@ END_CUT = {
     # (loud check in the pre-fetch gate); zero 106 refs after the cut on
     # p.367 (leak-check clean).
     106: "( سورة الماعون",
+    # session 49 (2026-12-15): extracted from the served p.369 text (char
+    # 1457, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_mizan_generic.py) — the full head is
+    # "( سورة الكوثر مكية وهي ثلاث آيات )" (print count 3 = Tanzil substrate
+    # count for surah 108 — extracted, never typed); the p.369 occurrence is
+    # the ONLY one in the pp.367-369 blob. Count=1 verified before fetch
+    # (loud check in the pre-fetch gate); zero 107 refs after the cut on
+    # p.369 (leak-check clean).
+    107: "( سورة الكوثر",
 }
 
 

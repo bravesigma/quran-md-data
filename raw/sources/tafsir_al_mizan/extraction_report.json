@@ -8968,6 +8968,73 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة قريش",
    "end_cut_at": "( سورة الماعون"
+  },
+  "107": {
+   "verses": [
+    {
+     "ref": "107:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 273,
+     "sha256": "84900a1e9d30aac06bb47c30fa6dd229776cad74a31d3f0110965adfa6cadb53"
+    },
+    {
+     "ref": "107:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 290,
+     "sha256": "8fd39cf78cc0b90b6ff85eacdf0eef1cecf6f4e60f0ea82df4a416746ac6808d"
+    },
+    {
+     "ref": "107:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 415,
+     "sha256": "45f1e6b6e27a685ca1fb60b5cde4abfbe4a2bb3b87ddda78611a1443bfa6117b"
+    },
+    {
+     "ref": "107:4",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "anchor_candidates": 0,
+     "segment_chars": 352,
+     "sha256": "d9a5507f78851ad15b69649c28689dadd605c8efca70bda8b9c6fc7a1a80abe0",
+     "locus_level": "spaced",
+     "locus_occurrence": 1,
+     "locus_needle_words": 2
+    },
+    {
+     "ref": "107:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 434,
+     "sha256": "13d02338a8280dfd4e48fde09094a9a8b1e6a653f647a30c61957d9ccdfde631"
+    },
+    {
+     "ref": "107:6",
+     "anchored": false,
+     "skipped": true,
+     "flag": "no >=2-word run of the ayah printable in-span; unit not produced (honest work gap, no locus)",
+     "anchor_candidates": 0,
+     "segment_chars": 0,
+     "sha256": null
+    },
+    {
+     "ref": "107:7",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 1923,
+     "sha256": "955a9d57001b7902f5262318aab10a862f8998570256ddd3a421060e0c79e1d0"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الماعون",
+   "end_cut_at": "( سورة الكوثر"
   }
  },
  "pages": {
@@ -14570,6 +14637,15 @@
   "20:367": {
    "sha256": "8900671ea057a01ce5123db6e6973ab3ca425f4dcbd349f7bc4cca0a6acac138",
    "bytes": 38624
+  },
+  "20:368": {
+   "sha256": "7613911eb4438baea2c391e396238137a89d26b5e58e15ea7ac64a00b1475c37",
+   "bytes": 39383
+  },
+  "20:369": {
+   "sha256": "26e72f2b8ccf96dbf15304a49e59e6dc5647139f6bbe139db8da19c359d474cf",
+   "bytes": 39208
   }
- }
+ },
+ "uncovered_verses": {}
 }
