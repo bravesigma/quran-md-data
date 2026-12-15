@@ -685,7 +685,16 @@ SPANS = {
     # Tanzil) opens p.864 -> span exclusive of it, no cut; leak-checks
     # clean.
     112: [(10, 854, 863)],
+    # session 55 (2026-12-15): الفلق head '(113) سورة الفلق مكية و آياتها
+    # خمس' (print count 5 = Tanzil — agrees) opens p.864 TOP char 6; 113
+    # refs run pp.864-866 (surfaced 1/2, max 2 — the small Falaq pericope;
+    # merged recovery at ingest covers the rest per the s111/s112
+    # precedent); the Nas head '(114) سورة الناس مكية و آياتها ست' (print
+    # count 6 = Tanzil — agrees) opens p.867 -> span exclusive of it, no
+    # cut; leak-checks clean.
+    113: [(10, 864, 866)],
 }
+
 
 
 

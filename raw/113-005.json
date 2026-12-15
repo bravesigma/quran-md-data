@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "113:5",
+  "surah_number": 113,
+  "ayah_number": 5,
+  "surah_name_en": "Al-Falaq",
+  "surah_name_ar": "الفلق",
+  "page": 604,
+  "revelation_type": "Meccan",
+  "revelation_order": 113,
+  "arabic_text": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+  "translations": {
+    "sahih_international": "And from the evil of an envier when he envies.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "شَرِّ",
+      "transliteration": "",
+      "root": "شرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَرّ",
+      "ref": "113:5:2"
+    },
+    {
+      "word_ar": "حَاسِدٌ",
+      "transliteration": "",
+      "root": "حسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَاسِد",
+      "ref": "113:5:3"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "113:5:1",
+    "113:5:2",
+    "113:5:3",
+    "113:5:4",
+    "113:5:5"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

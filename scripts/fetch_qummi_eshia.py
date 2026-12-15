@@ -960,7 +960,34 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 449,
         "cut": "113 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0641\u064e\u0644\u064e\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    113: {
+        # session 55 (2026-12-15): TOC plan = (449, 449) — AGREES exactly
+        # (the Falaq pericope ends at the p.449 boundary; the Nas head sits
+        # at CHAR 0 of p.450 PAGE-TOP). TWO served-text facts shape the
+        # override (all extracted programmatically from the served pages via
+        # the GENERIC probe scripts/probe_qummi_generic.py — typed folded
+        # forms count=0 in head searches, the documented extract-never-type
+        # trap):
+        # (1) the Falaq head is BARE-marker'd ('113 سُورَةُ الْفَلَقِ
+        # مَكِّيَّةٌ' — print count 5 = Tanzil surah-113, agrees) and sits
+        # MID-p.449 at orig char 1107 with the Ikhlas tail preceding ->
+        # keep-FROM at the own-head needle (the session-32 surah-90/110
+        # class, NO hi extension, NO cut; the needle is BYTE-IDENTICAL to
+        # OVERRIDES[112].cut — one line two roles: 112's end / 113's start
+        # — asserted by the probe and post-wire);
+        # (2) the Nas head is PAREN-MARKER'D ('(114) سُورَةُ النَّاسِ
+        # مَكِّيَّةٌ' with the BRACKETED '[مَدَنِيَّةٌ]' apparatus — the
+        # revelation-place dispute documented IN THE PRINT, the surah-110
+        # Nasr head sibling class; print count 6 = Tanzil surah-114, agrees)
+        # and sits at CHAR 0 of p.450 PAGE-TOP -> hi = 450-1 = 449, NO cut
+        # (TOC plan end 449 agrees exactly);
+        # (3) leak-checks clean: zero 113 refs before the head on p.449 (the
+        # Ikhlas pericope territory), and on p.450 (loud check before
+        # fetch).
+        "head": "113 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0641\u064e\u0644\u064e\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

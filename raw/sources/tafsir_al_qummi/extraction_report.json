@@ -13244,6 +13244,55 @@
      "sha256": "936fddc75cd5cd854245f25c255c58ef8dc5d2a68ebd33cf94f0d27630175885"
     }
    ]
+  },
+  "113": {
+   "verses": [
+    {
+     "ref": "113:1",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 884,
+     "sha256": "da85cbfe8bfcd8f0b454efd40186779d917435e3cd31fc9ab5e1498beaafbf1b"
+    },
+    {
+     "ref": "113:2",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 983,
+     "sha256": "ac49b71c96e168c988f9763f2256bb71d9da45168745f14d7da88ccb30276e0f"
+    },
+    {
+     "ref": "113:3",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 98,
+     "sha256": "fc0c1e7f7f4ecc55d584721ccfac913f3abe5601fd60a95249b8afca36d4e2f7"
+    },
+    {
+     "ref": "113:4",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "113:5",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    }
+   ]
   }
  },
  "pages": {

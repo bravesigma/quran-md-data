@@ -9241,6 +9241,53 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الإخلاص",
    "end_cut_at": "( سورة الفلق"
+  },
+  "113": {
+   "verses": [
+    {
+     "ref": "113:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 547,
+     "sha256": "49741d7901ab91d22a24c45fdf8242bbfd6c9228f3acdef180c669432771c45f"
+    },
+    {
+     "ref": "113:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 161,
+     "sha256": "433833331b189b23b9ea5f2b2badc010c2cb65e7affeca058e6da46bea392da4"
+    },
+    {
+     "ref": "113:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 612,
+     "sha256": "8ff3f83783e087de42eef04fc6dbe2eac9ff30fb78b09fee69ecb51f9cfbd243"
+    },
+    {
+     "ref": "113:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 591,
+     "sha256": "cf0a93358f1ae229d30e9b02c330243cd064038dfb305f361c2e9e1126208df1"
+    },
+    {
+     "ref": "113:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 3564,
+     "sha256": "88eb14cf176859df71837544d3ad0943ed744bf5c2904f8f8287beed876145d7"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الفلق",
+   "end_cut_at": "( سورة الناس"
   }
  },
  "pages": {
@@ -14944,5 +14991,6 @@
    "sha256": "ce1d2bc67ce74a368be450020190b6a672e7686aa6fe7a08bc3dfd4495914428",
    "bytes": 38839
   }
- }
+ },
+ "uncovered_verses": {}
 }
