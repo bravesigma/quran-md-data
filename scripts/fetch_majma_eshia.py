@@ -704,7 +704,17 @@ SPANS = {
     # cut (the structural back-matter boundary replaces the next-head
     # bound — no surah 115 exists); leak-checks clean.
     114: [(10, 867, 870)],
+    # session 57 (2026-12-15): المائدة head '(5) سورة المائدة مدنية و
+    # آياتها عشرون و مائة' (print count 120 = Tanzil — agrees) opens vol3
+    # p.231 TOP char 6; 5 refs run pp.231-418 (surfaced up to 119; p.418 =
+    # 91-char fragment tail with an An'am xref); the print's BACK-MATTER
+    # (duplicated TOC 'الجزء الثالث 3 (4) سورة النساء…', 7,323 chars each)
+    # starts p.419 -> span exclusive of it, NO cut (the surah-114
+    # structural-boundary class — the next surah's head lives cross-volume
+    # in vol 4); leak-checks clean.
+    5: [(3, 231, 418)],
 }
+
 
 
 

@@ -1,0 +1,199 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:66",
+  "surah_number": 5,
+  "ayah_number": 66,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 119,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَلَوْ أَنَّهُمْ أَقَامُوا۟ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ وَمَآ أُنزِلَ إِلَيْهِم مِّن رَّبِّهِمْ لَأَكَلُوا۟ مِن فَوْقِهِمْ وَمِن تَحْتِ أَرْجُلِهِم ۚ مِّنْهُمْ أُمَّةٌ مُّقْتَصِدَةٌ ۖ وَكَثِيرٌ مِّنْهُمْ سَآءَ مَا يَعْمَلُونَ",
+  "translations": {
+    "sahih_international": "And if only they had upheld [the law of] the Torah, the Gospel, and what has been revealed to them from their Lord [i.e., the Qur’ān], they would have consumed [provision] from above them and from beneath their feet.<sup foot_note=196199>1</sup> Among them are a moderate [i.e., acceptable] community, but many of them - evil is that which they do.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَقَامُ وا@",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقَامَ",
+      "ref": "5:66:3"
+    },
+    {
+      "word_ar": "أُنزِلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "5:66:7"
+    },
+    {
+      "word_ar": "رَّبِّ هِمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "5:66:10"
+    },
+    {
+      "word_ar": "لَ أَكَلُ وا@",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكَلَ",
+      "ref": "5:66:11"
+    },
+    {
+      "word_ar": "فَوْقِ هِمْ",
+      "transliteration": "",
+      "root": "فوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَوْق",
+      "ref": "5:66:13"
+    },
+    {
+      "word_ar": "تَحْتِ",
+      "transliteration": "",
+      "root": "تحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْت",
+      "ref": "5:66:15"
+    },
+    {
+      "word_ar": "أَرْجُلِ هِم",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجْل",
+      "ref": "5:66:16"
+    },
+    {
+      "word_ar": "أُمَّةٍ",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُمَّة",
+      "ref": "5:66:18"
+    },
+    {
+      "word_ar": "مُّقْتَصِدَةٍ",
+      "transliteration": "",
+      "root": "قصد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّقْتَصِدَة",
+      "ref": "5:66:19"
+    },
+    {
+      "word_ar": "وَ كَثِيرٍ",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "5:66:20"
+    },
+    {
+      "word_ar": "سَا^اَ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَا^اَ",
+      "ref": "5:66:22"
+    },
+    {
+      "word_ar": "يَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "5:66:24"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:66:1",
+    "5:66:2",
+    "5:66:3",
+    "5:66:4",
+    "5:66:5",
+    "5:66:6",
+    "5:66:7",
+    "5:66:8",
+    "5:66:9",
+    "5:66:10",
+    "5:66:11",
+    "5:66:12",
+    "5:66:13",
+    "5:66:14",
+    "5:66:15",
+    "5:66:16",
+    "5:66:17",
+    "5:66:18",
+    "5:66:19",
+    "5:66:20",
+    "5:66:21",
+    "5:66:22",
+    "5:66:23",
+    "5:66:24"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

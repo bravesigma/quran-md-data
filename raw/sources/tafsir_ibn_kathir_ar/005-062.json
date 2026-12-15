@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:62": {
+    "id": 731
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وترى كثيرا منهم يسارعون في الإثم والعدوان وأكلهم السحت )</span> أي : يبادرون إلى ذلك من تعاطي المآثم والمحارم والاعتداء على الناس ، وأكلهم أموالهم بالباطل <span class=\"arabic qpc-hafs\">( لبئس ما كانوا يعملون )</span> أي : لبئس العمل كان عملهم وبئس الاعتداء اعتداؤهم .</p>"
+ }
+}

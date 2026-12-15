@@ -1,0 +1,448 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:110",
+  "surah_number": 5,
+  "ayah_number": 110,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 126,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "إِذْ قَالَ ٱللَّهُ يَـٰعِيسَى ٱبْنَ مَرْيَمَ ٱذْكُرْ نِعْمَتِى عَلَيْكَ وَعَلَىٰ وَٰلِدَتِكَ إِذْ أَيَّدتُّكَ بِرُوحِ ٱلْقُدُسِ تُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًا ۖ وَإِذْ عَلَّمْتُكَ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ ۖ وَإِذْ تَخْلُقُ مِنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ بِإِذْنِى فَتَنفُخُ فِيهَا فَتَكُونُ طَيْرًۢا بِإِذْنِى ۖ وَتُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ بِإِذْنِى ۖ وَإِذْ تُخْرِجُ ٱلْمَوْتَىٰ بِإِذْنِى ۖ وَإِذْ كَفَفْتُ بَنِىٓ إِسْرَٰٓءِيلَ عَنكَ إِذْ جِئْتَهُم بِٱلْبَيِّنَـٰتِ فَقَالَ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ إِنْ هَـٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
+  "translations": {
+    "sahih_international": "[The Day] when Allāh will say, \"O Jesus, Son of Mary, remember My favor upon you and upon your mother when I supported you with the Pure Spirit [i.e., the angel Gabriel] and you spoke to the people in the cradle and in maturity; and [remember] when I taught you writing and wisdom and the Torah and the Gospel; and when you designed from clay [what was] like the form of a bird with My permission, then you breathed into it, and it became a bird with My permission; and you healed the blind [from birth] and the leper with My permission; and when you brought forth the dead with My permission; and when I restrained the Children of Israel from [killing] you when you came to them with clear proofs and those who disbelieved among them said, \"This is not but obvious magic.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:110:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:110:3"
+    },
+    {
+      "word_ar": "ٱبْنَ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْن",
+      "ref": "5:110:5"
+    },
+    {
+      "word_ar": "ٱذْكُرْ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَرَ",
+      "ref": "5:110:7"
+    },
+    {
+      "word_ar": "نِعْمَتِ ى",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِعْمَة",
+      "ref": "5:110:8"
+    },
+    {
+      "word_ar": "وَٰلِدَتِ كَ",
+      "transliteration": "",
+      "root": "ولد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَٰلِدَة",
+      "ref": "5:110:11"
+    },
+    {
+      "word_ar": "أَيَّد تُّ كَ",
+      "transliteration": "",
+      "root": "ايد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَيَّدَ",
+      "ref": "5:110:13"
+    },
+    {
+      "word_ar": "بِ رُوحِ",
+      "transliteration": "",
+      "root": "روح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رُوح",
+      "ref": "5:110:14"
+    },
+    {
+      "word_ar": "ٱلْ قُدُسِ",
+      "transliteration": "",
+      "root": "قدس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُدُس",
+      "ref": "5:110:15"
+    },
+    {
+      "word_ar": "تُكَلِّمُ",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلَّمَ",
+      "ref": "5:110:16"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "5:110:17"
+    },
+    {
+      "word_ar": "ٱلْ مَهْدِ",
+      "transliteration": "",
+      "root": "مهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَهْد",
+      "ref": "5:110:19"
+    },
+    {
+      "word_ar": "وَ كَهْلًا",
+      "transliteration": "",
+      "root": "كهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَهْل",
+      "ref": "5:110:20"
+    },
+    {
+      "word_ar": "عَلَّمْ تُ كَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلَّمَ",
+      "ref": "5:110:22"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبَ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "5:110:23"
+    },
+    {
+      "word_ar": "وَ ٱلْ حِكْمَةَ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِكْمَة",
+      "ref": "5:110:24"
+    },
+    {
+      "word_ar": "تَخْلُقُ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "5:110:28"
+    },
+    {
+      "word_ar": "ٱل طِّينِ",
+      "transliteration": "",
+      "root": "طين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طِين",
+      "ref": "5:110:30"
+    },
+    {
+      "word_ar": "كَ هَيْ_#َةِ",
+      "transliteration": "",
+      "root": "هيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَيْ_#َة",
+      "ref": "5:110:31"
+    },
+    {
+      "word_ar": "ٱل طَّيْرِ",
+      "transliteration": "",
+      "root": "طير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيْر",
+      "ref": "5:110:32"
+    },
+    {
+      "word_ar": "بِ إِذْنِ ى",
+      "transliteration": "",
+      "root": "اذن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِذْن",
+      "ref": "5:110:33"
+    },
+    {
+      "word_ar": "فَ تَنفُخُ",
+      "transliteration": "",
+      "root": "نفخ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفَخَ",
+      "ref": "5:110:34"
+    },
+    {
+      "word_ar": "فَ تَكُونُ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:110:36"
+    },
+    {
+      "word_ar": "وَ تُبْرِةُ",
+      "transliteration": "",
+      "root": "برا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تُبْرِةُ",
+      "ref": "5:110:39"
+    },
+    {
+      "word_ar": "ٱلْ أَكْمَهَ",
+      "transliteration": "",
+      "root": "كمه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْمَه",
+      "ref": "5:110:40"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَبْرَصَ",
+      "transliteration": "",
+      "root": "برص",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَبْرَص",
+      "ref": "5:110:41"
+    },
+    {
+      "word_ar": "تُخْرِجُ",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "5:110:44"
+    },
+    {
+      "word_ar": "ٱلْ مَوْتَىٰ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّيِّت",
+      "ref": "5:110:45"
+    },
+    {
+      "word_ar": "كَفَفْ تُ",
+      "transliteration": "",
+      "root": "كفف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَّ",
+      "ref": "5:110:48"
+    },
+    {
+      "word_ar": "جِةْ تَ هُم",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "5:110:53"
+    },
+    {
+      "word_ar": "بِ ٱلْ بَيِّنَٰتِ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيِّنَة",
+      "ref": "5:110:54"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "5:110:57"
+    },
+    {
+      "word_ar": "سِحْرٍ",
+      "transliteration": "",
+      "root": "سحر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سِحْر",
+      "ref": "5:110:62"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:110:1",
+    "5:110:2",
+    "5:110:3",
+    "5:110:4",
+    "5:110:5",
+    "5:110:6",
+    "5:110:7",
+    "5:110:8",
+    "5:110:9",
+    "5:110:10",
+    "5:110:11",
+    "5:110:12",
+    "5:110:13",
+    "5:110:14",
+    "5:110:15",
+    "5:110:16",
+    "5:110:17",
+    "5:110:18",
+    "5:110:19",
+    "5:110:20",
+    "5:110:21",
+    "5:110:22",
+    "5:110:23",
+    "5:110:24",
+    "5:110:25",
+    "5:110:26",
+    "5:110:27",
+    "5:110:28",
+    "5:110:29",
+    "5:110:30",
+    "5:110:31",
+    "5:110:32",
+    "5:110:33",
+    "5:110:34",
+    "5:110:35",
+    "5:110:36",
+    "5:110:37",
+    "5:110:38",
+    "5:110:39",
+    "5:110:40",
+    "5:110:41",
+    "5:110:42",
+    "5:110:43",
+    "5:110:44",
+    "5:110:45",
+    "5:110:46",
+    "5:110:47",
+    "5:110:48",
+    "5:110:49",
+    "5:110:50",
+    "5:110:51",
+    "5:110:52",
+    "5:110:53",
+    "5:110:54",
+    "5:110:55",
+    "5:110:56",
+    "5:110:57",
+    "5:110:58",
+    "5:110:59",
+    "5:110:60",
+    "5:110:61",
+    "5:110:62",
+    "5:110:63"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

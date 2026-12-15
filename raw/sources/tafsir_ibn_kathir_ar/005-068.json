@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:68": {
+    "id": 737
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : قل يا محمد : <span class=\"arabic qpc-hafs\">( يا أهل الكتاب لستم على شيء )</span> أي : من الدين <span class=\"arabic qpc-hafs\">( حتى تقيموا التوراة والإنجيل )</span> أي : حتى تؤمنوا بجميع ما بأيديكم من الكتب المنزلة من الله على الأنبياء ، وتعملوا بما فيها ومما فيها الأمر باتباع محمد صلى الله عليه وسلم والإيمان بمبعثه ، والاقتداء بشريعته ; ولهذا قال ليث بن أبي سليم ،<span class=\"blue\"> عن مجاهد في قوله :</span> <span class=\"arabic qpc-hafs\">( وما أنزل إليكم من ربكم )</span> يعني : القرآن العظيم .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وليزيدن كثيرا منهم ما أنزل إليك من ربك طغيانا وكفرا )</span> تقدم تفسيره <span class=\"arabic qpc-hafs\">( فلا تأس على القوم الكافرين )</span> أي : فلا تحزن عليهم ولا يهيدنك ذلك منهم .</p>"
+ }
+}

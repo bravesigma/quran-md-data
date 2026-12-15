@@ -1,0 +1,193 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:16",
+  "surah_number": 5,
+  "ayah_number": 16,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 110,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَهْدِى بِهِ ٱللَّهُ مَنِ ٱتَّبَعَ رِضْوَٰنَهُۥ سُبُلَ ٱلسَّلَـٰمِ وَيُخْرِجُهُم مِّنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ بِإِذْنِهِۦ وَيَهْدِيهِمْ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+  "translations": {
+    "sahih_international": "By which Allāh guides those who pursue His pleasure to the ways of peace<sup foot_note=196177>1</sup> and brings them out from darknesses into the light, by His permission, and guides them to a straight path.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَهْدِى",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "5:16:1"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:16:3"
+    },
+    {
+      "word_ar": "ٱتَّبَعَ",
+      "transliteration": "",
+      "root": "تبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّبَعَ",
+      "ref": "5:16:5"
+    },
+    {
+      "word_ar": "رِضْوَٰنَ هُ,",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِضْوَٰن",
+      "ref": "5:16:6"
+    },
+    {
+      "word_ar": "سُبُلَ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "5:16:7"
+    },
+    {
+      "word_ar": "ٱل سَّلَٰمِ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَٰم",
+      "ref": "5:16:8"
+    },
+    {
+      "word_ar": "وَ يُخْرِجُ هُم",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "5:16:9"
+    },
+    {
+      "word_ar": "ٱل ظُّلُمَٰتِ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظُلُمَٰت",
+      "ref": "5:16:11"
+    },
+    {
+      "word_ar": "ٱل نُّورِ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُور",
+      "ref": "5:16:13"
+    },
+    {
+      "word_ar": "بِ إِذْنِ هِ.",
+      "transliteration": "",
+      "root": "اذن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِذْن",
+      "ref": "5:16:14"
+    },
+    {
+      "word_ar": "صِرَٰطٌ",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "5:16:17"
+    },
+    {
+      "word_ar": "مُّسْتَقِيمٌ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسْتَقِيم",
+      "ref": "5:16:18"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:16:1",
+    "5:16:2",
+    "5:16:3",
+    "5:16:4",
+    "5:16:5",
+    "5:16:6",
+    "5:16:7",
+    "5:16:8",
+    "5:16:9",
+    "5:16:10",
+    "5:16:11",
+    "5:16:12",
+    "5:16:13",
+    "5:16:14",
+    "5:16:15",
+    "5:16:16",
+    "5:16:17",
+    "5:16:18"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

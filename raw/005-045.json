@@ -1,0 +1,226 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:45",
+  "surah_number": 5,
+  "ayah_number": 45,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 115,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَكَتَبْنَا عَلَيْهِمْ فِيهَآ أَنَّ ٱلنَّفْسَ بِٱلنَّفْسِ وَٱلْعَيْنَ بِٱلْعَيْنِ وَٱلْأَنفَ بِٱلْأَنفِ وَٱلْأُذُنَ بِٱلْأُذُنِ وَٱلسِّنَّ بِٱلسِّنِّ وَٱلْجُرُوحَ قِصَاصٌ ۚ فَمَن تَصَدَّقَ بِهِۦ فَهُوَ كَفَّارَةٌ لَّهُۥ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَـٰٓئِكَ هُمُ ٱلظَّـٰلِمُونَ",
+  "translations": {
+    "sahih_international": "And We ordained for them therein a life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and for wounds is legal retribution. But whoever gives [up his right as] charity, it is an expiation for him. And whoever does not judge by what Allāh has revealed - then it is those who are the wrongdoers [i.e., the unjust].",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ كَتَبْ نَا",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَبَ",
+      "ref": "5:45:1"
+    },
+    {
+      "word_ar": "ٱل نَّفْسَ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "5:45:5"
+    },
+    {
+      "word_ar": "وَ ٱلْ عَيْنَ",
+      "transliteration": "",
+      "root": "عين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَيْن",
+      "ref": "5:45:7"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَنفَ",
+      "transliteration": "",
+      "root": "انف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنف",
+      "ref": "5:45:9"
+    },
+    {
+      "word_ar": "وَ ٱلْ أُذُنَ",
+      "transliteration": "",
+      "root": "اذن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُذُنٍ",
+      "ref": "5:45:11"
+    },
+    {
+      "word_ar": "وَ ٱل سِّنَّ",
+      "transliteration": "",
+      "root": "سنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سِّنّ",
+      "ref": "5:45:13"
+    },
+    {
+      "word_ar": "وَ ٱلْ جُرُوحَ",
+      "transliteration": "",
+      "root": "جرح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جُرُوح",
+      "ref": "5:45:15"
+    },
+    {
+      "word_ar": "قِصَاصٍ",
+      "transliteration": "",
+      "root": "قصص",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِصَاص",
+      "ref": "5:45:16"
+    },
+    {
+      "word_ar": "تَصَدَّقَ",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَصَدَّقَ",
+      "ref": "5:45:18"
+    },
+    {
+      "word_ar": "كَفَّارَةٍ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَّٰرَة",
+      "ref": "5:45:21"
+    },
+    {
+      "word_ar": "يَحْكُم",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكَمَ",
+      "ref": "5:45:25"
+    },
+    {
+      "word_ar": "أَنزَلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "5:45:27"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:45:28"
+    },
+    {
+      "word_ar": "ٱل ظَّٰلِمُونَ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "5:45:31"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:45:1",
+    "5:45:2",
+    "5:45:3",
+    "5:45:4",
+    "5:45:5",
+    "5:45:6",
+    "5:45:7",
+    "5:45:8",
+    "5:45:9",
+    "5:45:10",
+    "5:45:11",
+    "5:45:12",
+    "5:45:13",
+    "5:45:14",
+    "5:45:15",
+    "5:45:16",
+    "5:45:17",
+    "5:45:18",
+    "5:45:19",
+    "5:45:20",
+    "5:45:21",
+    "5:45:22",
+    "5:45:23",
+    "5:45:24",
+    "5:45:25",
+    "5:45:26",
+    "5:45:27",
+    "5:45:28",
+    "5:45:29",
+    "5:45:30",
+    "5:45:31"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

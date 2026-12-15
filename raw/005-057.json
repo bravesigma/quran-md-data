@@ -1,0 +1,208 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:57",
+  "surah_number": 5,
+  "ayah_number": 57,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 117,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَّخِذُوا۟ ٱلَّذِينَ ٱتَّخَذُوا۟ دِينَكُمْ هُزُوًا وَلَعِبًا مِّنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ مِن قَبْلِكُمْ وَٱلْكُفَّارَ أَوْلِيَآءَ ۚ وَٱتَّقُوا۟ ٱللَّهَ إِن كُنتُم مُّؤْمِنِينَ",
+  "translations": {
+    "sahih_international": "O you who have believed, take not those who have taken your religion in ridicule and amusement among the ones who were given the Scripture before you nor the disbelievers as allies. And fear Allāh, if you should [truly] be believers.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:57:3"
+    },
+    {
+      "word_ar": "تَتَّخِذُ وا@",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّخَذَ",
+      "ref": "5:57:5"
+    },
+    {
+      "word_ar": "دِينَ كُمْ",
+      "transliteration": "",
+      "root": "دين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دِين",
+      "ref": "5:57:8"
+    },
+    {
+      "word_ar": "هُزُوًا",
+      "transliteration": "",
+      "root": "هزا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هُزُو",
+      "ref": "5:57:9"
+    },
+    {
+      "word_ar": "وَ لَعِبًا",
+      "transliteration": "",
+      "root": "لعب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَعِب",
+      "ref": "5:57:10"
+    },
+    {
+      "word_ar": "أُوتُ وا@",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "5:57:13"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبَ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "5:57:14"
+    },
+    {
+      "word_ar": "قَبْلِ كُمْ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "5:57:16"
+    },
+    {
+      "word_ar": "وَ ٱلْ كُفَّارَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَافِر",
+      "ref": "5:57:17"
+    },
+    {
+      "word_ar": "أَوْلِيَا^اَ",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَلِىّ",
+      "ref": "5:57:18"
+    },
+    {
+      "word_ar": "وَ ٱتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "5:57:19"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:57:20"
+    },
+    {
+      "word_ar": "كُن تُم",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:57:22"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:57:1",
+    "5:57:2",
+    "5:57:3",
+    "5:57:4",
+    "5:57:5",
+    "5:57:6",
+    "5:57:7",
+    "5:57:8",
+    "5:57:9",
+    "5:57:10",
+    "5:57:11",
+    "5:57:12",
+    "5:57:13",
+    "5:57:14",
+    "5:57:15",
+    "5:57:16",
+    "5:57:17",
+    "5:57:18",
+    "5:57:19",
+    "5:57:20",
+    "5:57:21",
+    "5:57:22",
+    "5:57:23"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

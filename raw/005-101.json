@@ -1,0 +1,200 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:101",
+  "surah_number": 5,
+  "ayah_number": 101,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 124,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَسْـَٔلُوا۟ عَنْ أَشْيَآءَ إِن تُبْدَ لَكُمْ تَسُؤْكُمْ وَإِن تَسْـَٔلُوا۟ عَنْهَا حِينَ يُنَزَّلُ ٱلْقُرْءَانُ تُبْدَ لَكُمْ عَفَا ٱللَّهُ عَنْهَا ۗ وَٱللَّهُ غَفُورٌ حَلِيمٌ",
+  "translations": {
+    "sahih_international": "O you who have believed, do not ask about things which, if they are shown to you, will distress you. But if you ask about them while the Qur’ān is being revealed, they will be shown to you. Allāh has pardoned it [i.e., that which is past]; and Allāh is Forgiving and Forbearing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:101:3"
+    },
+    {
+      "word_ar": "تَسْ_#َلُ وا@",
+      "transliteration": "",
+      "root": "سال",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَأَلَ",
+      "ref": "5:101:5"
+    },
+    {
+      "word_ar": "أَشْيَا^اَ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "5:101:7"
+    },
+    {
+      "word_ar": "تُبْدَ",
+      "transliteration": "",
+      "root": "بدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَدَا",
+      "ref": "5:101:9"
+    },
+    {
+      "word_ar": "تَسُؤْ كُمْ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَا^اَ",
+      "ref": "5:101:11"
+    },
+    {
+      "word_ar": "حِينَ",
+      "transliteration": "",
+      "root": "حين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِين",
+      "ref": "5:101:15"
+    },
+    {
+      "word_ar": "يُنَزَّلُ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "5:101:16"
+    },
+    {
+      "word_ar": "ٱلْ قُرْاَانُ",
+      "transliteration": "",
+      "root": "قرا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُرْاَان",
+      "ref": "5:101:17"
+    },
+    {
+      "word_ar": "عَفَا",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفَا",
+      "ref": "5:101:20"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:101:21"
+    },
+    {
+      "word_ar": "غَفُورٍ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفُور",
+      "ref": "5:101:24"
+    },
+    {
+      "word_ar": "حَلِيمٍ",
+      "transliteration": "",
+      "root": "حلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَلِيم",
+      "ref": "5:101:25"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:101:1",
+    "5:101:2",
+    "5:101:3",
+    "5:101:4",
+    "5:101:5",
+    "5:101:6",
+    "5:101:7",
+    "5:101:8",
+    "5:101:9",
+    "5:101:10",
+    "5:101:11",
+    "5:101:12",
+    "5:101:13",
+    "5:101:14",
+    "5:101:15",
+    "5:101:16",
+    "5:101:17",
+    "5:101:18",
+    "5:101:19",
+    "5:101:20",
+    "5:101:21",
+    "5:101:22",
+    "5:101:23",
+    "5:101:24",
+    "5:101:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

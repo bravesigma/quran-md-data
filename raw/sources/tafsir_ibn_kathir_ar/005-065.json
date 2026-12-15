@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:65": {
+    "id": 734
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال جل وعلا <span class=\"arabic qpc-hafs\">( ولو أن أهل الكتاب آمنوا واتقوا )</span> أي : لو أنهم آمنوا بالله ورسوله ، واتقوا ما كانوا يتعاطونه من المحارم والمآثم <span class=\"arabic qpc-hafs\">( لكفرنا عنهم سيئاتهم ولأدخلناهم جنات النعيم )</span> أي : لأزلنا عنهم المحذور ولحصلناهم المقصود .</p>"
+ }
+}

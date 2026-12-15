@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:52",
+  "surah_number": 5,
+  "ayah_number": 52,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 117,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "فَتَرَى ٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ يُسَـٰرِعُونَ فِيهِمْ يَقُولُونَ نَخْشَىٰٓ أَن تُصِيبَنَا دَآئِرَةٌ ۚ فَعَسَى ٱللَّهُ أَن يَأْتِىَ بِٱلْفَتْحِ أَوْ أَمْرٍ مِّنْ عِندِهِۦ فَيُصْبِحُوا۟ عَلَىٰ مَآ أَسَرُّوا۟ فِىٓ أَنفُسِهِمْ نَـٰدِمِينَ",
+  "translations": {
+    "sahih_international": "So you see those in whose hearts is disease [i.e., hypocrisy] hastening into [association with] them, saying, \"We are afraid a misfortune may strike us.\" But perhaps Allāh will bring conquest or a decision from Him, and they will become, over what they have been concealing within themselves, regretful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ تَرَى",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "5:52:1"
+    },
+    {
+      "word_ar": "قُلُوبِ هِم",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "5:52:4"
+    },
+    {
+      "word_ar": "مَّرَضٍ",
+      "transliteration": "",
+      "root": "مرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّرَض",
+      "ref": "5:52:5"
+    },
+    {
+      "word_ar": "يُسَٰرِعُ ونَ",
+      "transliteration": "",
+      "root": "سرع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُسَٰرِعُ",
+      "ref": "5:52:6"
+    },
+    {
+      "word_ar": "يَقُولُ ونَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:52:8"
+    },
+    {
+      "word_ar": "نَخْشَىٰ^",
+      "transliteration": "",
+      "root": "خشي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَشِىَ",
+      "ref": "5:52:9"
+    },
+    {
+      "word_ar": "تُصِيبَ نَا",
+      "transliteration": "",
+      "root": "صوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَابَ",
+      "ref": "5:52:11"
+    },
+    {
+      "word_ar": "دَا^ةِرَةٍ",
+      "transliteration": "",
+      "root": "دور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَا^ةِرَة",
+      "ref": "5:52:12"
+    },
+    {
+      "word_ar": "فَ عَسَى",
+      "transliteration": "",
+      "root": "عسي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَسَى",
+      "ref": "5:52:13"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:52:14"
+    },
+    {
+      "word_ar": "يَأْتِىَ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "5:52:16"
+    },
+    {
+      "word_ar": "بِ ٱلْ فَتْحِ",
+      "transliteration": "",
+      "root": "فتح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَتْح",
+      "ref": "5:52:17"
+    },
+    {
+      "word_ar": "أَمْرٌ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "5:52:19"
+    },
+    {
+      "word_ar": "عِندِ هِ.",
+      "transliteration": "",
+      "root": "عند",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِند",
+      "ref": "5:52:21"
+    },
+    {
+      "word_ar": "فَ يُصْبِحُ وا@",
+      "transliteration": "",
+      "root": "صبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْبَحَ",
+      "ref": "5:52:22"
+    },
+    {
+      "word_ar": "أَسَرُّ وا@",
+      "transliteration": "",
+      "root": "سرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسَرَّ",
+      "ref": "5:52:25"
+    },
+    {
+      "word_ar": "أَنفُسِ هِمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "5:52:27"
+    },
+    {
+      "word_ar": "نَٰدِمِينَ",
+      "transliteration": "",
+      "root": "ندم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَٰدِمِين",
+      "ref": "5:52:28"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:52:1",
+    "5:52:2",
+    "5:52:3",
+    "5:52:4",
+    "5:52:5",
+    "5:52:6",
+    "5:52:7",
+    "5:52:8",
+    "5:52:9",
+    "5:52:10",
+    "5:52:11",
+    "5:52:12",
+    "5:52:13",
+    "5:52:14",
+    "5:52:15",
+    "5:52:16",
+    "5:52:17",
+    "5:52:18",
+    "5:52:19",
+    "5:52:20",
+    "5:52:21",
+    "5:52:22",
+    "5:52:23",
+    "5:52:24",
+    "5:52:25",
+    "5:52:26",
+    "5:52:27",
+    "5:52:28"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:91",
+  "surah_number": 5,
+  "ayah_number": 91,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 123,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "إِنَّمَا يُرِيدُ ٱلشَّيْطَـٰنُ أَن يُوقِعَ بَيْنَكُمُ ٱلْعَدَٰوَةَ وَٱلْبَغْضَآءَ فِى ٱلْخَمْرِ وَٱلْمَيْسِرِ وَيَصُدَّكُمْ عَن ذِكْرِ ٱللَّهِ وَعَنِ ٱلصَّلَوٰةِ ۖ فَهَلْ أَنتُم مُّنتَهُونَ",
+  "translations": {
+    "sahih_international": "Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allāh and from prayer. So will you not desist?",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يُرِيدُ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "5:91:2"
+    },
+    {
+      "word_ar": "ٱل شَّيْطَٰنُ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "5:91:3"
+    },
+    {
+      "word_ar": "يُوقِعَ",
+      "transliteration": "",
+      "root": "وقع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُوقِعَ",
+      "ref": "5:91:5"
+    },
+    {
+      "word_ar": "بَيْنَ كُمُ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "5:91:6"
+    },
+    {
+      "word_ar": "ٱلْ عَدَٰوَةَ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَٰوَة",
+      "ref": "5:91:7"
+    },
+    {
+      "word_ar": "وَ ٱلْ بَغْضَا^اَ",
+      "transliteration": "",
+      "root": "بغض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَغْضَا^ا",
+      "ref": "5:91:8"
+    },
+    {
+      "word_ar": "ٱلْ خَمْرِ",
+      "transliteration": "",
+      "root": "خمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَمْر",
+      "ref": "5:91:10"
+    },
+    {
+      "word_ar": "وَ ٱلْ مَيْسِرِ",
+      "transliteration": "",
+      "root": "يسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَيْسِر",
+      "ref": "5:91:11"
+    },
+    {
+      "word_ar": "وَ يَصُدَّ كُمْ",
+      "transliteration": "",
+      "root": "صدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدَّ",
+      "ref": "5:91:12"
+    },
+    {
+      "word_ar": "ذِكْرِ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذِكْر",
+      "ref": "5:91:14"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:91:15"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةِ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "5:91:17"
+    },
+    {
+      "word_ar": "مُّنتَهُونَ",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّنتَهُون",
+      "ref": "5:91:20"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:91:1",
+    "5:91:2",
+    "5:91:3",
+    "5:91:4",
+    "5:91:5",
+    "5:91:6",
+    "5:91:7",
+    "5:91:8",
+    "5:91:9",
+    "5:91:10",
+    "5:91:11",
+    "5:91:12",
+    "5:91:13",
+    "5:91:14",
+    "5:91:15",
+    "5:91:16",
+    "5:91:17",
+    "5:91:18",
+    "5:91:19",
+    "5:91:20"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

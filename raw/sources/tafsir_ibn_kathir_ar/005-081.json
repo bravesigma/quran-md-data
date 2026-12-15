@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:81": {
+    "id": 750
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ولو كانوا يؤمنون بالله والنبي وما أنزل إليه ما اتخذوهم أولياء )</span> أي : لو آمنوا حق الإيمان بالله والرسل والفرقان لما ارتكبوا ما ارتكبوه من موالاة الكافرين في الباطن ومعاداة المؤمنين بالله والنبي وما أنزل إليه <span class=\"arabic qpc-hafs\">( ولكن كثيرا منهم فاسقون )</span> أي : خارجون عن طاعة الله ورسوله مخالفون لآيات وحيه وتنزيله .</p>"
+ }
+}

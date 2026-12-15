@@ -1,0 +1,170 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:53",
+  "surah_number": 5,
+  "ayah_number": 53,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 117,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَيَقُولُ ٱلَّذِينَ ءَامَنُوٓا۟ أَهَـٰٓؤُلَآءِ ٱلَّذِينَ أَقْسَمُوا۟ بِٱللَّهِ جَهْدَ أَيْمَـٰنِهِمْ ۙ إِنَّهُمْ لَمَعَكُمْ ۚ حَبِطَتْ أَعْمَـٰلُهُمْ فَأَصْبَحُوا۟ خَـٰسِرِينَ",
+  "translations": {
+    "sahih_international": "And those who believe will say,<sup foot_note=196195>1</sup> \"Are these the ones who swore by Allāh their strongest oaths that indeed they were with you?\" Their deeds have become worthless, and they have become losers.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ يَقُولُ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:53:1"
+    },
+    {
+      "word_ar": "اَامَنُ و^ا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:53:3"
+    },
+    {
+      "word_ar": "أَقْسَمُ وا@",
+      "transliteration": "",
+      "root": "قسم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْسَمُ",
+      "ref": "5:53:6"
+    },
+    {
+      "word_ar": "بِ ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:53:7"
+    },
+    {
+      "word_ar": "جَهْدَ",
+      "transliteration": "",
+      "root": "جهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَهْد",
+      "ref": "5:53:8"
+    },
+    {
+      "word_ar": "أَيْمَٰنِ هِمْ",
+      "transliteration": "",
+      "root": "يمن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَمِين",
+      "ref": "5:53:9"
+    },
+    {
+      "word_ar": "حَبِطَتْ",
+      "transliteration": "",
+      "root": "حبط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَبِطَ",
+      "ref": "5:53:12"
+    },
+    {
+      "word_ar": "أَعْمَٰلُ هُمْ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمَل",
+      "ref": "5:53:13"
+    },
+    {
+      "word_ar": "فَ أَصْبَحُ وا@",
+      "transliteration": "",
+      "root": "صبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْبَحَ",
+      "ref": "5:53:14"
+    },
+    {
+      "word_ar": "خَٰسِرِينَ",
+      "transliteration": "",
+      "root": "خسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰسِرِين",
+      "ref": "5:53:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:53:1",
+    "5:53:2",
+    "5:53:3",
+    "5:53:4",
+    "5:53:5",
+    "5:53:6",
+    "5:53:7",
+    "5:53:8",
+    "5:53:9",
+    "5:53:10",
+    "5:53:11",
+    "5:53:12",
+    "5:53:13",
+    "5:53:14",
+    "5:53:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the An-Nas expansion — THE COMPLETE QURAN — 2026-12-15)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Ma'idah expansion — the post-tail gap-fill phase — 2026-12-15)
 
 ## What this project is
 
@@ -585,6 +585,66 @@ scale the other 100 the same way."
    1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
+
+   **Session 57 (2026-12-15) — Al-Ma'idah (5) joins the KB, 54 surahs / 1,580 verses / 9,047 units. The post-tail gap-fill phase begins (the tail 71-114 completed in sessions 40-56; 61 surahs remain: 7, 8, 10-13, 15-18, 20-35, 37-54, 56-59, 61-66, 68-70).**
+   Ayah count derived from the pinned Tanzil substrate FIRST (120; all three
+   print heads agree: Qummi BARE-marker'D '5 سورة المائدة مدنية و هي مائة و
+   عشرون آية 120' MID-vol1-p.160 char 276 — NO tashkeel in this early-print
+   region, unlike the diacritic-heavy late-surah heads; Majma '(5) سورة
+   المائدة مدنية و آياتها عشرون و مائة' TOP p.231 char 6; Mizan QUOTED
+   '« سورة المائدة مدنية وهي مائة وعشرون آية »' char 508 of p.156 MID-PAGE
+   — a NEW head-form class (« » not parens); all three prints say مدنية =
+   api.quran.com), scaffold 120/120 fold-verified zero mismatches, metadata
+   Al-Ma'idah/المائدة Medinan (api.quran.com), mushaf pages 106-127. NEW
+   LOCATION WORK (the first surah outside the located territory): Qummi
+   vol 1 (surahs 1-~81 — the FIRST vol-1 entry in the OVERRIDES dict; the
+   TOC pericope map gave pp.160-192 directly), Majma vol 3 (stride-scan +
+   bisect located the (5) head at p.231; the BACK-MATTER boundary at
+   p.419; the surah-6 head lives cross-volume in vol 4), Mizan vol 5+6
+   (the built-in locate's vol-4 return was a FALSE POSITIVE — the surah-5
+   head found by stride scan at vol 5 p.156; the span crosses the vol 5/6
+   boundary — the FIRST TWO-TUPLE span in the SPANS dict). Spans:
+   Qummi (160,193) COMPOSITE head keep-FROM + hi + cut at the An'am head
+   MID-p.193 char 1707 (the s91 spill class — TOC plan end 192
+   under-counts); Majma (3,231,418) — the BACK-MATTER boundary replaces
+   the next-head bound (the surah-114 structural class, cross-volume), NO
+   cut; Mizan [(5,156,401),(6,1,377)] with HEAD_CUT[5] = the QUOTED head
+   « … » keep-FROM + NO END_CUT — no An'am head inside the span: the
+   vol-tail completion note '(تم والحمد لله)' on vol 6 p.377 replaces the
+   next-head bound (the surah-114 structural class; vol 6 p.378 =
+   blank-page note, p.379 = الفهرس, vol 5 p.402 = فهرس); NEXT_OPENER (6,1),
+   AYAH_COUNTS[5] = 120; head-line count=1 in the pp.156-401 + 1-377 blob.
+   Consolidated pre-fetch gate ALL PASS (prefetch_gate_s5.py — 32 checks)
+   BEFORE any fetch; print counts agree everywhere — NO quirk gate. Chain:
+   verse scaffolds 5:1-5:120 (120 files, fold-verified) -> Sunni fill 360
+   fetches (120x3; ONE NEW upstream 404: Ibn Kathir 5:97 — a NEW documented
+   honest gap, retried live, never guessed) -> Sunni rebuild 4,367 -> 4,726
+   BEFORE the eshia fetches -> Mizan page prefetch (620 pages, resumable
+   foreground chunks — the sandbox reaps background processes) -> fetch 5
+   (Qummi 93 / Majma 114 / Mizan 120 anchored; Mizan via the TARGETED
+   DRIVER fetch_mizan_s5_targeted.py — all 620 span pages pre-cached, zero
+   page drift on Mizan; substrate 1,173,822 chars — the largest to date) ->
+   cat2 merged recovery RECOVERED 25 verses (recover_qummi_merged_s5.py,
+   ALL windows bounded by anchored-ayah boundaries, page-fallback variant
+   NOT needed; 5:10/5:50 NOT in any cached pericope — the edition's own
+   TOC pericope map has no cached entry for them, left honestly uncovered,
+   never guessed) -> GOTCHA handled: fetch re-segmented committed segments
+   — reverted via git checkout raw/ with only the surah-5 report/plan
+   entries re-merged from the captured s5_recovery_entry_*.json artifacts
+   (recover_s5_eshia.py — the template's uncovered-key bug FIXED
+   preemptively this session; expected 8-file modified set matched
+   exactly) -> ingest chain (Qummi 1,341 -> 1,459 [93 anchored + 25
+   recovered + 2 honest gaps], Majma 1,084 -> 1,204 [114 anchored + 6
+   merged], Mizan 1,054 -> 1,174 [120/120 ALL anchored], Ayyashi 46, Kenz
+   438 -> Imami 4,321; all FIVE Imami works re-ingested after the Sunni
+   rebuild wipes the store — the documented chain order) -> morphology
+   1,580 verse files -> coverage 1,580/54 -> verify.py G1-G6 PASS (1,580
+   raw files) -> SFT 1,428 -> 1,548 expansion (surah 5 = TRAIN split;
+   resplit TRAIN_SURAHS +5 registered — no session-38-class gap), flats
+   1,548/32/364/32 -> QA battery re-baselined (1,580/1,548/54) ALL PASS +
+   new surah-5 integrity block. KB 8,346 -> 9,047 (+717 units, deltas
+   reconcile exactly). DPO/probe deliberately untouched (documented
+   policy). Plugin v0.44.0 -> v0.45.0 (s5 asserts, 9/9) next.
 
    **Session 56 (2026-12-15) — An-Nas (114) joins the KB: THE COMPLETE QURAN, 53 surahs / 1,460 verses / 8,346 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (6; all three

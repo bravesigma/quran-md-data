@@ -1,0 +1,211 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:82",
+  "surah_number": 5,
+  "ayah_number": 82,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 121,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "۞ لَتَجِدَنَّ أَشَدَّ ٱلنَّاسِ عَدَٰوَةً لِّلَّذِينَ ءَامَنُوا۟ ٱلْيَهُودَ وَٱلَّذِينَ أَشْرَكُوا۟ ۖ وَلَتَجِدَنَّ أَقْرَبَهُم مَّوَدَّةً لِّلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَـٰرَىٰ ۚ ذَٰلِكَ بِأَنَّ مِنْهُمْ قِسِّيسِينَ وَرُهْبَانًا وَأَنَّهُمْ لَا يَسْتَكْبِرُونَ",
+  "translations": {
+    "sahih_international": "You will surely find the most intense of the people in animosity toward the believers [to be] the Jews and those who associate others with Allāh; and you will find the nearest of them in affection to the believers those who say, \"We are Christians.\" That is because among them are priests and monks and because they are not arrogant.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "لَ تَجِدَ نَّ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "5:82:1"
+    },
+    {
+      "word_ar": "أَشَدَّ",
+      "transliteration": "",
+      "root": "شدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشَدّ",
+      "ref": "5:82:2"
+    },
+    {
+      "word_ar": "ٱل نَّاسِ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "5:82:3"
+    },
+    {
+      "word_ar": "عَدَٰوَةً",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَٰوَة",
+      "ref": "5:82:4"
+    },
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:82:6"
+    },
+    {
+      "word_ar": "أَشْرَكُ وا@",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْرَكَ",
+      "ref": "5:82:9"
+    },
+    {
+      "word_ar": "أَقْرَبَ هُم",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْرَب",
+      "ref": "5:82:11"
+    },
+    {
+      "word_ar": "مَّوَدَّةً",
+      "transliteration": "",
+      "root": "ودد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوَدَّة",
+      "ref": "5:82:12"
+    },
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:82:16"
+    },
+    {
+      "word_ar": "نَصَٰرَىٰ",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصْرَانِيّ",
+      "ref": "5:82:18"
+    },
+    {
+      "word_ar": "قِسِّيسِينَ",
+      "transliteration": "",
+      "root": "قسس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِسِّيسِين",
+      "ref": "5:82:22"
+    },
+    {
+      "word_ar": "وَ رُهْبَانًا",
+      "transliteration": "",
+      "root": "رهب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رُهْبَٰن",
+      "ref": "5:82:23"
+    },
+    {
+      "word_ar": "يَسْتَكْبِرُ ونَ",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكْبَرَ",
+      "ref": "5:82:26"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:82:1",
+    "5:82:2",
+    "5:82:3",
+    "5:82:4",
+    "5:82:5",
+    "5:82:6",
+    "5:82:7",
+    "5:82:8",
+    "5:82:9",
+    "5:82:10",
+    "5:82:11",
+    "5:82:12",
+    "5:82:13",
+    "5:82:14",
+    "5:82:15",
+    "5:82:16",
+    "5:82:17",
+    "5:82:18",
+    "5:82:19",
+    "5:82:20",
+    "5:82:21",
+    "5:82:22",
+    "5:82:23",
+    "5:82:24",
+    "5:82:25",
+    "5:82:26"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

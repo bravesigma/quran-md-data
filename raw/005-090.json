@@ -1,0 +1,170 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:90",
+  "surah_number": 5,
+  "ayah_number": 90,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 123,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَـٰمُ رِجْسٌ مِّنْ عَمَلِ ٱلشَّيْطَـٰنِ فَٱجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ",
+  "translations": {
+    "sahih_international": "O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allāh], and divining arrows are but defilement from the work of Satan, so avoid<sup foot_note=196207>1</sup> it that you may be successful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ و^ا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:90:3"
+    },
+    {
+      "word_ar": "ٱلْ خَمْرُ",
+      "transliteration": "",
+      "root": "خمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَمْر",
+      "ref": "5:90:5"
+    },
+    {
+      "word_ar": "وَ ٱلْ مَيْسِرُ",
+      "transliteration": "",
+      "root": "يسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَيْسِر",
+      "ref": "5:90:6"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَنصَابُ",
+      "transliteration": "",
+      "root": "نصب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُصُب",
+      "ref": "5:90:7"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَزْلَٰمُ",
+      "transliteration": "",
+      "root": "زلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَزْلَٰم",
+      "ref": "5:90:8"
+    },
+    {
+      "word_ar": "رِجْسٍ",
+      "transliteration": "",
+      "root": "رجس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجْس",
+      "ref": "5:90:9"
+    },
+    {
+      "word_ar": "عَمَلِ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمَل",
+      "ref": "5:90:11"
+    },
+    {
+      "word_ar": "ٱل شَّيْطَٰنِ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "5:90:12"
+    },
+    {
+      "word_ar": "فَ ٱجْتَنِبُ و هُ",
+      "transliteration": "",
+      "root": "جنب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱجْتَنَبُ",
+      "ref": "5:90:13"
+    },
+    {
+      "word_ar": "تُفْلِحُ ونَ",
+      "transliteration": "",
+      "root": "فلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفْلَحَ",
+      "ref": "5:90:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:90:1",
+    "5:90:2",
+    "5:90:3",
+    "5:90:4",
+    "5:90:5",
+    "5:90:6",
+    "5:90:7",
+    "5:90:8",
+    "5:90:9",
+    "5:90:10",
+    "5:90:11",
+    "5:90:12",
+    "5:90:13",
+    "5:90:14",
+    "5:90:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

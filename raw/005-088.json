@@ -1,0 +1,137 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:88",
+  "surah_number": 5,
+  "ayah_number": 88,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 122,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَكُلُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ حَلَـٰلًا طَيِّبًا ۚ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِىٓ أَنتُم بِهِۦ مُؤْمِنُونَ",
+  "translations": {
+    "sahih_international": "And eat of what Allāh has provided for you [which is] lawful and good. And fear Allāh, in whom you are believers.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ كُلُ وا@",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكَلَ",
+      "ref": "5:88:1"
+    },
+    {
+      "word_ar": "رَزَقَ كُمُ",
+      "transliteration": "",
+      "root": "رزق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَزَقَ",
+      "ref": "5:88:3"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:88:4"
+    },
+    {
+      "word_ar": "حَلَٰلًا",
+      "transliteration": "",
+      "root": "حلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَلَٰل",
+      "ref": "5:88:5"
+    },
+    {
+      "word_ar": "طَيِّبًا",
+      "transliteration": "",
+      "root": "طيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيِّب",
+      "ref": "5:88:6"
+    },
+    {
+      "word_ar": "وَ ٱتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "5:88:7"
+    },
+    {
+      "word_ar": "مُؤْمِنُونَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "5:88:12"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:88:1",
+    "5:88:2",
+    "5:88:3",
+    "5:88:4",
+    "5:88:5",
+    "5:88:6",
+    "5:88:7",
+    "5:88:8",
+    "5:88:9",
+    "5:88:10",
+    "5:88:11",
+    "5:88:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

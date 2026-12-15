@@ -1,0 +1,174 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:40",
+  "surah_number": 5,
+  "ayah_number": 40,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 114,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ لَهُۥ مُلْكُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ يُعَذِّبُ مَن يَشَآءُ وَيَغْفِرُ لِمَن يَشَآءُ ۗ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "translations": {
+    "sahih_international": "Do you not know that to Allāh belongs the dominion of the heavens and the earth? He punishes whom He wills and forgives whom He wills, and Allāh is over all things competent.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَعْلَمْ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "5:40:2"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:40:4"
+    },
+    {
+      "word_ar": "مُلْكُ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُلْك",
+      "ref": "5:40:6"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "5:40:7"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "5:40:8"
+    },
+    {
+      "word_ar": "يُعَذِّبُ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَّبَ",
+      "ref": "5:40:9"
+    },
+    {
+      "word_ar": "يَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "5:40:11"
+    },
+    {
+      "word_ar": "وَ يَغْفِرُ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفَرَ",
+      "ref": "5:40:12"
+    },
+    {
+      "word_ar": "كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "5:40:17"
+    },
+    {
+      "word_ar": "قَدِيرٍ",
+      "transliteration": "",
+      "root": "قدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدِير",
+      "ref": "5:40:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:40:1",
+    "5:40:2",
+    "5:40:3",
+    "5:40:4",
+    "5:40:5",
+    "5:40:6",
+    "5:40:7",
+    "5:40:8",
+    "5:40:9",
+    "5:40:10",
+    "5:40:11",
+    "5:40:12",
+    "5:40:13",
+    "5:40:14",
+    "5:40:15",
+    "5:40:16",
+    "5:40:17",
+    "5:40:18",
+    "5:40:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:31",
+  "surah_number": 5,
+  "ayah_number": 31,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 112,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "فَبَعَثَ ٱللَّهُ غُرَابًا يَبْحَثُ فِى ٱلْأَرْضِ لِيُرِيَهُۥ كَيْفَ يُوَٰرِى سَوْءَةَ أَخِيهِ ۚ قَالَ يَـٰوَيْلَتَىٰٓ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَـٰذَا ٱلْغُرَابِ فَأُوَٰرِىَ سَوْءَةَ أَخِى ۖ فَأَصْبَحَ مِنَ ٱلنَّـٰدِمِينَ",
+  "translations": {
+    "sahih_international": "Then Allāh sent a crow searching [i.e., scratching] in the ground to show him how to hide the disgrace<sup foot_note=196182>1</sup> of his brother. He said, \"O woe to me! Have I failed to be like this crow and hide the disgrace [i.e., body] of my brother?\" And he became of the regretful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ بَعَثَ",
+      "transliteration": "",
+      "root": "بعث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعَثَ",
+      "ref": "5:31:1"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:31:2"
+    },
+    {
+      "word_ar": "غُرَابًا",
+      "transliteration": "",
+      "root": "غرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غُرَاب",
+      "ref": "5:31:3"
+    },
+    {
+      "word_ar": "يَبْحَثُ",
+      "transliteration": "",
+      "root": "بحث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَبْحَثُ",
+      "ref": "5:31:4"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "5:31:6"
+    },
+    {
+      "word_ar": "لِ يُرِيَ هُ,",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَيْ",
+      "ref": "5:31:7"
+    },
+    {
+      "word_ar": "كَيْفَ",
+      "transliteration": "",
+      "root": "كيف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَيْف",
+      "ref": "5:31:8"
+    },
+    {
+      "word_ar": "يُوَٰرِى",
+      "transliteration": "",
+      "root": "وري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وُ,رِىَ",
+      "ref": "5:31:9"
+    },
+    {
+      "word_ar": "سَوْاَةَ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوْاَة",
+      "ref": "5:31:10"
+    },
+    {
+      "word_ar": "أَخِي هِ",
+      "transliteration": "",
+      "root": "اخو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخ",
+      "ref": "5:31:11"
+    },
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:31:12"
+    },
+    {
+      "word_ar": "أَ عَجَزْ تُ",
+      "transliteration": "",
+      "root": "عجز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَجَزْ",
+      "ref": "5:31:14"
+    },
+    {
+      "word_ar": "أَكُونَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:31:16"
+    },
+    {
+      "word_ar": "مِثْلَ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "5:31:17"
+    },
+    {
+      "word_ar": "فَ أَصْبَحَ",
+      "transliteration": "",
+      "root": "صبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْبَحَ",
+      "ref": "5:31:23"
+    },
+    {
+      "word_ar": "ٱل نَّٰدِمِينَ",
+      "transliteration": "",
+      "root": "ندم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَٰدِمِين",
+      "ref": "5:31:25"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:31:1",
+    "5:31:2",
+    "5:31:3",
+    "5:31:4",
+    "5:31:5",
+    "5:31:6",
+    "5:31:7",
+    "5:31:8",
+    "5:31:9",
+    "5:31:10",
+    "5:31:11",
+    "5:31:12",
+    "5:31:13",
+    "5:31:14",
+    "5:31:15",
+    "5:31:16",
+    "5:31:17",
+    "5:31:18",
+    "5:31:19",
+    "5:31:20",
+    "5:31:21",
+    "5:31:22",
+    "5:31:23",
+    "5:31:24",
+    "5:31:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

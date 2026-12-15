@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:59": {
+    "id": 728
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : قل يا محمد لهؤلاء الذين اتخذوا دينكم هزوا ولعبا من أهل الكتاب : <span class=\"arabic qpc-hafs\">( هل تنقمون منا إلا أن آمنا بالله وما أنزل إلينا وما أنزل من قبل )</span> أي : هل لكم علينا مطعن أو عيب إلا هذا؟ وهذا ليس بعيب ولا مذمة ،<span class=\"blue\"> فيكون الاستثناء منقطعا كما في قوله :</span> <span class=\"arabic qpc-hafs\">( وما نقموا منهم إلا أن يؤمنوا بالله العزيز الحميد )</span> <span class=\"reference brown\">[ البروج : 8 ]</span> وكقوله : <span class=\"arabic qpc-hafs\">( وما نقموا إلا أن أغناهم الله ورسوله من فضله )</span> <span class=\"reference brown\">[ التوبة : 74 ]</span> وفي الحديث المتفق عليه : <span class=\"red\">\" ما ينقم ابن جميل إلا أن كان فقيرا فأغناه الله \"</span> .</p><p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وأن أكثركم فاسقون )</span> معطوف على <span class=\"arabic qpc-hafs\">( أن آمنا بالله وما أنزل إلينا وما أنزل من قبل )</span> أي : وآمنا بأن أكثركم فاسقون ،<span class=\"blue\"> أي :</span> خارجون عن الطريق المستقيم .</p>"
+ }
+}

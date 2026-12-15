@@ -13351,6 +13351,1090 @@
      "sha256": "a3d51544172e1b5a54d0eee9d3a3507879cfe0efea7823b33fb676eb634f3d32"
     }
    ]
+  },
+  "5": {
+   "verses": [
+    {
+     "ref": "5:1",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 944,
+     "sha256": "1884c4844ebfa50853c85d2d4e49b9aeebd07d617e40a4e950536a3f9c32cea5"
+    },
+    {
+     "ref": "5:2",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 149,
+     "sha256": "a385686d3878bb8e1ce8ee11d73d785c0eacce6e97b6b7d4da6a62083bbe5d85"
+    },
+    {
+     "ref": "5:3",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 2570,
+     "sha256": "b60647cef75f2d5c378c22c043f90a892df3b774fbc8094cc0ff0182aed7faf9"
+    },
+    {
+     "ref": "5:4",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 1371,
+     "sha256": "5c9514cac92ef20c96306e4165540fc02fddef0ea04d18938e89fe491386cecc"
+    },
+    {
+     "ref": "5:5",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 16,
+     "sha256": "d6c2082b38cadfb5c3674d36bbc40484804b4f2a0953d1141db16bc854fd2aee"
+    },
+    {
+     "ref": "5:6",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 150,
+     "sha256": "6e72f8b5890aa2a7581826bacc0c88c5044e8b0aef36218da9c056f88ae37bb3"
+    },
+    {
+     "ref": "5:7",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 210,
+     "sha256": "3ae760f46d402e8bc015403b526f4893819d5af6653e1b00b30f9ab15e41f7b2"
+    },
+    {
+     "ref": "5:8",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 4285,
+     "sha256": "22ba834e73ff0a01f9471ad2ddf466dace7a6b44f31fe91591c630055acb8b9f"
+    },
+    {
+     "ref": "5:9",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 213,
+     "sha256": "65d83ccffccdc9a3b4015128dcbdcefb413d81a6932b055f3413dbcd9963cd17"
+    },
+    {
+     "ref": "5:10",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "5:11",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 228,
+     "sha256": "75d708fbcf83ae7338955598daef47ba67750e46a83a2a08c0e453938f8b5cf9"
+    },
+    {
+     "ref": "5:12",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 1065,
+     "sha256": "bed7f2fe652f6489dbaee6aa98029995210240f60c5f768317a0d4b71c172725"
+    },
+    {
+     "ref": "5:13",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 649,
+     "sha256": "1bed2c1d764b45296f32a6154db67f4ad2f518e4964ce5d60be7874b73615874"
+    },
+    {
+     "ref": "5:14",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 186,
+     "sha256": "8fc0d478f020609f58fed8cc3ad70f446736e70840ef66f5437f634ee6ea8e2a"
+    },
+    {
+     "ref": "5:15",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 542,
+     "sha256": "97acba527eb0cc623edc21f38ad36bc19500ec3fe559c215a3c7c3ab1e73c612"
+    },
+    {
+     "ref": "5:16",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 2615,
+     "sha256": "ddfab1c6afedc2bd803239a9c1dc01600299510aefa6c6ca99826ad522e5486f"
+    },
+    {
+     "ref": "5:17",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 10,
+     "sha256": "412e6461ce8fa10d59e5a974d219bbbe02130ab7d7058f913689f7c3703dde5f"
+    },
+    {
+     "ref": "5:18",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 214,
+     "sha256": "a1019330c11c1319980dbadf6fe0eecbad125400b5b32f69e7924ef908a2bc88"
+    },
+    {
+     "ref": "5:19",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 542,
+     "sha256": "97acba527eb0cc623edc21f38ad36bc19500ec3fe559c215a3c7c3ab1e73c612"
+    },
+    {
+     "ref": "5:20",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 161,
+     "sha256": "825d01210868adaeb25fd0bef81ab6933d091fb922e68a1bcf86804c9dc64a26"
+    },
+    {
+     "ref": "5:21",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 384,
+     "sha256": "d51a21e22ec65daabc17d093d4f34da728f8857b14607428296ef76b5e91c6f6"
+    },
+    {
+     "ref": "5:22",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 131,
+     "sha256": "20f3231c96aea11c09acbeff58c3d159d509c70f3b5a396011667bdd10032cd7"
+    },
+    {
+     "ref": "5:23",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 100,
+     "sha256": "84a7bc4434f33f0e843eacfb8efcfac2f9af302c17303b8e0b05aac8886a7adb"
+    },
+    {
+     "ref": "5:24",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 153,
+     "sha256": "cb8a7e272628866052a2680b4c0bab122e7d904cc48d22b0d7c194e477cb0d19"
+    },
+    {
+     "ref": "5:25",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 367,
+     "sha256": "7028fa5896b868bfe07c068098bb7b54f830201c2d66791ce5cb04a3a0bd27b2"
+    },
+    {
+     "ref": "5:26",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 809,
+     "sha256": "273b550224c62b406763db0b4b8d7fd2a02f7390d6ee2bf1842d3aa177745ff9"
+    },
+    {
+     "ref": "5:27",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 726,
+     "sha256": "a05c511cbe42220916ba13e7e6f2867d0b63e83546f1babf8dc3bd35df1002b2"
+    },
+    {
+     "ref": "5:28",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 140,
+     "sha256": "1f60a29e3836dbb7b82c3deabdf5c2a922ffa95e87e0d9b7ea5711e9f9127e7a"
+    },
+    {
+     "ref": "5:29",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 63,
+     "sha256": "28224bb83870c9a338b6156cb3acd1e36eef793b266f92dd6240ca7b8d5abab7"
+    },
+    {
+     "ref": "5:30",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 395,
+     "sha256": "e177702e0825c095243e35243520450ec85fb2e48b005ef00a1fb6cac80bcb1a"
+    },
+    {
+     "ref": "5:31",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 2786,
+     "sha256": "0434bb30847cd875136808aba55870f375d89bde6d3d82a54a8678a270b976ae"
+    },
+    {
+     "ref": "5:32",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 499,
+     "sha256": "e5d9a0c22d9c53913839f0c8bc27b90e3113368a8a18a00cf0de1dc06a05d67f"
+    },
+    {
+     "ref": "5:33",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 1147,
+     "sha256": "1d324aacc05466e45685f5fddfb4e668aec9bb12e4642b50111d47bad6eebcfb"
+    },
+    {
+     "ref": "5:34",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 108,
+     "sha256": "f3ece34944ef911577b8781f3428f1251ad2897d2c93b785c1f9e1a0387615fd"
+    },
+    {
+     "ref": "5:35",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 84,
+     "sha256": "ee6be98eb49cdc5fd8327e39276e2b8eff050a972b71c487274d61be50f7b3a1"
+    },
+    {
+     "ref": "5:36",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 169,
+     "sha256": "3b23cded6b3998d6d7b07e5cd63e278bc4454c9dd68c56b4ba14a2c682a34cb4"
+    },
+    {
+     "ref": "5:37",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 8267,
+     "sha256": "ceb24e1b3cfb87fc3561624f9b2c255dbdb6cf513a4426963a5879f84a7fa2ac"
+    },
+    {
+     "ref": "5:38",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 8267,
+     "sha256": "ceb24e1b3cfb87fc3561624f9b2c255dbdb6cf513a4426963a5879f84a7fa2ac"
+    },
+    {
+     "ref": "5:39",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 8267,
+     "sha256": "ceb24e1b3cfb87fc3561624f9b2c255dbdb6cf513a4426963a5879f84a7fa2ac"
+    },
+    {
+     "ref": "5:40",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 10,
+     "sha256": "412e6461ce8fa10d59e5a974d219bbbe02130ab7d7058f913689f7c3703dde5f"
+    },
+    {
+     "ref": "5:41",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 3569,
+     "sha256": "6d01db026a94fc87ae993039b76ffbd2dba81fca0038b94756411e366742a1e3"
+    },
+    {
+     "ref": "5:42",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 200,
+     "sha256": "42371c74ef2835bf4fa3b5a734e11cb21fe541bdb6069cce9b70ceb0de44c0d2"
+    },
+    {
+     "ref": "5:43",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 4417,
+     "sha256": "7851591d0b843b92227468bed4a19ccccd73eaa5879917f6aa25754fa9e4f397"
+    },
+    {
+     "ref": "5:44",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 21,
+     "sha256": "9edb9b7863d66919b399276ae4ef05f557ea681940402bdd0e0e45e07f108926"
+    },
+    {
+     "ref": "5:45",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 381,
+     "sha256": "d0bfcd789c5248cf457b325a8b337095012fe7105ff4554bd5824c0acf3674b5"
+    },
+    {
+     "ref": "5:46",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 4417,
+     "sha256": "7851591d0b843b92227468bed4a19ccccd73eaa5879917f6aa25754fa9e4f397"
+    },
+    {
+     "ref": "5:47",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 21,
+     "sha256": "9edb9b7863d66919b399276ae4ef05f557ea681940402bdd0e0e45e07f108926"
+    },
+    {
+     "ref": "5:48",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 136,
+     "sha256": "f557053cfd1469430089bdf39b012287a42f5134e470406e515712249fd09747"
+    },
+    {
+     "ref": "5:49",
+     "anchored": true,
+     "emit": true,
+     "method": "short_run",
+     "flag": "multi-word short-run anchor: 11+ folded chars, >=3 verse words, single occurrence in the surah substrate (quote verbatim from substrate)",
+     "segment_chars": 624,
+     "sha256": "4516ab193519f3373f8202584852022a8469ad5933a2e312688411760c32db1c"
+    },
+    {
+     "ref": "5:50",
+     "anchored": false,
+     "emit": false,
+     "method": null,
+     "flag": "TOC lists a pericope but no quote anchor found in substrate; verse skipped (honest gap)",
+     "segment_chars": 0,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+     "ref": "5:51",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 5072,
+     "sha256": "42d59b625b1982c01ddcaa5c4da0c8504e5c9f2115546e45b9d618153d8d8744"
+    },
+    {
+     "ref": "5:52",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 469,
+     "sha256": "4df13525f44a16d3be1a9156f6219f6d411cd270a45d0dcc8d172c6a898b424e"
+    },
+    {
+     "ref": "5:53",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 17603,
+     "sha256": "657f7d7369f4328e6580737ade7954a76504e7703e6a6cffaa84095d65b28b7f"
+    },
+    {
+     "ref": "5:54",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 186,
+     "sha256": "b3e888837148a49f2c97bd7373ee93911d18bb0b97d1c34c63034683bd072c95"
+    },
+    {
+     "ref": "5:55",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 649,
+     "sha256": "c6b4ea6c59aad766eb1471f8f994f0a9e0e0a3432590434a23116966f021e39d"
+    },
+    {
+     "ref": "5:56",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 692,
+     "sha256": "d04cb57ac2fa2a816e43091346f4d7d4405994176d2426c0d040215783e04160"
+    },
+    {
+     "ref": "5:57",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 2429,
+     "sha256": "db525d7f30cf0947687cfe2ac9820945bc24ecbae7e1e3f9f5f49ea61d1bc7d2"
+    },
+    {
+     "ref": "5:58",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 17603,
+     "sha256": "657f7d7369f4328e6580737ade7954a76504e7703e6a6cffaa84095d65b28b7f"
+    },
+    {
+     "ref": "5:59",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 17603,
+     "sha256": "657f7d7369f4328e6580737ade7954a76504e7703e6a6cffaa84095d65b28b7f"
+    },
+    {
+     "ref": "5:60",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 17603,
+     "sha256": "657f7d7369f4328e6580737ade7954a76504e7703e6a6cffaa84095d65b28b7f"
+    },
+    {
+     "ref": "5:61",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 831,
+     "sha256": "5c62dcca891db6319fc9bfb1baeb895be26f4ec1a83bb4d76eccf43c775b93b1"
+    },
+    {
+     "ref": "5:62",
+     "anchored": true,
+     "emit": true,
+     "method": "short_run",
+     "flag": "multi-word short-run anchor: 11+ folded chars, >=3 verse words, single occurrence in the surah substrate (quote verbatim from substrate)",
+     "segment_chars": 148,
+     "sha256": "42ca11de1e5a4cf5921de951a7516df0de6b1206782865d99fe8a3cd34f880c1"
+    },
+    {
+     "ref": "5:63",
+     "anchored": true,
+     "emit": true,
+     "method": "short_run",
+     "flag": "multi-word short-run anchor: 11+ folded chars, >=3 verse words, single occurrence in the surah substrate (quote verbatim from substrate)",
+     "segment_chars": 148,
+     "sha256": "42ca11de1e5a4cf5921de951a7516df0de6b1206782865d99fe8a3cd34f880c1"
+    },
+    {
+     "ref": "5:64",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 117,
+     "sha256": "324c75fce70fd07471190c177167a67459f87e87477f1500bb95328476131987"
+    },
+    {
+     "ref": "5:65",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 17603,
+     "sha256": "657f7d7369f4328e6580737ade7954a76504e7703e6a6cffaa84095d65b28b7f"
+    },
+    {
+     "ref": "5:66",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 26,
+     "sha256": "98a9e9f9050c9e12fd7955d4ef9502b5491646e39a31f4ae00960a9325d3ee95"
+    },
+    {
+     "ref": "5:67",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 10719,
+     "sha256": "2c23eae6febcc94005d1ca98dceedbcb10650a964d2723c2e39447be922b832a"
+    },
+    {
+     "ref": "5:68",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 11008,
+     "sha256": "dd089ed090ba4cd9c2e0cd0ef8b86c509515f9c31b6e60b558b8b0ed451dab1d"
+    },
+    {
+     "ref": "5:69",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 20083,
+     "sha256": "11bea4071e2a2560e82b02c4caa486f2c7509dc71c3483c9fa0cd34b8be1cf38"
+    },
+    {
+     "ref": "5:70",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 20083,
+     "sha256": "11bea4071e2a2560e82b02c4caa486f2c7509dc71c3483c9fa0cd34b8be1cf38"
+    },
+    {
+     "ref": "5:71",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 308,
+     "sha256": "dff2db9a11d00e77660e26c6eabf2705cfad543bf6c009ef3257c6bf883da56e"
+    },
+    {
+     "ref": "5:72",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 78,
+     "sha256": "8aea13e85791db13fc44e5795b6f9291f38dbf58fc540df8c06de3d739afc791"
+    },
+    {
+     "ref": "5:73",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 512,
+     "sha256": "14792cae3515b9bb16715f942aa99995ee03a4e1e75049bb4ba41ddec15d31d6"
+    },
+    {
+     "ref": "5:74",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 20083,
+     "sha256": "11bea4071e2a2560e82b02c4caa486f2c7509dc71c3483c9fa0cd34b8be1cf38"
+    },
+    {
+     "ref": "5:75",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 117,
+     "sha256": "24ab0b0c7a44811b140626b4cfb870f6f8adedb90837e83ba259814f371ffd73"
+    },
+    {
+     "ref": "5:76",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 20083,
+     "sha256": "11bea4071e2a2560e82b02c4caa486f2c7509dc71c3483c9fa0cd34b8be1cf38"
+    },
+    {
+     "ref": "5:77",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 478,
+     "sha256": "2d45c6f3a64509257645e16380cfe493fc95249c665faa216ffc0a1e0bf15188"
+    },
+    {
+     "ref": "5:78",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 107,
+     "sha256": "6fab04783546ea6f11ae2a422c52d2bd1f1ab37ad60deb756b4490c5458695d7"
+    },
+    {
+     "ref": "5:79",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 195,
+     "sha256": "01002f9c27a57f8c02e4151164d92fdf710807efcdb28d988bb1dc88b69b8efd"
+    },
+    {
+     "ref": "5:80",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 107,
+     "sha256": "f8767c224ec5d36083865ae24b6ffb7509c1b91f5691f087b2fbf146b500f0d9"
+    },
+    {
+     "ref": "5:81",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 7357,
+     "sha256": "6ea535700e012fc3e5cb8cb8fc877d129e3b29ed01ec7e4780c5e816be3a732a"
+    },
+    {
+     "ref": "5:82",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 82,
+     "sha256": "f69341db2ae6eca47d7440f7fad41574b9e947366d1f55a3328d94741ca92e2d"
+    },
+    {
+     "ref": "5:83",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 1874,
+     "sha256": "bbb7e4756ecf89243de8352fc5fe0b818b5effbfa796effc131a72691a66491f"
+    },
+    {
+     "ref": "5:84",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 1874,
+     "sha256": "bbb7e4756ecf89243de8352fc5fe0b818b5effbfa796effc131a72691a66491f"
+    },
+    {
+     "ref": "5:85",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 51,
+     "sha256": "189d97721f50c614774b8783f7f696c0071bf5db2411b31d44f93254ef8c5a11"
+    },
+    {
+     "ref": "5:86",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 1874,
+     "sha256": "bbb7e4756ecf89243de8352fc5fe0b818b5effbfa796effc131a72691a66491f"
+    },
+    {
+     "ref": "5:87",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 1452,
+     "sha256": "f59694872e15c571394c9c2f015c0b9c790dd6f4c7f78c2586a87bb208041600"
+    },
+    {
+     "ref": "5:88",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 1874,
+     "sha256": "bbb7e4756ecf89243de8352fc5fe0b818b5effbfa796effc131a72691a66491f"
+    },
+    {
+     "ref": "5:89",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 286,
+     "sha256": "9dbf2ec02e8486ea6511805f38fc032814758bfd63b32e66a8f6a957315e0279"
+    },
+    {
+     "ref": "5:90",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 8,
+     "sha256": "06aa1aa54857acac1166cba6833b3e2e2816804597ffddd47201abe9eeb0802f"
+    },
+    {
+     "ref": "5:91",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 2770,
+     "sha256": "dbb15043bf285cef3d3c8f25d29511b152807cc64bf63fec392d32a15a705db0"
+    },
+    {
+     "ref": "5:92",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 1364,
+     "sha256": "7c7ed22849dab6ccb90e1e0b8b42db26b4792aaa3f208d6c9abc952f1ffd88cd"
+    },
+    {
+     "ref": "5:93",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 226,
+     "sha256": "40838d762d870776d44bab1bb312d9e85412b915efde360084cf33e7c699a76e"
+    },
+    {
+     "ref": "5:94",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 11819,
+     "sha256": "f2aa8432ce0615d3c44f96713f6462c6f459d7c0e82f4a57d17c87718bac1b56"
+    },
+    {
+     "ref": "5:95",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 3055,
+     "sha256": "dbb5050d6195400fa227ca0d47bbbafa75c6382decf9ecf8610f8f6e65b112a8"
+    },
+    {
+     "ref": "5:96",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 142,
+     "sha256": "85d15154ad873c2aa3f033428bdbf0600184631f5c7c8dc006aef7f3d54142ab"
+    },
+    {
+     "ref": "5:97",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 206,
+     "sha256": "4fd24dca313b2bac8ca4a449c22b9dddaf0fc7f9ab9a6bec4e0310f28724ed42"
+    },
+    {
+     "ref": "5:98",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 2722,
+     "sha256": "891b252fe93b2d72cc937c4f964d3a8656935d5278f50e835216b8526c0004ba"
+    },
+    {
+     "ref": "5:99",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 2722,
+     "sha256": "891b252fe93b2d72cc937c4f964d3a8656935d5278f50e835216b8526c0004ba"
+    },
+    {
+     "ref": "5:100",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 2722,
+     "sha256": "891b252fe93b2d72cc937c4f964d3a8656935d5278f50e835216b8526c0004ba"
+    },
+    {
+     "ref": "5:101",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 1338,
+     "sha256": "9cc983fe5c395ba743fcb060600a5084d8e0e67349a783177ba3e94e3f1ba44a"
+    },
+    {
+     "ref": "5:102",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 530,
+     "sha256": "24ab7f5904200773c5a4e3c35b11c69c63c5483e1cbe417116015b8e7bdb3d53"
+    },
+    {
+     "ref": "5:103",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 123,
+     "sha256": "d4ed0f9875879307203415e3344154461e18f81a1c47e7de96b882e919a74406"
+    },
+    {
+     "ref": "5:104",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 2722,
+     "sha256": "891b252fe93b2d72cc937c4f964d3a8656935d5278f50e835216b8526c0004ba"
+    },
+    {
+     "ref": "5:105",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 378,
+     "sha256": "d55581393f6ac0c099f53d43a287546d9b982651f7e09ae8c66c7392e78b76a4"
+    },
+    {
+     "ref": "5:106",
+     "anchored": true,
+     "emit": true,
+     "method": "bracket",
+     "flag": null,
+     "segment_chars": 674,
+     "sha256": "29d2f7dab91c4128d6f499d6604c97bc7e282408d31ed8094f2d88df2f9005b5"
+    },
+    {
+     "ref": "5:107",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 245,
+     "sha256": "374a4a4ce64bd9cf5e6f2cd15f4f4e63f2dc1b3d173c70325bffe057b9058374"
+    },
+    {
+     "ref": "5:108",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 367,
+     "sha256": "09b6e8fb07b208b9865e3108f698b3eb3593de56437cd2ec8bf182d41ebe6855"
+    },
+    {
+     "ref": "5:109",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 347,
+     "sha256": "5e09469685edb30bcf0bbebf083e66531abbf5f3e5a2db12a2f8aebb2a9851c7"
+    },
+    {
+     "ref": "5:110",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 27846,
+     "sha256": "25bede34c86731ee940066ff4ad8fe25ad5c0649ba2a657571029c9d3646f18d"
+    },
+    {
+     "ref": "5:111",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 54,
+     "sha256": "0bc66c3c51d1bb76298d01e10d5c8ad986871f8dba8a415c4cd21ab2efbfb009"
+    },
+    {
+     "ref": "5:112",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 251,
+     "sha256": "7668a985d658455c6757d25c06de8ced23553da12800bf5c0ad99e3a32c1f7f4"
+    },
+    {
+     "ref": "5:113",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 81,
+     "sha256": "d8b5e259db5662faae79144daa77a5c9451e73233658d3a229320f697d309ace"
+    },
+    {
+     "ref": "5:114",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 257,
+     "sha256": "82d07356cf50e83115a04174c80ba688d5339e62f58fe07bdc2405857b40b9bd"
+    },
+    {
+     "ref": "5:115",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 236,
+     "sha256": "8d07cce718373ece2b2581f041744741d2949433921b12ef6991ab16a14eac1b"
+    },
+    {
+     "ref": "5:116",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 587,
+     "sha256": "794db43c8ae11becc2409cee34c6e3e775340dd4c12c67c36c5436aa78f84d5d"
+    },
+    {
+     "ref": "5:117",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 6161,
+     "sha256": "d3f17a219acf7e3643666c0deff77de4e53deef9839e8c5874a0534b83d8b46b"
+    },
+    {
+     "ref": "5:118",
+     "anchored": false,
+     "emit": true,
+     "method": "merged",
+     "flag": "merged pericope-bounded recovery: verse text not anchored verbatim in substrate (edition orthography beyond fold tolerance); unit quote is the TOC pericope's page-span window bounded by the nearest anchored-ayah boundaries, shared with neighboring verses of the same pericope (honest merged flag, never guessed)",
+     "segment_chars": 35618,
+     "sha256": "d8ee88a520c165069ef5c932de7c77d38ff233069879563a6cdbc2b7f94e0e8a"
+    },
+    {
+     "ref": "5:119",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 137,
+     "sha256": "d4a02a0ad46c7b080d6ae7f955be9ca3b47381af6f2dcc2c1fcd3ed9b3b1141e"
+    },
+    {
+     "ref": "5:120",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 51,
+     "sha256": "cf4d0d2a22e2b46377103f56c31d33a058655520cc97cd906e95a71bcf5b24a6"
+    }
+   ]
   }
  },
  "pages": {
@@ -14193,6 +15277,142 @@
   "2:452": {
    "sha256": "53af6e0f65ae9a468e89cacd57c7289874eb5a203789eaf0a134c239db4a8c3d",
    "bytes": 20507
+  },
+  "1:160": {
+   "sha256": "158c814f245e1f4f3e369348b4eb3f050db8ba35174e08813756beb66088f31a",
+   "bytes": 22412
+  },
+  "1:161": {
+   "sha256": "a6806d3faeb025b2dc9796248d3d20cffbc320e6ca478e829814e4997f73ab2b",
+   "bytes": 36934
+  },
+  "1:162": {
+   "sha256": "0a5f6d12b370316272db023e6c846483e55403d4b90163b7463c919df9a3f7ed",
+   "bytes": 37141
+  },
+  "1:163": {
+   "sha256": "cc0a885af899a0aba83bb73ae9141cbf32e09bfdcacd1c374a5aad9a06600ccf",
+   "bytes": 37033
+  },
+  "1:164": {
+   "sha256": "b5997be56791b053c6996a5f74fe89c2e3195bac4441a7883f84ce818214ec9d",
+   "bytes": 37315
+  },
+  "1:165": {
+   "sha256": "1cd2ed8bb646ebbd26f9f2f266a7b6c1fc41af15c0aff48f4c695dfb450c6ee5",
+   "bytes": 37070
+  },
+  "1:166": {
+   "sha256": "3dadbff8ba393618f925300c2e718869222aaf7d6612f58df7ed057e1825231d",
+   "bytes": 37389
+  },
+  "1:167": {
+   "sha256": "a3f10f275b70bdfdb4d8d45d83234ce9dcc64f9b2ba2b865d7b6358aa583925e",
+   "bytes": 36706
+  },
+  "1:168": {
+   "sha256": "8453e61104cbe20c98cc8f6e3e3c4855a0dfee86dd3c888464dd2e93a271cede",
+   "bytes": 37327
+  },
+  "1:169": {
+   "sha256": "7627bdb6c442ba5f515686d6764b859dde919b7e82c2b39c1c9a6b7489643f12",
+   "bytes": 37536
+  },
+  "1:170": {
+   "sha256": "53eb71d62d6f3e8156fb8919242b231aec5a1e6b79464c25f3afb144bda0410d",
+   "bytes": 37138
+  },
+  "1:171": {
+   "sha256": "8fa6b568aba95fd210b047a005acf2ad41602898c7dda87f6755f4ad7be3c8cd",
+   "bytes": 37148
+  },
+  "1:172": {
+   "sha256": "803184af62470f9287ab073fb347f265e13248e9138106ff81083851c9aa986c",
+   "bytes": 37463
+  },
+  "1:173": {
+   "sha256": "d4e719f3756ff76d8d8e3692b2225ccf93cb0b9f16252512964d3ea2585dd7e7",
+   "bytes": 36801
+  },
+  "1:174": {
+   "sha256": "3f6f34e627b7ee38e0e5634eaf04bd255580f1adc5750574b2e5af3b6480cb3f",
+   "bytes": 37352
+  },
+  "1:175": {
+   "sha256": "678d63c5787ea8bd263bebb797636c896776bb007468f14e8f17bedea000775a",
+   "bytes": 37178
+  },
+  "1:176": {
+   "sha256": "d08b1e851b1d60038082cf811166758853222399ee8685d56e5d75e637e5ddcd",
+   "bytes": 37260
+  },
+  "1:177": {
+   "sha256": "14af63225f87db3ac377b5f605686065705e49ccc843a9f23ac4acc7d94a951f",
+   "bytes": 37307
+  },
+  "1:178": {
+   "sha256": "0b01f6c2e96857c0a48c783d58e58537950658ae1e3cf670c45f039a4d26a4c6",
+   "bytes": 37500
+  },
+  "1:179": {
+   "sha256": "087e69bd8e13d504e7a020533206f0e75ceb510b3ef9ac9379ab172346a76e86",
+   "bytes": 37170
+  },
+  "1:180": {
+   "sha256": "017b82f59ea26f01d8194fa4b273db6c9be7a5ba16ce84e9f22ea5ffbcfb9860",
+   "bytes": 37779
+  },
+  "1:181": {
+   "sha256": "10591fb273d6e5648ef90c294a790826027879693cc467eaeaaf7d1defc5c648",
+   "bytes": 37211
+  },
+  "1:182": {
+   "sha256": "05f08cd6833b5610a1c1b7f69e6fc57a787b28e558671d47d8f20efc1f3f4770",
+   "bytes": 37219
+  },
+  "1:183": {
+   "sha256": "797105c6929f1e44fc8b9b14611710db0216f91521f01394931a97a750222ded",
+   "bytes": 37504
+  },
+  "1:184": {
+   "sha256": "adc780bc241be61799feefdcbc33e23645417ef98c659d90a727a14a3d0c2522",
+   "bytes": 37723
+  },
+  "1:185": {
+   "sha256": "48598b3b5916439b695a0bb050547ad4fdaf394c514cb78c4f4ebdb053c2ba1a",
+   "bytes": 37007
+  },
+  "1:186": {
+   "sha256": "187dc97f85c04bc3769616156fbcfa58d4b638927b440377575254ff3073cf9a",
+   "bytes": 37498
+  },
+  "1:187": {
+   "sha256": "e60be4274cb629b9a9eb2e8553eab3afc89ebffd2556c29f59e66bf845185981",
+   "bytes": 37309
+  },
+  "1:188": {
+   "sha256": "a4e3f1d4e864dd4a532c883bbc9f0287920ee8c96d551aa54b25ec73d217a165",
+   "bytes": 37067
+  },
+  "1:189": {
+   "sha256": "584bee801c98f87ebda159ee67c32b9e15b2a260363d41d26f0f5e165e015eda",
+   "bytes": 37377
+  },
+  "1:190": {
+   "sha256": "7faacfb7af3c4cda2e97585b8f6510f54e24f3a14cd52c235beb39e03dd65226",
+   "bytes": 22874
+  },
+  "1:191": {
+   "sha256": "bb22bc80f2fb5fa7515613a5a1597b654151c27f3eb507d5726f6e63236560db",
+   "bytes": 37402
+  },
+  "1:192": {
+   "sha256": "662350ee5c80313e884c026300dd4aff03b135101e10194390908ac0680cb29f",
+   "bytes": 37299
+  },
+  "1:193": {
+   "sha256": "f750dc590ebcc2d31b744804aa28e347230ae83bc3afaa7a215832e0fe886027",
+   "bytes": 37246
   }
  },
  "uncovered_verses": {

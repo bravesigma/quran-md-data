@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:30",
+  "surah_number": 5,
+  "ayah_number": 30,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 112,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "فَطَوَّعَتْ لَهُۥ نَفْسُهُۥ قَتْلَ أَخِيهِ فَقَتَلَهُۥ فَأَصْبَحَ مِنَ ٱلْخَـٰسِرِينَ",
+  "translations": {
+    "sahih_international": "And his soul permitted to him<sup foot_note=196181>1</sup> the murder of his brother, so he killed him and became among the losers.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "فَ طَوَّعَتْ",
+      "transliteration": "",
+      "root": "طوع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَوَّعَتْ",
+      "ref": "5:30:1"
+    },
+    {
+      "word_ar": "نَفْسُ هُ,",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "5:30:3"
+    },
+    {
+      "word_ar": "قَتْلَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتْل",
+      "ref": "5:30:4"
+    },
+    {
+      "word_ar": "أَخِي هِ",
+      "transliteration": "",
+      "root": "اخو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخ",
+      "ref": "5:30:5"
+    },
+    {
+      "word_ar": "فَ أَصْبَحَ",
+      "transliteration": "",
+      "root": "صبح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْبَحَ",
+      "ref": "5:30:7"
+    },
+    {
+      "word_ar": "ٱلْ خَٰسِرِينَ",
+      "transliteration": "",
+      "root": "خسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰسِرِين",
+      "ref": "5:30:9"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:30:1",
+    "5:30:2",
+    "5:30:3",
+    "5:30:4",
+    "5:30:5",
+    "5:30:6",
+    "5:30:7",
+    "5:30:8",
+    "5:30:9"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

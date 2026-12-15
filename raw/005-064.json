@@ -1,0 +1,402 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:64",
+  "surah_number": 5,
+  "ayah_number": 64,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 118,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَقَالَتِ ٱلْيَهُودُ يَدُ ٱللَّهِ مَغْلُولَةٌ ۚ غُلَّتْ أَيْدِيهِمْ وَلُعِنُوا۟ بِمَا قَالُوا۟ ۘ بَلْ يَدَاهُ مَبْسُوطَتَانِ يُنفِقُ كَيْفَ يَشَآءُ ۚ وَلَيَزِيدَنَّ كَثِيرًا مِّنْهُم مَّآ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ طُغْيَـٰنًا وَكُفْرًا ۚ وَأَلْقَيْنَا بَيْنَهُمُ ٱلْعَدَٰوَةَ وَٱلْبَغْضَآءَ إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ ۚ كُلَّمَآ أَوْقَدُوا۟ نَارًا لِّلْحَرْبِ أَطْفَأَهَا ٱللَّهُ ۚ وَيَسْعَوْنَ فِى ٱلْأَرْضِ فَسَادًا ۚ وَٱللَّهُ لَا يُحِبُّ ٱلْمُفْسِدِينَ",
+  "translations": {
+    "sahih_international": "And the Jews say, \"The hand of Allāh is chained.\"<sup foot_note=196198>1</sup> Chained are their hands, and cursed are they for what they say. Rather, both His hands are extended; He spends however He wills. And that which has been revealed to you from your Lord will surely increase many of them in transgression and disbelief. And We have cast among them animosity and hatred until the Day of Resurrection. Every time they kindled the fire of war [against you], Allāh extinguished it. And they strive throughout the land [causing] corruption, and Allāh does not like corrupters.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ قَالَتِ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:64:1"
+    },
+    {
+      "word_ar": "يَدُ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "5:64:3"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:64:4"
+    },
+    {
+      "word_ar": "مَغْلُولَةٍ",
+      "transliteration": "",
+      "root": "غلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَغْلُولَة",
+      "ref": "5:64:5"
+    },
+    {
+      "word_ar": "وَ لُعِنُ وا@",
+      "transliteration": "",
+      "root": "لعن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَعَنَ",
+      "ref": "5:64:8"
+    },
+    {
+      "word_ar": "مَبْسُوطَتَانِ",
+      "transliteration": "",
+      "root": "بسط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَبْسُوطَتَان",
+      "ref": "5:64:13"
+    },
+    {
+      "word_ar": "يُنفِقُ",
+      "transliteration": "",
+      "root": "نفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنفَقَ",
+      "ref": "5:64:14"
+    },
+    {
+      "word_ar": "كَيْفَ",
+      "transliteration": "",
+      "root": "كيف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَيْف",
+      "ref": "5:64:15"
+    },
+    {
+      "word_ar": "يَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "5:64:16"
+    },
+    {
+      "word_ar": "وَ لَ يَزِيدَ نَّ",
+      "transliteration": "",
+      "root": "زيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَادَ",
+      "ref": "5:64:17"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "5:64:18"
+    },
+    {
+      "word_ar": "أُنزِلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "5:64:21"
+    },
+    {
+      "word_ar": "رَّبِّ كَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "5:64:24"
+    },
+    {
+      "word_ar": "طُغْيَٰنًا",
+      "transliteration": "",
+      "root": "طغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طُغْيَٰن",
+      "ref": "5:64:25"
+    },
+    {
+      "word_ar": "وَ كُفْرًا",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُفْر",
+      "ref": "5:64:26"
+    },
+    {
+      "word_ar": "وَ أَلْقَيْ نَا",
+      "transliteration": "",
+      "root": "لقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْقَىٰ^",
+      "ref": "5:64:27"
+    },
+    {
+      "word_ar": "بَيْنَ هُمُ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "5:64:28"
+    },
+    {
+      "word_ar": "ٱلْ عَدَٰوَةَ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَٰوَة",
+      "ref": "5:64:29"
+    },
+    {
+      "word_ar": "وَ ٱلْ بَغْضَا^اَ",
+      "transliteration": "",
+      "root": "بغض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَغْضَا^ا",
+      "ref": "5:64:30"
+    },
+    {
+      "word_ar": "يَوْمِ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "5:64:32"
+    },
+    {
+      "word_ar": "ٱلْ قِيَٰمَةِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِيَٰمَة",
+      "ref": "5:64:33"
+    },
+    {
+      "word_ar": "كُلَّمَا^",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلَّمَا",
+      "ref": "5:64:34"
+    },
+    {
+      "word_ar": "أَوْقَدُ وا@",
+      "transliteration": "",
+      "root": "وقد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوْقَدُ",
+      "ref": "5:64:35"
+    },
+    {
+      "word_ar": "نَارًا",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "5:64:36"
+    },
+    {
+      "word_ar": "لِّ لْ حَرْبِ",
+      "transliteration": "",
+      "root": "حرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرْب",
+      "ref": "5:64:37"
+    },
+    {
+      "word_ar": "أَطْفَأَ هَا",
+      "transliteration": "",
+      "root": "طفا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَطْفَأَ",
+      "ref": "5:64:38"
+    },
+    {
+      "word_ar": "وَ يَسْعَ وْنَ",
+      "transliteration": "",
+      "root": "سعي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعَىٰ",
+      "ref": "5:64:40"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "5:64:42"
+    },
+    {
+      "word_ar": "فَسَادًا",
+      "transliteration": "",
+      "root": "فسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَسَاد",
+      "ref": "5:64:43"
+    },
+    {
+      "word_ar": "يُحِبُّ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "5:64:46"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:64:1",
+    "5:64:2",
+    "5:64:3",
+    "5:64:4",
+    "5:64:5",
+    "5:64:6",
+    "5:64:7",
+    "5:64:8",
+    "5:64:9",
+    "5:64:10",
+    "5:64:11",
+    "5:64:12",
+    "5:64:13",
+    "5:64:14",
+    "5:64:15",
+    "5:64:16",
+    "5:64:17",
+    "5:64:18",
+    "5:64:19",
+    "5:64:20",
+    "5:64:21",
+    "5:64:22",
+    "5:64:23",
+    "5:64:24",
+    "5:64:25",
+    "5:64:26",
+    "5:64:27",
+    "5:64:28",
+    "5:64:29",
+    "5:64:30",
+    "5:64:31",
+    "5:64:32",
+    "5:64:33",
+    "5:64:34",
+    "5:64:35",
+    "5:64:36",
+    "5:64:37",
+    "5:64:38",
+    "5:64:39",
+    "5:64:40",
+    "5:64:41",
+    "5:64:42",
+    "5:64:43",
+    "5:64:44",
+    "5:64:45",
+    "5:64:46",
+    "5:64:47"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

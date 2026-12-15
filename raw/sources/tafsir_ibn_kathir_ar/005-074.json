@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:74": {
+    "id": 743
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( أفلا يتوبون إلى الله ويستغفرونه والله غفور رحيم )</span> وهذا من كرمه تعالى وجوده ولطفه ورحمته بخلقه ، مع هذا الذنب العظيم وهذا الافتراء والكذب والإفك ، يدعوهم إلى التوبة والمغفرة ، فكل من تاب إليه تاب عليه</p>"
+ }
+}

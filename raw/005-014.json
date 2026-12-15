@@ -1,0 +1,250 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:14",
+  "surah_number": 5,
+  "ayah_number": 14,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 110,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَمِنَ ٱلَّذِينَ قَالُوٓا۟ إِنَّا نَصَـٰرَىٰٓ أَخَذْنَا مِيثَـٰقَهُمْ فَنَسُوا۟ حَظًّا مِّمَّا ذُكِّرُوا۟ بِهِۦ فَأَغْرَيْنَا بَيْنَهُمُ ٱلْعَدَاوَةَ وَٱلْبَغْضَآءَ إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ ۚ وَسَوْفَ يُنَبِّئُهُمُ ٱللَّهُ بِمَا كَانُوا۟ يَصْنَعُونَ",
+  "translations": {
+    "sahih_international": "And from those who say, \"We are Christians\" We took their covenant; but they forgot a portion of that of which they were reminded.<sup foot_note=196175>1</sup> So We caused among them<sup foot_note=196174>2</sup> animosity and hatred until the Day of Resurrection. And Allāh is going to inform them about what they used to do.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:14:3"
+    },
+    {
+      "word_ar": "نَصَٰرَىٰ^",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصْرَانِيّ",
+      "ref": "5:14:5"
+    },
+    {
+      "word_ar": "أَخَذْ نَا",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "5:14:6"
+    },
+    {
+      "word_ar": "مِيثَٰقَ هُمْ",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "5:14:7"
+    },
+    {
+      "word_ar": "فَ نَسُ وا@",
+      "transliteration": "",
+      "root": "نسي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَسِىَ",
+      "ref": "5:14:8"
+    },
+    {
+      "word_ar": "حَظًّا",
+      "transliteration": "",
+      "root": "حظظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَظّ",
+      "ref": "5:14:9"
+    },
+    {
+      "word_ar": "ذُكِّرُ وا@",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُكِّرَ",
+      "ref": "5:14:11"
+    },
+    {
+      "word_ar": "فَ أَغْرَيْ نَا",
+      "transliteration": "",
+      "root": "غرو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَغْرَيْ",
+      "ref": "5:14:13"
+    },
+    {
+      "word_ar": "بَيْنَ هُمُ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "5:14:14"
+    },
+    {
+      "word_ar": "ٱلْ عَدَاوَةَ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدَٰوَة",
+      "ref": "5:14:15"
+    },
+    {
+      "word_ar": "وَ ٱلْ بَغْضَا^اَ",
+      "transliteration": "",
+      "root": "بغض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَغْضَا^ا",
+      "ref": "5:14:16"
+    },
+    {
+      "word_ar": "يَوْمِ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "5:14:18"
+    },
+    {
+      "word_ar": "ٱلْ قِيَٰمَةِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِيَٰمَة",
+      "ref": "5:14:19"
+    },
+    {
+      "word_ar": "يُنَبِّةُ هُمُ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَبَّأَ",
+      "ref": "5:14:21"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:14:22"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:14:24"
+    },
+    {
+      "word_ar": "يَصْنَعُ ونَ",
+      "transliteration": "",
+      "root": "صنع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَنَعُ",
+      "ref": "5:14:25"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:14:1",
+    "5:14:2",
+    "5:14:3",
+    "5:14:4",
+    "5:14:5",
+    "5:14:6",
+    "5:14:7",
+    "5:14:8",
+    "5:14:9",
+    "5:14:10",
+    "5:14:11",
+    "5:14:12",
+    "5:14:13",
+    "5:14:14",
+    "5:14:15",
+    "5:14:16",
+    "5:14:17",
+    "5:14:18",
+    "5:14:19",
+    "5:14:20",
+    "5:14:21",
+    "5:14:22",
+    "5:14:23",
+    "5:14:24",
+    "5:14:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

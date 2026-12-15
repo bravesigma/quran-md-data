@@ -1,0 +1,191 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:107",
+  "surah_number": 5,
+  "ayah_number": 107,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 125,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "فَإِنْ عُثِرَ عَلَىٰٓ أَنَّهُمَا ٱسْتَحَقَّآ إِثْمًا فَـَٔاخَرَانِ يَقُومَانِ مَقَامَهُمَا مِنَ ٱلَّذِينَ ٱسْتَحَقَّ عَلَيْهِمُ ٱلْأَوْلَيَـٰنِ فَيُقْسِمَانِ بِٱللَّهِ لَشَهَـٰدَتُنَآ أَحَقُّ مِن شَهَـٰدَتِهِمَا وَمَا ٱعْتَدَيْنَآ إِنَّآ إِذًا لَّمِنَ ٱلظَّـٰلِمِينَ",
+  "translations": {
+    "sahih_international": "But if it is found that those two were guilty of sin [i.e., perjury], let two others stand in their place [who are] foremost [in claim] from those who have a lawful right. And let them swear by Allāh, \"Our testimony is truer than their testimony, and we have not transgressed. Indeed, we would then be of the wrongdoers.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "عُثِرَ",
+      "transliteration": "",
+      "root": "عثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عُثِرَ",
+      "ref": "5:107:2"
+    },
+    {
+      "word_ar": "ٱسْتَحَقَّ ا^",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَحَقَّ",
+      "ref": "5:107:5"
+    },
+    {
+      "word_ar": "إِثْمًا",
+      "transliteration": "",
+      "root": "اثم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِثْم",
+      "ref": "5:107:6"
+    },
+    {
+      "word_ar": "فَ _#َاخَرَانِ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خَر",
+      "ref": "5:107:7"
+    },
+    {
+      "word_ar": "يَقُومَ انِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَامَ",
+      "ref": "5:107:8"
+    },
+    {
+      "word_ar": "ٱلْ أَوْلَيَٰنِ",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوْلَيَٰن",
+      "ref": "5:107:14"
+    },
+    {
+      "word_ar": "فَ يُقْسِمَ انِ",
+      "transliteration": "",
+      "root": "قسم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْسَمُ",
+      "ref": "5:107:15"
+    },
+    {
+      "word_ar": "بِ ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:107:16"
+    },
+    {
+      "word_ar": "لَ شَهَٰدَتُ نَا^",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهَٰدَة",
+      "ref": "5:107:17"
+    },
+    {
+      "word_ar": "ٱعْتَدَيْ نَا^",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱعْتَدَىٰ",
+      "ref": "5:107:22"
+    },
+    {
+      "word_ar": "ٱل ظَّٰلِمِينَ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "5:107:26"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:107:1",
+    "5:107:2",
+    "5:107:3",
+    "5:107:4",
+    "5:107:5",
+    "5:107:6",
+    "5:107:7",
+    "5:107:8",
+    "5:107:9",
+    "5:107:10",
+    "5:107:11",
+    "5:107:12",
+    "5:107:13",
+    "5:107:14",
+    "5:107:15",
+    "5:107:16",
+    "5:107:17",
+    "5:107:18",
+    "5:107:19",
+    "5:107:20",
+    "5:107:21",
+    "5:107:22",
+    "5:107:23",
+    "5:107:24",
+    "5:107:25",
+    "5:107:26"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

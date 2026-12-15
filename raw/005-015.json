@@ -1,0 +1,188 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:15",
+  "surah_number": 5,
+  "ayah_number": 15,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 110,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ قَدْ جَآءَكُمْ رَسُولُنَا يُبَيِّنُ لَكُمْ كَثِيرًا مِّمَّا كُنتُمْ تُخْفُونَ مِنَ ٱلْكِتَـٰبِ وَيَعْفُوا۟ عَن كَثِيرٍ ۚ قَدْ جَآءَكُم مِّنَ ٱللَّهِ نُورٌ وَكِتَـٰبٌ مُّبِينٌ",
+  "translations": {
+    "sahih_international": "O People of the Scripture, there has come to you Our Messenger making clear to you much of what you used to conceal of the Scripture and overlooking much.<sup foot_note=196176>1</sup> There has come to you from Allāh a light and a clear Book [i.e., the Qur’ān]",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَٰ^ أَهْلَ",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "5:15:1"
+    },
+    {
+      "word_ar": "ٱلْ كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "5:15:2"
+    },
+    {
+      "word_ar": "جَا^اَ كُمْ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "5:15:4"
+    },
+    {
+      "word_ar": "رَسُولُ نَا",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "5:15:5"
+    },
+    {
+      "word_ar": "يُبَيِّنُ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيَّنُ",
+      "ref": "5:15:6"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "5:15:8"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:15:10"
+    },
+    {
+      "word_ar": "تُخْفُ ونَ",
+      "transliteration": "",
+      "root": "خفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُخْفِىَ",
+      "ref": "5:15:11"
+    },
+    {
+      "word_ar": "وَ يَعْفُوا@",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفَا",
+      "ref": "5:15:14"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:15:20"
+    },
+    {
+      "word_ar": "نُورٍ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُور",
+      "ref": "5:15:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:15:1",
+    "5:15:2",
+    "5:15:3",
+    "5:15:4",
+    "5:15:5",
+    "5:15:6",
+    "5:15:7",
+    "5:15:8",
+    "5:15:9",
+    "5:15:10",
+    "5:15:11",
+    "5:15:12",
+    "5:15:13",
+    "5:15:14",
+    "5:15:15",
+    "5:15:16",
+    "5:15:17",
+    "5:15:18",
+    "5:15:19",
+    "5:15:20",
+    "5:15:21",
+    "5:15:22",
+    "5:15:23"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

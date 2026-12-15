@@ -1,0 +1,179 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:36",
+  "surah_number": 5,
+  "ayah_number": 36,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 113,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ لَوْ أَنَّ لَهُم مَّا فِى ٱلْأَرْضِ جَمِيعًا وَمِثْلَهُۥ مَعَهُۥ لِيَفْتَدُوا۟ بِهِۦ مِنْ عَذَابِ يَوْمِ ٱلْقِيَـٰمَةِ مَا تُقُبِّلَ مِنْهُمْ ۖ وَلَهُمْ عَذَابٌ أَلِيمٌ",
+  "translations": {
+    "sahih_international": "Indeed, those who disbelieve - if they should have all that is in the earth and the like of it with it by which to ransom themselves from the punishment of the Day of Resurrection, it will not be accepted from them, and for them is a painful punishment.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "5:36:3"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "5:36:9"
+    },
+    {
+      "word_ar": "جَمِيعًا",
+      "transliteration": "",
+      "root": "جمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَمِيع",
+      "ref": "5:36:10"
+    },
+    {
+      "word_ar": "وَ مِثْلَ هُ,",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "5:36:11"
+    },
+    {
+      "word_ar": "لِ يَفْتَدُ وا@",
+      "transliteration": "",
+      "root": "فدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱفْتَدَىٰ",
+      "ref": "5:36:13"
+    },
+    {
+      "word_ar": "عَذَابِ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "5:36:16"
+    },
+    {
+      "word_ar": "يَوْمِ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "5:36:17"
+    },
+    {
+      "word_ar": "ٱلْ قِيَٰمَةِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قِيَٰمَة",
+      "ref": "5:36:18"
+    },
+    {
+      "word_ar": "تُقُبِّلَ",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَقَبَّلَ",
+      "ref": "5:36:20"
+    },
+    {
+      "word_ar": "أَلِيمٍ",
+      "transliteration": "",
+      "root": "الم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلِيم",
+      "ref": "5:36:24"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:36:1",
+    "5:36:2",
+    "5:36:3",
+    "5:36:4",
+    "5:36:5",
+    "5:36:6",
+    "5:36:7",
+    "5:36:8",
+    "5:36:9",
+    "5:36:10",
+    "5:36:11",
+    "5:36:12",
+    "5:36:13",
+    "5:36:14",
+    "5:36:15",
+    "5:36:16",
+    "5:36:17",
+    "5:36:18",
+    "5:36:19",
+    "5:36:20",
+    "5:36:21",
+    "5:36:22",
+    "5:36:23",
+    "5:36:24"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

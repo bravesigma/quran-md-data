@@ -1,0 +1,138 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:111",
+  "surah_number": 5,
+  "ayah_number": 111,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 126,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَإِذْ أَوْحَيْتُ إِلَى ٱلْحَوَارِيِّـۧنَ أَنْ ءَامِنُوا۟ بِى وَبِرَسُولِى قَالُوٓا۟ ءَامَنَّا وَٱشْهَدْ بِأَنَّنَا مُسْلِمُونَ",
+  "translations": {
+    "sahih_international": "And [remember] when I inspired to the disciples, \"Believe in Me and in My messenger [i.e., Jesus].\" They said, \"We have believed, so bear witness that indeed we are Muslims [in submission to Allāh].\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَوْحَيْ تُ",
+      "transliteration": "",
+      "root": "وحي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوْحَىٰ^",
+      "ref": "5:111:2"
+    },
+    {
+      "word_ar": "ٱلْ حَوَارِيِّ.نَ",
+      "transliteration": "",
+      "root": "حور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَوَارِيُّون",
+      "ref": "5:111:4"
+    },
+    {
+      "word_ar": "اَامِنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:111:6"
+    },
+    {
+      "word_ar": "وَ بِ رَسُولِ ى",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "5:111:8"
+    },
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:111:9"
+    },
+    {
+      "word_ar": "وَ ٱشْهَدْ",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِدَ",
+      "ref": "5:111:11"
+    },
+    {
+      "word_ar": "مُسْلِمُونَ",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْلِم",
+      "ref": "5:111:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:111:1",
+    "5:111:2",
+    "5:111:3",
+    "5:111:4",
+    "5:111:5",
+    "5:111:6",
+    "5:111:7",
+    "5:111:8",
+    "5:111:9",
+    "5:111:10",
+    "5:111:11",
+    "5:111:12",
+    "5:111:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

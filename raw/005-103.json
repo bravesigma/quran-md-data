@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:103",
+  "surah_number": 5,
+  "ayah_number": 103,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 124,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "مَا جَعَلَ ٱللَّهُ مِنۢ بَحِيرَةٍ وَلَا سَآئِبَةٍ وَلَا وَصِيلَةٍ وَلَا حَامٍ ۙ وَلَـٰكِنَّ ٱلَّذِينَ كَفَرُوا۟ يَفْتَرُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ ۖ وَأَكْثَرُهُمْ لَا يَعْقِلُونَ",
+  "translations": {
+    "sahih_international": "Allāh has not appointed [such innovations as] baḥīrah or sā’ibah or waṣīlah or ḥām.<sup foot_note=196213>1</sup> But those who disbelieve invent falsehood about Allāh, and most of them do not reason.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "جَعَلَ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "5:103:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:103:3"
+    },
+    {
+      "word_ar": "بَحِيرَةٌ",
+      "transliteration": "",
+      "root": "بحر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَحِيرَة",
+      "ref": "5:103:5"
+    },
+    {
+      "word_ar": "سَا^ةِبَةٌ",
+      "transliteration": "",
+      "root": "سيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَا^ةِبَة",
+      "ref": "5:103:7"
+    },
+    {
+      "word_ar": "وَصِيلَةٌ",
+      "transliteration": "",
+      "root": "وصل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَصِيلَة",
+      "ref": "5:103:9"
+    },
+    {
+      "word_ar": "حَامٌ",
+      "transliteration": "",
+      "root": "حمي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَام",
+      "ref": "5:103:11"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "5:103:14"
+    },
+    {
+      "word_ar": "يَفْتَرُ ونَ",
+      "transliteration": "",
+      "root": "فري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱفْتَرَىٰ",
+      "ref": "5:103:15"
+    },
+    {
+      "word_ar": "ٱلْ كَذِبَ",
+      "transliteration": "",
+      "root": "كذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَذِب",
+      "ref": "5:103:18"
+    },
+    {
+      "word_ar": "وَ أَكْثَرُ هُمْ",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْثَر",
+      "ref": "5:103:19"
+    },
+    {
+      "word_ar": "يَعْقِلُ ونَ",
+      "transliteration": "",
+      "root": "عقل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَقَلُ",
+      "ref": "5:103:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:103:1",
+    "5:103:2",
+    "5:103:3",
+    "5:103:4",
+    "5:103:5",
+    "5:103:6",
+    "5:103:7",
+    "5:103:8",
+    "5:103:9",
+    "5:103:10",
+    "5:103:11",
+    "5:103:12",
+    "5:103:13",
+    "5:103:14",
+    "5:103:15",
+    "5:103:16",
+    "5:103:17",
+    "5:103:18",
+    "5:103:19",
+    "5:103:20",
+    "5:103:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:63",
+  "surah_number": 5,
+  "ayah_number": 63,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 118,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "لَوْلَا يَنْهَىٰهُمُ ٱلرَّبَّـٰنِيُّونَ وَٱلْأَحْبَارُ عَن قَوْلِهِمُ ٱلْإِثْمَ وَأَكْلِهِمُ ٱلسُّحْتَ ۚ لَبِئْسَ مَا كَانُوا۟ يَصْنَعُونَ",
+  "translations": {
+    "sahih_international": "Why do the rabbis and religious scholars not forbid them from saying what is sinful and devouring what is unlawful? How wretched is what they have been practicing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَنْهَىٰ هُمُ",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَىٰ",
+      "ref": "5:63:2"
+    },
+    {
+      "word_ar": "ٱل رَّبَّٰنِيُّونَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبَّٰنِيِّن",
+      "ref": "5:63:3"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَحْبَارُ",
+      "transliteration": "",
+      "root": "حبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَار",
+      "ref": "5:63:4"
+    },
+    {
+      "word_ar": "قَوْلِ هِمُ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْل",
+      "ref": "5:63:6"
+    },
+    {
+      "word_ar": "ٱلْ إِثْمَ",
+      "transliteration": "",
+      "root": "اثم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِثْم",
+      "ref": "5:63:7"
+    },
+    {
+      "word_ar": "وَ أَكْلِ هِمُ",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْل",
+      "ref": "5:63:8"
+    },
+    {
+      "word_ar": "ٱل سُّحْتَ",
+      "transliteration": "",
+      "root": "سحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُّحْت",
+      "ref": "5:63:9"
+    },
+    {
+      "word_ar": "لَ بِةْسَ",
+      "transliteration": "",
+      "root": "باس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بِةْسَ",
+      "ref": "5:63:10"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:63:12"
+    },
+    {
+      "word_ar": "يَصْنَعُ ونَ",
+      "transliteration": "",
+      "root": "صنع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَنَعُ",
+      "ref": "5:63:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:63:1",
+    "5:63:2",
+    "5:63:3",
+    "5:63:4",
+    "5:63:5",
+    "5:63:6",
+    "5:63:7",
+    "5:63:8",
+    "5:63:9",
+    "5:63:10",
+    "5:63:11",
+    "5:63:12",
+    "5:63:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

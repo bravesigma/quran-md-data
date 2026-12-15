@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:78": {
+    "id": 747
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يخبر تعالى أنه لعن الكافرين من بني إسرائيل من دهر طويل ، فيما أنزل على داود نبيه ، عليه السلام ، وعلى لسان عيسى ابن مريم بسبب عصيانهم لله واعتدائهم على خلقه .</p><p>قال العوفي ،<span class=\"blue\"> عن ابن عباس :</span> لعنوا في التوراة و <span class=\"reference brown\">[ في ]</span> الإنجيل وفي الزبور ، وفي الفرقان .</p>"
+ }
+}

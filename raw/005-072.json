@@ -1,0 +1,218 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:72",
+  "surah_number": 5,
+  "ayah_number": 72,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 120,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَـٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّـٰلِمِينَ مِنْ أَنصَارٍ",
+  "translations": {
+    "sahih_international": "They have certainly disbelieved who say, \"Allāh is the Messiah, the son of Mary\" while the Messiah has said, \"O Children of Israel, worship Allāh, my Lord and your Lord.\" Indeed, he who associates others with Allāh - Allāh has forbidden him Paradise, and his refuge is the Fire. And there are not for the wrongdoers any helpers.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "كَفَرَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "5:72:2"
+    },
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:72:4"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:72:6"
+    },
+    {
+      "word_ar": "ٱبْنُ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْن",
+      "ref": "5:72:9"
+    },
+    {
+      "word_ar": "ٱعْبُدُ وا@",
+      "transliteration": "",
+      "root": "عبد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَبَدَ",
+      "ref": "5:72:15"
+    },
+    {
+      "word_ar": "رَبِّ ى",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "5:72:17"
+    },
+    {
+      "word_ar": "يُشْرِكْ",
+      "transliteration": "",
+      "root": "شرك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَشْرَكَ",
+      "ref": "5:72:21"
+    },
+    {
+      "word_ar": "حَرَّمَ",
+      "transliteration": "",
+      "root": "حرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرَّمَ",
+      "ref": "5:72:24"
+    },
+    {
+      "word_ar": "ٱلْ جَنَّةَ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "5:72:27"
+    },
+    {
+      "word_ar": "وَ مَأْوَىٰ هُ",
+      "transliteration": "",
+      "root": "اوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَأْوَىٰ",
+      "ref": "5:72:28"
+    },
+    {
+      "word_ar": "ٱل نَّارُ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "5:72:29"
+    },
+    {
+      "word_ar": "لِ ل ظَّٰلِمِينَ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "5:72:31"
+    },
+    {
+      "word_ar": "أَنصَارٌ",
+      "transliteration": "",
+      "root": "نصر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَصِير",
+      "ref": "5:72:33"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:72:1",
+    "5:72:2",
+    "5:72:3",
+    "5:72:4",
+    "5:72:5",
+    "5:72:6",
+    "5:72:7",
+    "5:72:8",
+    "5:72:9",
+    "5:72:10",
+    "5:72:11",
+    "5:72:12",
+    "5:72:13",
+    "5:72:14",
+    "5:72:15",
+    "5:72:16",
+    "5:72:17",
+    "5:72:18",
+    "5:72:19",
+    "5:72:20",
+    "5:72:21",
+    "5:72:22",
+    "5:72:23",
+    "5:72:24",
+    "5:72:25",
+    "5:72:26",
+    "5:72:27",
+    "5:72:28",
+    "5:72:29",
+    "5:72:30",
+    "5:72:31",
+    "5:72:32",
+    "5:72:33"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

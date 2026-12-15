@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:9": {
+    "id": 678
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وعد الله الذين آمنوا وعملوا الصالحات لهم مغفرة )</span> أي : لذنوبهم <span class=\"arabic qpc-hafs\">( وأجر عظيم )</span> وهو : الجنة التي هي من رحمته على عباده ، لا ينالونها بأعمالهم ، بل برحمة منه وفضل ، وإن كان سبب وصول الرحمة إليهم أعمالهم ، وهو تعالى الذي جعلها أسبابا إلى نيل رحمته وفضله وعفوه ورضوانه ، فالكل منه وله ، فله الحمد والمنة .</p>"
+ }
+}

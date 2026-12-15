@@ -1,0 +1,422 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:41",
+  "surah_number": 5,
+  "ayah_number": 41,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 114,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "۞ يَـٰٓأَيُّهَا ٱلرَّسُولُ لَا يَحْزُنكَ ٱلَّذِينَ يُسَـٰرِعُونَ فِى ٱلْكُفْرِ مِنَ ٱلَّذِينَ قَالُوٓا۟ ءَامَنَّا بِأَفْوَٰهِهِمْ وَلَمْ تُؤْمِن قُلُوبُهُمْ ۛ وَمِنَ ٱلَّذِينَ هَادُوا۟ ۛ سَمَّـٰعُونَ لِلْكَذِبِ سَمَّـٰعُونَ لِقَوْمٍ ءَاخَرِينَ لَمْ يَأْتُوكَ ۖ يُحَرِّفُونَ ٱلْكَلِمَ مِنۢ بَعْدِ مَوَاضِعِهِۦ ۖ يَقُولُونَ إِنْ أُوتِيتُمْ هَـٰذَا فَخُذُوهُ وَإِن لَّمْ تُؤْتَوْهُ فَٱحْذَرُوا۟ ۚ وَمَن يُرِدِ ٱللَّهُ فِتْنَتَهُۥ فَلَن تَمْلِكَ لَهُۥ مِنَ ٱللَّهِ شَيْـًٔا ۚ أُو۟لَـٰٓئِكَ ٱلَّذِينَ لَمْ يُرِدِ ٱللَّهُ أَن يُطَهِّرَ قُلُوبَهُمْ ۚ لَهُمْ فِى ٱلدُّنْيَا خِزْىٌ ۖ وَلَهُمْ فِى ٱلْـَٔاخِرَةِ عَذَابٌ عَظِيمٌ",
+  "translations": {
+    "sahih_international": "O Messenger, let them not grieve you who hasten into disbelief of those who say, \"We believe\" with their mouths, but their hearts believe not, and from among the Jews. [They are] avid listeners to falsehood, listening to another people who have not come to you.<sup foot_note=196191>1</sup> They distort words beyond their [proper] places [i.e., usages], saying, \"If you are given this,<sup foot_note=196190>2</sup> take it; but if you are not given it, then beware.\" But he for whom Allāh intends fitnah<sup foot_note=196189>3</sup> - never will you possess [power to do] for him a thing against Allāh. Those are the ones for whom Allāh does not intend to purify their hearts. For them in this world is disgrace, and for them in the Hereafter is a great punishment.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "ٱل رَّسُولُ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "5:41:2"
+    },
+    {
+      "word_ar": "يَحْزُن كَ",
+      "transliteration": "",
+      "root": "حزن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَحْزُن",
+      "ref": "5:41:4"
+    },
+    {
+      "word_ar": "يُسَٰرِعُ ونَ",
+      "transliteration": "",
+      "root": "سرع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُسَٰرِعُ",
+      "ref": "5:41:6"
+    },
+    {
+      "word_ar": "ٱلْ كُفْرِ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُفْر",
+      "ref": "5:41:8"
+    },
+    {
+      "word_ar": "قَالُ و^ا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:41:11"
+    },
+    {
+      "word_ar": "اَامَ نَّا",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:41:12"
+    },
+    {
+      "word_ar": "بِ أَفْوَٰهِ هِمْ",
+      "transliteration": "",
+      "root": "فوه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفْوَٰه",
+      "ref": "5:41:13"
+    },
+    {
+      "word_ar": "قُلُوبُ هُمْ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "5:41:16"
+    },
+    {
+      "word_ar": "هَادُ وا@",
+      "transliteration": "",
+      "root": "هود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَادُ",
+      "ref": "5:41:19"
+    },
+    {
+      "word_ar": "سَمَّٰعُونَ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَّٰعُون",
+      "ref": "5:41:20"
+    },
+    {
+      "word_ar": "لِ لْ كَذِبِ",
+      "transliteration": "",
+      "root": "كذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَذِب",
+      "ref": "5:41:21"
+    },
+    {
+      "word_ar": "لِ قَوْمٌ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "5:41:23"
+    },
+    {
+      "word_ar": "اَاخَرِينَ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خَر",
+      "ref": "5:41:24"
+    },
+    {
+      "word_ar": "يَأْتُ و كَ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "5:41:26"
+    },
+    {
+      "word_ar": "يُحَرِّفُ ونَ",
+      "transliteration": "",
+      "root": "حرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُحَرِّفُ",
+      "ref": "5:41:27"
+    },
+    {
+      "word_ar": "ٱلْ كَلِمَ",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلِم",
+      "ref": "5:41:28"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "5:41:30"
+    },
+    {
+      "word_ar": "مَوَاضِعِ هِ.",
+      "transliteration": "",
+      "root": "وضع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوَاضِع",
+      "ref": "5:41:31"
+    },
+    {
+      "word_ar": "فَ خُذُ و هُ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "5:41:36"
+    },
+    {
+      "word_ar": "فَ ٱحْذَرُ وا@",
+      "transliteration": "",
+      "root": "حذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَحْذَرُ",
+      "ref": "5:41:40"
+    },
+    {
+      "word_ar": "يُرِدِ",
+      "transliteration": "",
+      "root": "رود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرَادَ",
+      "ref": "5:41:42"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:41:43"
+    },
+    {
+      "word_ar": "فِتْنَتَ هُ,",
+      "transliteration": "",
+      "root": "فتن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فِتْنَة",
+      "ref": "5:41:44"
+    },
+    {
+      "word_ar": "تَمْلِكَ",
+      "transliteration": "",
+      "root": "ملك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَكَتْ",
+      "ref": "5:41:46"
+    },
+    {
+      "word_ar": "شَيْ_#ًا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَىْا",
+      "ref": "5:41:50"
+    },
+    {
+      "word_ar": "يُطَهِّرَ",
+      "transliteration": "",
+      "root": "طهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَهَّرَ",
+      "ref": "5:41:57"
+    },
+    {
+      "word_ar": "ٱل دُّنْيَا",
+      "transliteration": "",
+      "root": "دنو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُّنْيَا",
+      "ref": "5:41:61"
+    },
+    {
+      "word_ar": "خِزْىٍ",
+      "transliteration": "",
+      "root": "خزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خِزْى",
+      "ref": "5:41:62"
+    },
+    {
+      "word_ar": "عَذَابٍ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "5:41:66"
+    },
+    {
+      "word_ar": "عَظِيمٍ",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "5:41:67"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:41:1",
+    "5:41:2",
+    "5:41:3",
+    "5:41:4",
+    "5:41:5",
+    "5:41:6",
+    "5:41:7",
+    "5:41:8",
+    "5:41:9",
+    "5:41:10",
+    "5:41:11",
+    "5:41:12",
+    "5:41:13",
+    "5:41:14",
+    "5:41:15",
+    "5:41:16",
+    "5:41:17",
+    "5:41:18",
+    "5:41:19",
+    "5:41:20",
+    "5:41:21",
+    "5:41:22",
+    "5:41:23",
+    "5:41:24",
+    "5:41:25",
+    "5:41:26",
+    "5:41:27",
+    "5:41:28",
+    "5:41:29",
+    "5:41:30",
+    "5:41:31",
+    "5:41:32",
+    "5:41:33",
+    "5:41:34",
+    "5:41:35",
+    "5:41:36",
+    "5:41:37",
+    "5:41:38",
+    "5:41:39",
+    "5:41:40",
+    "5:41:41",
+    "5:41:42",
+    "5:41:43",
+    "5:41:44",
+    "5:41:45",
+    "5:41:46",
+    "5:41:47",
+    "5:41:48",
+    "5:41:49",
+    "5:41:50",
+    "5:41:51",
+    "5:41:52",
+    "5:41:53",
+    "5:41:54",
+    "5:41:55",
+    "5:41:56",
+    "5:41:57",
+    "5:41:58",
+    "5:41:59",
+    "5:41:60",
+    "5:41:61",
+    "5:41:62",
+    "5:41:63",
+    "5:41:64",
+    "5:41:65",
+    "5:41:66",
+    "5:41:67"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

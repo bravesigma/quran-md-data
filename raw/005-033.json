@@ -1,0 +1,279 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:33",
+  "surah_number": 5,
+  "ayah_number": 33,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 113,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "إِنَّمَا جَزَٰٓؤُا۟ ٱلَّذِينَ يُحَارِبُونَ ٱللَّهَ وَرَسُولَهُۥ وَيَسْعَوْنَ فِى ٱلْأَرْضِ فَسَادًا أَن يُقَتَّلُوٓا۟ أَوْ يُصَلَّبُوٓا۟ أَوْ تُقَطَّعَ أَيْدِيهِمْ وَأَرْجُلُهُم مِّنْ خِلَـٰفٍ أَوْ يُنفَوْا۟ مِنَ ٱلْأَرْضِ ۚ ذَٰلِكَ لَهُمْ خِزْىٌ فِى ٱلدُّنْيَا ۖ وَلَهُمْ فِى ٱلْـَٔاخِرَةِ عَذَابٌ عَظِيمٌ",
+  "translations": {
+    "sahih_international": "Indeed, the penalty<sup foot_note=196188>1</sup> for those who wage war<sup foot_note=196187>2</sup> against Allāh and His Messenger and strive upon earth [to cause] corruption is none but that they be killed or crucified or that their hands and feet be cut off from opposite sides or that they be exiled from the land. That is for them a disgrace in this world; and for them in the Hereafter is a great punishment,",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "جَزَٰ^ؤُا@",
+      "transliteration": "",
+      "root": "جزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَزَا^ا",
+      "ref": "5:33:2"
+    },
+    {
+      "word_ar": "يُحَارِبُ ونَ",
+      "transliteration": "",
+      "root": "حرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَارَبَ",
+      "ref": "5:33:4"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:33:5"
+    },
+    {
+      "word_ar": "وَ رَسُولَ هُ,",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "5:33:6"
+    },
+    {
+      "word_ar": "وَ يَسْعَ وْنَ",
+      "transliteration": "",
+      "root": "سعي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَعَىٰ",
+      "ref": "5:33:7"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "5:33:9"
+    },
+    {
+      "word_ar": "فَسَادًا",
+      "transliteration": "",
+      "root": "فسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَسَاد",
+      "ref": "5:33:10"
+    },
+    {
+      "word_ar": "يُقَتَّلُ و^ا@",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قُتِّلُ",
+      "ref": "5:33:12"
+    },
+    {
+      "word_ar": "يُصَلَّبُ و^ا@",
+      "transliteration": "",
+      "root": "صلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُصَلَّبُ",
+      "ref": "5:33:14"
+    },
+    {
+      "word_ar": "تُقَطَّعَ",
+      "transliteration": "",
+      "root": "قطع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَطَّعَ",
+      "ref": "5:33:16"
+    },
+    {
+      "word_ar": "أَيْدِي هِمْ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "5:33:17"
+    },
+    {
+      "word_ar": "وَ أَرْجُلُ هُم",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجْل",
+      "ref": "5:33:18"
+    },
+    {
+      "word_ar": "خِلَٰفٌ",
+      "transliteration": "",
+      "root": "خلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خِلَٰف",
+      "ref": "5:33:20"
+    },
+    {
+      "word_ar": "يُنفَ وْا@",
+      "transliteration": "",
+      "root": "نفي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُنفَ",
+      "ref": "5:33:22"
+    },
+    {
+      "word_ar": "خِزْىٍ",
+      "transliteration": "",
+      "root": "خزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خِزْى",
+      "ref": "5:33:27"
+    },
+    {
+      "word_ar": "ٱل دُّنْيَا",
+      "transliteration": "",
+      "root": "دنو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُّنْيَا",
+      "ref": "5:33:29"
+    },
+    {
+      "word_ar": "ٱلْ اَاخِرَةِ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خِر",
+      "ref": "5:33:32"
+    },
+    {
+      "word_ar": "عَذَابٍ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "5:33:33"
+    },
+    {
+      "word_ar": "عَظِيمٍ",
+      "transliteration": "",
+      "root": "عظم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَظِيم",
+      "ref": "5:33:34"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:33:1",
+    "5:33:2",
+    "5:33:3",
+    "5:33:4",
+    "5:33:5",
+    "5:33:6",
+    "5:33:7",
+    "5:33:8",
+    "5:33:9",
+    "5:33:10",
+    "5:33:11",
+    "5:33:12",
+    "5:33:13",
+    "5:33:14",
+    "5:33:15",
+    "5:33:16",
+    "5:33:17",
+    "5:33:18",
+    "5:33:19",
+    "5:33:20",
+    "5:33:21",
+    "5:33:22",
+    "5:33:23",
+    "5:33:24",
+    "5:33:25",
+    "5:33:26",
+    "5:33:27",
+    "5:33:28",
+    "5:33:29",
+    "5:33:30",
+    "5:33:31",
+    "5:33:32",
+    "5:33:33",
+    "5:33:34"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

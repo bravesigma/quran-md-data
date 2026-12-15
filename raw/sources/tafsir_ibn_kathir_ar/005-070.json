@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:70": {
+    "id": 739
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يذكر تعالى أنه أخذ العهود والمواثيق على بني إسرائيل على السمع والطاعة لله ولرسوله ، فنقضوا تلك العهود والمواثيق ، واتبعوا آراءهم وأهواءهم وقدموها على الشرائع ، فما وافقهم منها قبلوه ،<span class=\"blue\"> وما خالفهم ردوه ; ولهذا قال :</span> <span class=\"arabic qpc-hafs\">( كلما جاءهم رسول بما لا تهوى أنفسهم فريقا كذبوا وفريقا يقتلون)</span></p>"
+ }
+}

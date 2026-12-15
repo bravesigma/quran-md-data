@@ -1,0 +1,377 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:2",
+  "surah_number": 5,
+  "ayah_number": 2,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 106,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَـٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَـٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًا مِّن رَّبِّهِمْ وَرِضْوَٰنًا ۚ وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟ ۚ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ أَن صَدُّوكُمْ عَنِ ٱلْمَسْجِدِ ٱلْحَرَامِ أَن تَعْتَدُوا۟ ۘ وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+  "translations": {
+    "sahih_international": "O you who have believed, do not violate the rites of Allāh or [the sanctity of] the sacred month or [neglect the marking of] the sacrificial animals and garlanding [them] or [violate the safety of] those coming to the Sacred House seeking bounty from their Lord and [His] approval. But when you come out of iḥrām, then [you may] hunt. And do not let the hatred of a people for having obstructed you from al-Masjid al-Ḥarām lead you to transgress. And cooperate in righteousness and piety, but do not cooperate in sin and aggression. And fear Allāh; indeed, Allāh is severe in penalty.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:2:3"
+    },
+    {
+      "word_ar": "تُحِلُّ وا@",
+      "transliteration": "",
+      "root": "حلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحَلَّ",
+      "ref": "5:2:5"
+    },
+    {
+      "word_ar": "شَعَٰ^ةِرَ",
+      "transliteration": "",
+      "root": "شعر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَعَٰ^ةِر",
+      "ref": "5:2:6"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:2:7"
+    },
+    {
+      "word_ar": "ٱل شَّهْرَ",
+      "transliteration": "",
+      "root": "شهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهْر",
+      "ref": "5:2:9"
+    },
+    {
+      "word_ar": "ٱلْ حَرَامَ",
+      "transliteration": "",
+      "root": "حرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرَام",
+      "ref": "5:2:10"
+    },
+    {
+      "word_ar": "ٱلْ هَدْىَ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدْي",
+      "ref": "5:2:12"
+    },
+    {
+      "word_ar": "ٱلْ قَلَٰ^ةِدَ",
+      "transliteration": "",
+      "root": "قلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلَٰ^ةِد",
+      "ref": "5:2:14"
+    },
+    {
+      "word_ar": "اَا^مِّينَ",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^مِّين",
+      "ref": "5:2:16"
+    },
+    {
+      "word_ar": "ٱلْ بَيْتَ",
+      "transliteration": "",
+      "root": "بيت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْت",
+      "ref": "5:2:17"
+    },
+    {
+      "word_ar": "يَبْتَغُ ونَ",
+      "transliteration": "",
+      "root": "بغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْتَغَىٰ",
+      "ref": "5:2:19"
+    },
+    {
+      "word_ar": "فَضْلًا",
+      "transliteration": "",
+      "root": "فضل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَضْل",
+      "ref": "5:2:20"
+    },
+    {
+      "word_ar": "رَّبِّ هِمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "5:2:22"
+    },
+    {
+      "word_ar": "وَ رِضْوَٰنًا",
+      "transliteration": "",
+      "root": "رضو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِضْوَٰن",
+      "ref": "5:2:23"
+    },
+    {
+      "word_ar": "فَ ٱصْطَادُ وا@",
+      "transliteration": "",
+      "root": "صيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱصْطَادُ",
+      "ref": "5:2:26"
+    },
+    {
+      "word_ar": "يَجْرِمَ نَّ كُمْ",
+      "transliteration": "",
+      "root": "جرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَجْرِمَ",
+      "ref": "5:2:28"
+    },
+    {
+      "word_ar": "شَنَ_#َانُ",
+      "transliteration": "",
+      "root": "شنا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَنَ_#َان",
+      "ref": "5:2:29"
+    },
+    {
+      "word_ar": "قَوْمٌ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "5:2:30"
+    },
+    {
+      "word_ar": "صَدُّ و كُمْ",
+      "transliteration": "",
+      "root": "صدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدَّ",
+      "ref": "5:2:32"
+    },
+    {
+      "word_ar": "ٱلْ مَسْجِدِ",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَسْجِد",
+      "ref": "5:2:34"
+    },
+    {
+      "word_ar": "تَعْتَدُ وا@",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱعْتَدَىٰ",
+      "ref": "5:2:37"
+    },
+    {
+      "word_ar": "وَ تَعَاوَنُ وا@",
+      "transliteration": "",
+      "root": "عون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَعَاوَنُ",
+      "ref": "5:2:38"
+    },
+    {
+      "word_ar": "ٱلْ بِرِّ",
+      "transliteration": "",
+      "root": "برر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بِرّ",
+      "ref": "5:2:40"
+    },
+    {
+      "word_ar": "وَ ٱل تَّقْوَىٰ",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَقْوَى",
+      "ref": "5:2:41"
+    },
+    {
+      "word_ar": "ٱلْ إِثْمِ",
+      "transliteration": "",
+      "root": "اثم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِثْم",
+      "ref": "5:2:45"
+    },
+    {
+      "word_ar": "شَدِيدُ",
+      "transliteration": "",
+      "root": "شدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَدِيد",
+      "ref": "5:2:51"
+    },
+    {
+      "word_ar": "ٱلْ عِقَابِ",
+      "transliteration": "",
+      "root": "عقب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِقَاب",
+      "ref": "5:2:52"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:2:1",
+    "5:2:2",
+    "5:2:3",
+    "5:2:4",
+    "5:2:5",
+    "5:2:6",
+    "5:2:7",
+    "5:2:8",
+    "5:2:9",
+    "5:2:10",
+    "5:2:11",
+    "5:2:12",
+    "5:2:13",
+    "5:2:14",
+    "5:2:15",
+    "5:2:16",
+    "5:2:17",
+    "5:2:18",
+    "5:2:19",
+    "5:2:20",
+    "5:2:21",
+    "5:2:22",
+    "5:2:23",
+    "5:2:24",
+    "5:2:25",
+    "5:2:26",
+    "5:2:27",
+    "5:2:28",
+    "5:2:29",
+    "5:2:30",
+    "5:2:31",
+    "5:2:32",
+    "5:2:33",
+    "5:2:34",
+    "5:2:35",
+    "5:2:36",
+    "5:2:37",
+    "5:2:38",
+    "5:2:39",
+    "5:2:40",
+    "5:2:41",
+    "5:2:42",
+    "5:2:43",
+    "5:2:44",
+    "5:2:45",
+    "5:2:46",
+    "5:2:47",
+    "5:2:48",
+    "5:2:49",
+    "5:2:50",
+    "5:2:51",
+    "5:2:52"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

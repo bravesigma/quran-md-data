@@ -1,0 +1,191 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:46",
+  "surah_number": 5,
+  "ayah_number": 46,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 116,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَقَفَّيْنَا عَلَىٰٓ ءَاثَـٰرِهِم بِعِيسَى ٱبْنِ مَرْيَمَ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ ۖ وَءَاتَيْنَـٰهُ ٱلْإِنجِيلَ فِيهِ هُدًى وَنُورٌ وَمُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلتَّوْرَىٰةِ وَهُدًى وَمَوْعِظَةً لِّلْمُتَّقِينَ",
+  "translations": {
+    "sahih_international": "And We sent, following in their footsteps,<sup foot_note=196192>1</sup> Jesus, the son of Mary, confirming that which came before him in the Torah; and We gave him the Gospel, in which was guidance and light and confirming that which preceded it of the Torah as guidance and instruction for the righteous.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ قَفَّيْ نَا",
+      "transliteration": "",
+      "root": "قفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَفَّيْ",
+      "ref": "5:46:1"
+    },
+    {
+      "word_ar": "اَاثَٰرِ هِم",
+      "transliteration": "",
+      "root": "اثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَثَر",
+      "ref": "5:46:3"
+    },
+    {
+      "word_ar": "ٱبْنِ",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱبْن",
+      "ref": "5:46:5"
+    },
+    {
+      "word_ar": "مُصَدِّقًا",
+      "transliteration": "",
+      "root": "صدق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُصَدِّق",
+      "ref": "5:46:7"
+    },
+    {
+      "word_ar": "بَيْنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "5:46:9"
+    },
+    {
+      "word_ar": "يَدَيْ هِ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "5:46:10"
+    },
+    {
+      "word_ar": "وَ اَاتَيْ نَٰ هُ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "5:46:13"
+    },
+    {
+      "word_ar": "هُدًى",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هُدًى",
+      "ref": "5:46:16"
+    },
+    {
+      "word_ar": "وَ نُورٍ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُور",
+      "ref": "5:46:17"
+    },
+    {
+      "word_ar": "وَ مَوْعِظَةً",
+      "transliteration": "",
+      "root": "وعظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوْعِظَة",
+      "ref": "5:46:25"
+    },
+    {
+      "word_ar": "لِّ لْ مُتَّقِينَ",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُتَّقِين",
+      "ref": "5:46:26"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:46:1",
+    "5:46:2",
+    "5:46:3",
+    "5:46:4",
+    "5:46:5",
+    "5:46:6",
+    "5:46:7",
+    "5:46:8",
+    "5:46:9",
+    "5:46:10",
+    "5:46:11",
+    "5:46:12",
+    "5:46:13",
+    "5:46:14",
+    "5:46:15",
+    "5:46:16",
+    "5:46:17",
+    "5:46:18",
+    "5:46:19",
+    "5:46:20",
+    "5:46:21",
+    "5:46:22",
+    "5:46:23",
+    "5:46:24",
+    "5:46:25",
+    "5:46:26"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

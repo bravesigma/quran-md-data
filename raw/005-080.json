@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:80",
+  "surah_number": 5,
+  "ayah_number": 80,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 121,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "تَرَىٰ كَثِيرًا مِّنْهُمْ يَتَوَلَّوْنَ ٱلَّذِينَ كَفَرُوا۟ ۚ لَبِئْسَ مَا قَدَّمَتْ لَهُمْ أَنفُسُهُمْ أَن سَخِطَ ٱللَّهُ عَلَيْهِمْ وَفِى ٱلْعَذَابِ هُمْ خَـٰلِدُونَ",
+  "translations": {
+    "sahih_international": "You see many of them becoming allies of those who disbelieved [i.e., the polytheists]. How wretched is that which they have put forth for themselves in that Allāh has become angry with them, and in the punishment they will abide eternally.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "تَرَىٰ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "5:80:1"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "5:80:2"
+    },
+    {
+      "word_ar": "يَتَوَلَّ وْنَ",
+      "transliteration": "",
+      "root": "ولي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَوَلَّىٰ",
+      "ref": "5:80:4"
+    },
+    {
+      "word_ar": "كَفَرُ وا@",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَرَ",
+      "ref": "5:80:6"
+    },
+    {
+      "word_ar": "لَ بِةْسَ",
+      "transliteration": "",
+      "root": "باس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بِةْسَ",
+      "ref": "5:80:7"
+    },
+    {
+      "word_ar": "قَدَّمَتْ",
+      "transliteration": "",
+      "root": "قدم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَدَّمَ",
+      "ref": "5:80:9"
+    },
+    {
+      "word_ar": "أَنفُسُ هُمْ",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "5:80:11"
+    },
+    {
+      "word_ar": "سَخِطَ",
+      "transliteration": "",
+      "root": "سخط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَخِطَ",
+      "ref": "5:80:13"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:80:14"
+    },
+    {
+      "word_ar": "ٱلْ عَذَابِ",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "5:80:17"
+    },
+    {
+      "word_ar": "خَٰلِدُونَ",
+      "transliteration": "",
+      "root": "خلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰلِد",
+      "ref": "5:80:19"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:80:1",
+    "5:80:2",
+    "5:80:3",
+    "5:80:4",
+    "5:80:5",
+    "5:80:6",
+    "5:80:7",
+    "5:80:8",
+    "5:80:9",
+    "5:80:10",
+    "5:80:11",
+    "5:80:12",
+    "5:80:13",
+    "5:80:14",
+    "5:80:15",
+    "5:80:16",
+    "5:80:17",
+    "5:80:18",
+    "5:80:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

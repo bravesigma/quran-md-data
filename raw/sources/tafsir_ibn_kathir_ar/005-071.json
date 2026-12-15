@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:71": {
+    "id": 740
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">(وحسبوا ألا تكون فتنة )</span> أي : وحسبوا ألا يترتب لهم شر على ما صنعوا ، فترتب ، وهو أنهم عموا عن الحق وصموا ، فلا يسمعون حقا ولا يهتدون إليه <span class=\"arabic qpc-hafs\">( ثم تاب الله عليهم )</span> أي : مما كانوا فيه <span class=\"arabic qpc-hafs\">( ثم عموا وصموا )</span></p><p lang=\"ar\" class=\"ar \">أي : بعد ذلك <span class=\"arabic qpc-hafs\">( <span class=\"reference brown\">[ وصموا ]</span> كثير منهم والله بصير بما يعملون )</span> أي : مطلع عليهم وعليم بمن يستحق الهداية ممن يستحق الغواية .</p>"
+ }
+}

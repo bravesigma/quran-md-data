@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:40": {
+    "id": 709
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( ألم تعلم أن الله له ملك السماوات والأرض )</span> أي : هو المالك لجميع ذلك ، الحاكم فيه ، الذي لا معقب لحكمه ، وهو الفعال لما يريد <span class=\"arabic qpc-hafs\">( يعذب من يشاء ويغفر لمن يشاء والله على كل شيء قدير )</span></p>"
+ }
+}

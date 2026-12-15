@@ -1,0 +1,236 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:4",
+  "surah_number": 5,
+  "ayah_number": 4,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 107,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَسْـَٔلُونَكَ مَاذَآ أُحِلَّ لَهُمْ ۖ قُلْ أُحِلَّ لَكُمُ ٱلطَّيِّبَـٰتُ ۙ وَمَا عَلَّمْتُم مِّنَ ٱلْجَوَارِحِ مُكَلِّبِينَ تُعَلِّمُونَهُنَّ مِمَّا عَلَّمَكُمُ ٱللَّهُ ۖ فَكُلُوا۟ مِمَّآ أَمْسَكْنَ عَلَيْكُمْ وَٱذْكُرُوا۟ ٱسْمَ ٱللَّهِ عَلَيْهِ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ",
+  "translations": {
+    "sahih_international": "They ask you, [O Muḥammad], what has been made lawful for them. Say, \"Lawful for you are [all] good foods and [game caught by] what you have trained of hunting animals<sup foot_note=196168>1</sup> which you train as Allāh has taught you. So eat of what they catch for you, and mention the name of Allāh upon it, and fear Allāh.\" Indeed, Allāh is swift in account.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يَسْ_#َلُ ونَ كَ",
+      "transliteration": "",
+      "root": "سال",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَأَلَ",
+      "ref": "5:4:1"
+    },
+    {
+      "word_ar": "أُحِلَّ",
+      "transliteration": "",
+      "root": "حلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحَلَّ",
+      "ref": "5:4:3"
+    },
+    {
+      "word_ar": "قُلْ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:4:5"
+    },
+    {
+      "word_ar": "ٱل طَّيِّبَٰتُ",
+      "transliteration": "",
+      "root": "طيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيِّبَٰت",
+      "ref": "5:4:8"
+    },
+    {
+      "word_ar": "عَلَّمْ تُم",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلَّمَ",
+      "ref": "5:4:10"
+    },
+    {
+      "word_ar": "ٱلْ جَوَارِحِ",
+      "transliteration": "",
+      "root": "جرح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَوَارِح",
+      "ref": "5:4:12"
+    },
+    {
+      "word_ar": "مُكَلِّبِينَ",
+      "transliteration": "",
+      "root": "كلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُكَلِّبِين",
+      "ref": "5:4:13"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:4:17"
+    },
+    {
+      "word_ar": "فَ كُلُ وا@",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكَلَ",
+      "ref": "5:4:18"
+    },
+    {
+      "word_ar": "أَمْسَكْ نَ",
+      "transliteration": "",
+      "root": "مسك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْسَكَ",
+      "ref": "5:4:20"
+    },
+    {
+      "word_ar": "وَ ٱذْكُرُ وا@",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَرَ",
+      "ref": "5:4:22"
+    },
+    {
+      "word_ar": "ٱسْمَ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْم",
+      "ref": "5:4:23"
+    },
+    {
+      "word_ar": "وَ ٱتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "5:4:26"
+    },
+    {
+      "word_ar": "سَرِيعُ",
+      "transliteration": "",
+      "root": "سرع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَرِيع",
+      "ref": "5:4:30"
+    },
+    {
+      "word_ar": "ٱلْ حِسَابِ",
+      "transliteration": "",
+      "root": "حسب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حِسَاب",
+      "ref": "5:4:31"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:4:1",
+    "5:4:2",
+    "5:4:3",
+    "5:4:4",
+    "5:4:5",
+    "5:4:6",
+    "5:4:7",
+    "5:4:8",
+    "5:4:9",
+    "5:4:10",
+    "5:4:11",
+    "5:4:12",
+    "5:4:13",
+    "5:4:14",
+    "5:4:15",
+    "5:4:16",
+    "5:4:17",
+    "5:4:18",
+    "5:4:19",
+    "5:4:20",
+    "5:4:21",
+    "5:4:22",
+    "5:4:23",
+    "5:4:24",
+    "5:4:25",
+    "5:4:26",
+    "5:4:27",
+    "5:4:28",
+    "5:4:29",
+    "5:4:30",
+    "5:4:31"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

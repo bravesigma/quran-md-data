@@ -1017,7 +1017,35 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "(114) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0646\u0651\u064e\u0627\u0633\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
         "cut": "\u0648\u064e \u0639\u064e\u0646\u0652\u0647\u064f \u0639\u064e\u0646\u0652 \u0623\u064e\u062d\u0652\u0645\u064e\u062f\u064e \u0628\u0652\u0646\u0650 \u0623\u064e\u0628\u0650\u064a \u0639\u064e\u0628\u0652\u062f\u0650 \u0627\u0644\u0644\u0651\u064e\u0647\u0650 \u0639\u064e\u0646\u0652",
     },
+    5: {
+        # session 57 (2026-12-15): the FIRST post-tail gap-fill surah (the
+        # tail 71-114 is complete). TOC plan = (160, 192) — the plan end
+        # under-counts by 1 (the s91 spill class): the Ma'idah tail and the
+        # An'am head share p.193. THREE served-text facts shape the
+        # override (all extracted programmatically from the served pages via
+        # scripts/probe_s5.py — the head needle has NO tashkeel in this
+        # early-print region, unlike the diacritic-heavy late-surah heads;
+        # typed folded/bracketed forms count=0 in byte searches, the
+        # documented extract-never-type trap):
+        # (1) the Ma'idah head is BARE-marker'd ('5 سورة المائدة مدنية و هي
+        # مائة و عشرون آية 120' — print count 120 = Tanzil surah-5, agrees)
+        # and sits MID-vol1-p.160 at orig char 276 with the 4:176 tail
+        # preceding -> keep-FROM at the own-head needle (the session-32
+        # surah-90 class; NOTE vol 1 = surahs 1-~81, vol 2 = ~82-114 — the
+        # first vol-1 entry in the OVERRIDES dict);
+        # (2) the An'am head '6 سورة الأنعام' sits MID-p.193 at orig char
+        # 1707 — the session-20/78 cut class -> "hi": 193 + "cut" keep-TO
+        # at the An'am needle (BYTE-EXACT from the probe, count=1 in the
+        # pp.160-193 blob);
+        # (3) leak-checks clean: zero 5 refs before the head on p.160 (the
+        # 4:176 territory), after the cut needle on p.193, and on p.194
+        # (loud check before fetch).
+        "head": "5 \u0633\u0648\u0631\u0629 \u0627\u0644\u0645\u0627\u0626\u062f\u0629",
+        "hi": 193,
+        "cut": "6 \u0633\u0648\u0631\u0629 \u0627\u0644\u0623\u0646\u0639\u0627\u0645",
+    },
 }
+
 
 
 

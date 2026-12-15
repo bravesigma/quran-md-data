@@ -1,0 +1,168 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:62",
+  "surah_number": 5,
+  "ayah_number": 62,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 118,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَتَرَىٰ كَثِيرًا مِّنْهُمْ يُسَـٰرِعُونَ فِى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ وَأَكْلِهِمُ ٱلسُّحْتَ ۚ لَبِئْسَ مَا كَانُوا۟ يَعْمَلُونَ",
+  "translations": {
+    "sahih_international": "And you see many of them hastening into sin and aggression and the devouring of [what is] unlawful. How wretched is what they have been doing.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "وَ تَرَىٰ",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "5:62:1"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "5:62:2"
+    },
+    {
+      "word_ar": "يُسَٰرِعُ ونَ",
+      "transliteration": "",
+      "root": "سرع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُسَٰرِعُ",
+      "ref": "5:62:4"
+    },
+    {
+      "word_ar": "ٱلْ إِثْمِ",
+      "transliteration": "",
+      "root": "اثم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِثْم",
+      "ref": "5:62:6"
+    },
+    {
+      "word_ar": "وَ ٱلْ عُدْوَٰنِ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عُدْوَٰن",
+      "ref": "5:62:7"
+    },
+    {
+      "word_ar": "وَ أَكْلِ هِمُ",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكْل",
+      "ref": "5:62:8"
+    },
+    {
+      "word_ar": "ٱل سُّحْتَ",
+      "transliteration": "",
+      "root": "سحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُّحْت",
+      "ref": "5:62:9"
+    },
+    {
+      "word_ar": "لَ بِةْسَ",
+      "transliteration": "",
+      "root": "باس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بِةْسَ",
+      "ref": "5:62:10"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:62:12"
+    },
+    {
+      "word_ar": "يَعْمَلُ ونَ",
+      "transliteration": "",
+      "root": "عمل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَمِلَ",
+      "ref": "5:62:13"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:62:1",
+    "5:62:2",
+    "5:62:3",
+    "5:62:4",
+    "5:62:5",
+    "5:62:6",
+    "5:62:7",
+    "5:62:8",
+    "5:62:9",
+    "5:62:10",
+    "5:62:11",
+    "5:62:12",
+    "5:62:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

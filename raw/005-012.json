@@ -1,0 +1,390 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:12",
+  "surah_number": 5,
+  "ayah_number": 12,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 109,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "۞ وَلَقَدْ أَخَذَ ٱللَّهُ مِيثَـٰقَ بَنِىٓ إِسْرَٰٓءِيلَ وَبَعَثْنَا مِنْهُمُ ٱثْنَىْ عَشَرَ نَقِيبًا ۖ وَقَالَ ٱللَّهُ إِنِّى مَعَكُمْ ۖ لَئِنْ أَقَمْتُمُ ٱلصَّلَوٰةَ وَءَاتَيْتُمُ ٱلزَّكَوٰةَ وَءَامَنتُم بِرُسُلِى وَعَزَّرْتُمُوهُمْ وَأَقْرَضْتُمُ ٱللَّهَ قَرْضًا حَسَنًا لَّأُكَفِّرَنَّ عَنكُمْ سَيِّـَٔاتِكُمْ وَلَأُدْخِلَنَّكُمْ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ۚ فَمَن كَفَرَ بَعْدَ ذَٰلِكَ مِنكُمْ فَقَدْ ضَلَّ سَوَآءَ ٱلسَّبِيلِ",
+  "translations": {
+    "sahih_international": "And Allāh had already taken a covenant from the Children of Israel, and We delegated from among them twelve leaders. And Allāh said, \"I am with you. If you establish prayer and give zakāh and believe in My messengers and support them and loan Allāh a goodly loan,<sup foot_note=196172>1</sup> I will surely remove from you your misdeeds and admit you to gardens beneath which rivers flow. But whoever of you disbelieves after that has certainly strayed from the soundness of the way.\"",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَخَذَ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخَذَ",
+      "ref": "5:12:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:12:3"
+    },
+    {
+      "word_ar": "مِيثَٰقَ",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "5:12:4"
+    },
+    {
+      "word_ar": "بَنِى^",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُنَىّ",
+      "ref": "5:12:5"
+    },
+    {
+      "word_ar": "وَ بَعَثْ نَا",
+      "transliteration": "",
+      "root": "بعث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعَثَ",
+      "ref": "5:12:7"
+    },
+    {
+      "word_ar": "ٱثْنَىْ",
+      "transliteration": "",
+      "root": "ثني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱثْنَيْن",
+      "ref": "5:12:9"
+    },
+    {
+      "word_ar": "عَشَرَ",
+      "transliteration": "",
+      "root": "عشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَشَر",
+      "ref": "5:12:10"
+    },
+    {
+      "word_ar": "نَقِيبًا",
+      "transliteration": "",
+      "root": "نقب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَقِيب",
+      "ref": "5:12:11"
+    },
+    {
+      "word_ar": "وَ قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:12:12"
+    },
+    {
+      "word_ar": "أَقَمْ تُمُ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقَامَ",
+      "ref": "5:12:17"
+    },
+    {
+      "word_ar": "ٱل صَّلَوٰةَ",
+      "transliteration": "",
+      "root": "صلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَلَوٰة",
+      "ref": "5:12:18"
+    },
+    {
+      "word_ar": "وَ اَاتَيْ تُمُ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "5:12:19"
+    },
+    {
+      "word_ar": "ٱل زَّكَوٰةَ",
+      "transliteration": "",
+      "root": "زكو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَكَوٰة",
+      "ref": "5:12:20"
+    },
+    {
+      "word_ar": "وَ اَامَن تُم",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:12:21"
+    },
+    {
+      "word_ar": "بِ رُسُلِ ى",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "5:12:22"
+    },
+    {
+      "word_ar": "وَ عَزَّرْ تُمُو هُمْ",
+      "transliteration": "",
+      "root": "عزر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزَّرُ",
+      "ref": "5:12:23"
+    },
+    {
+      "word_ar": "وَ أَقْرَضْ تُمُ",
+      "transliteration": "",
+      "root": "قرض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقْرَضُ",
+      "ref": "5:12:24"
+    },
+    {
+      "word_ar": "حَسَنًا",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَسَن",
+      "ref": "5:12:27"
+    },
+    {
+      "word_ar": "لَّ أُكَفِّرَ نَّ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَّرَ",
+      "ref": "5:12:28"
+    },
+    {
+      "word_ar": "سَيِّ_#َاتِ كُمْ",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَيِّ_#َات",
+      "ref": "5:12:30"
+    },
+    {
+      "word_ar": "وَ لَ أُدْخِلَ نَّ كُمْ",
+      "transliteration": "",
+      "root": "دخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُدْخِلَ",
+      "ref": "5:12:31"
+    },
+    {
+      "word_ar": "جَنَّٰتٌ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "5:12:32"
+    },
+    {
+      "word_ar": "تَجْرِى",
+      "transliteration": "",
+      "root": "جري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَرَيْ",
+      "ref": "5:12:33"
+    },
+    {
+      "word_ar": "تَحْتِ هَا",
+      "transliteration": "",
+      "root": "تحت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْت",
+      "ref": "5:12:35"
+    },
+    {
+      "word_ar": "ٱلْ أَنْهَٰرُ",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَر",
+      "ref": "5:12:36"
+    },
+    {
+      "word_ar": "بَعْدَ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "5:12:39"
+    },
+    {
+      "word_ar": "ضَلَّ",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضَلَّ",
+      "ref": "5:12:43"
+    },
+    {
+      "word_ar": "سَوَا^اَ",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوَا^ا",
+      "ref": "5:12:44"
+    },
+    {
+      "word_ar": "ٱل سَّبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "5:12:45"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:12:1",
+    "5:12:2",
+    "5:12:3",
+    "5:12:4",
+    "5:12:5",
+    "5:12:6",
+    "5:12:7",
+    "5:12:8",
+    "5:12:9",
+    "5:12:10",
+    "5:12:11",
+    "5:12:12",
+    "5:12:13",
+    "5:12:14",
+    "5:12:15",
+    "5:12:16",
+    "5:12:17",
+    "5:12:18",
+    "5:12:19",
+    "5:12:20",
+    "5:12:21",
+    "5:12:22",
+    "5:12:23",
+    "5:12:24",
+    "5:12:25",
+    "5:12:26",
+    "5:12:27",
+    "5:12:28",
+    "5:12:29",
+    "5:12:30",
+    "5:12:31",
+    "5:12:32",
+    "5:12:33",
+    "5:12:34",
+    "5:12:35",
+    "5:12:36",
+    "5:12:37",
+    "5:12:38",
+    "5:12:39",
+    "5:12:40",
+    "5:12:41",
+    "5:12:42",
+    "5:12:43",
+    "5:12:44",
+    "5:12:45"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

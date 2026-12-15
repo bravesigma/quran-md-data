@@ -1,0 +1,306 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:44",
+  "surah_number": 5,
+  "ayah_number": 44,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 115,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًى وَنُورٌ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّـٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَـٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَـٰتِى ثَمَنًا قَلِيلًا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْكَـٰفِرُونَ",
+  "translations": {
+    "sahih_international": "Indeed, We sent down the Torah, in which was guidance and light. The prophets who submitted [to Allāh] judged by it for the Jews, as did the rabbis and scholars by that with which they were entrusted of the Scripture of Allāh, and they were witnesses thereto. So do not fear the people but fear Me, and do not exchange My verses for a small price [i.e., worldly gain]. And whoever does not judge by what Allāh has revealed - then it is those who are the disbelievers.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَنزَلْ نَا",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "5:44:2"
+    },
+    {
+      "word_ar": "هُدًى",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هُدًى",
+      "ref": "5:44:5"
+    },
+    {
+      "word_ar": "وَ نُورٍ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نُور",
+      "ref": "5:44:6"
+    },
+    {
+      "word_ar": "يَحْكُمُ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكَمَ",
+      "ref": "5:44:7"
+    },
+    {
+      "word_ar": "ٱل نَّبِيُّونَ",
+      "transliteration": "",
+      "root": "نبا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّبِىّ",
+      "ref": "5:44:9"
+    },
+    {
+      "word_ar": "أَسْلَمُ وا@",
+      "transliteration": "",
+      "root": "سلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَسْلَمَ",
+      "ref": "5:44:11"
+    },
+    {
+      "word_ar": "هَادُ وا@",
+      "transliteration": "",
+      "root": "هود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَادُ",
+      "ref": "5:44:13"
+    },
+    {
+      "word_ar": "وَ ٱل رَّبَّٰنِيُّونَ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبَّٰنِيِّن",
+      "ref": "5:44:14"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَحْبَارُ",
+      "transliteration": "",
+      "root": "حبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَار",
+      "ref": "5:44:15"
+    },
+    {
+      "word_ar": "ٱسْتُحْفِظُ وا@",
+      "transliteration": "",
+      "root": "حفظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتُحْفِظُ",
+      "ref": "5:44:17"
+    },
+    {
+      "word_ar": "كِتَٰبِ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "5:44:19"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:44:20"
+    },
+    {
+      "word_ar": "وَ كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "5:44:21"
+    },
+    {
+      "word_ar": "شُهَدَا^اَ",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهِيد",
+      "ref": "5:44:23"
+    },
+    {
+      "word_ar": "تَخْشَ وُا@",
+      "transliteration": "",
+      "root": "خشي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَشِىَ",
+      "ref": "5:44:25"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "5:44:26"
+    },
+    {
+      "word_ar": "تَشْتَرُ وا@",
+      "transliteration": "",
+      "root": "شري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱشْتَرَىٰ",
+      "ref": "5:44:29"
+    },
+    {
+      "word_ar": "بِ _#َايَٰتِ ى",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "5:44:30"
+    },
+    {
+      "word_ar": "ثَمَنًا",
+      "transliteration": "",
+      "root": "ثمن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَمَن",
+      "ref": "5:44:31"
+    },
+    {
+      "word_ar": "قَلِيلًا",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلِيل",
+      "ref": "5:44:32"
+    },
+    {
+      "word_ar": "ٱلْ كَٰفِرُونَ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰفِرُون",
+      "ref": "5:44:41"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:44:1",
+    "5:44:2",
+    "5:44:3",
+    "5:44:4",
+    "5:44:5",
+    "5:44:6",
+    "5:44:7",
+    "5:44:8",
+    "5:44:9",
+    "5:44:10",
+    "5:44:11",
+    "5:44:12",
+    "5:44:13",
+    "5:44:14",
+    "5:44:15",
+    "5:44:16",
+    "5:44:17",
+    "5:44:18",
+    "5:44:19",
+    "5:44:20",
+    "5:44:21",
+    "5:44:22",
+    "5:44:23",
+    "5:44:24",
+    "5:44:25",
+    "5:44:26",
+    "5:44:27",
+    "5:44:28",
+    "5:44:29",
+    "5:44:30",
+    "5:44:31",
+    "5:44:32",
+    "5:44:33",
+    "5:44:34",
+    "5:44:35",
+    "5:44:36",
+    "5:44:37",
+    "5:44:38",
+    "5:44:39",
+    "5:44:40",
+    "5:44:41"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:100",
+  "surah_number": 5,
+  "ayah_number": 100,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 124,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "قُل لَّا يَسْتَوِى ٱلْخَبِيثُ وَٱلطَّيِّبُ وَلَوْ أَعْجَبَكَ كَثْرَةُ ٱلْخَبِيثِ ۚ فَٱتَّقُوا۟ ٱللَّهَ يَـٰٓأُو۟لِى ٱلْأَلْبَـٰبِ لَعَلَّكُمْ تُفْلِحُونَ",
+  "translations": {
+    "sahih_international": "Say, \"Not equal are the evil and the good, although the abundance of evil might impress you.\" So fear Allāh, O you of understanding, that you may be successful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "قُل",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:100:1"
+    },
+    {
+      "word_ar": "يَسْتَوِى",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَوَىٰ^",
+      "ref": "5:100:3"
+    },
+    {
+      "word_ar": "ٱلْ خَبِيثُ",
+      "transliteration": "",
+      "root": "خبث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَبِيث",
+      "ref": "5:100:4"
+    },
+    {
+      "word_ar": "وَ ٱل طَّيِّبُ",
+      "transliteration": "",
+      "root": "طيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَيِّب",
+      "ref": "5:100:5"
+    },
+    {
+      "word_ar": "أَعْجَبَ كَ",
+      "transliteration": "",
+      "root": "عجب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْجَبَ",
+      "ref": "5:100:7"
+    },
+    {
+      "word_ar": "كَثْرَةُ",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثْرَة",
+      "ref": "5:100:8"
+    },
+    {
+      "word_ar": "فَ ٱتَّقُ وا@",
+      "transliteration": "",
+      "root": "وقي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱتَّقَىٰ",
+      "ref": "5:100:10"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:100:11"
+    },
+    {
+      "word_ar": "يَٰ^ أُو@لِى",
+      "transliteration": "",
+      "root": "اول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُولِى",
+      "ref": "5:100:12"
+    },
+    {
+      "word_ar": "ٱلْ أَلْبَٰبِ",
+      "transliteration": "",
+      "root": "لبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَلْبَٰب",
+      "ref": "5:100:13"
+    },
+    {
+      "word_ar": "تُفْلِحُ ونَ",
+      "transliteration": "",
+      "root": "فلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفْلَحَ",
+      "ref": "5:100:15"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:100:1",
+    "5:100:2",
+    "5:100:3",
+    "5:100:4",
+    "5:100:5",
+    "5:100:6",
+    "5:100:7",
+    "5:100:8",
+    "5:100:9",
+    "5:100:10",
+    "5:100:11",
+    "5:100:12",
+    "5:100:13",
+    "5:100:14",
+    "5:100:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

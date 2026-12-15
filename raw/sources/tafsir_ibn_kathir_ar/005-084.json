@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:84": {
+    "id": 753
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى <span class=\"red\">\" وما لنا لا نؤمن بالله وما جاءنا من الحق ونطمع أن يدخلنا ربنا مع القوم الصالحين \"</span> وهذا الصنف من النصارى هم المذكورون في قوله <span class=\"reference brown\">[ عز وجل ]</span> <span class=\"arabic qpc-hafs\">( وإن من أهل الكتاب لمن يؤمن بالله وما أنزل إليكم وما أنزل إليهم خاشعين لله <span class=\"reference brown\">[ لا يشترون بآيات الله ثمنا قليلا أولئك لهم أجرهم عند ربهم إن الله سريع الحساب ]</span> )</span> الآية <span class=\"reference brown\">[ آل عمران : 199 ]</span> ،<span class=\"blue\"> وهم الذين قال الله فيهم :</span> <span class=\"arabic qpc-hafs\">( الذين آتيناهم الكتاب من قبله هم به يؤمنون وإذا يتلى عليهم قالوا آمنا به إنه الحق من ربنا إنا كنا من قبله مسلمين أولئك يؤتون أجرهم مرتين بما صبروا ويدرءون بالحسنة السيئة ومما رزقناهم ينفقون وإذا سمعوا اللغو أعرضوا عنه وقالوا لنا أعمالنا ولكم أعمالكم سلام عليكم ] )</span> إلى قوله <span class=\"arabic qpc-hafs\">( لا نبتغي الجاهلين )</span> <span class=\"reference brown\">[ القصص : 52 - 55 ]</span></p>"
+ }
+}

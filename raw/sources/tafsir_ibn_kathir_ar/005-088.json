@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:88": {
+    "id": 757
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال : <span class=\"arabic qpc-hafs\">( وكلوا مما رزقكم الله حلالا )</span> أي : في حال كونه حلالا طيبا <span class=\"arabic qpc-hafs\">( واتقوا الله )</span> أي : في جميع أموركم ، واتبعوا طاعته ورضوانه ، واتركوا مخالفته وعصيانه <span class=\"arabic qpc-hafs\">( الذي أنتم به مؤمنون )</span></p>"
+ }
+}

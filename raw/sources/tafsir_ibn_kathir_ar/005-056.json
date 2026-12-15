@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:56": {
+    "id": 725
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فكل من رضي بولاية الله ورسوله والمؤمنين فهو مفلح في الدنيا والآخرة <span class=\"reference brown\">[ ومنصور في الدنيا والآخرة ]</span> ; ولهذا قال <span class=\"reference brown\">[ الله ]</span> تعالى في هذه الآية الكريمة : <span class=\"arabic qpc-hafs\">( ومن يتول الله ورسوله والذين آمنوا فإن حزب الله هم الغالبون )</span></p>"
+ }
+}

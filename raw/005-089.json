@@ -1,0 +1,330 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:89",
+  "surah_number": 5,
+  "ayah_number": 89,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 122,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "لَا يُؤَاخِذُكُمُ ٱللَّهُ بِٱللَّغْوِ فِىٓ أَيْمَـٰنِكُمْ وَلَـٰكِن يُؤَاخِذُكُم بِمَا عَقَّدتُّمُ ٱلْأَيْمَـٰنَ ۖ فَكَفَّـٰرَتُهُۥٓ إِطْعَامُ عَشَرَةِ مَسَـٰكِينَ مِنْ أَوْسَطِ مَا تُطْعِمُونَ أَهْلِيكُمْ أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ ۖ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَـٰثَةِ أَيَّامٍ ۚ ذَٰلِكَ كَفَّـٰرَةُ أَيْمَـٰنِكُمْ إِذَا حَلَفْتُمْ ۚ وَٱحْفَظُوٓا۟ أَيْمَـٰنَكُمْ ۚ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَـٰتِهِۦ لَعَلَّكُمْ تَشْكُرُونَ",
+  "translations": {
+    "sahih_international": "Allāh will not impose blame upon you for what is meaningless<sup foot_note=196206>1</sup> in your oaths, but He will impose blame upon you for [breaking] what you intended of oaths. So its expiation<sup foot_note=196205>2</sup> is the feeding of ten needy people from the average of that which you feed your [own] families or clothing them or the freeing of a slave. But whoever cannot find [or afford it] - then a fast of three days [is required]. That is the expiation for oaths when you have sworn. But guard your oaths.<sup foot_note=196204>3</sup> Thus does Allāh make clear to you His verses [i.e., revealed law] that you may be grateful.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "يُؤَاخِذُ كُمُ",
+      "transliteration": "",
+      "root": "اخذ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُؤَاخِذُ",
+      "ref": "5:89:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:89:3"
+    },
+    {
+      "word_ar": "بِ ٱل لَّغْوِ",
+      "transliteration": "",
+      "root": "لغو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَغْو",
+      "ref": "5:89:4"
+    },
+    {
+      "word_ar": "أَيْمَٰنِ كُمْ",
+      "transliteration": "",
+      "root": "يمن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَمِين",
+      "ref": "5:89:6"
+    },
+    {
+      "word_ar": "عَقَّد تُّمُ",
+      "transliteration": "",
+      "root": "عقد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَقَّد",
+      "ref": "5:89:10"
+    },
+    {
+      "word_ar": "فَ كَفَّٰرَتُ هُ,^",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَّٰرَة",
+      "ref": "5:89:12"
+    },
+    {
+      "word_ar": "إِطْعَامُ",
+      "transliteration": "",
+      "root": "طعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِطْعَٰم",
+      "ref": "5:89:13"
+    },
+    {
+      "word_ar": "عَشَرَةِ",
+      "transliteration": "",
+      "root": "عشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَشَرَة",
+      "ref": "5:89:14"
+    },
+    {
+      "word_ar": "مَسَٰكِينَ",
+      "transliteration": "",
+      "root": "سكن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِسْكِين",
+      "ref": "5:89:15"
+    },
+    {
+      "word_ar": "أَوْسَطِ",
+      "transliteration": "",
+      "root": "وسط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوْسَط",
+      "ref": "5:89:17"
+    },
+    {
+      "word_ar": "أَهْلِي كُمْ",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "5:89:20"
+    },
+    {
+      "word_ar": "كِسْوَتُ هُمْ",
+      "transliteration": "",
+      "root": "كسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِسْوَت",
+      "ref": "5:89:22"
+    },
+    {
+      "word_ar": "تَحْرِيرُ",
+      "transliteration": "",
+      "root": "حرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَحْرِير",
+      "ref": "5:89:24"
+    },
+    {
+      "word_ar": "رَقَبَةٌ",
+      "transliteration": "",
+      "root": "رقب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَقَبَة",
+      "ref": "5:89:25"
+    },
+    {
+      "word_ar": "يَجِدْ",
+      "transliteration": "",
+      "root": "وجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَجَدَ",
+      "ref": "5:89:28"
+    },
+    {
+      "word_ar": "فَ صِيَامُ",
+      "transliteration": "",
+      "root": "صوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِيَام",
+      "ref": "5:89:29"
+    },
+    {
+      "word_ar": "ثَلَٰثَةِ",
+      "transliteration": "",
+      "root": "ثلث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَلَٰثَة",
+      "ref": "5:89:30"
+    },
+    {
+      "word_ar": "أَيَّامٌ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "5:89:31"
+    },
+    {
+      "word_ar": "حَلَفْ تُمْ",
+      "transliteration": "",
+      "root": "حلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَلَفْ",
+      "ref": "5:89:36"
+    },
+    {
+      "word_ar": "وَ ٱحْفَظُ و^ا@",
+      "transliteration": "",
+      "root": "حفظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَفِظَ",
+      "ref": "5:89:37"
+    },
+    {
+      "word_ar": "يُبَيِّنُ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيَّنُ",
+      "ref": "5:89:40"
+    },
+    {
+      "word_ar": "اَايَٰتِ هِ.",
+      "transliteration": "",
+      "root": "ايي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَايَة",
+      "ref": "5:89:43"
+    },
+    {
+      "word_ar": "تَشْكُرُ ونَ",
+      "transliteration": "",
+      "root": "شكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَكَرَ",
+      "ref": "5:89:45"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:89:1",
+    "5:89:2",
+    "5:89:3",
+    "5:89:4",
+    "5:89:5",
+    "5:89:6",
+    "5:89:7",
+    "5:89:8",
+    "5:89:9",
+    "5:89:10",
+    "5:89:11",
+    "5:89:12",
+    "5:89:13",
+    "5:89:14",
+    "5:89:15",
+    "5:89:16",
+    "5:89:17",
+    "5:89:18",
+    "5:89:19",
+    "5:89:20",
+    "5:89:21",
+    "5:89:22",
+    "5:89:23",
+    "5:89:24",
+    "5:89:25",
+    "5:89:26",
+    "5:89:27",
+    "5:89:28",
+    "5:89:29",
+    "5:89:30",
+    "5:89:31",
+    "5:89:32",
+    "5:89:33",
+    "5:89:34",
+    "5:89:35",
+    "5:89:36",
+    "5:89:37",
+    "5:89:38",
+    "5:89:39",
+    "5:89:40",
+    "5:89:41",
+    "5:89:42",
+    "5:89:43",
+    "5:89:44",
+    "5:89:45"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

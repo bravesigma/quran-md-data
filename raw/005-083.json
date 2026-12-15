@@ -1,0 +1,216 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:83",
+  "surah_number": 5,
+  "ayah_number": 83,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 122,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "وَإِذَا سَمِعُوا۟ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ مِمَّا عَرَفُوا۟ مِنَ ٱلْحَقِّ ۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ",
+  "translations": {
+    "sahih_international": "And when they hear what has been revealed to the Messenger, you see their eyes overflowing with tears because of what they have recognized of the truth. They say, \"Our Lord, we have believed, so register us among the witnesses.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "سَمِعُ وا@",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِعَ",
+      "ref": "5:83:2"
+    },
+    {
+      "word_ar": "أُنزِلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "5:83:4"
+    },
+    {
+      "word_ar": "ٱل رَّسُولِ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "5:83:6"
+    },
+    {
+      "word_ar": "تَرَىٰ^",
+      "transliteration": "",
+      "root": "راي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَاَا",
+      "ref": "5:83:7"
+    },
+    {
+      "word_ar": "أَعْيُنَ هُمْ",
+      "transliteration": "",
+      "root": "عين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَيْن",
+      "ref": "5:83:8"
+    },
+    {
+      "word_ar": "تَفِيضُ",
+      "transliteration": "",
+      "root": "فيض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَفِيضُ",
+      "ref": "5:83:9"
+    },
+    {
+      "word_ar": "ٱل دَّمْعِ",
+      "transliteration": "",
+      "root": "دمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَّمْع",
+      "ref": "5:83:11"
+    },
+    {
+      "word_ar": "عَرَفُ وا@",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَرَفَ",
+      "ref": "5:83:13"
+    },
+    {
+      "word_ar": "ٱلْ حَقِّ",
+      "transliteration": "",
+      "root": "حقق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَقّ",
+      "ref": "5:83:15"
+    },
+    {
+      "word_ar": "يَقُولُ ونَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "5:83:16"
+    },
+    {
+      "word_ar": "رَبَّ نَا^",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "5:83:17"
+    },
+    {
+      "word_ar": "اَامَ نَّا",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:83:18"
+    },
+    {
+      "word_ar": "فَ ٱكْتُبْ نَا",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَبَ",
+      "ref": "5:83:19"
+    },
+    {
+      "word_ar": "ٱل شَّٰهِدِينَ",
+      "transliteration": "",
+      "root": "شهد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَاهِد",
+      "ref": "5:83:21"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:83:1",
+    "5:83:2",
+    "5:83:3",
+    "5:83:4",
+    "5:83:5",
+    "5:83:6",
+    "5:83:7",
+    "5:83:8",
+    "5:83:9",
+    "5:83:10",
+    "5:83:11",
+    "5:83:12",
+    "5:83:13",
+    "5:83:14",
+    "5:83:15",
+    "5:83:16",
+    "5:83:17",
+    "5:83:18",
+    "5:83:19",
+    "5:83:20",
+    "5:83:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

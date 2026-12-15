@@ -1,0 +1,265 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:32",
+  "surah_number": 5,
+  "ayah_number": 32,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 113,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًا ۚ وَلَقَدْ جَآءَتْهُمْ رُسُلُنَا بِٱلْبَيِّنَـٰتِ ثُمَّ إِنَّ كَثِيرًا مِّنْهُم بَعْدَ ذَٰلِكَ فِى ٱلْأَرْضِ لَمُسْرِفُونَ",
+  "translations": {
+    "sahih_international": "Because of that, We decreed upon the Children of Israel that whoever kills a soul unless for a soul<sup foot_note=196186>1</sup> or for corruption [done] in the land<sup foot_note=196185>2</sup> - it is as if he had slain mankind entirely. And whoever saves one<sup foot_note=196184>3</sup> - it is as if he had saved mankind entirely. And Our messengers had certainly come to them with clear proofs. Then indeed many of them, [even] after that, throughout the land, were transgressors.<sup foot_note=196183>4</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "أَجْلِ",
+      "transliteration": "",
+      "root": "اجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَجْل",
+      "ref": "5:32:2"
+    },
+    {
+      "word_ar": "كَتَبْ نَا",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَتَبَ",
+      "ref": "5:32:4"
+    },
+    {
+      "word_ar": "بَنِى^",
+      "transliteration": "",
+      "root": "بني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُنَىّ",
+      "ref": "5:32:6"
+    },
+    {
+      "word_ar": "قَتَلَ",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "5:32:10"
+    },
+    {
+      "word_ar": "نَفْسً[ا",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "5:32:11"
+    },
+    {
+      "word_ar": "بِ غَيْرِ",
+      "transliteration": "",
+      "root": "غير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَيْر",
+      "ref": "5:32:12"
+    },
+    {
+      "word_ar": "فَسَادٌ",
+      "transliteration": "",
+      "root": "فسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "فَسَاد",
+      "ref": "5:32:15"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضِ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "5:32:17"
+    },
+    {
+      "word_ar": "ٱل نَّاسَ",
+      "transliteration": "",
+      "root": "نوس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّاس",
+      "ref": "5:32:20"
+    },
+    {
+      "word_ar": "جَمِيعًا",
+      "transliteration": "",
+      "root": "جمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَمِيع",
+      "ref": "5:32:21"
+    },
+    {
+      "word_ar": "أَحْيَا هَا",
+      "transliteration": "",
+      "root": "حيي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْيَا",
+      "ref": "5:32:23"
+    },
+    {
+      "word_ar": "جَا^اَتْ هُمْ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "5:32:29"
+    },
+    {
+      "word_ar": "رُسُلُ نَا",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَسُول",
+      "ref": "5:32:30"
+    },
+    {
+      "word_ar": "بِ ٱلْ بَيِّنَٰتِ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيِّنَة",
+      "ref": "5:32:31"
+    },
+    {
+      "word_ar": "كَثِيرًا",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثِير",
+      "ref": "5:32:34"
+    },
+    {
+      "word_ar": "بَعْدَ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "5:32:36"
+    },
+    {
+      "word_ar": "لَ مُسْرِفُونَ",
+      "transliteration": "",
+      "root": "سرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْرِف",
+      "ref": "5:32:40"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:32:1",
+    "5:32:2",
+    "5:32:3",
+    "5:32:4",
+    "5:32:5",
+    "5:32:6",
+    "5:32:7",
+    "5:32:8",
+    "5:32:9",
+    "5:32:10",
+    "5:32:11",
+    "5:32:12",
+    "5:32:13",
+    "5:32:14",
+    "5:32:15",
+    "5:32:16",
+    "5:32:17",
+    "5:32:18",
+    "5:32:19",
+    "5:32:20",
+    "5:32:21",
+    "5:32:22",
+    "5:32:23",
+    "5:32:24",
+    "5:32:25",
+    "5:32:26",
+    "5:32:27",
+    "5:32:28",
+    "5:32:29",
+    "5:32:30",
+    "5:32:31",
+    "5:32:32",
+    "5:32:33",
+    "5:32:34",
+    "5:32:35",
+    "5:32:36",
+    "5:32:37",
+    "5:32:38",
+    "5:32:39",
+    "5:32:40"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

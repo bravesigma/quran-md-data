@@ -1,0 +1,365 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:95",
+  "surah_number": 5,
+  "ayah_number": 95,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 123,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْتُلُوا۟ ٱلصَّيْدَ وَأَنتُمْ حُرُمٌ ۚ وَمَن قَتَلَهُۥ مِنكُم مُّتَعَمِّدًا فَجَزَآءٌ مِّثْلُ مَا قَتَلَ مِنَ ٱلنَّعَمِ يَحْكُمُ بِهِۦ ذَوَا عَدْلٍ مِّنكُمْ هَدْيًۢا بَـٰلِغَ ٱلْكَعْبَةِ أَوْ كَفَّـٰرَةٌ طَعَامُ مَسَـٰكِينَ أَوْ عَدْلُ ذَٰلِكَ صِيَامًا لِّيَذُوقَ وَبَالَ أَمْرِهِۦ ۗ عَفَا ٱللَّهُ عَمَّا سَلَفَ ۚ وَمَنْ عَادَ فَيَنتَقِمُ ٱللَّهُ مِنْهُ ۗ وَٱللَّهُ عَزِيزٌ ذُو ٱنتِقَامٍ",
+  "translations": {
+    "sahih_international": "O you who have believed, do not kill game while you are in the state of iḥrām.<sup foot_note=196209>1</sup> And whoever of you kills it intentionally - the penalty is an equivalent from sacrificial animals to what he killed, as judged by two just men among you as an offering [to Allāh] delivered to the Kaʿbah, or an expiation: the feeding of needy people or the equivalent of that in fasting, that he may taste the consequence of his matter [i.e., deed]. Allāh has pardoned what is past; but whoever returns [to violation], then Allāh will take retribution from him. And Allāh is Exalted in Might and Owner of Retribution.<sup foot_note=196208>2</sup>",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "5:95:3"
+    },
+    {
+      "word_ar": "تَقْتُلُ وا@",
+      "transliteration": "",
+      "root": "قتل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَتَلَ",
+      "ref": "5:95:5"
+    },
+    {
+      "word_ar": "ٱل صَّيْدَ",
+      "transliteration": "",
+      "root": "صيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَيْد",
+      "ref": "5:95:6"
+    },
+    {
+      "word_ar": "حُرُمٍ",
+      "transliteration": "",
+      "root": "حرم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرَام",
+      "ref": "5:95:8"
+    },
+    {
+      "word_ar": "مُّتَعَمِّدًا",
+      "transliteration": "",
+      "root": "عمد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّتَعَمِّد",
+      "ref": "5:95:12"
+    },
+    {
+      "word_ar": "فَ جَزَا^اٍ",
+      "transliteration": "",
+      "root": "جزي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَزَا^ا",
+      "ref": "5:95:13"
+    },
+    {
+      "word_ar": "مِّثْلُ",
+      "transliteration": "",
+      "root": "مثل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِثْل",
+      "ref": "5:95:14"
+    },
+    {
+      "word_ar": "ٱل نَّعَمِ",
+      "transliteration": "",
+      "root": "نعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّعَم",
+      "ref": "5:95:18"
+    },
+    {
+      "word_ar": "يَحْكُمُ",
+      "transliteration": "",
+      "root": "حكم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَكَمَ",
+      "ref": "5:95:19"
+    },
+    {
+      "word_ar": "عَدْلٌ",
+      "transliteration": "",
+      "root": "عدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدْل",
+      "ref": "5:95:22"
+    },
+    {
+      "word_ar": "هَدْيً[ا",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدْي",
+      "ref": "5:95:24"
+    },
+    {
+      "word_ar": "بَٰلِغَ",
+      "transliteration": "",
+      "root": "بلغ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَٰلِغ",
+      "ref": "5:95:25"
+    },
+    {
+      "word_ar": "ٱلْ كَعْبَةِ",
+      "transliteration": "",
+      "root": "كعب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَعْبَة",
+      "ref": "5:95:26"
+    },
+    {
+      "word_ar": "كَفَّٰرَةٍ",
+      "transliteration": "",
+      "root": "كفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَفَّٰرَة",
+      "ref": "5:95:28"
+    },
+    {
+      "word_ar": "طَعَامُ",
+      "transliteration": "",
+      "root": "طعم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَعَام",
+      "ref": "5:95:29"
+    },
+    {
+      "word_ar": "مَسَٰكِينَ",
+      "transliteration": "",
+      "root": "سكن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِسْكِين",
+      "ref": "5:95:30"
+    },
+    {
+      "word_ar": "صِيَامًا",
+      "transliteration": "",
+      "root": "صوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِيَام",
+      "ref": "5:95:34"
+    },
+    {
+      "word_ar": "لِّ يَذُوقَ",
+      "transliteration": "",
+      "root": "ذوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَاقُ",
+      "ref": "5:95:35"
+    },
+    {
+      "word_ar": "وَبَالَ",
+      "transliteration": "",
+      "root": "وبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَبَال",
+      "ref": "5:95:36"
+    },
+    {
+      "word_ar": "أَمْرِ هِ.",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "5:95:37"
+    },
+    {
+      "word_ar": "عَفَا",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفَا",
+      "ref": "5:95:38"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:95:39"
+    },
+    {
+      "word_ar": "سَلَفَ",
+      "transliteration": "",
+      "root": "سلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَلَفَ",
+      "ref": "5:95:41"
+    },
+    {
+      "word_ar": "عَادَ",
+      "transliteration": "",
+      "root": "عود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَادَ",
+      "ref": "5:95:43"
+    },
+    {
+      "word_ar": "فَ يَنتَقِمُ",
+      "transliteration": "",
+      "root": "نقم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱنتَقَمْ",
+      "ref": "5:95:44"
+    },
+    {
+      "word_ar": "عَزِيزٍ",
+      "transliteration": "",
+      "root": "عزز",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَزِيز",
+      "ref": "5:95:48"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:95:1",
+    "5:95:2",
+    "5:95:3",
+    "5:95:4",
+    "5:95:5",
+    "5:95:6",
+    "5:95:7",
+    "5:95:8",
+    "5:95:9",
+    "5:95:10",
+    "5:95:11",
+    "5:95:12",
+    "5:95:13",
+    "5:95:14",
+    "5:95:15",
+    "5:95:16",
+    "5:95:17",
+    "5:95:18",
+    "5:95:19",
+    "5:95:20",
+    "5:95:21",
+    "5:95:22",
+    "5:95:23",
+    "5:95:24",
+    "5:95:25",
+    "5:95:26",
+    "5:95:27",
+    "5:95:28",
+    "5:95:29",
+    "5:95:30",
+    "5:95:31",
+    "5:95:32",
+    "5:95:33",
+    "5:95:34",
+    "5:95:35",
+    "5:95:36",
+    "5:95:37",
+    "5:95:38",
+    "5:95:39",
+    "5:95:40",
+    "5:95:41",
+    "5:95:42",
+    "5:95:43",
+    "5:95:44",
+    "5:95:45",
+    "5:95:46",
+    "5:95:47",
+    "5:95:48",
+    "5:95:49",
+    "5:95:50"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

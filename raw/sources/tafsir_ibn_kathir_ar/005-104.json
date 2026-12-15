@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:104": {
+    "id": 773
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وإذا قيل لهم تعالوا إلى ما أنزل الله وإلى الرسول قالوا حسبنا ما وجدنا عليه آباءنا )</span> أي : إذا دعوا إلى دين الله وشرعه وما أوجبه وترك ما حرمه ،<span class=\"blue\"> قالوا :</span> يكفينا ما وجدنا عليه الآباء والأجداد من الطرائق والمسالك ، قال الله تعالى <span class=\"arabic qpc-hafs\">( أولو كان آباؤهم لا يعلمون شيئا )</span> أي : لا يفهمون حقا ، ولا يعرفونه ، ولا يهتدون إليه ، فكيف يتبعونهم والحالة هذه؟ لا يتبعهم إلا من هو أجهل منهم ، وأضل سبيلا .</p>"
+ }
+}

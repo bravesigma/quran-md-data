@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:86": {
+    "id": 755
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم أخبر عن حال الأشقياء فقال : <span class=\"arabic qpc-hafs\">( والذين كفروا وكذبوا بآياتنا )</span> أي : جحدوا بها وخالفوها <span class=\"arabic qpc-hafs\">( أولئك أصحاب الجحيم )</span> أي : هم أهلها والداخلون إليها .</p>"
+ }
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "5:13",
+  "surah_number": 5,
+  "ayah_number": 13,
+  "surah_name_en": "Al-Ma'idah",
+  "surah_name_ar": "المائدة",
+  "page": 109,
+  "revelation_type": "Medinan",
+  "revelation_order": 5,
+  "arabic_text": "فَبِمَا نَقْضِهِم مِّيثَـٰقَهُمْ لَعَنَّـٰهُمْ وَجَعَلْنَا قُلُوبَهُمْ قَـٰسِيَةً ۖ يُحَرِّفُونَ ٱلْكَلِمَ عَن مَّوَاضِعِهِۦ ۙ وَنَسُوا۟ حَظًّا مِّمَّا ذُكِّرُوا۟ بِهِۦ ۚ وَلَا تَزَالُ تَطَّلِعُ عَلَىٰ خَآئِنَةٍ مِّنْهُمْ إِلَّا قَلِيلًا مِّنْهُمْ ۖ فَٱعْفُ عَنْهُمْ وَٱصْفَحْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ",
+  "translations": {
+    "sahih_international": "So for their breaking of the covenant We cursed them and made their hearts hardened. They distort words from their [proper] places [i.e., usages] and have forgotten a portion of that of which they were reminded.<sup foot_note=196173>1</sup> And you will still observe deceit among them, except a few of them. But pardon them and overlook [their misdeeds]. Indeed, Allāh loves the doers of good.",
+    "qarai": ""
+  },
+  "roots": [
+    {
+      "word_ar": "نَقْضِ هِم",
+      "transliteration": "",
+      "root": "نقض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَقْض",
+      "ref": "5:13:2"
+    },
+    {
+      "word_ar": "مِّيثَٰقَ هُمْ",
+      "transliteration": "",
+      "root": "وثق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِّيثَٰق",
+      "ref": "5:13:3"
+    },
+    {
+      "word_ar": "لَعَ نَّٰ هُمْ",
+      "transliteration": "",
+      "root": "لعن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَعَنَ",
+      "ref": "5:13:4"
+    },
+    {
+      "word_ar": "وَ جَعَلْ نَا",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "5:13:5"
+    },
+    {
+      "word_ar": "قُلُوبَ هُمْ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "5:13:6"
+    },
+    {
+      "word_ar": "قَٰسِيَةً",
+      "transliteration": "",
+      "root": "قسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَٰسِيَة",
+      "ref": "5:13:7"
+    },
+    {
+      "word_ar": "يُحَرِّفُ ونَ",
+      "transliteration": "",
+      "root": "حرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يُحَرِّفُ",
+      "ref": "5:13:8"
+    },
+    {
+      "word_ar": "ٱلْ كَلِمَ",
+      "transliteration": "",
+      "root": "كلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَلِم",
+      "ref": "5:13:9"
+    },
+    {
+      "word_ar": "مَّوَاضِعِ هِ.",
+      "transliteration": "",
+      "root": "وضع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّوَاضِع",
+      "ref": "5:13:11"
+    },
+    {
+      "word_ar": "وَ نَسُ وا@",
+      "transliteration": "",
+      "root": "نسي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَسِىَ",
+      "ref": "5:13:12"
+    },
+    {
+      "word_ar": "حَظًّا",
+      "transliteration": "",
+      "root": "حظظ",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَظّ",
+      "ref": "5:13:13"
+    },
+    {
+      "word_ar": "ذُكِّرُ وا@",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذُكِّرَ",
+      "ref": "5:13:15"
+    },
+    {
+      "word_ar": "تَزَالُ",
+      "transliteration": "",
+      "root": "زيل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَالَت",
+      "ref": "5:13:18"
+    },
+    {
+      "word_ar": "تَطَّلِعُ",
+      "transliteration": "",
+      "root": "طلع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَّلَعَ",
+      "ref": "5:13:19"
+    },
+    {
+      "word_ar": "خَا^ةِنَةٌ",
+      "transliteration": "",
+      "root": "خون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَا^ةِنَة",
+      "ref": "5:13:21"
+    },
+    {
+      "word_ar": "قَلِيلًا",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلِيل",
+      "ref": "5:13:24"
+    },
+    {
+      "word_ar": "فَ ٱعْفُ",
+      "transliteration": "",
+      "root": "عفو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَفَا",
+      "ref": "5:13:26"
+    },
+    {
+      "word_ar": "وَ ٱصْفَحْ",
+      "transliteration": "",
+      "root": "صفح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَصْفَحُ",
+      "ref": "5:13:28"
+    },
+    {
+      "word_ar": "ٱللَّهَ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "5:13:30"
+    },
+    {
+      "word_ar": "يُحِبُّ",
+      "transliteration": "",
+      "root": "حبب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَحْبَبْ",
+      "ref": "5:13:31"
+    },
+    {
+      "word_ar": "ٱلْ مُحْسِنِينَ",
+      "transliteration": "",
+      "root": "حسن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُحْسِن",
+      "ref": "5:13:32"
+    }
+  ],
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "5:13:1",
+    "5:13:2",
+    "5:13:3",
+    "5:13:4",
+    "5:13:5",
+    "5:13:6",
+    "5:13:7",
+    "5:13:8",
+    "5:13:9",
+    "5:13:10",
+    "5:13:11",
+    "5:13:12",
+    "5:13:13",
+    "5:13:14",
+    "5:13:15",
+    "5:13:16",
+    "5:13:17",
+    "5:13:18",
+    "5:13:19",
+    "5:13:20",
+    "5:13:21",
+    "5:13:22",
+    "5:13:23",
+    "5:13:24",
+    "5:13:25",
+    "5:13:26",
+    "5:13:27",
+    "5:13:28",
+    "5:13:29",
+    "5:13:30",
+    "5:13:31",
+    "5:13:32"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  }
+}

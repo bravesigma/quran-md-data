@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:74": {
+    "id": 743
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أفلا يتوبون تقرير وتوبيخ . أي : فليتوبوا إليه وليسألوه ستر ذنوبهم ; والمراد الكفرة منهم ، وإنما خص الكفرة بالذكر لأنهم القائلون بذلك دون المؤمنين ."
+ }
+}

@@ -730,6 +730,22 @@ SPANS = {
     # precedent shows entries may be absent by design); BOTH needles
     # count=1 in the pp.395-398 blob (probe output, 2026-12-15).
     114: [(20, 395, 398)],
+    # session 57 (2026-12-15): the FIRST post-tail gap-fill surah. The
+    # FIRST TWO-TUPLE span in this dict: the Ma'idah tafsir runs vol 5
+    # pp.156-401 (the interleaved Mizan essay structure — the established
+    # precedent; the essay territory between the verse discussions is part
+    # of the pericope) + vol 6 pp.1-377 (the 5:55 wilayah / 5:67 balagh /
+    # 5:114 ma'ida-table / 5:118 discussions). HEAD_CUT[5] = the QUOTED
+    # apparatus head '\u00ab \u0633\u0648\u0631\u0629 \u0627\u0644\u0645\u0627\u0626\u062f\u0629 \u0645\u062f\u0646\u064a\u0629 \u0648\u0647\u064a \u0645\u0627\u0626\u0629 \u0648\u0639\u0634\u0631\u0648\u0646 \u0622\u064a\u0629 \u00bb' — a NEW head-form class (« » not
+    # parens; print count مائة وعشرون آية = 120 = Tanzil surah-5, agrees;
+    # the head says مدنية = api.quran.com) — the head sits MID-vol5-p.156
+    # at char 508 with the 4:176 tail preceding -> keep-FROM; the head-line
+    # count=1 in the pp.156-401 + 1-377 blob. NO END_CUT: no An'am head
+    # inside the span (surah 6 starts in Mizan vol 7, cross-volume) — the
+    # vol-tail completion note '(تم والحمد لله)' on vol 6 p.377 replaces
+    # the next-head bound (the surah-114 structural-boundary class); vol 6
+    # p.378 = blank-page note, p.379 = الفهرس, vol 5 p.402 = فهرس.
+    5: [(5, 156, 401), (6, 1, 377)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -882,9 +898,10 @@ NEXT_OPENER = {
     111: (112, 1),
     112: (113, 1),
     113: (114, 1),
+    5: (6, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
-AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
+AYAH_COUNTS = {1: 7, 5: 120, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
                80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3, 109: 6, 110: 3, 111: 5, 112: 4, 113: 5, 114: 6}
 
@@ -1189,7 +1206,16 @@ HEAD_CUT = {
     # pp.395-398 blob. LAST-SURAH class: no NEXT_OPENER[114] (no surah
     # 115); the END_CUT is the print's COLOPHON formula, not a next-head.
     114: "( سورة الناس",
+    # session 57 (2026-12-15): the QUOTED apparatus head (« » form — a
+    # NEW head-form class) — sits MID-vol5-p.156 char 508 with the 4:176
+    # tail preceding so the 5 span STARTS there (keep-FROM); count=1 in
+    # the pp.156-401 + 1-377 blob. NO END_CUT[5]: the vol-tail completion
+    # note '(تم والحمد لله)' on vol 6 p.377 replaces the next-head bound
+    # (surah 6 starts in Mizan vol 7 — cross-volume; the surah-114
+    # structural-boundary class).
+    5: "\u00ab \u0633\u0648\u0631\u0629 \u0627\u0644\u0645\u0627\u0626\u062f\u0629 \u0645\u062f\u0646\u064a\u0629 \u0648\u0647\u064a \u0645\u0627\u0626\u0629 \u0648\u0639\u0634\u0631\u0648\u0646 \u0622\u064a\u0629 \u00bb",
 }
+
 
 
 

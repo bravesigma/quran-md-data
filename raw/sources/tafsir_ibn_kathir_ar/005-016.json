@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "5:16": {
+    "id": 685
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فقال <span class=\"red\">\" يهدي به الله من اتبع رضوانه سبل السلام \"</span>أي : طرق النجاة والسلامة ومناهج الاستقامة <span class=\"arabic qpc-hafs\">( ويخرجهم من الظلمات إلى النور بإذنه ويهديهم إلى صراط مستقيم )</span> أي : ينجيهم من المهالك ، ويوضح لهم أبين المسالك فيصرف عنهم المحذور ، ويحصل لهم أنجب الأمور ، وينفي عنهم الضلالة ، ويرشدهم إلى أقوم حالة .</p>"
+ }
+}
