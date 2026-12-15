@@ -531,6 +531,46 @@
     ]
    }
   },
+  "111": {
+   "ayahs": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mushaf_pages": [
+    603
+   ],
+   "name_ar": "المسد",
+   "name_en": "Al-Masad",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 5,
+    "tafsir_al_qummi": 5,
+    "tafsir_ibn_kathir_ar": 5,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 5,
+    "tafsir_qurtubi": 5,
+    "tafsir_tabari": 5
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
   "14": {
    "ayahs": [
     41
@@ -6159,5 +6199,5 @@
    }
   }
  },
- "verse_count": 1440
+ "verse_count": 1445
 }

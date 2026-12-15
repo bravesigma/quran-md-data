@@ -667,7 +667,18 @@ SPANS = {
     # 111-head page, no cut needed; zero 110 refs beyond the span (pp.850+
     # leak-check clean).
     110: [(10, 843, 849)],
+    # session 53 (2026-12-15): المسد head '(111) سورة المسد مكية و آياتها خمس'
+    # (print count 5 = Tanzil surah-111; the Majma print titles surah-111
+    # المسد vs Qummi's اللَّهَب — per-print naming difference documented)
+    # opens p.850 TOP char 6 (session-52 probe evidence re-verified); 111
+    # refs run pp.850-853 (surfaced 3/4/5, max 5); the Ikhlas head
+    # '(112) سورة الإخلاص مكية و آياتها أربع' (print count 4 = Tanzil —
+    # the Majma print AGREES with the substrate, only the Qummi print
+    # carries the 5-count quirk) opens p.854 -> span exclusive of it, no
+    # cut; leak-checks clean.
+    111: [(10, 850, 853)],
 }
+
 
 
 

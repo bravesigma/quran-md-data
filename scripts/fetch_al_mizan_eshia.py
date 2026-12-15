@@ -678,6 +678,18 @@ SPANS = {
     # before it is kept); NEXT_OPENER (111,1) belt-and-suspenders. BOTH
     # needles count=1 in the pp.376-383 blob (probe output, 2026-12-15).
     110: [(20, 376, 383)],
+    # session 53 (2026-12-15): HEAD_CUT[111] = '( سورة تبت' — the تبت
+    # head sits MID-p.383 char 1283 with the 110 tail preceding
+    # (byte-identical to END_CUT[110] one line two roles — asserted before
+    # wiring); the Mizan print titles surah-111 تبت — the THIRD print
+    # title variant for surah-111 (Qummi اللَّهَب / Majma المسد / Mizan
+    # تبت), all extracted byte-exactly, documented. 111 refs run p.384
+    # (111:1/111:2/111:3) through p.385 (111:3/111:4/111:5), plus
+    # pp.386-387 discussion tails (111:1 p.386, 111:4 p.387);
+    # END_CUT[111] = '( سورة الإخلاص' MID-PAGE on p.387 @char 172 ->
+    # span pp.383-387 with END_CUT at the Ikhlas head; BOTH needles
+    # count=1 in the pp.383-387 blob (probe output, 2026-12-15).
+    111: [(20, 383, 387)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -827,11 +839,12 @@ NEXT_OPENER = {
     108: (109, 1),
     109: (110, 1),
     110: (111, 1),
+    111: (112, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3, 109: 6, 110: 3}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3, 109: 6, 110: 3, 111: 5}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -1109,7 +1122,14 @@ HEAD_CUT = {
     # the pre-fetch gate); zero 110 refs before the head on p.376 — the
     # char-0 position makes this vacuous (leak-check clean).
     110: "( سورة النصر",
+    # session 53 (2026-12-15): the تبت head — byte-identical to
+    # END_CUT[110] one line two roles (110's end / 111's start), asserted
+    # before wiring; sits MID-p.383 char 1283 with the 110 tail preceding
+    # so the 111 span STARTS there (keep-FROM); count=1 in the
+    # pp.383-387 blob.
+    111: "( سورة تبت",
 }
+
 
 
 
@@ -1396,7 +1416,14 @@ END_CUT = {
     # check in the pre-fetch gate); zero 110 refs after the cut on p.383
     # (leak-check clean).
     110: "( سورة تبت",
+    # session 53 (2026-12-15): the Ikhlas head sits MID-PAGE on p.387
+    # @char 172 (the Mizan print counts 112 as 4 آيات — AGREES with the
+    # Tanzil substrate; extracted, never typed) -> span pp.383-387 keeps
+    # the تبت pericope tail before it; NEXT_OPENER (112,1)
+    # belt-and-suspenders; count=1 in the pp.383-387 blob.
+    111: "( سورة الإخلاص",
 }
+
 
 
 

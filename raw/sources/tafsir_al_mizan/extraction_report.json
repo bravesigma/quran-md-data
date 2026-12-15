@@ -9152,6 +9152,53 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة النصر",
    "end_cut_at": "( سورة تبت"
+  },
+  "111": {
+   "verses": [
+    {
+     "ref": "111:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 4,
+     "segment_chars": 1177,
+     "sha256": "34d2974c8a60d6d8cafbd487f440a7b4498c272405b63bbf0430254f8406218f"
+    },
+    {
+     "ref": "111:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 315,
+     "sha256": "b6839c0e78ac19026c5784551575c66ea54768e836ff8ce3440500df431896fc"
+    },
+    {
+     "ref": "111:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 707,
+     "sha256": "3afbc9b8b94b13d95375dec11a770acaf9a71ddf43227ec0835fbd5354ffa1ce"
+    },
+    {
+     "ref": "111:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 263,
+     "sha256": "046f2e50b480279967107d3d3158a46541ca71b2c6732e655e96fdba13cf7fe6"
+    },
+    {
+     "ref": "111:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 3114,
+     "sha256": "3626a5028f59c0fc1a3592cbe4835d123c4fbbbeef6682674b5e950cc2827fe5"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة تبت",
+   "end_cut_at": "( سورة الإخلاص"
   }
  },
  "pages": {
@@ -14818,6 +14865,22 @@
   "20:383": {
    "sha256": "e8a44bfdf5aa6e77d3f84c2ff24ee3edfbf00a2fd2df499d68e7425a4b41d426",
    "bytes": 39542
+  },
+  "20:384": {
+   "sha256": "d2cbc99a68e80c9ef1874ea1ffe59597c9c57a09fcd27b7aa2a33ba122cc7622",
+   "bytes": 39080
+  },
+  "20:385": {
+   "sha256": "9615aff5f2a657a9b1bb56c089d588db884da1674637cac72f0bc3ffc4c779c1",
+   "bytes": 39025
+  },
+  "20:386": {
+   "sha256": "50e95b7eb03efcf15e3cd2076738a594915081d3bbe42fa6a0e5029d30de52a6",
+   "bytes": 39210
+  },
+  "20:387": {
+   "sha256": "631f3cf59497a9a44bdf472e6fcb29fdc98894e7c5a41431ff8173be0b0a99c6",
+   "bytes": 38869
   }
  },
  "uncovered_verses": {}

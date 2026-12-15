@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "111:3": {
+    "id": 6219
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( سَيَصْلَى نَارًا ذَاتَ لَهَبٍ )</span></p><p>يقول: سيصلى أبو لهب نارا ذات لهب.</p>"
+ }
+}

@@ -895,7 +895,39 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "(110) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0646\u0651\u064e\u0635\u0652\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
         "hi": 447,
     },
+    111: {
+        # session 53 (2026-12-15): TOC plan = (448, 447) — the plan end
+        # under-counts by 1 (the s91 spill class): the Lahab pericope and
+        # the Ikhlas head share p.448. TWO served-text facts shape the
+        # override (all extracted programmatically from the served pages via
+        # the GENERIC probe scripts/probe_qummi_generic.py — typed folded
+        # forms count=0 in head searches, the documented extract-never-type
+        # trap):
+        # (1) the Lahab head is PAREN-MARKER'D ('(111) سُورَةُ اللَّهَبِ
+        # مَكِّيَّةٌ' — print count 5 = Tanzil surah-111) and sits at CHAR 0
+        # of p.448 PAGE-TOP — a NATURAL start (the session-44 surah-103
+        # class); the "head" key is carried as BELT-AND-SUSPENDERS (the
+        # composite head+hi+cut form — the head needle is p.448's own
+        # prefix, asserted post-wire);
+        # (2) the Ikhlas head '(112) سُورَةُ الْإِخْلَاصِ مَكِّيَّةُ' sits
+        # MID-p.448 at orig char 777 — the session-20/78 cut class ->
+        # "hi": 448 + "cut" keep-TO at the Ikhlas needle (BYTE-EXACT from
+        # the probe, count=1 in the p.448 blob);
+        # (3) DOCUMENTED PRINT-COUNT QUIRK: the print apparatus counts
+        # surah-112 Al-Ikhlas as 'آيَاتُهَا خَمْسٌ 5' (5 ayat) vs the
+        # Tanzil substrate 4 — the classic basmala-counted Ikhlas
+        # apparatus, recorded in qummi_s111_needles.json
+        # (print_count_quirk_N); the ayah count still derives from Tanzil
+        # FIRST (the standing rule), never from the print;
+        # (4) leak-checks clean: zero 111 refs before the head (the span
+        # opens the page), after the cut needle on p.448, and on p.449
+        # (loud check before fetch).
+        "head": "(111) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0644\u0651\u064e\u0647\u064e\u0628\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 448,
+        "cut": "(112) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0625\u0650\u062e\u0652\u0644\u064e\u0627\u0635\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064f",
+    },
 }
+
 
 
 

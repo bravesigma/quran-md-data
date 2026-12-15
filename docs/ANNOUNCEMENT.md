@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the An-Nasr expansion, 2026-12-15)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Masad expansion, 2026-12-15)
 
 ## What this project is
 
@@ -585,6 +585,53 @@ scale the other 100 the same way."
    1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
+
+   **Session 53 (2026-12-15) — Al-Masad (111) joins the KB, 50 surahs / 1,445 verses / 8,244 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (5; all three
+   print heads agree: Qummi PAREN-MARKER'D '(111) سُورَةُ اللَّهَبِ
+   مَكِّيَّةٌ آيَاتُهَا خَمْسٌ (5)' at CHAR 0 of p.448 PAGE-TOP; Majma
+   '(111) سورة المسد مكية و آياتها خمس' TOP p.850 char 6; Mizan
+   '( سورة تبت مكية وهي خمس آيات )' char 1283 of p.383 MID-PAGE),
+   scaffold 5/5 fold-verified zero mismatches, metadata Al-Masad/المسد
+   Meccan (api.quran.com), mushaf page 603. UPSTREAM NAMING QUIRK
+   documented: the three prints title this surah differently (Qummi
+   اللَّهَب / Majma المسد / Mizan تبت) — all extracted byte-exactly. NEW
+   PRINT-COUNT QUIRK documented: the Qummi print apparatus counts surah-112
+   Al-Ikhlas as 'آيَاتُهَا خَمْسٌ 5' (5 ayat) vs the Tanzil substrate 4 —
+   the classic basmala-counted Ikhlas apparatus; the probe gate records it
+   (ALLOW_PRINT_COUNT_QUIRK_N=112:5, print_count_quirk_N in the needle
+   JSON) and the ayah count still derives from Tanzil FIRST (never the
+   print); Majma and Mizan both count Ikhlas 4 — agreeing with the
+   substrate. Spans probe-walked BEFORE fetch via the GENERIC probe
+   scripts: Qummi (448,448) COMPOSITE head+hi+cut (Lahab head char-0
+   natural start, head key belt-and-suspenders; Ikhlas head MID-p.448
+   char 777 -> hi=448 + cut keep-TO; TOC plan end 447 under-counts — the
+   s91 spill class, documented; both needles count=1 in the p.448 blob,
+   leak-checks clean); Majma vol 10 pp.850-853 (المسد head TOP p.850, refs
+   surfaced 3/4/5, Ikhlas head opens p.854 — no cut, leak-check clean);
+   Mizan vol 20 pp.383-387 (HEAD_CUT[111] = '( سورة تبت' — byte-identical
+   to END_CUT[110] one line two roles; END_CUT[111] = '( سورة الإخلاص'
+   MID-PAGE p.387 char 172, NEXT_OPENER (112,1), AYAH_COUNTS[111] = 5;
+   both needles count=1). Consolidated pre-fetch gate ALL PASS
+   (prefetch_gate_s111.py — 34 checks) BEFORE any fetch. Chain: Sunni fill
+   15 fetches (5×3 — ZERO new upstream 404s) -> Sunni rebuild 4,307 ->
+   4,322 BEFORE the eshia fetches -> fetch 111 (Qummi 4 / Majma 3 / Mizan 5
+   anchored, Mizan cuts fired) -> cat2 merged recovery RECOVERED 111:5
+   (recover_qummi_merged_s111.py) -> the documented fetch re-segmentation
+   GOTCHA handled (drift reverted via git checkout raw/, the surah-111
+   report/plan entries re-merged from the captured s111_recovery_entry_*.json
+   artifacts — recover_s111_eshia.py + all THREE eshia sources, expected
+   8-file modified set matched exactly) -> ingest chain (Qummi 1,323 ->
+   1,328 [5/5 ZERO honest gaps — the TWENTIETH full-Qummi surah], Majma
+   1,064 -> 1,069 [3 anchored + 2 merged = 5/5], Mizan 1,036 -> 1,041
+   [5/5 ALL anchored], Ayyashi 46, Kenz 438 -> Imami 3,922) -> morphology
+   1,445 verse files -> coverage 1,445/50 -> verify.py G1-G6 PASS (1,445
+   raw files) -> SFT 1,408 -> 1,413 expansion (surah 111 = TRAIN split;
+   resplit TRAIN_SURAHS +111 registered), flats 1,413/32/364/32 -> QA
+   battery re-baselined (1,445/1,413/50) ALL PASS + new surah-111
+   integrity block. KB 8,214 -> 8,244 (+30 units, deltas reconcile
+   exactly). DPO/probe deliberately untouched (documented policy).
+   Plugin v0.40.0 -> v0.41.0 (s111 asserts, 9/9) next.
 
    **Session 52 (2026-12-15) — An-Nasr (110) joins the KB, 49 surahs / 1,440 verses / 8,214 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (3; all three

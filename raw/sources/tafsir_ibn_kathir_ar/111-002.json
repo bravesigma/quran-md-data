@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "111:2": {
+    "id": 6218
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( ما أغنى عنه ماله وما كسب )</span> قال ابن عباس وغيره : <span class=\"arabic qpc-hafs\">( وما كسب )</span> يعني : ولده . وروي عن عائشة ، ومجاهد ، وعطاء ، والحسن ، وابن سيرين ، مثله .</p><p lang=\"ar\" class=\"ar \">وذكر عن ابن مسعود أن رسول الله صلى الله عليه وسلم لما دعا قومه إلى الإيمان ،<span class=\"blue\"> قال أبو لهب :</span> إذا كان ما يقول ابن أخي حقا ، فإني أفتدي نفسي يوم القيامة من العذاب بمالي وولدي ،<span class=\"blue\"> فأنزل الله :</span> <span class=\"arabic qpc-hafs\">( ما أغنى عنه ماله وما كسب )</span> .</p>"
+ }
+}
