@@ -649,7 +649,17 @@ SPANS = {
     # 109-head page, no cut needed; zero 108 refs beyond the span (pp.839+
     # leak-check clean).
     108: [(10, 835, 838)],
+    # 109 added 2026-12-15 (session 51): probe walk via the GENERIC
+    # probe (scripts/probe_majma_generic.py, majma 839 0) — Kafirun head
+    # '(109) سورة الكافرون مكية و آياتها ست' opens p.839 TOP char 6
+    # (session-50 probe evidence re-verified; print count 6 = Tanzil
+    # surah-109). 109 refs run pp.839-842 (surfaced 1/2); the Nasr head
+    # '(110) سورة النصر' opens p.843 — span pp.839-842, exclusive of the
+    # 110-head page, no cut needed; zero 109 refs beyond the span (pp.843+
+    # leak-check clean).
+    109: [(10, 839, 842)],
 }
+
 
 
 

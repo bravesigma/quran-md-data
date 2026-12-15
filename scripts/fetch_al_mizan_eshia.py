@@ -641,6 +641,24 @@ SPANS = {
     # NEXT_OPENER (109,1) belt-and-suspenders. BOTH needles count=1 in the
     # pp.369-373 blob (probe output, 2026-12-15).
     108: [(20, 369, 373)],
+    # Surah 109 (kafirun, 6 ayat): head "( سورة الكافرون مكية وهي ست آيات )"
+    # verified at char 648 of vol 20 p.373 MID-PAGE (session-50 evidence,
+    # probe_mizan_generic.py located it via END_CUT[108]; print count 6 =
+    # Tanzil substrate; probe_mizan_generic.py re-verified 2026-12-15 for
+    # surah 109) — the needle is byte-identical to END_CUT[108]: one line
+    # two roles (108's end / 109's start), asserted before wiring. Because
+    # the head sits MID-PAGE with the 108 tail preceding it on p.373,
+    # HEAD_CUT[109] IS wired (keep-FROM). 109 refs run p.373 (109:1/109:2)
+    # through p.375 (109:3/109:4); the Nasr head "( سورة النصر مدنية وهي
+    # ثلاث آيات )" sits at CHAR 0 of p.376 PAGE-TOP (probe_mizan_generic.py,
+    # 2026-12-15, print count 3 = Tanzil surah-110 — extracted, never typed;
+    # the print titles Nasr مدنية here — a per-print apparatus difference
+    # vs Qummi's makkiyya+[مَدَنِيَّةٌ] bracket form, documented) — span
+    # pp.373-376 with END_CUT at the Nasr head (the char-0 position means
+    # the cut fires at the page top, nothing of p.376 precedes it);
+    # NEXT_OPENER (110,1) belt-and-suspenders. BOTH needles count=1 in the
+    # pp.373-376 blob (probe output, 2026-12-15).
+    109: [(20, 373, 376)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -788,11 +806,12 @@ NEXT_OPENER = {
     106: (107, 1),
     107: (108, 1),
     108: (109, 1),
+    109: (110, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3, 109: 6}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -1047,6 +1066,17 @@ HEAD_CUT = {
     # pre-fetch gate); zero 108 refs before the head on p.369 (leak-check
     # clean).
     108: "( سورة الكوثر",
+    # session 51 (2026-12-15): extracted from the served p.373 text (char
+    # 648, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_mizan_generic.py) — the full head is
+    # "( سورة الكافرون مكية وهي ست آيات )" (print count 6 = Tanzil
+    # substrate count for surah 109, extracted, never typed); the p.373
+    # occurrence is the ONLY one in the pp.373-376 blob. Byte-identical to
+    # END_CUT[108] — one line two roles (108's end / 109's start), asserted
+    # before wiring. Count=1 verified before fetch (loud check in the
+    # pre-fetch gate); zero 109 refs before the head on p.373 (leak-check
+    # clean).
+    109: "( سورة الكافرون",
 }
 
 
@@ -1312,6 +1342,17 @@ END_CUT = {
     # (loud check in the pre-fetch gate); zero 108 refs after the cut on
     # p.373 (leak-check clean).
     108: "( سورة الكافرون",
+    # session 51 (2026-12-15): extracted from the served p.376 text (CHAR 0,
+    # PAGE-TOP boundary, probe script
+    # /home/z/my-project/scripts/probe_mizan_generic.py) — the full head is
+    # "( سورة النصر مدنية وهي ثلاث آيات )" (print count 3 = Tanzil substrate
+    # count for surah 110 — extracted, never typed; the print titles Nasr
+    # مدنية — per-print apparatus difference vs Qummi's
+    # makkiyya+[مَدَنِيَّةٌ] bracket form, documented); the p.376 occurrence
+    # is the ONLY one in the pp.373-376 blob. Count=1 verified before fetch
+    # (loud check in the pre-fetch gate); zero 109 refs after the cut on
+    # p.376 (leak-check clean).
+    109: "( سورة النصر",
 }
 
 

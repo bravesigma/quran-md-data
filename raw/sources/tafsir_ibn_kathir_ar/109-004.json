@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "109:4": {
+    "id": 6211
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">فما ههنا بمعنى من قال <span class=\"red\">\"ولا أنا عابد ما عبدتم ولا أنتم عابدون ما أعبد\"</span> أي ولا أعبد عبادتكم أي لا أسلكها ولا أقتدي بها وإنما أعبد الله على الوجه الذي يحبه ويرضاه.</p>"
+ }
+}

@@ -9066,6 +9066,61 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الكوثر",
    "end_cut_at": "( سورة الكافرون"
+  },
+  "109": {
+   "verses": [
+    {
+     "ref": "109:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 166,
+     "sha256": "012cc9bac662357640d66b6a3d88628e73172dc4749522658dd5b6c0037fcc16"
+    },
+    {
+     "ref": "109:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 2,
+     "segment_chars": 424,
+     "sha256": "d3600c8a85eccbefdfa0ab2d73ee69d48582ac150b193dbe24cb40b7fa77ffba"
+    },
+    {
+     "ref": "109:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 256,
+     "sha256": "c805cedaf6f6a92077780b5c22aa305e1be674a678241ec70999babeca80ab63"
+    },
+    {
+     "ref": "109:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 65,
+     "sha256": "4ad22a436192ef15c0157fa398b4851801c1b046f866e456b9f2de9461e4f907"
+    },
+    {
+     "ref": "109:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 256,
+     "sha256": "c805cedaf6f6a92077780b5c22aa305e1be674a678241ec70999babeca80ab63"
+    },
+    {
+     "ref": "109:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 2216,
+     "sha256": "c6dc5dfb6a5aa7757a153dd89b497e2a582b35227fd6b2cc64541d423c2dbb21"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الكافرون",
+   "end_cut_at": "( سورة النصر"
   }
  },
  "pages": {
@@ -14692,6 +14747,18 @@
   "20:373": {
    "sha256": "0b0e7d3725132c0208145bc22c9ae92e460d9738d5030e2e11cc60921d0899b0",
    "bytes": 38917
+  },
+  "20:374": {
+   "sha256": "853757fca7d7d120a984d6b380568758a774aae4b89ad1e19c8119e3717ee571",
+   "bytes": 39532
+  },
+  "20:375": {
+   "sha256": "cb0b6eb10b5c0603341f8b20c62c9c569f164517a09a1c7131d9d19fabc0f4ea",
+   "bytes": 39278
+  },
+  "20:376": {
+   "sha256": "31e281afabb21eb4e820870e2eb356ce86e363d3ff4e86584c8dba6e7a86c48d",
+   "bytes": 39133
   }
  },
  "uncovered_verses": {}

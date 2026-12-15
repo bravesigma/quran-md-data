@@ -13066,6 +13066,64 @@
      "sha256": "aca09312e6589e24c7596cc35bf52bfbbf781483bc295f828c2531c7494cb686"
     }
    ]
+  },
+  "109": {
+   "verses": [
+    {
+     "ref": "109:1",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 202,
+     "sha256": "9ab787bdf6df9022d928b42cdc2991947ffe41decbfc37043626e3e3b88551ff"
+    },
+    {
+     "ref": "109:2",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 26,
+     "sha256": "8ae181b4b2d99c1df6d6aeb551e7f34d1dfe332337dc109243359804b2bfd9f0"
+    },
+    {
+     "ref": "109:3",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 36,
+     "sha256": "1bd81c9668d11a0d57baef782eb2924f8f5818c770e5cf9918034b2aa5001c98"
+    },
+    {
+     "ref": "109:4",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 32,
+     "sha256": "b50a0498d82c0a00cf41a9d5badd37bf4b84d5fa0cd5b65c71a2636c7dfb5f73"
+    },
+    {
+     "ref": "109:5",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 911,
+     "sha256": "01085a377367fb921412331c4e7b6e3ace21f25f64538033e15516ae6d68448c"
+    },
+    {
+     "ref": "109:6",
+     "anchored": true,
+     "emit": true,
+     "method": "ns",
+     "flag": "anchor matched ignoring intra-word spacing and inline footnote markers (edition orthography; quote verbatim from substrate)",
+     "segment_chars": 290,
+     "sha256": "974a7bed38eb42136b0ec0c1274d9a783c4a7cdcf8820bcc34069a0cb57d6963"
+    }
+   ]
   }
  },
  "pages": {
@@ -13880,6 +13938,10 @@
   "2:445": {
    "sha256": "04e732c2f594a4ba37c076968945fe676c16ad1df1ec5bbef4e1497bde9f18be",
    "bytes": 36953
+  },
+  "2:446": {
+   "sha256": "98085ddfcc56abdc5c455aa3c717296d393e39ec19be34a4f59dec1d7e946227",
+   "bytes": 37986
   }
  },
  "uncovered_verses": {
