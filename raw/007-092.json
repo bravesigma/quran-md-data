@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:92",
+  "surah_number": 7,
+  "ayah_number": 92,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 162,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "ٱلَّذِينَ كَذَّبُوا۟ شُعَيْبًا كَأَن لَّمْ يَغْنَوْا۟ فِيهَا ۚ ٱلَّذِينَ كَذَّبُوا۟ شُعَيْبًا كَانُوا۟ هُمُ ٱلْخَـٰسِرِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:92:1",
+    "7:92:2",
+    "7:92:3",
+    "7:92:4",
+    "7:92:5",
+    "7:92:6",
+    "7:92:7",
+    "7:92:8",
+    "7:92:9",
+    "7:92:10",
+    "7:92:11",
+    "7:92:12",
+    "7:92:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "كَذَّبُ وا@",
+      "transliteration": "",
+      "root": "كذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَذَّبَ",
+      "ref": "7:92:2"
+    },
+    {
+      "word_ar": "يَغْنَ وْا@",
+      "transliteration": "",
+      "root": "غني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَغْنَىٰ",
+      "ref": "7:92:6"
+    },
+    {
+      "word_ar": "كَانُ وا@",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:92:11"
+    },
+    {
+      "word_ar": "ٱلْ خَٰسِرِينَ",
+      "transliteration": "",
+      "root": "خسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰسِرِين",
+      "ref": "7:92:13"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:66": {
+    "id": 1020
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله :  قَالَ الْمَلأُ الَّذِينَ كَفَرُوا مِنْ قَوْمِهِ إِنَّا لَنَرَاكَ فِي سَفَاهَةٍ وَإِنَّا لَنَظُنُّكَ مِنَ الْكَاذِبِينَ <span class=\"arabic qpc-hafs green\">(66)</span></p><p lang=\"ar\" class=\"ar \">قال أبو جعفر: يقول تعالى ذكره: مخبرًا عما أجاب هودًا به قومُه الذين كفروا بالله: <span class=\"red\">\" قال الملأ الذين كفروا \"</span> ،<span class=\"blue\"> يعني:</span> الذين جحدوا توحيد الله وأنكروا رسالة الله إليهم <span class=\"arabic qpc-hafs green\">(18)</span></p><p lang=\"ar\" class=\"ar \">=<span class=\"red\">\" إِنَّا لَنَرَاكَ\"</span> ، يا هود <span class=\"red\">\" في سفاهة \"</span> ،<span class=\"blue\"> يعنون:</span> في ضلالة عن الحق والصواب  بتركك ديننا وعبادة آلهتنا <span class=\"arabic qpc-hafs green\">(19)</span> =<span class=\"red\">\" وَإِنَّا لَنَظُنُّكَ مِنَ الْكَاذِبِينَ\"</span> .</p>"
+ }
+}

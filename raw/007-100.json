@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:100",
+  "surah_number": 7,
+  "ayah_number": 100,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 163,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "أَوَلَمْ يَهْدِ لِلَّذِينَ يَرِثُونَ ٱلْأَرْضَ مِنۢ بَعْدِ أَهْلِهَآ أَن لَّوْ نَشَآءُ أَصَبْنَـٰهُم بِذُنُوبِهِمْ ۚ وَنَطْبَعُ عَلَىٰ قُلُوبِهِمْ فَهُمْ لَا يَسْمَعُونَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:100:1",
+    "7:100:2",
+    "7:100:3",
+    "7:100:4",
+    "7:100:5",
+    "7:100:6",
+    "7:100:7",
+    "7:100:8",
+    "7:100:9",
+    "7:100:10",
+    "7:100:11",
+    "7:100:12",
+    "7:100:13",
+    "7:100:14",
+    "7:100:15",
+    "7:100:16",
+    "7:100:17",
+    "7:100:18",
+    "7:100:19"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "يَهْدِ",
+      "transliteration": "",
+      "root": "هدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "هَدَى",
+      "ref": "7:100:2"
+    },
+    {
+      "word_ar": "يَرِثُ ونَ",
+      "transliteration": "",
+      "root": "ورث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَرِثَ",
+      "ref": "7:100:4"
+    },
+    {
+      "word_ar": "ٱلْ أَرْضَ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "7:100:5"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "7:100:7"
+    },
+    {
+      "word_ar": "أَهْلِ هَا^",
+      "transliteration": "",
+      "root": "اهل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَهْل",
+      "ref": "7:100:8"
+    },
+    {
+      "word_ar": "نَشَا^اُ",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "7:100:11"
+    },
+    {
+      "word_ar": "أَصَبْ نَٰ هُم",
+      "transliteration": "",
+      "root": "صوب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصَابَ",
+      "ref": "7:100:12"
+    },
+    {
+      "word_ar": "بِ ذُنُوبِ هِمْ",
+      "transliteration": "",
+      "root": "ذنب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَنب",
+      "ref": "7:100:13"
+    },
+    {
+      "word_ar": "وَ نَطْبَعُ",
+      "transliteration": "",
+      "root": "طبع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَبَعَ",
+      "ref": "7:100:14"
+    },
+    {
+      "word_ar": "قُلُوبِ هِمْ",
+      "transliteration": "",
+      "root": "قلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلْب",
+      "ref": "7:100:16"
+    },
+    {
+      "word_ar": "يَسْمَعُ ونَ",
+      "transliteration": "",
+      "root": "سمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمِعَ",
+      "ref": "7:100:19"
+    }
+  ]
+}

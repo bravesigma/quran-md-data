@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:7",
+  "surah_number": 7,
+  "ayah_number": 7,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 151,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "فَلَنَقُصَّنَّ عَلَيْهِم بِعِلْمٍ ۖ وَمَا كُنَّا غَآئِبِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:7:1",
+    "7:7:2",
+    "7:7:3",
+    "7:7:4",
+    "7:7:5",
+    "7:7:6"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "فَ لَ نَقُصَّ نَّ",
+      "transliteration": "",
+      "root": "قصص",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَصَّ",
+      "ref": "7:7:1"
+    },
+    {
+      "word_ar": "بِ عِلْمٌ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِلْم",
+      "ref": "7:7:3"
+    },
+    {
+      "word_ar": "كُ نَّا",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:7:5"
+    },
+    {
+      "word_ar": "غَا^ةِبِينَ",
+      "transliteration": "",
+      "root": "غيب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَا^ةِبِين",
+      "ref": "7:7:6"
+    }
+  ]
+}

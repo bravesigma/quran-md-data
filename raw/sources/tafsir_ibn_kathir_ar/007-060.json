@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:60": {
+    "id": 1014
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قال الملأ من قومه )</span> أي : الجمهور والسادة والقادة والكبراء منهم : <span class=\"arabic qpc-hafs\">( إنا لنراك في ضلال مبين )</span> أي : في دعوتك إيانا إلى ترك عبادة هذه الأصنام التي وجدنا عليها آباءنا . وهكذا حال الفجار إنما يرون الأبرار في ضلالة ،<span class=\"blue\"> كما قال تعالى :</span> <span class=\"arabic qpc-hafs\">( وإذا رأوهم قالوا إن هؤلاء لضالون )</span> <span class=\"reference brown\">[ المطففين : 32 ]</span> ، <span class=\"arabic qpc-hafs\">( وقال الذين كفروا للذين آمنوا لو كان خيرا ما سبقونا إليه وإذ لم يهتدوا به فسيقولون هذا إفك قديم )</span> <span class=\"reference brown\">[ الأحقاف : 11 ]</span> إلى غير ذلك من الآيات .</p>"
+ }
+}

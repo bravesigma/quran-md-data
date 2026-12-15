@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:99": {
+    "id": 1053
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( فلا يأمن مكر الله إلا القوم الخاسرون )</span> ; ولهذا قال الحسن البصري ،<span class=\"blue\"> رحمه الله :</span> المؤمن يعمل بالطاعات وهو مشفق وجل خائف ، والفاجر يعمل بالمعاصي وهو آمن .</p>"
+ }
+}

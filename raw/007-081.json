@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:81",
+  "surah_number": 7,
+  "ayah_number": 81,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 160,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:81:1",
+    "7:81:2",
+    "7:81:3",
+    "7:81:4",
+    "7:81:5",
+    "7:81:6",
+    "7:81:7",
+    "7:81:8",
+    "7:81:9",
+    "7:81:10",
+    "7:81:11"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "لَ تَأْتُ ونَ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "7:81:2"
+    },
+    {
+      "word_ar": "ٱل رِّجَالَ",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجَال",
+      "ref": "7:81:3"
+    },
+    {
+      "word_ar": "شَهْوَةً",
+      "transliteration": "",
+      "root": "شهو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَهْوَة",
+      "ref": "7:81:4"
+    },
+    {
+      "word_ar": "دُونِ",
+      "transliteration": "",
+      "root": "دون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دُون",
+      "ref": "7:81:6"
+    },
+    {
+      "word_ar": "ٱل نِّسَا^اِ",
+      "transliteration": "",
+      "root": "نسو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نِسَا^ا",
+      "ref": "7:81:7"
+    },
+    {
+      "word_ar": "قَوْمٍ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "7:81:10"
+    },
+    {
+      "word_ar": "مُّسْرِفُونَ",
+      "transliteration": "",
+      "root": "سرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسْرِف",
+      "ref": "7:81:11"
+    }
+  ]
+}

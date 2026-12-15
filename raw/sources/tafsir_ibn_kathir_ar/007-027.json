@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:27": {
+    "id": 981
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى محذرا بني آدم من إبليس وقبيله ، ومبينا لهم عداوته القديمة لأبي البشر آدم ، عليه السلام ، في سعيه في إخراجه من الجنة التي هي دار النعيم ، إلى دار التعب والعناء - والتسبب في هتك عورته بعدما كانت مستورة عنه ، وما هذا إلا عن عداوة أكيدة ،<span class=\"blue\"> وهذا كقوله تعالى :</span> <span class=\"arabic qpc-hafs\">( أفتتخذونه وذريته أولياء من دوني وهم لكم عدو بئس للظالمين بدلا )</span> <span class=\"reference brown\">[ الكهف : 50 ]</span> .</p>"
+ }
+}

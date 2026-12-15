@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:2": {
+    "id": 956
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قوله <span class=\"arabic qpc-hafs\">( كتاب أنزل إليك )</span> أي : هذا كتاب أنزل إليك ،<span class=\"blue\"> أي :</span> من ربك ، <span class=\"arabic qpc-hafs\">( فلا يكن في صدرك حرج منه )</span> قال مجاهد ،<span class=\"blue\"> وعطاء وقتادة والسدي :</span> شك منه .</p><p lang=\"ar\" class=\"ar \">وقيل : لا تتحرج به في إبلاغه والإنذار به واصبر كما صبر أولو العزم من الرسل; ولهذا قال : <span class=\"arabic qpc-hafs\">( لتنذر به )</span> أي : أنزل إليك لتنذر به الكافرين ، <span class=\"arabic qpc-hafs\">( وذكرى للمؤمنين )</span> .</p>"
+ }
+}

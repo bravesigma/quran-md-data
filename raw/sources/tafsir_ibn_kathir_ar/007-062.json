@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:62": {
+    "id": 1016
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( أبلغكم رسالات ربي وأنصح لكم وأعلم من الله ما لا تعلمون )</span> وهذا شأن الرسول ، أن يكون بليغا فصيحا ناصحا بالله ، لا يدركهم أحد من خلق الله في هذه الصفات ،<span class=\"blue\"> كما جاء في صحيح مسلم :</span> أن رسول الله صلى الله عليه وسلم قال لأصحابه يوم عرفة ،<span class=\"blue\"> وهم أوفر ما كانوا وأكثر جمعا :</span> <span class=\"red\">\" أيها الناس ، إنكم مسئولون عني ، فما أنتم قائلون ؟ \"</span> قالوا : نشهد أنك بلغت وأديت ونصحت ،<span class=\"blue\"> فجعل يرفع إصبعه إلى السماء وينكتها عليهم ويقول :</span> <span class=\"red\">\" اللهم اشهد ، اللهم اشهد \"</span></p>"
+ }
+}

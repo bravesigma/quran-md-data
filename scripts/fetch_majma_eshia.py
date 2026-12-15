@@ -713,7 +713,19 @@ SPANS = {
     # structural-boundary class — the next surah's head lives cross-volume
     # in vol 4); leak-checks clean.
     5: [(3, 231, 418)],
+    # session 58 (2026-12-16): الأعراف head '(7) سورة الأعراف مكية و آياتها
+    # ست و مائتان (206)' (print count 206 = Tanzil — agrees) opens vol4
+    # p.608 TOP char 6 (the '(1) - ' 6-char artifact precedes — the s5
+    # p.231 class); the print's توضيح records a Medinan opinion (قتادة و
+    # الضحاك) against the head's مكية — documented, api Meccan (the s114
+    # dispute class). SCOPE-BOUNDED span for the 1-100 targets: p.699 refs
+    # {99}, p.700 refs {100,101} (the 7:100-101 group discussion — 100 is a
+    # target, p.700 must be inside), pp.701-702 are ref-less lughat of the
+    # same region, p.703 jumps to {106,107} -> end at 700 (the surah-6
+    # partial-scope precedent); leak-checks clean.
+    7: [(4, 608, 700)],
 }
+
 
 
 
@@ -833,10 +845,22 @@ def segment_surah(S: int, blob: str, targets: list, tz: dict) -> dict:
             nxt = [f[0] for f in flat if f[0] > anchor[0] and f[1] > a]
             start, end = anchor[0], (min(nxt) if nxt else len(blob))
         else:
+            # session-58 inversion guard (the session-1 Qummi hardening
+            # class): an unanchored verse's window must open at the LAST
+            # anchor position BEFORE it IN BLOB ORDER and close at the NEXT
+            # anchor position AFTER that IN BLOB ORDER. The naive
+            # min(ayah<a)/min(ayah>a) pair inverts when the print's apparatus
+            # quotes out-of-order verses early in the blob (surah 7's head
+            # page p.608 carries apparatus refs {29,137}: for 7:6 the naive
+            # end bound lands INSIDE the head page, before the 7:2-5
+            # discussion -> 0-char window). The guard keeps the merged
+            # segment non-empty and honest; never guessed.
             prev = [f[0] for f in flat if f[1] < a]
-            nxt = [f[0] for f in flat if f[1] > a]
-            start = min(prev) if prev else 0
+            start = max(prev) if prev else 0
+            nxt = [f[0] for f in flat if f[0] > start]
             end = min(nxt) if nxt else len(blob)
+            if end <= start:
+                end = len(blob)
             flag = "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)"
         seg = PAGE_MARK.sub("‖", blob[start:end]).strip()
         f = TEXT / f"{S}-{a:03d}.txt"

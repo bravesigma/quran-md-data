@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:57",
+  "surah_number": 7,
+  "ayah_number": 57,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 157,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "وَهُوَ ٱلَّذِى يُرْسِلُ ٱلرِّيَـٰحَ بُشْرًۢا بَيْنَ يَدَىْ رَحْمَتِهِۦ ۖ حَتَّىٰٓ إِذَآ أَقَلَّتْ سَحَابًا ثِقَالًا سُقْنَـٰهُ لِبَلَدٍ مَّيِّتٍ فَأَنزَلْنَا بِهِ ٱلْمَآءَ فَأَخْرَجْنَا بِهِۦ مِن كُلِّ ٱلثَّمَرَٰتِ ۚ كَذَٰلِكَ نُخْرِجُ ٱلْمَوْتَىٰ لَعَلَّكُمْ تَذَكَّرُونَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:57:1",
+    "7:57:2",
+    "7:57:3",
+    "7:57:4",
+    "7:57:5",
+    "7:57:6",
+    "7:57:7",
+    "7:57:8",
+    "7:57:9",
+    "7:57:10",
+    "7:57:11",
+    "7:57:12",
+    "7:57:13",
+    "7:57:14",
+    "7:57:15",
+    "7:57:16",
+    "7:57:17",
+    "7:57:18",
+    "7:57:19",
+    "7:57:20",
+    "7:57:21",
+    "7:57:22",
+    "7:57:23",
+    "7:57:24",
+    "7:57:25",
+    "7:57:26",
+    "7:57:27",
+    "7:57:28",
+    "7:57:29"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "يُرْسِلُ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْسَلَ",
+      "ref": "7:57:3"
+    },
+    {
+      "word_ar": "ٱل رِّيَٰحَ",
+      "transliteration": "",
+      "root": "روح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِيح",
+      "ref": "7:57:4"
+    },
+    {
+      "word_ar": "بُشْرً[ا",
+      "transliteration": "",
+      "root": "بشر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بُشْر",
+      "ref": "7:57:5"
+    },
+    {
+      "word_ar": "بَيْنَ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَيْن",
+      "ref": "7:57:6"
+    },
+    {
+      "word_ar": "يَدَىْ",
+      "transliteration": "",
+      "root": "يدي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَد",
+      "ref": "7:57:7"
+    },
+    {
+      "word_ar": "رَحْمَتِ هِ.",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَحْمَة",
+      "ref": "7:57:8"
+    },
+    {
+      "word_ar": "أَقَلَّتْ",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَقَلَّتْ",
+      "ref": "7:57:11"
+    },
+    {
+      "word_ar": "سَحَابًا",
+      "transliteration": "",
+      "root": "سحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَحَاب",
+      "ref": "7:57:12"
+    },
+    {
+      "word_ar": "ثِقَالًا",
+      "transliteration": "",
+      "root": "ثقل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَقِيل",
+      "ref": "7:57:13"
+    },
+    {
+      "word_ar": "سُقْ نَٰ هُ",
+      "transliteration": "",
+      "root": "سوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سِيقَ",
+      "ref": "7:57:14"
+    },
+    {
+      "word_ar": "لِ بَلَدٌ",
+      "transliteration": "",
+      "root": "بلد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَلَد",
+      "ref": "7:57:15"
+    },
+    {
+      "word_ar": "مَّيِّتٌ",
+      "transliteration": "",
+      "root": "موت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّيِّت",
+      "ref": "7:57:16"
+    },
+    {
+      "word_ar": "فَ أَنزَلْ نَا",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "7:57:17"
+    },
+    {
+      "word_ar": "ٱلْ مَا^اَ",
+      "transliteration": "",
+      "root": "موه",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَا^ا",
+      "ref": "7:57:19"
+    },
+    {
+      "word_ar": "فَ أَخْرَجْ نَا",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "7:57:20"
+    },
+    {
+      "word_ar": "كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "7:57:23"
+    },
+    {
+      "word_ar": "ٱل ثَّمَرَٰتِ",
+      "transliteration": "",
+      "root": "ثمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ثَمَرَٰت",
+      "ref": "7:57:24"
+    },
+    {
+      "word_ar": "تَذَكَّرُ ونَ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَذَكَّرَ",
+      "ref": "7:57:29"
+    }
+  ]
+}

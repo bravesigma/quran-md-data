@@ -1,0 +1,147 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:23",
+  "surah_number": 7,
+  "ayah_number": 23,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 153,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:23:1",
+    "7:23:2",
+    "7:23:3",
+    "7:23:4",
+    "7:23:5",
+    "7:23:6",
+    "7:23:7",
+    "7:23:8",
+    "7:23:9",
+    "7:23:10",
+    "7:23:11",
+    "7:23:12"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ ا",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:23:1"
+    },
+    {
+      "word_ar": "رَبَّ نَا",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "7:23:2"
+    },
+    {
+      "word_ar": "ظَلَمْ نَا^",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَلَمَ",
+      "ref": "7:23:3"
+    },
+    {
+      "word_ar": "أَنفُسَ نَا",
+      "transliteration": "",
+      "root": "نفس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَفْس",
+      "ref": "7:23:4"
+    },
+    {
+      "word_ar": "تَغْفِرْ",
+      "transliteration": "",
+      "root": "غفر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَفَرَ",
+      "ref": "7:23:7"
+    },
+    {
+      "word_ar": "وَ تَرْحَمْ نَا",
+      "transliteration": "",
+      "root": "رحم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَّحِمَ",
+      "ref": "7:23:9"
+    },
+    {
+      "word_ar": "لَ نَكُونَ نَّ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:23:10"
+    },
+    {
+      "word_ar": "ٱلْ خَٰسِرِينَ",
+      "transliteration": "",
+      "root": "خسر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَٰسِرِين",
+      "ref": "7:23:12"
+    }
+  ]
+}

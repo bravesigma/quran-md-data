@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:21": {
+    "id": 975
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وقاسمهما )</span> أي : حلف لهما بالله : <span class=\"arabic qpc-hafs\">( إني لكما لمن الناصحين )</span> فإني من قبلكما هاهنا ، وأعلم بهذا المكان ، وهذا من باب المفاعلة والمراد أحد الطرفين ، كما قال خالد بن زهير ،<span class=\"blue\"> ابن عم أبي ذؤيب :</span></p><p>وقاسمها بالله جهدا لأنتم ألذ من السلوى إذ ما نشورها</p><p lang=\"ar\" class=\"ar \">أي : حلف لهما بالله على ذلك حتى خدعهما ، وقد يخدع المؤمن بالله ،<span class=\"blue\"> فقال :</span> إني خلقت قبلكما ، وأنا أعلم منكما ، فاتبعاني أرشدكما .<span class=\"blue\"> وكان بعض أهل العلم يقول :</span> <span class=\"red\">\" من خادعنا بالله خدعنا له \"</span> .</p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:67": {
+    "id": 1021
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">في قيلك:  إِنِّي رَسُولٌ مِنْ رَبِّ الْعَالَمِينَ  = قال: <span class=\"red\">\" يا قوم ليس بي سفاهة \"</span> ،<span class=\"blue\"> يقول:</span> أي ضلالة عن الحق والصواب =<span class=\"red\">\" ولكني رسول من رب العالمين \"</span> ، أرسلني، فأنا أبلغكم رسالات ربي، وأؤدّيها إليكم كما أمرني أن أؤدِّيَها.</p><p>-----------------</p><p>الهوامش :</p><p><span class=\"arabic qpc-hafs green\">(18)</span> انظر تفسير الملأ\" فيما سلف قريبًا ص: 499 ،<span class=\"blue\"> تعليق:</span> 3 ، والمراجع هناك.</p><p><span class=\"arabic qpc-hafs green\">(19)</span> انظر تفسير<span class=\"red\">\"السفاهة\"</span> فيما سلف ص: 153 ،<span class=\"blue\"> تعليق:</span> 4 ، والمراجع هناك.</p>"
+ }
+}

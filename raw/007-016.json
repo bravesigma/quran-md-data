@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:16",
+  "surah_number": 7,
+  "ayah_number": 16,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 152,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "قَالَ فَبِمَآ أَغْوَيْتَنِى لَأَقْعُدَنَّ لَهُمْ صِرَٰطَكَ ٱلْمُسْتَقِيمَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:16:1",
+    "7:16:2",
+    "7:16:3",
+    "7:16:4",
+    "7:16:5",
+    "7:16:6",
+    "7:16:7"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:16:1"
+    },
+    {
+      "word_ar": "أَغْوَيْ تَ نِى",
+      "transliteration": "",
+      "root": "غوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَغْوَيْ",
+      "ref": "7:16:3"
+    },
+    {
+      "word_ar": "لَ أَقْعُدَ نَّ",
+      "transliteration": "",
+      "root": "قعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَعَدَ",
+      "ref": "7:16:4"
+    },
+    {
+      "word_ar": "صِرَٰطَ كَ",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "7:16:6"
+    },
+    {
+      "word_ar": "ٱلْ مُسْتَقِيمَ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّسْتَقِيم",
+      "ref": "7:16:7"
+    }
+  ]
+}

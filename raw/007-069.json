@@ -1,0 +1,242 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:69",
+  "surah_number": 7,
+  "ayah_number": 69,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 159,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "أَوَعَجِبْتُمْ أَن جَآءَكُمْ ذِكْرٌ مِّن رَّبِّكُمْ عَلَىٰ رَجُلٍ مِّنكُمْ لِيُنذِرَكُمْ ۚ وَٱذْكُرُوٓا۟ إِذْ جَعَلَكُمْ خُلَفَآءَ مِنۢ بَعْدِ قَوْمِ نُوحٍ وَزَادَكُمْ فِى ٱلْخَلْقِ بَصْۜطَةً ۖ فَٱذْكُرُوٓا۟ ءَالَآءَ ٱللَّهِ لَعَلَّكُمْ تُفْلِحُونَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:69:1",
+    "7:69:2",
+    "7:69:3",
+    "7:69:4",
+    "7:69:5",
+    "7:69:6",
+    "7:69:7",
+    "7:69:8",
+    "7:69:9",
+    "7:69:10",
+    "7:69:11",
+    "7:69:12",
+    "7:69:13",
+    "7:69:14",
+    "7:69:15",
+    "7:69:16",
+    "7:69:17",
+    "7:69:18",
+    "7:69:19",
+    "7:69:20",
+    "7:69:21",
+    "7:69:22",
+    "7:69:23",
+    "7:69:24",
+    "7:69:25",
+    "7:69:26",
+    "7:69:27"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "أَ وَ عَجِبْ تُمْ",
+      "transliteration": "",
+      "root": "عجب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَجِبُ",
+      "ref": "7:69:1"
+    },
+    {
+      "word_ar": "جَا^اَ كُمْ",
+      "transliteration": "",
+      "root": "جيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَا^اَ",
+      "ref": "7:69:3"
+    },
+    {
+      "word_ar": "ذِكْرٍ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذِكْر",
+      "ref": "7:69:4"
+    },
+    {
+      "word_ar": "رَّبِّ كُمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "7:69:6"
+    },
+    {
+      "word_ar": "رَجُلٌ",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَجُل",
+      "ref": "7:69:8"
+    },
+    {
+      "word_ar": "لِ يُنذِرَ كُمْ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنذَرَ",
+      "ref": "7:69:10"
+    },
+    {
+      "word_ar": "جَعَلَ كُمْ",
+      "transliteration": "",
+      "root": "جعل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَعَلَ",
+      "ref": "7:69:13"
+    },
+    {
+      "word_ar": "خُلَفَا^اَ",
+      "transliteration": "",
+      "root": "خلف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلِيفَة",
+      "ref": "7:69:14"
+    },
+    {
+      "word_ar": "بَعْدِ",
+      "transliteration": "",
+      "root": "بعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَعْد",
+      "ref": "7:69:16"
+    },
+    {
+      "word_ar": "قَوْمِ",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "7:69:17"
+    },
+    {
+      "word_ar": "وَ زَادَ كُمْ",
+      "transliteration": "",
+      "root": "زيد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَادَ",
+      "ref": "7:69:19"
+    },
+    {
+      "word_ar": "ٱلْ خَلْقِ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلْق",
+      "ref": "7:69:21"
+    },
+    {
+      "word_ar": "بَص:ْطَةً",
+      "transliteration": "",
+      "root": "بسط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَصطَة",
+      "ref": "7:69:22"
+    },
+    {
+      "word_ar": "اَالَا^اَ",
+      "transliteration": "",
+      "root": "الو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَالَا^ا",
+      "ref": "7:69:24"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "7:69:25"
+    },
+    {
+      "word_ar": "تُفْلِحُ ونَ",
+      "transliteration": "",
+      "root": "فلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَفْلَحَ",
+      "ref": "7:69:27"
+    }
+  ]
+}

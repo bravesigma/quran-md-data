@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:90": {
+    "id": 1044
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">خبر تعالى عن شدة كفر قوم شعيب وتمردهم وعتوهم ، وما هم فيه من الضلال ، وما جبلت عليه قلوبهم من المخالفة للحق ، ولهذا أقسموا وقالوا <span class=\"arabic qpc-hafs\">( لئن اتبعتم شعيبا إنكم إذا لخاسرون )</span> فلهذا عقب ذلك بقوله :</p>"
+ }
+}

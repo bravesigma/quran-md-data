@@ -586,7 +586,53 @@ scale the other 100 the same way."
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
 
-   **Session 57 (2026-12-15) — Al-Ma'idah (5) joins the KB, 54 surahs / 1,580 verses / 9,047 units. The post-tail gap-fill phase begins (the tail 71-114 completed in sessions 40-56; 61 surahs remain: 7, 8, 10-13, 15-18, 20-35, 37-54, 56-59, 61-66, 68-70).**
+   **Session 58 (2026-12-16) — Al-A'raf scope 7:1-100 joins the KB, 55 surahs / 1,680 verses / 9,639 units. The first partial-scope surah (7:1-100 of 206, the surah-6 74-90 partial precedent — the full Mizan A'raf territory runs pp.5-300+ with heavy essay interleaving; the 7:101-206 remainder is queued).**
+   Ayah count derived from the pinned Tanzil substrate FIRST (206 for the
+   full surah; scope 1-100) — all three print heads agree on 206: Qummi
+   BARE-marker'D '7 سورة الأعراف مكية و هي مائتان و ست آية 206' MID-vol1-
+   p.222 char 1847 with the 6:165 tail preceding (HEAD-ONLY override — the
+   plan supplies lo/hi (222,238) from the TOC pericope map for the 1-100
+   targets, the {head}-only form, NO hi/cut needed); Majma '(7) سورة
+   الأعراف مكية و آياتها ست و مائتان (206)' TOP vol4 p.608 char 6 (the
+   print's توضيح records a Medinan opinion — قتادة و الضحاك — against the
+   head's مكية, documented in-print, api.quran.com Meccan); Mizan
+   ARABIC-INDIC '(٧) سورة الأعراف مكية وهي مائتا وستة آية (٢٠٦)' char 23
+   of vol8 p.5 — a NEW head-form class (٧ in parens; only the section
+   basmala precedes; vol 8 pp.1-4 are blank بدون متن). Metadata
+   Al-A'raf/الأعراف Meccan (api.quran.com), mushaf pages 151-163, scaffold
+   100/100 fold-verified zero mismatches (106 scope-remainder ayahs
+   documented). Mizan page prefetch 224 pages (resumable foreground
+   chunks). Pre-fetch gate ALL PASS (prefetch_gate_s7.py — 38 checks).
+   Sunni fill 300 fetches ZERO new upstream 404s -> Sunni rebuild 4,726 ->
+   5,026. Eshia fetches: Qummi 55 anchored -> cat2 merged recovery
+   RECOVERED 39 (recover_qummi_merged_s7.py; the 57-102 pericope pages
+   quote only ~13 of its 46 verses verbatim — the print's word-gloss
+   style for this stretch) -> Qummi 94/100 with SIX honest TOC gaps
+   7:12/13/14/15/16/25 (the edition's own TOC map has no pericope for
+   them, never guessed); Majma 90 anchored + 10 merged = 100/100 ZERO
+   honest gaps (scope span (608,700) — p.700 carries the 7:100-101 group
+   discussion); Mizan via the TARGETED DRIVER fetch_mizan_s7_targeted.py
+   (all 200 span pages pre-cached, zero page drift) 94 anchored + 4
+   merged = 98/100 with TWO honest gaps 7:6/7:39. SESSION-58 MACHINERY
+   FIX: the Majma segment_surah gained the inversion guard (the s1 Qummi
+   hardening class) — the head-page apparatus refs {29,137} made the
+   naive min(ayah>a) end bound land BEFORE the preceding discussion for
+   nine verses -> 0-char windows; the guard opens at the nearest
+   preceding anchor IN BLOB ORDER, the targeted driver re-segmented s7
+   clean, all ten merged windows non-empty. Drift GOTCHA handled
+   (recover_s7_eshia.py, expected 8-file modified set matched exactly).
+   Ingest chain: Qummi 1,459 -> 1,553, Majma 1,204 -> 1,304, Mizan 1,174
+   -> 1,272, Ayyashi 46, Kenz 438 -> Imami 4,613; total KB 9,047 ->
+   9,639. Morphology 1,680 verse files; coverage 1,680/55; verify.py
+   G1-G6 PASS. SFT 1,548 -> 1,648 (surah 7 = TRAIN split; resplit
+   TRAIN_SURAHS +7 registered), flats 1,648/32/364/32. QA battery
+   re-baselined (1,680/1,648/55) ALL PASS + new surah-7 integrity block
+   (391 checks). DPO/probe deliberately untouched (documented policy).
+   Plugin v0.45.0 -> v0.46.0 (s7 asserts, 9/9). Next target: the surah-7
+   scope remainder 7:101-206, or surah 8 (Al-Anfal, 75 ayat) — the next
+   numeric gap.
+
+**Session 57 (2026-12-15) — Al-Ma'idah (5) joins the KB, 54 surahs / 1,580 verses / 9,047 units. The post-tail gap-fill phase begins (the tail 71-114 completed in sessions 40-56; 61 surahs remain: 7, 8, 10-13, 15-18, 20-35, 37-54, 56-59, 61-66, 68-70).**
    Ayah count derived from the pinned Tanzil substrate FIRST (120; all three
    print heads agree: Qummi BARE-marker'D '5 سورة المائدة مدنية و هي مائة و
    عشرون آية 120' MID-vol1-p.160 char 276 — NO tashkeel in this early-print

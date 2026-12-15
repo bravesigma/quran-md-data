@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:61": {
+    "id": 1015
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قال يا قوم ليس بي ضلالة ولكني رسول من رب العالمين )</span> أي : ما أنا ضال ، ولكن أنا رسول من رب كل شيء ومليكه</p>"
+ }
+}

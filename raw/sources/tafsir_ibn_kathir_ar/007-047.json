@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:47": {
+    "id": 1001
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( وإذا صرفت أبصارهم تلقاء أصحاب النار قالوا ربنا لا تجعلنا مع القوم الظالمين )</span> قال الضحاك ،<span class=\"blue\"> عن ابن عباس :</span> إن أصحاب الأعراف إذا نظروا إلى أهل النار وعرفوهم قالوا : <span class=\"arabic qpc-hafs\">( ربنا لا تجعلنا مع القوم الظالمين )</span> .</p><p lang=\"ar\" class=\"ar \">وقال السدي : وإذا مروا بهم - يعني بأصحاب الأعراف -<span class=\"blue\"> بزمرة يذهب بها إلى النار قالوا :</span> <span class=\"arabic qpc-hafs\">( ربنا لا تجعلنا مع القوم الظالمين )</span> .</p><p>وقال عكرمة : تحدد وجوههم في النار ، فإذا رأوا أصحاب الجنة ذهب ذلك عنهم .</p><p lang=\"ar\" class=\"ar \">وقال عبد الرحمن بن زيد بن أسلم في قوله : <span class=\"arabic qpc-hafs\">( وإذا صرفت أبصارهم تلقاء أصحاب النار )</span> فرأوا وجوههم مسودة ، وأعينهم مزرقة ، <span class=\"arabic qpc-hafs\">( قالوا ربنا لا تجعلنا مع القوم الظالمين )</span> .</p>"
+ }
+}

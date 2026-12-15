@@ -43,7 +43,8 @@ TRAIN_SURAHS = {"1", "2", "3", "4", "19", "36", "55", "67", "71", "72",
                 "96", "97", "98", "99", "100", "101", "102", "103", "104",
                 "105", "106", "107", "108", "109", "110", "111",
                 "112", "113", "114",
-                "5"}  # +112 s54; +113 s55; +114 s56 (tail complete); +5 s57 (post-tail gap-fill begins).
+                "5",
+                "7"}  # +112 s54; +113 s55; +114 s56 (tail complete); +5 s57 (post-tail gap-fill begins); +7 s58 (the 1-100 partial scope, the surah-6 precedent).
 HELDOUT_SURAHS = {"6", "9", "14", "60"}
 
 

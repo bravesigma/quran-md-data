@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:3": {
+    "id": 957
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى مخاطبا للعالم : <span class=\"arabic qpc-hafs\">( اتبعوا ما أنزل إليكم من ربكم )</span> أي : اقتفوا آثار النبي الأمي الذي جاءكم بكتاب أنزل إليكم من رب كل شيء ومليكه ، <span class=\"arabic qpc-hafs\">( ولا تتبعوا من دونه أولياء )</span> أي : لا تخرجوا عما جاءكم به الرسول إلى غيره ، فتكونوا قد عدلتم عن حكم الله إلى حكم غيره .</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قليلا ما تذكرون )</span> كقوله : <span class=\"arabic qpc-hafs\">( وما أكثر الناس ولو حرصت بمؤمنين )</span> <span class=\"reference brown\">[ يوسف : 103 ]</span> .<span class=\"blue\"> وقوله :</span> <span class=\"arabic qpc-hafs\">( وإن تطع أكثر من في الأرض يضلوك عن سبيل الله )</span> <span class=\"reference brown\">[ الأنعام : 116 ]</span> وقوله : <span class=\"arabic qpc-hafs\">( وما يؤمن أكثرهم بالله إلا وهم مشركون )</span> <span class=\"reference brown\">[ يوسف : 106 ]</span> .</p>"
+ }
+}

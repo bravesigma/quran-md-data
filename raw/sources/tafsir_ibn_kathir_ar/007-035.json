@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:35": {
+    "id": 989
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم أنذر تعالى بني آدم بأنه سيبعث إليهم رسلا يقصون عليهم آياته ،<span class=\"blue\"> وبشر وحذر فقال :</span> <span class=\"arabic qpc-hafs\">( فمن اتقى وأصلح )</span> أي : ترك المحرمات وفعل الطاعات <span class=\"arabic qpc-hafs\">( فلا خوف عليهم ولا هم يحزنون)</span></p>"
+ }
+}

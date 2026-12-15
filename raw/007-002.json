@@ -1,0 +1,148 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:2",
+  "surah_number": 7,
+  "ayah_number": 2,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 151,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "كِتَـٰبٌ أُنزِلَ إِلَيْكَ فَلَا يَكُن فِى صَدْرِكَ حَرَجٌ مِّنْهُ لِتُنذِرَ بِهِۦ وَذِكْرَىٰ لِلْمُؤْمِنِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:2:1",
+    "7:2:2",
+    "7:2:3",
+    "7:2:4",
+    "7:2:5",
+    "7:2:6",
+    "7:2:7",
+    "7:2:8",
+    "7:2:9",
+    "7:2:10",
+    "7:2:11",
+    "7:2:12",
+    "7:2:13"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "كِتَٰبٍ",
+      "transliteration": "",
+      "root": "كتب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كِتَٰب",
+      "ref": "7:2:1"
+    },
+    {
+      "word_ar": "أُنزِلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنزَلَ",
+      "ref": "7:2:2"
+    },
+    {
+      "word_ar": "يَكُن",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:2:5"
+    },
+    {
+      "word_ar": "صَدْرِ كَ",
+      "transliteration": "",
+      "root": "صدر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدْر",
+      "ref": "7:2:7"
+    },
+    {
+      "word_ar": "حَرَجٍ",
+      "transliteration": "",
+      "root": "حرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَرَج",
+      "ref": "7:2:8"
+    },
+    {
+      "word_ar": "لِ تُنذِرَ",
+      "transliteration": "",
+      "root": "نذر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَنذَرَ",
+      "ref": "7:2:10"
+    },
+    {
+      "word_ar": "وَ ذِكْرَىٰ",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذِكْرَىٰ",
+      "ref": "7:2:12"
+    },
+    {
+      "word_ar": "لِ لْ مُؤْمِنِينَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُؤْمِن",
+      "ref": "7:2:13"
+    }
+  ]
+}

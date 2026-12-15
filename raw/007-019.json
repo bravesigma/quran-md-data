@@ -1,0 +1,171 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:19",
+  "surah_number": 7,
+  "ayah_number": 19,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 152,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "وَيَـٰٓـَٔادَمُ ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ فَكُلَا مِنْ حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَـٰذِهِ ٱلشَّجَرَةَ فَتَكُونَا مِنَ ٱلظَّـٰلِمِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:19:1",
+    "7:19:2",
+    "7:19:3",
+    "7:19:4",
+    "7:19:5",
+    "7:19:6",
+    "7:19:7",
+    "7:19:8",
+    "7:19:9",
+    "7:19:10",
+    "7:19:11",
+    "7:19:12",
+    "7:19:13",
+    "7:19:14",
+    "7:19:15",
+    "7:19:16"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "ٱسْكُنْ",
+      "transliteration": "",
+      "root": "سكن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَكَنَ",
+      "ref": "7:19:2"
+    },
+    {
+      "word_ar": "وَ زَوْجُ كَ",
+      "transliteration": "",
+      "root": "زوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "زَوْج",
+      "ref": "7:19:4"
+    },
+    {
+      "word_ar": "ٱلْ جَنَّةَ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "7:19:5"
+    },
+    {
+      "word_ar": "فَ كُلَ ا",
+      "transliteration": "",
+      "root": "اكل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَكَلَ",
+      "ref": "7:19:6"
+    },
+    {
+      "word_ar": "حَيْثُ",
+      "transliteration": "",
+      "root": "حيث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَيْث",
+      "ref": "7:19:8"
+    },
+    {
+      "word_ar": "شِةْ تُمَا",
+      "transliteration": "",
+      "root": "شيا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَا^اَ",
+      "ref": "7:19:9"
+    },
+    {
+      "word_ar": "تَقْرَبَ ا",
+      "transliteration": "",
+      "root": "قرب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَقْرَبُ",
+      "ref": "7:19:11"
+    },
+    {
+      "word_ar": "ٱل شَّجَرَةَ",
+      "transliteration": "",
+      "root": "شجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَجَرَة",
+      "ref": "7:19:13"
+    },
+    {
+      "word_ar": "فَ تَكُونَ ا",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:19:14"
+    },
+    {
+      "word_ar": "ٱل ظَّٰلِمِينَ",
+      "transliteration": "",
+      "root": "ظلم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ظَالِم",
+      "ref": "7:19:16"
+    }
+  ]
+}

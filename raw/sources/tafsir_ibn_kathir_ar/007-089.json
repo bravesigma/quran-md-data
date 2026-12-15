@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:89": {
+    "id": 1043
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( وما يكون لنا أن نعود فيها إلا أن يشاء الله ربنا )</span> وهذا رد إلى المشيئة ، فإنه يعلم كل شيء ، وقد أحاط بكل شيء علما ، <span class=\"arabic qpc-hafs\">( على الله توكلنا )</span> أي : في أمورنا ما نأتي منها وما نذر <span class=\"arabic qpc-hafs\">( ربنا افتح بيننا وبين قومنا بالحق )</span> أي : افصل بيننا وبين قومنا ، وانصرنا عليهم ، <span class=\"arabic qpc-hafs\">( وأنت خير الفاتحين )</span> أي : خير الحاكمين ، فإنك العادل الذي لا يجور أبدا .</p>"
+ }
+}

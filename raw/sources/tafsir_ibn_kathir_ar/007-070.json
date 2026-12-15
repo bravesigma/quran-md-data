@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:70": {
+    "id": 1024
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى مخبرا عن تمردهم وطغيانهم وعنادهم وإنكارهم على هود ،<span class=\"blue\"> عليه السلام :</span> <span class=\"arabic qpc-hafs\">( قالوا أجئتنا لنعبد الله وحده <span class=\"reference brown\">[ ونذر ما كان يعبد آباؤنا فأتنا بما تعدنا إن كنت من الصادقين ]</span> )</span> كما قال الكفار من قريش : <span class=\"arabic qpc-hafs\">( وإذ قالوا اللهم إن كان هذا هو الحق من عندك فأمطر علينا حجارة من السماء أو ائتنا بعذاب أليم )</span> <span class=\"reference brown\">[ الأنفال : 32 ]</span></p><p>وقد ذكر محمد بن إسحاق وغيره : أنهم كانوا يعبدون أصناما ،<span class=\"blue\"> فصنم يقال له :</span> صداء ،<span class=\"blue\"> وآخر يقال له :</span> صمود ،<span class=\"blue\"> وآخر يقال له :</span> الهباء</p>"
+ }
+}

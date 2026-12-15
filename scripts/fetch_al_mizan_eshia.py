@@ -849,7 +849,23 @@ SPANS = {
     # ... ) is the documented unbracketable-by-QUOTE_RE class, so 2:1-5
     # anchor only via later « » re-quotes or the flagged merged path.
     2: [(1, 43, 314)],
+    # session 58 (2026-12-16): surah-7 Al-A'raf, scope 1-100 (the surah-6
+    # partial-scope precedent). The A'raf tafsir for the 1-100 scope runs
+    # vol 8 pp.5-204 (the interleaved Mizan essay structure; the 7:100-102
+    # group discussion ends p.204 — p.202 max ref 100, p.203 max 101,
+    # p.204 max 102; p.205 opens the 101-103 territory). vol 8 pp.1-4 are
+    # blank (بدون متن) — the section opens naturally at p.5. HEAD_CUT[7] =
+    # the ARABIC-INDIC numeral head '(\u0667) \u0633\u0648\u0631\u0629 \u0627\u0644\u0623\u0639\u0631\u0627\u0641 \u0645\u0643\u064a\u0629 \u0648\u0647\u064a \u0645\u0627\u0626\u062a\u0627 \u0648\u0633\u062a\u0629 \u0622\u064a\u0629 (\u0662\u0660\u0666)' — a NEW head-form
+    # class (٧ in parens, not the western-digit parens of Majma or the
+    # BARE/QUOTED forms; print count مائتا وستة آية (٢٠٦) = 206 = Tanzil —
+    # agrees; the head says مكية = api.quran.com) — keep-FROM
+    # belt-and-suspenders (the s114 page-top class; only the section
+    # basmala precedes at char 23). NO END_CUT / NO NEXT_OPENER: the
+    # surah-6 partial-scope precedent — the span pages ARE the bound; NO
+    # AYAH_COUNTS[7] (print count agrees — no quirk-gate entry).
+    7: [(8, 5, 204)],
 }
+
 NEXT_OPENER = {
     76: (77, 1),
     77: (78, 1),
@@ -1214,7 +1230,16 @@ HEAD_CUT = {
     # (surah 6 starts in Mizan vol 7 — cross-volume; the surah-114
     # structural-boundary class).
     5: "\u00ab \u0633\u0648\u0631\u0629 \u0627\u0644\u0645\u0627\u0626\u062f\u0629 \u0645\u062f\u0646\u064a\u0629 \u0648\u0647\u064a \u0645\u0627\u0626\u0629 \u0648\u0639\u0634\u0631\u0648\u0646 \u0622\u064a\u0629 \u00bb",
+    # session 58 (2026-12-16): the ARABIC-INDIC numeral head '(٧) …' — a
+    # NEW head-form class — sits at vol8 p.5 char 23 with only the section
+    # basmala preceding (vol 8 pp.1-4 are blank, بدون متن) -> keep-FROM
+    # belt-and-suspenders (the s114 page-top class); head-line count=1 in
+    # the pp.5-204 blob. NO END_CUT[7]: the surah-6 partial-scope precedent
+    # — the span pages ARE the bound (the 7:100-102 group ends p.204,
+    # p.205 opens the 101-103 territory).
+    7: "(\u0667) \u0633\u0648\u0631\u0629 \u0627\u0644\u0623\u0639\u0631\u0627\u0641 \u0645\u0643\u064a\u0629 \u0648\u0647\u064a \u0645\u0627\u0626\u062a\u0627 \u0648\u0633\u062a\u0629 \u0622\u064a\u0629 (\u0662\u0660\u0666)",
 }
+
 
 
 

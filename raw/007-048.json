@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:48",
+  "surah_number": 7,
+  "ayah_number": 48,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 156,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "وَنَادَىٰٓ أَصْحَـٰبُ ٱلْأَعْرَافِ رِجَالًا يَعْرِفُونَهُم بِسِيمَىٰهُمْ قَالُوا۟ مَآ أَغْنَىٰ عَنكُمْ جَمْعُكُمْ وَمَا كُنتُمْ تَسْتَكْبِرُونَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:48:1",
+    "7:48:2",
+    "7:48:3",
+    "7:48:4",
+    "7:48:5",
+    "7:48:6",
+    "7:48:7",
+    "7:48:8",
+    "7:48:9",
+    "7:48:10",
+    "7:48:11",
+    "7:48:12",
+    "7:48:13",
+    "7:48:14"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "وَ نَادَىٰ^",
+      "transliteration": "",
+      "root": "ندو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَادَىٰ",
+      "ref": "7:48:1"
+    },
+    {
+      "word_ar": "أَصْحَٰبُ",
+      "transliteration": "",
+      "root": "صحب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَصْحَٰب",
+      "ref": "7:48:2"
+    },
+    {
+      "word_ar": "ٱلْ أَعْرَافِ",
+      "transliteration": "",
+      "root": "عرف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَعْرَاف",
+      "ref": "7:48:3"
+    },
+    {
+      "word_ar": "رِجَالًا",
+      "transliteration": "",
+      "root": "رجل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجَال",
+      "ref": "7:48:4"
+    },
+    {
+      "word_ar": "بِ سِيمَىٰ هُمْ",
+      "transliteration": "",
+      "root": "سوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سِيمَٰ",
+      "ref": "7:48:6"
+    },
+    {
+      "word_ar": "قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:48:7"
+    },
+    {
+      "word_ar": "أَغْنَىٰ",
+      "transliteration": "",
+      "root": "غني",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَغْنَىٰ",
+      "ref": "7:48:9"
+    },
+    {
+      "word_ar": "جَمْعُ كُمْ",
+      "transliteration": "",
+      "root": "جمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَمْع",
+      "ref": "7:48:11"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:48:13"
+    },
+    {
+      "word_ar": "تَسْتَكْبِرُ ونَ",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكْبَرَ",
+      "ref": "7:48:14"
+    }
+  ]
+}

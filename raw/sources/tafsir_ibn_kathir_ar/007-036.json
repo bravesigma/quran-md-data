@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:36": {
+    "id": 990
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي : كذبت بها قلوبهم ، واستكبروا عن العمل بها <span class=\"arabic qpc-hafs\">( أولئك أصحاب النار هم فيها خالدون )</span> أي : ماكثون فيها مكثا مخلدا .</p>"
+ }
+}

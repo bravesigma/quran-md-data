@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:48": {
+    "id": 1002
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قول الله تعالى مخبرا عن تقريع أهل الأعراف لرجال من صناديد المشركين وقادتهم ،<span class=\"blue\"> يعرفونهم في النار بسيماهم :</span> <span class=\"arabic qpc-hafs\">( ما أغنى عنكم جمعكم )</span> أي : كثرتكم ، <span class=\"arabic qpc-hafs\">( وما كنتم تستكبرون )</span> أي : لا ينفعكم كثرتكم ولا جموعكم من عذاب الله ، بل صرتم إلى ما صرتم فيه من العذاب والنكال .</p>"
+ }
+}

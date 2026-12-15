@@ -1044,7 +1044,28 @@ QUMMI_SPAN_OVERRIDES = {
         "hi": 193,
         "cut": "6 \u0633\u0648\u0631\u0629 \u0627\u0644\u0623\u0646\u0639\u0627\u0645",
     },
+    7: {
+        # session 58 (2026-12-16): surah-7 Al-A'raf, scope 1-100 (the
+        # surah-6 partial-scope precedent — the full Mizan A'raf territory
+        # runs pp.5-300+ with heavy essay interleaving). TOC plan for the
+        # 1-100 targets = (222, 238) — the plan is complete (toc_agrees):
+        # the (1,236,57,102) pericope + the (1,236,127,136) pericope share
+        # pp.236-238, the next TOC pericope (1,239,137,144) bounds the end.
+        # TOC honest gaps (the edition's own map — never guessed):
+        # 7:12-16 and 7:25 have NO TOC pericope. HEAD-ONLY override class:
+        # the A'raf head is BARE-marker'd ('7 سورة الأعراف مكية و هي مائتان
+        # و ست آية 206' — print count 206 = Tanzil surah-7, agrees; NO
+        # tashkeel in this early-print region) and sits MID-vol1-p.222 at
+        # orig char 1847 with the 6:165 tail ('…وَ إِنَّهُ لَغَفُورٌ
+        # رَحِيمٌ') preceding -> keep-FROM at the own-head needle (the
+        # session-32 surah-90 class); NO hi/cut needed (the plan end is
+        # TOC-bounded — the head role is the only override here); head
+        # needle count=1 in the pp.222-238 blob, leak-checks clean (zero
+        # 7 refs before the head on p.222).
+        "head": "7 \u0633\u0648\u0631\u0629 \u0627\u0644\u0623\u0639\u0631\u0627\u0641",
+    },
 }
+
 
 
 

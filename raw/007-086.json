@@ -1,0 +1,259 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:86",
+  "surah_number": 7,
+  "ayah_number": 86,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 161,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "وَلَا تَقْعُدُوا۟ بِكُلِّ صِرَٰطٍ تُوعِدُونَ وَتَصُدُّونَ عَن سَبِيلِ ٱللَّهِ مَنْ ءَامَنَ بِهِۦ وَتَبْغُونَهَا عِوَجًا ۚ وَٱذْكُرُوٓا۟ إِذْ كُنتُمْ قَلِيلًا فَكَثَّرَكُمْ ۖ وَٱنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُفْسِدِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:86:1",
+    "7:86:2",
+    "7:86:3",
+    "7:86:4",
+    "7:86:5",
+    "7:86:6",
+    "7:86:7",
+    "7:86:8",
+    "7:86:9",
+    "7:86:10",
+    "7:86:11",
+    "7:86:12",
+    "7:86:13",
+    "7:86:14",
+    "7:86:15",
+    "7:86:16",
+    "7:86:17",
+    "7:86:18",
+    "7:86:19",
+    "7:86:20",
+    "7:86:21",
+    "7:86:22",
+    "7:86:23",
+    "7:86:24"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "تَقْعُدُ وا@",
+      "transliteration": "",
+      "root": "قعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَعَدَ",
+      "ref": "7:86:2"
+    },
+    {
+      "word_ar": "بِ كُلِّ",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلّ",
+      "ref": "7:86:3"
+    },
+    {
+      "word_ar": "صِرَٰطٌ",
+      "transliteration": "",
+      "root": "صرط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صِرَٰط",
+      "ref": "7:86:4"
+    },
+    {
+      "word_ar": "تُوعِدُ ونَ",
+      "transliteration": "",
+      "root": "وعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تُوعِدُ",
+      "ref": "7:86:5"
+    },
+    {
+      "word_ar": "وَ تَصُدُّ ونَ",
+      "transliteration": "",
+      "root": "صدد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَدَّ",
+      "ref": "7:86:6"
+    },
+    {
+      "word_ar": "سَبِيلِ",
+      "transliteration": "",
+      "root": "سبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَبِيل",
+      "ref": "7:86:8"
+    },
+    {
+      "word_ar": "ٱللَّهِ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "7:86:9"
+    },
+    {
+      "word_ar": "اَامَنَ",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "7:86:11"
+    },
+    {
+      "word_ar": "وَ تَبْغُ ونَ هَا",
+      "transliteration": "",
+      "root": "بغي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَغَىٰ",
+      "ref": "7:86:13"
+    },
+    {
+      "word_ar": "عِوَجًا",
+      "transliteration": "",
+      "root": "عوج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عِوَج",
+      "ref": "7:86:14"
+    },
+    {
+      "word_ar": "وَ ٱذْكُرُ و^ا@",
+      "transliteration": "",
+      "root": "ذكر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَكَرَ",
+      "ref": "7:86:15"
+    },
+    {
+      "word_ar": "كُن تُمْ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:86:17"
+    },
+    {
+      "word_ar": "قَلِيلًا",
+      "transliteration": "",
+      "root": "قلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَلِيل",
+      "ref": "7:86:18"
+    },
+    {
+      "word_ar": "فَ كَثَّرَ كُمْ",
+      "transliteration": "",
+      "root": "كثر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَثَّرَ",
+      "ref": "7:86:19"
+    },
+    {
+      "word_ar": "وَ ٱنظُرُ وا@",
+      "transliteration": "",
+      "root": "نظر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّظَرَ",
+      "ref": "7:86:20"
+    },
+    {
+      "word_ar": "كَيْفَ",
+      "transliteration": "",
+      "root": "كيف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَيْف",
+      "ref": "7:86:21"
+    },
+    {
+      "word_ar": "عَٰقِبَةُ",
+      "transliteration": "",
+      "root": "عقب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَٰقِبَة",
+      "ref": "7:86:23"
+    },
+    {
+      "word_ar": "ٱلْ مُفْسِدِينَ",
+      "transliteration": "",
+      "root": "فسد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُفْسِد",
+      "ref": "7:86:24"
+    }
+  ]
+}

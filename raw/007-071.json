@@ -1,0 +1,200 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:71",
+  "surah_number": 7,
+  "ayah_number": 71,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 159,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "قَالَ قَدْ وَقَعَ عَلَيْكُم مِّن رَّبِّكُمْ رِجْسٌ وَغَضَبٌ ۖ أَتُجَـٰدِلُونَنِى فِىٓ أَسْمَآءٍ سَمَّيْتُمُوهَآ أَنتُمْ وَءَابَآؤُكُم مَّا نَزَّلَ ٱللَّهُ بِهَا مِن سُلْطَـٰنٍ ۚ فَٱنتَظِرُوٓا۟ إِنِّى مَعَكُم مِّنَ ٱلْمُنتَظِرِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:71:1",
+    "7:71:2",
+    "7:71:3",
+    "7:71:4",
+    "7:71:5",
+    "7:71:6",
+    "7:71:7",
+    "7:71:8",
+    "7:71:9",
+    "7:71:10",
+    "7:71:11",
+    "7:71:12",
+    "7:71:13",
+    "7:71:14",
+    "7:71:15",
+    "7:71:16",
+    "7:71:17",
+    "7:71:18",
+    "7:71:19",
+    "7:71:20",
+    "7:71:21",
+    "7:71:22",
+    "7:71:23",
+    "7:71:24",
+    "7:71:25"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:71:1"
+    },
+    {
+      "word_ar": "وَقَعَ",
+      "transliteration": "",
+      "root": "وقع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَقَعَ",
+      "ref": "7:71:3"
+    },
+    {
+      "word_ar": "رَّبِّ كُمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "7:71:6"
+    },
+    {
+      "word_ar": "رِجْسٍ",
+      "transliteration": "",
+      "root": "رجس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رِجْس",
+      "ref": "7:71:7"
+    },
+    {
+      "word_ar": "وَ غَضَبٍ",
+      "transliteration": "",
+      "root": "غضب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غَضَب",
+      "ref": "7:71:8"
+    },
+    {
+      "word_ar": "أَ تُجَٰدِلُ ونَ نِى",
+      "transliteration": "",
+      "root": "جدل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَٰدَلُ",
+      "ref": "7:71:9"
+    },
+    {
+      "word_ar": "أَسْمَا^اٌ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْم",
+      "ref": "7:71:11"
+    },
+    {
+      "word_ar": "وَ اَابَا^ؤُ كُم",
+      "transliteration": "",
+      "root": "ابو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^بَاا",
+      "ref": "7:71:14"
+    },
+    {
+      "word_ar": "نَزَّلَ",
+      "transliteration": "",
+      "root": "نزل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَزَّلَ",
+      "ref": "7:71:16"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "7:71:17"
+    },
+    {
+      "word_ar": "سُلْطَٰنٌ",
+      "transliteration": "",
+      "root": "سلط",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سُلْطَٰن",
+      "ref": "7:71:20"
+    },
+    {
+      "word_ar": "فَ ٱنتَظِرُ و^ا@",
+      "transliteration": "",
+      "root": "نظر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَنتَظِرُ",
+      "ref": "7:71:21"
+    }
+  ]
+}

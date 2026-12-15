@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:98": {
+    "id": 1052
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p>أي : في حال شغلهم وغفلتهم ، <span class=\"arabic qpc-hafs\">( أفأمنوا مكر الله )</span> أي : بأسه ونقمته وقدرته عليهم وأخذه إياهم في حال سهوهم وغفلتهم</p>"
+ }
+}

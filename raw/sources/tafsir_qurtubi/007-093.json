@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:93": {
+    "id": 1047
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "فكيف آسى على قوم كافرين أي أحزن . أسيت على الشيء آسى أسى ، وأنا آس ."
+ }
+}

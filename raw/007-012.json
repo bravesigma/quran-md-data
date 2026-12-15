@@ -1,0 +1,152 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:12",
+  "surah_number": 7,
+  "ayah_number": 12,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 152,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "قَالَ مَا مَنَعَكَ أَلَّا تَسْجُدَ إِذْ أَمَرْتُكَ ۖ قَالَ أَنَا۠ خَيْرٌ مِّنْهُ خَلَقْتَنِى مِن نَّارٍ وَخَلَقْتَهُۥ مِن طِينٍ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:12:1",
+    "7:12:2",
+    "7:12:3",
+    "7:12:4",
+    "7:12:5",
+    "7:12:6",
+    "7:12:7",
+    "7:12:8",
+    "7:12:9",
+    "7:12:10",
+    "7:12:11",
+    "7:12:12",
+    "7:12:13",
+    "7:12:14",
+    "7:12:15",
+    "7:12:16",
+    "7:12:17"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:12:1"
+    },
+    {
+      "word_ar": "مَنَعَ كَ",
+      "transliteration": "",
+      "root": "منع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَّنَعَ",
+      "ref": "7:12:3"
+    },
+    {
+      "word_ar": "تَسْجُدَ",
+      "transliteration": "",
+      "root": "سجد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَجَدَ",
+      "ref": "7:12:5"
+    },
+    {
+      "word_ar": "أَمَرْ تُ كَ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمَرَ",
+      "ref": "7:12:7"
+    },
+    {
+      "word_ar": "خَيْرٍ",
+      "transliteration": "",
+      "root": "خير",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَيْر",
+      "ref": "7:12:10"
+    },
+    {
+      "word_ar": "خَلَقْ تَ نِى",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "7:12:12"
+    },
+    {
+      "word_ar": "نَّارٌ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "7:12:14"
+    },
+    {
+      "word_ar": "طِينٌ",
+      "transliteration": "",
+      "root": "طين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طِين",
+      "ref": "7:12:17"
+    }
+  ]
+}

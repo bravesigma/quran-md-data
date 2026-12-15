@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:34": {
+    "id": 988
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى : <span class=\"arabic qpc-hafs\">( ولكل أمة )</span> أي : قرن وجيل <span class=\"arabic qpc-hafs\">( أجل فإذا جاء أجلهم )</span> أي : ميقاتهم المقدر لهم <span class=\"arabic qpc-hafs\">( لا يستأخرون ساعة )</span> عن ذلك <span class=\"arabic qpc-hafs\">( ولا يستقدمون )</span> .</p>"
+ }
+}

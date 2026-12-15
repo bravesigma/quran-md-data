@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:82": {
+    "id": 1036
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">أي : ما أجابوا لوطا إلا أن هموا بإخراجه ونفيه ومن معه من المؤمنين من بين أظهرهم ، فأخرجه الله تعالى سالما ، وأهلكهم في أرضهم صاغرين مهانين .</p><p>وقوله تعالى : <span class=\"arabic qpc-hafs\">( إنهم أناس يتطهرون )</span> قال قتادة ، عابوهم بغير عيب .</p><p lang=\"ar\" class=\"ar \">وقال مجاهد : <span class=\"arabic qpc-hafs\">( إنهم أناس يتطهرون )</span> من أدبار الرجال وأدبار النساء . وروي مثله عن ابن عباس أيضا .</p>"
+ }
+}

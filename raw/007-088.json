@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:88",
+  "surah_number": 7,
+  "ayah_number": 88,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 162,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "۞ قَالَ ٱلْمَلَأُ ٱلَّذِينَ ٱسْتَكْبَرُوا۟ مِن قَوْمِهِۦ لَنُخْرِجَنَّكَ يَـٰشُعَيْبُ وَٱلَّذِينَ ءَامَنُوا۟ مَعَكَ مِن قَرْيَتِنَآ أَوْ لَتَعُودُنَّ فِى مِلَّتِنَا ۚ قَالَ أَوَلَوْ كُنَّا كَـٰرِهِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:88:1",
+    "7:88:2",
+    "7:88:3",
+    "7:88:4",
+    "7:88:5",
+    "7:88:6",
+    "7:88:7",
+    "7:88:8",
+    "7:88:9",
+    "7:88:10",
+    "7:88:11",
+    "7:88:12",
+    "7:88:13",
+    "7:88:14",
+    "7:88:15",
+    "7:88:16",
+    "7:88:17",
+    "7:88:18",
+    "7:88:19",
+    "7:88:20",
+    "7:88:21"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:88:1"
+    },
+    {
+      "word_ar": "ٱلْ مَلَأُ",
+      "transliteration": "",
+      "root": "ملا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مَلَأ",
+      "ref": "7:88:2"
+    },
+    {
+      "word_ar": "ٱسْتَكْبَرُ وا@",
+      "transliteration": "",
+      "root": "كبر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَكْبَرَ",
+      "ref": "7:88:4"
+    },
+    {
+      "word_ar": "قَوْمِ هِ.",
+      "transliteration": "",
+      "root": "قوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَوْم",
+      "ref": "7:88:6"
+    },
+    {
+      "word_ar": "لَ نُخْرِجَ نَّ كَ",
+      "transliteration": "",
+      "root": "خرج",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَخْرَجَ",
+      "ref": "7:88:7"
+    },
+    {
+      "word_ar": "اَامَنُ وا@",
+      "transliteration": "",
+      "root": "امن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "اَامَنَ",
+      "ref": "7:88:10"
+    },
+    {
+      "word_ar": "قَرْيَتِ نَا^",
+      "transliteration": "",
+      "root": "قري",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَرْيَة",
+      "ref": "7:88:13"
+    },
+    {
+      "word_ar": "لَ تَعُودُ نَّ",
+      "transliteration": "",
+      "root": "عود",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَادَ",
+      "ref": "7:88:15"
+    },
+    {
+      "word_ar": "مِلَّتِ نَا",
+      "transliteration": "",
+      "root": "ملل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مِلَّة",
+      "ref": "7:88:17"
+    },
+    {
+      "word_ar": "كُ نَّا",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:88:20"
+    },
+    {
+      "word_ar": "كَٰرِهِينَ",
+      "transliteration": "",
+      "root": "كره",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَٰرِهُون",
+      "ref": "7:88:21"
+    }
+  ]
+}

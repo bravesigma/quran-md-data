@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:63": {
+    "id": 1017
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يقول تعالى إخبارا عن نوح عليه السلام أنه قال لقومه : <span class=\"arabic qpc-hafs\">( أوعجبتم <span class=\"reference brown\">[ أن جاءكم ذكر من ربكم على رجل منكم لينذركم ولتتقوا ولعلكم ترحمون ]</span> )</span> أي لا تعجبوا من هذا ، فإن هذا ليس يعجب أن يوحي الله إلى رجل منكم ، رحمة بكم ولطفا وإحسانا إليكم ، لإنذاركم ولتتقوا نقمة الله ولا تشركوا به ، <span class=\"arabic qpc-hafs\">( ولعلكم ترحمون )</span></p>"
+ }
+}

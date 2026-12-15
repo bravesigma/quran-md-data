@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:19": {
+    "id": 973
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">يذكر تعالى أنه أباح لآدم ، عليه السلام ، ولزوجته حواء الجنة أن يأكلا منها من جميع ثمارها إلا شجرة واحدة . وقد تقدم الكلام على ذلك في <span class=\"red\">\" سورة البقرة \"</span></p>"
+ }
+}

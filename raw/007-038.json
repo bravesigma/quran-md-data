@@ -1,0 +1,305 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:38",
+  "surah_number": 7,
+  "ayah_number": 38,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 155,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "قَالَ ٱدْخُلُوا۟ فِىٓ أُمَمٍ قَدْ خَلَتْ مِن قَبْلِكُم مِّنَ ٱلْجِنِّ وَٱلْإِنسِ فِى ٱلنَّارِ ۖ كُلَّمَا دَخَلَتْ أُمَّةٌ لَّعَنَتْ أُخْتَهَا ۖ حَتَّىٰٓ إِذَا ٱدَّارَكُوا۟ فِيهَا جَمِيعًا قَالَتْ أُخْرَىٰهُمْ لِأُولَىٰهُمْ رَبَّنَا هَـٰٓؤُلَآءِ أَضَلُّونَا فَـَٔاتِهِمْ عَذَابًا ضِعْفًا مِّنَ ٱلنَّارِ ۖ قَالَ لِكُلٍّ ضِعْفٌ وَلَـٰكِن لَّا تَعْلَمُونَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:38:1",
+    "7:38:2",
+    "7:38:3",
+    "7:38:4",
+    "7:38:5",
+    "7:38:6",
+    "7:38:7",
+    "7:38:8",
+    "7:38:9",
+    "7:38:10",
+    "7:38:11",
+    "7:38:12",
+    "7:38:13",
+    "7:38:14",
+    "7:38:15",
+    "7:38:16",
+    "7:38:17",
+    "7:38:18",
+    "7:38:19",
+    "7:38:20",
+    "7:38:21",
+    "7:38:22",
+    "7:38:23",
+    "7:38:24",
+    "7:38:25",
+    "7:38:26",
+    "7:38:27",
+    "7:38:28",
+    "7:38:29",
+    "7:38:30",
+    "7:38:31",
+    "7:38:32",
+    "7:38:33",
+    "7:38:34",
+    "7:38:35",
+    "7:38:36",
+    "7:38:37",
+    "7:38:38",
+    "7:38:39",
+    "7:38:40"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "قَالَ",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:38:1"
+    },
+    {
+      "word_ar": "ٱدْخُلُ وا@",
+      "transliteration": "",
+      "root": "دخل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَخَلَ",
+      "ref": "7:38:2"
+    },
+    {
+      "word_ar": "أُمَمٌ",
+      "transliteration": "",
+      "root": "امم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُمَّة",
+      "ref": "7:38:4"
+    },
+    {
+      "word_ar": "خَلَتْ",
+      "transliteration": "",
+      "root": "خلو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَا",
+      "ref": "7:38:6"
+    },
+    {
+      "word_ar": "قَبْلِ كُم",
+      "transliteration": "",
+      "root": "قبل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَبْل",
+      "ref": "7:38:8"
+    },
+    {
+      "word_ar": "ٱلْ جِنِّ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جِنّ",
+      "ref": "7:38:10"
+    },
+    {
+      "word_ar": "وَ ٱلْ إِنسِ",
+      "transliteration": "",
+      "root": "انس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "إِنس",
+      "ref": "7:38:11"
+    },
+    {
+      "word_ar": "ٱل نَّارِ",
+      "transliteration": "",
+      "root": "نور",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَار",
+      "ref": "7:38:13"
+    },
+    {
+      "word_ar": "كُلَّمَا",
+      "transliteration": "",
+      "root": "كلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كُلَّمَا",
+      "ref": "7:38:14"
+    },
+    {
+      "word_ar": "لَّعَنَتْ",
+      "transliteration": "",
+      "root": "لعن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَعَنَ",
+      "ref": "7:38:17"
+    },
+    {
+      "word_ar": "أُخْتَ هَا",
+      "transliteration": "",
+      "root": "اخو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُخْت",
+      "ref": "7:38:18"
+    },
+    {
+      "word_ar": "ٱدَّارَكُ وا@",
+      "transliteration": "",
+      "root": "درك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱدَّٰرَكَ",
+      "ref": "7:38:21"
+    },
+    {
+      "word_ar": "جَمِيعًا",
+      "transliteration": "",
+      "root": "جمع",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَمِيع",
+      "ref": "7:38:23"
+    },
+    {
+      "word_ar": "أُخْرَىٰ هُمْ",
+      "transliteration": "",
+      "root": "اخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^خَر",
+      "ref": "7:38:25"
+    },
+    {
+      "word_ar": "لِ أُولَىٰ هُمْ",
+      "transliteration": "",
+      "root": "اول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَوَّل",
+      "ref": "7:38:26"
+    },
+    {
+      "word_ar": "رَبَّ نَا",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "7:38:27"
+    },
+    {
+      "word_ar": "أَضَلُّ و نَا",
+      "transliteration": "",
+      "root": "ضلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَضَلَّ",
+      "ref": "7:38:29"
+    },
+    {
+      "word_ar": "فَ _#َاتِ هِمْ",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ا^تَى",
+      "ref": "7:38:30"
+    },
+    {
+      "word_ar": "عَذَابًا",
+      "transliteration": "",
+      "root": "عذب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَذَاب",
+      "ref": "7:38:31"
+    },
+    {
+      "word_ar": "ضِعْفًا",
+      "transliteration": "",
+      "root": "ضعف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ضِعْف",
+      "ref": "7:38:32"
+    },
+    {
+      "word_ar": "تَعْلَمُ ونَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَلِمَ",
+      "ref": "7:38:40"
+    }
+  ]
+}

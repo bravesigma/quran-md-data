@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:66": {
+    "id": 1020
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( قال الملأ الذين كفروا من قومه )</span> -<span class=\"blue\"> والملأ هم :</span> الجمهور والسادة والقادة منهم -<span class=\"blue\"> :</span> <span class=\"arabic qpc-hafs\">( إنا لنراك في سفاهة وإنا لنظنك من الكاذبين )</span> أي : في ضلالة حيث دعوتنا إلى ترك عبادة الأصنام ، والإقبال إلى عبادة الله وحده لا شريك له كما تعجب الملأ من قريش من الدعوة إلى إله واحد ) فقالوا ) <span class=\"arabic qpc-hafs\">( أجعل الآلهة إلها واحدا <span class=\"reference brown\">[ إن هذا لشيء عجاب ]</span> )</span> .</p>"
+ }
+}

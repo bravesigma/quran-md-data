@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:25": {
+    "id": 979
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>القول في تأويل قوله :  قَالَ فِيهَا تَحْيَوْنَ وَفِيهَا تَمُوتُونَ وَمِنْهَا تُخْرَجُونَ <span class=\"arabic qpc-hafs green\">(25)</span></p><p lang=\"ar\" class=\"ar \">قال أبو جعفر: يقول تعالى ذكره: قال الله للذين أهبطهم من سمواته إلى أرضه: <span class=\"arabic qpc-hafs green\">(فيها تحيون)</span>،<span class=\"blue\"> يقول:</span> في الأرض تحيون,<span class=\"blue\"> يقول:</span> تكونون فيها أيام حياتكم =<span class=\"arabic qpc-hafs green\">(وفيها تموتون)</span>، يقول في الأرض تكون وفاتكم,<span class=\"arabic qpc-hafs green\">(ومنها تخرجون)</span>،<span class=\"blue\"> يقول:</span> ومن الأرض يخرجكم ربكم ويحشركم إليه لبعث القيامة أحياء.</p><p>* * *</p>"
+ }
+}

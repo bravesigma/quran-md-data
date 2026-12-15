@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:70": {
+    "id": 1024
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">القول في تأويل قوله :  قَالُوا أَجِئْتَنَا لِنَعْبُدَ اللَّهَ وَحْدَهُ وَنَذَرَ مَا كَانَ يَعْبُدُ آبَاؤُنَا فَأْتِنَا بِمَا تَعِدُنَا إِنْ كُنْتَ مِنَ الصَّادِقِينَ <span class=\"arabic qpc-hafs green\">(70)</span></p><p lang=\"ar\" class=\"ar \">قال أبو جعفر: يقول تعالى ذكره: قالت عاد له: <span class=\"arabic qpc-hafs green\">(70)</span> أجئتنا تتوعَّدنا بالعقاب من الله على ما نحن عليه من الدين، كي نعبد الله وحده، وندين له بالطاعة  خالصًا، ونهجر عبادة الآلهة والأصنام التي كان آباؤنا يعبدونها، ونتبرَّأ منها؟ فلسنا فاعِلي ذلك، ولا نحن متبعوك على ما تدعونا إليه، <span class=\"arabic qpc-hafs green\">(71)</span> فأتنا بما تعدنا من العقابِ والعذاب على تركنا إخلاص التوحيد لله، وعبادتنا ما نعبد من دونه مِنَ الأوثان، إن كنت من أهل الصدق على ما تقول وتعِدُ.</p><p>--------------</p><p>الهوامش :</p><p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs green\">(70)</span> في المخطوطة: <span class=\"red\">\"قالت هود له\"</span> ، وهو ظاهر الخطأ ،<span class=\"blue\"> صححه في المطبوعة:</span> <span class=\"red\">\"قالت عاد لهود\"</span> ، وأثبت ما دل عليه سهو الناسخ.</p><p><span class=\"arabic qpc-hafs green\">(71)</span> في المطبوعة: <span class=\"red\">\"ولا متبعيك\"</span> ،<span class=\"blue\"> وفي المخطوطة:</span> <span class=\"red\">\"ولا متبعوك\"</span> ، أسقط الناسخ<span class=\"red\">\"نحن\"</span> فأثبتها.</p>"
+ }
+}

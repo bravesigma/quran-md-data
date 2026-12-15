@@ -1,0 +1,297 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:54",
+  "surah_number": 7,
+  "ayah_number": 54,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 157,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ يُغْشِى ٱلَّيْلَ ٱلنَّهَارَ يَطْلُبُهُۥ حَثِيثًا وَٱلشَّمْسَ وَٱلْقَمَرَ وَٱلنُّجُومَ مُسَخَّرَٰتٍۭ بِأَمْرِهِۦٓ ۗ أَلَا لَهُ ٱلْخَلْقُ وَٱلْأَمْرُ ۗ تَبَارَكَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:54:1",
+    "7:54:2",
+    "7:54:3",
+    "7:54:4",
+    "7:54:5",
+    "7:54:6",
+    "7:54:7",
+    "7:54:8",
+    "7:54:9",
+    "7:54:10",
+    "7:54:11",
+    "7:54:12",
+    "7:54:13",
+    "7:54:14",
+    "7:54:15",
+    "7:54:16",
+    "7:54:17",
+    "7:54:18",
+    "7:54:19",
+    "7:54:20",
+    "7:54:21",
+    "7:54:22",
+    "7:54:23",
+    "7:54:24",
+    "7:54:25",
+    "7:54:26",
+    "7:54:27",
+    "7:54:28",
+    "7:54:29",
+    "7:54:30",
+    "7:54:31",
+    "7:54:32"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "رَبَّ كُمُ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "7:54:2"
+    },
+    {
+      "word_ar": "ٱللَّهُ",
+      "transliteration": "",
+      "root": "اله",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱللَّه",
+      "ref": "7:54:3"
+    },
+    {
+      "word_ar": "خَلَقَ",
+      "transliteration": "",
+      "root": "خلق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "خَلَقَ",
+      "ref": "7:54:5"
+    },
+    {
+      "word_ar": "ٱل سَّمَٰوَٰتِ",
+      "transliteration": "",
+      "root": "سمو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَمَا^ا",
+      "ref": "7:54:6"
+    },
+    {
+      "word_ar": "وَ ٱلْ أَرْضَ",
+      "transliteration": "",
+      "root": "ارض",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَرْض",
+      "ref": "7:54:7"
+    },
+    {
+      "word_ar": "سِتَّةِ",
+      "transliteration": "",
+      "root": "ستت",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سِتَّة",
+      "ref": "7:54:9"
+    },
+    {
+      "word_ar": "أَيَّامٌ",
+      "transliteration": "",
+      "root": "يوم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَوْم",
+      "ref": "7:54:10"
+    },
+    {
+      "word_ar": "ٱسْتَوَىٰ",
+      "transliteration": "",
+      "root": "سوي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ٱسْتَوَىٰ^",
+      "ref": "7:54:12"
+    },
+    {
+      "word_ar": "ٱلْ عَرْشِ",
+      "transliteration": "",
+      "root": "عرش",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَرْش",
+      "ref": "7:54:14"
+    },
+    {
+      "word_ar": "يُغْشِى",
+      "transliteration": "",
+      "root": "غشو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أُغْشِيَتْ",
+      "ref": "7:54:15"
+    },
+    {
+      "word_ar": "ٱلَّ يْلَ",
+      "transliteration": "",
+      "root": "ليل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "لَيْل",
+      "ref": "7:54:16"
+    },
+    {
+      "word_ar": "ٱل نَّهَارَ",
+      "transliteration": "",
+      "root": "نهر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَار",
+      "ref": "7:54:17"
+    },
+    {
+      "word_ar": "يَطْلُبُ هُ,",
+      "transliteration": "",
+      "root": "طلب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَطْلُبُ",
+      "ref": "7:54:18"
+    },
+    {
+      "word_ar": "حَثِيثًا",
+      "transliteration": "",
+      "root": "حثث",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "حَثِيث",
+      "ref": "7:54:19"
+    },
+    {
+      "word_ar": "وَ ٱل شَّمْسَ",
+      "transliteration": "",
+      "root": "شمس",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَمْس",
+      "ref": "7:54:20"
+    },
+    {
+      "word_ar": "وَ ٱلْ قَمَرَ",
+      "transliteration": "",
+      "root": "قمر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَمَر",
+      "ref": "7:54:21"
+    },
+    {
+      "word_ar": "وَ ٱل نُّجُومَ",
+      "transliteration": "",
+      "root": "نجم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَّجْم",
+      "ref": "7:54:22"
+    },
+    {
+      "word_ar": "مُسَخَّرَٰتٌ]",
+      "transliteration": "",
+      "root": "سخر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُسَخَّرَٰت",
+      "ref": "7:54:23"
+    },
+    {
+      "word_ar": "بِ أَمْرِ هِ.^",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "7:54:24"
+    },
+    {
+      "word_ar": "تَبَارَكَ",
+      "transliteration": "",
+      "root": "برك",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "تَبَارَكَ",
+      "ref": "7:54:29"
+    },
+    {
+      "word_ar": "ٱلْ عَٰلَمِينَ",
+      "transliteration": "",
+      "root": "علم",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَٰلَمِين",
+      "ref": "7:54:32"
+    }
+  ]
+}

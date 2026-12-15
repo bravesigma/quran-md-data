@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:25": {
+    "id": 979
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( قال فيها تحيون وفيها تموتون ومنها تخرجون )</span> كقوله تعالى : <span class=\"arabic qpc-hafs\">( منها خلقناكم وفيها نعيدكم ومنها نخرجكم تارة أخرى )</span> <span class=\"reference brown\">[ طه : 55 ]</span> يخبر تعالى أنه يجعل الأرض دارا لبني آدم مدة الحياة الدنيا ، فيها محياهم وفيها مماتهم وقبورهم ، ومنها نشورهم ليوم القيامة الذي يجمع الله فيه الأولين والآخرين ، ويجازي كلا بعمله .</p>"
+ }
+}

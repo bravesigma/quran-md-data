@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:92": {
+    "id": 1046
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">ثم قال تعالى : <span class=\"arabic qpc-hafs\">( كأن لم يغنوا فيها )</span> أي : كأنهم لما أصابتهم النقمة لم يقيموا بديارهم التي أرادوا إجلاء الرسول وصحبه منها .</p><p>ثم قال مقابلا لقيلهم : <span class=\"arabic qpc-hafs\">( الذين كذبوا شعيبا كانوا هم الخاسرين )</span></p>"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:41": {
+    "id": 995
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقوله : <span class=\"arabic qpc-hafs\">( لهم من جهنم مهاد ومن فوقهم غواش )</span> قال محمد بن كعب القرظي : <span class=\"arabic qpc-hafs\">( لهم من جهنم مهاد )</span> قال : الفرش ، <span class=\"arabic qpc-hafs\">( ومن فوقهم غواش )</span> قال : اللحف .</p><p>وكذا قال الضحاك بن مزاحم ، والسدي ، <span class=\"arabic qpc-hafs\">( وكذلك نجزي الظالمين )</span> .</p>"
+ }
+}

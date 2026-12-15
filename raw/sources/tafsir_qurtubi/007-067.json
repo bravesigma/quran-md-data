@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:67": {
+    "id": 1021
+   }
+  },
+  "resource_id": 90,
+  "resource_name": "Arabic Qurtubi Tafseer",
+  "language_id": 9,
+  "slug": "ar-tafseer-al-qurtubi",
+  "translated_name": {
+   "name": "Al-Qurtubi",
+   "language_name": "english"
+  },
+  "text": "أي ليس بي حمق وخفة عقل .قال : مشين كما اهتزت رماح تسفهت أعاليها مر الرياح النواسم الرؤية هنا وفي قصة نوح قيل : هي من رؤية البصر .وقيل : يجوز أن يراد بها الرأي الذي هو أغلب الظن ."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:69": {
+    "id": 1023
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \"><span class=\"arabic qpc-hafs\">( أوعجبتم أن جاءكم ذكر من ربكم على رجل منكم لينذركم )</span> أي : لا تعجبوا أن بعث الله إليكم رسولا من أنفسكم لينذركم أيام الله ولقاءه ، بل احمدوا الله على ذاكم ، <span class=\"arabic qpc-hafs\">( واذكروا إذ جعلكم خلفاء من بعد قوم نوح )</span> أي : واذكروا نعمة الله عليكم إذ جعلكم من ذرية نوح ، الذي أهلك الله أهل الأرض بدعوته ، لما خالفوه وكذبوه ، <span class=\"arabic qpc-hafs\">( وزادكم في الخلق بسطة )</span> أي : زاد طولكم على الناس بسطة ،<span class=\"blue\"> أي :</span> جعلكم أطول من أبناء جنسكم ،<span class=\"blue\"> كما قال تعالى :</span> في قصة طالوت : <span class=\"arabic qpc-hafs\">( وزاده بسطة في العلم والجسم )</span> <span class=\"reference brown\">[ البقرة : 247 ]</span> <span class=\"arabic qpc-hafs\">( فاذكروا آلاء الله )</span> أي : نعمه ومننه عليكم <span class=\"arabic qpc-hafs\">( لعلكم تفلحون )</span> <span class=\"reference brown\">[ وآلاء جمع ألى وقيل : إلى ]</span></p>"
+ }
+}

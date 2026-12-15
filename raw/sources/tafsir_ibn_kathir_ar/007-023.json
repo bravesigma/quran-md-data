@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:23": {
+    "id": 977
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقال الضحاك بن مزاحم في قوله : <span class=\"arabic qpc-hafs\">( ربنا ظلمنا أنفسنا وإن لم تغفر لنا وترحمنا لنكونن من الخاسرين )</span> هي الكلمات التي تلقاها آدم من ربه عز وجل .</p>"
+ }
+}

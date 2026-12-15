@@ -1,0 +1,253 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:22",
+  "surah_number": 7,
+  "ayah_number": 22,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 152,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "فَدَلَّىٰهُمَا بِغُرُورٍ ۚ فَلَمَّا ذَاقَا ٱلشَّجَرَةَ بَدَتْ لَهُمَا سَوْءَٰتُهُمَا وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ ٱلْجَنَّةِ ۖ وَنَادَىٰهُمَا رَبُّهُمَآ أَلَمْ أَنْهَكُمَا عَن تِلْكُمَا ٱلشَّجَرَةِ وَأَقُل لَّكُمَآ إِنَّ ٱلشَّيْطَـٰنَ لَكُمَا عَدُوٌّ مُّبِينٌ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:22:1",
+    "7:22:2",
+    "7:22:3",
+    "7:22:4",
+    "7:22:5",
+    "7:22:6",
+    "7:22:7",
+    "7:22:8",
+    "7:22:9",
+    "7:22:10",
+    "7:22:11",
+    "7:22:12",
+    "7:22:13",
+    "7:22:14",
+    "7:22:15",
+    "7:22:16",
+    "7:22:17",
+    "7:22:18",
+    "7:22:19",
+    "7:22:20",
+    "7:22:21",
+    "7:22:22",
+    "7:22:23",
+    "7:22:24",
+    "7:22:25",
+    "7:22:26",
+    "7:22:27",
+    "7:22:28"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "فَ دَلَّىٰ هُمَا",
+      "transliteration": "",
+      "root": "دلل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "دَلَّ",
+      "ref": "7:22:1"
+    },
+    {
+      "word_ar": "بِ غُرُورٌ",
+      "transliteration": "",
+      "root": "غرر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "غُرُور",
+      "ref": "7:22:2"
+    },
+    {
+      "word_ar": "ذَاقَ ا",
+      "transliteration": "",
+      "root": "ذوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "ذَاقُ",
+      "ref": "7:22:4"
+    },
+    {
+      "word_ar": "ٱل شَّجَرَةَ",
+      "transliteration": "",
+      "root": "شجر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَجَرَة",
+      "ref": "7:22:5"
+    },
+    {
+      "word_ar": "بَدَتْ",
+      "transliteration": "",
+      "root": "بدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "بَدَا",
+      "ref": "7:22:6"
+    },
+    {
+      "word_ar": "سَوْاَٰتُ هُمَا",
+      "transliteration": "",
+      "root": "سوا",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "سَوْاَٰت",
+      "ref": "7:22:8"
+    },
+    {
+      "word_ar": "وَ طَفِقَ ا",
+      "transliteration": "",
+      "root": "طفق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "طَفِقَ",
+      "ref": "7:22:9"
+    },
+    {
+      "word_ar": "يَخْصِفَ انِ",
+      "transliteration": "",
+      "root": "خصف",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "يَخْصِفَ",
+      "ref": "7:22:10"
+    },
+    {
+      "word_ar": "وَرَقِ",
+      "transliteration": "",
+      "root": "ورق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَرَق",
+      "ref": "7:22:13"
+    },
+    {
+      "word_ar": "ٱلْ جَنَّةِ",
+      "transliteration": "",
+      "root": "جنن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "جَنَّة",
+      "ref": "7:22:14"
+    },
+    {
+      "word_ar": "وَ نَادَىٰ هُمَا",
+      "transliteration": "",
+      "root": "ندو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَادَىٰ",
+      "ref": "7:22:15"
+    },
+    {
+      "word_ar": "رَبُّ هُمَا^",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "7:22:16"
+    },
+    {
+      "word_ar": "أَنْهَ كُمَا",
+      "transliteration": "",
+      "root": "نهي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَهَىٰ",
+      "ref": "7:22:18"
+    },
+    {
+      "word_ar": "وَ أَقُل",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:22:22"
+    },
+    {
+      "word_ar": "ٱل شَّيْطَٰنَ",
+      "transliteration": "",
+      "root": "شطن",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "شَيْطَٰن",
+      "ref": "7:22:25"
+    },
+    {
+      "word_ar": "عَدُوٍّ",
+      "transliteration": "",
+      "root": "عدو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَدُوّ",
+      "ref": "7:22:27"
+    },
+    {
+      "word_ar": "مُّبِينٍ",
+      "transliteration": "",
+      "root": "بين",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّبِين",
+      "ref": "7:22:28"
+    }
+  ]
+}

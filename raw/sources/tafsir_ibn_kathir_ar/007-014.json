@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "7:14": {
+    "id": 968
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">قال : <span class=\"arabic qpc-hafs\">( أنظرني إلى يوم يبعثون قال إنك من المنظرين )</span> أجابه تعالى إلى ما سأل ، لما له في ذلك من الحكمة والإرادة والمشيئة التي لا تخالف ولا تمانع ، ولا معقب لحكمه ، وهو سريع الحساب .</p>"
+ }
+}

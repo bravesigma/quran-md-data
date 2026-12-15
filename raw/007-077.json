@@ -1,0 +1,180 @@
+{
+  "schema_version": "2.0.0",
+  "verse_key": "7:77",
+  "surah_number": 7,
+  "ayah_number": 77,
+  "surah_name_en": "Al-A'raf",
+  "surah_name_ar": "الأعراف",
+  "page": 160,
+  "revelation_type": "Meccan",
+  "revelation_order": 7,
+  "arabic_text": "فَعَقَرُوا۟ ٱلنَّاقَةَ وَعَتَوْا۟ عَنْ أَمْرِ رَبِّهِمْ وَقَالُوا۟ يَـٰصَـٰلِحُ ٱئْتِنَا بِمَا تَعِدُنَآ إِن كُنتَ مِنَ ٱلْمُرْسَلِينَ",
+  "translations": {
+    "sahih_international": "",
+    "qarai": ""
+  },
+  "themes": [],
+  "disputed": false,
+  "dispute_types": [],
+  "asbab_al_nuzul": {
+    "summary": "",
+    "sources": []
+  },
+  "sunni_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "shia_perspectives": {
+    "tafsir_summary": "",
+    "tafsir_sources": [],
+    "hadiths": []
+  },
+  "isnad_matn_audit": {
+    "chain_comparison": "",
+    "internal_quranic_consistency": "",
+    "logical_historical_audit": "",
+    "anti_bias_note": ""
+  },
+  "data_flags": [
+    "needs_review"
+  ],
+  "words": [
+    "7:77:1",
+    "7:77:2",
+    "7:77:3",
+    "7:77:4",
+    "7:77:5",
+    "7:77:6",
+    "7:77:7",
+    "7:77:8",
+    "7:77:9",
+    "7:77:10",
+    "7:77:11",
+    "7:77:12",
+    "7:77:13",
+    "7:77:14",
+    "7:77:15"
+  ],
+  "provenance": {
+    "words": {
+      "source_id": "morphology_quranic_arabic_corpus",
+      "source_sha256": "a1d12923815341face765083805d2148ed2d9f5cc3f7d6665219d887675d8c46",
+      "retrieval_url": "https://github.com/cltk/arabic_morphology_quranic-corpus (verbatim copy of http://corpus.quran.com/download)",
+      "retrieval_date": "2026-11-26",
+      "verification": "corpus_verified"
+    }
+  },
+  "roots": [
+    {
+      "word_ar": "فَ عَقَرُ وا@",
+      "transliteration": "",
+      "root": "عقر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَقَرَ",
+      "ref": "7:77:1"
+    },
+    {
+      "word_ar": "ٱل نَّاقَةَ",
+      "transliteration": "",
+      "root": "نوق",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "نَاقَة",
+      "ref": "7:77:2"
+    },
+    {
+      "word_ar": "وَ عَتَ وْا@",
+      "transliteration": "",
+      "root": "عتو",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "عَتَ",
+      "ref": "7:77:3"
+    },
+    {
+      "word_ar": "أَمْرِ",
+      "transliteration": "",
+      "root": "امر",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَمْر",
+      "ref": "7:77:5"
+    },
+    {
+      "word_ar": "رَبِّ هِمْ",
+      "transliteration": "",
+      "root": "ربب",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "رَبّ",
+      "ref": "7:77:6"
+    },
+    {
+      "word_ar": "وَ قَالُ وا@",
+      "transliteration": "",
+      "root": "قول",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "قَالَ",
+      "ref": "7:77:7"
+    },
+    {
+      "word_ar": "يَٰ صَٰلِحُ",
+      "transliteration": "",
+      "root": "صلح",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "صَٰلِح2",
+      "ref": "7:77:8"
+    },
+    {
+      "word_ar": "ٱةْتِ نَا",
+      "transliteration": "",
+      "root": "اتي",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "أَتَى",
+      "ref": "7:77:9"
+    },
+    {
+      "word_ar": "تَعِدُ نَا^",
+      "transliteration": "",
+      "root": "وعد",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "وَعَدَ",
+      "ref": "7:77:11"
+    },
+    {
+      "word_ar": "كُن تَ",
+      "transliteration": "",
+      "root": "كون",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "كَانَ",
+      "ref": "7:77:13"
+    },
+    {
+      "word_ar": "ٱلْ مُرْسَلِينَ",
+      "transliteration": "",
+      "root": "رسل",
+      "meaning": "",
+      "internal_quranic_crossrefs": [],
+      "verification": "corpus_verified",
+      "lemma": "مُّرْسَل",
+      "ref": "7:77:15"
+    }
+  ]
+}
