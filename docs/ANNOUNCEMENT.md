@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Falaq expansion, 2026-12-15)
+# quran.md — honest project announcement (2026-12-05, refreshed through the An-Nas expansion — THE COMPLETE QURAN — 2026-12-15)
 
 ## What this project is
 
@@ -585,6 +585,76 @@ scale the other 100 the same way."
    1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
+
+   **Session 56 (2026-12-15) — An-Nas (114) joins the KB: THE COMPLETE QURAN, 53 surahs / 1,460 verses / 8,346 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (6; all three
+   print heads agree: Qummi PAREN-MARKER'D '(114) سُورَةُ النَّاسِ
+   مَكِّيَّةٌ [مَدَنِيَّةٌ] آيَاتُهَا سِتٌّ (6)' at CHAR 0 of p.450
+   PAGE-TOP — the bracketed apparatus documents the revelation-place
+   dispute IN THE PRINT; Majma '(114) سورة الناس مكية و آياتها ست' TOP
+   p.867 char 6 with the توضيح saying مدنية — the dispute again IN THE
+   PRINT; Mizan '( سورة الناس مدنية وهي ست آيات )' char 712 of p.395
+   MID-PAGE — the توضيح-form print titles Nas مدنية, matching Majma; both
+   prints' head-line مكية forms vs the مدنية clarifications all extracted
+   byte-exactly and documented; api.quran.com metadata says Meccan,
+   agreeing with the head lines), scaffold 6/6 fold-verified zero
+   mismatches, metadata An-Nas/الناس Meccan (api.quran.com), mushaf page
+   604. LAST-SURAH class: no next-surah bound exists, so the GENERIC
+   probes (which require an N) were replaced by a CONTENT-GROUNDED
+   last-surah walk (scripts/probe_s114_last_surah.py) that derives the end
+   bounds from structural back-matter boundaries, all needles EXTRACTED
+   never typed: Qummi — the Nas pericope runs p.450 ONLY (the edition's
+   own TOC pericope (450, 1-6), zero 114 refs beyond it); p.451 opens the
+   print's closing CODA (the Quran-compilation hadith 'يا علي القرآن خلف
+   فراشي في الصحف'), p.452 carries the COLOPHON ('قد وقع الفراغ من تصحيح
+   هذا الكتاب المستطاب (تفسير علي ابن إبراهيم القمي…') -> OVERRIDES[114] =
+   {head belt-and-suspenders at the CHAR-0 natural start, coda-boundary
+   cut (extracted 54-char chain opening of p.451), count=1 in the
+   pp.450-452 blob, leak-checks clean; Majma vol 10 pp.867-870 — refs
+   pp.868-869 surfaced 1/2/4 + 2/3/4/5 (max 5 = the FULL count), p.870 =
+   prose discussion tail, the print's BACK-MATTER (duplicated TOC 'الجزء
+   العاشر 427 (62) سورة الجمعة…', 9,468 chars each) starts p.871 -> span
+   exclusive of it, NO cut (the structural back-matter boundary replaces
+   the next-head bound), leak-checks clean; Mizan vol 20 pp.395-398 —
+   HEAD_CUT[114] = '( سورة الناس' byte-identical to END_CUT[113] one line
+   two roles, refs 396: (114,1), 397: (114,4)/(114,5), p.398 carries the
+   closing waswas-hadith (the 114:4 theme — part of the pericope) and ends
+   with the COLOPHON 'تم الكتاب والحمد لله واتفق الفراغ من تأليفه في ليلة
+   القدر المباركة الثالثة والعشرين من ليالي شهر رمضان من شهور سنة اثنتين
+   وتسعين وثلاثمائة بعد الألف من الهجرة' (the author's completion note,
+   23 Ramadan 392 AH) -> END_CUT[114] at the extracted colophon formula
+   MID-p.398 @663, NO NEXT_OPENER[114] (no surah 115 — the documented
+   NO-19-entry precedent), both needles count=1. Consolidated pre-fetch
+   gate ALL PASS (prefetch_gate_s114.py — 32 checks) BEFORE any fetch;
+   print counts agree everywhere — NO quirk gate needed. Chain: Sunni fill
+   18 fetches (6x3, ZERO new 404s — all documented 404/empty keys are
+   pre-114, retried live, honest) -> Sunni rebuild 4,349 -> 4,367 BEFORE
+   the eshia fetches -> fetch 114 (Qummi 4 / Majma 5 / Mizan 4 anchored —
+   Mizan via the TARGETED DRIVER fetch_mizan_s114_targeted.py, all four
+   span pages 20:395-398 already cached, zero page drift on Mizan) -> cat2
+   merged recovery RECOVERED BOTH 114:2 AND 114:3 (recover_qummi_merged_
+   s114.py, windows bounded by anchored-ayah boundaries inside the p.450
+   pericope, page-fallback variant NOT needed — the TWENTY-SECOND full-
+   Qummi surah, ZERO honest gaps) -> GOTCHA handled: fetch re-segmented
+   committed segments — reverted via git checkout raw/ with only the
+   surah-114 report/plan entries re-merged from the captured
+   s114_recovery_entry_*.json artifacts (recover_s114_eshia.py + all THREE
+   eshia sources; the Qummi merge-back partially applied before the same
+   cosmetic KeyError as s55 — the captured entries made the merge
+   idempotent, expected 8-file modified set matched exactly) -> ingest
+   chain (Qummi 1,335 -> 1,341 [4 anchored + 2 recovered = 6/6], Majma
+   1,078 -> 1,084 [5 anchored + 1 merged 114:6 = 6/6], Mizan 1,050 ->
+   1,054 [4 anchored + 2 honest gaps 114:2/114:3 'no >=2-word run of the
+   ayah printable in-span (honest gap)' — never guessed], Ayyashi 46, Kenz
+   438 -> Imami 3,979) -> morphology 1,460 verse files -> coverage
+   1,460/53 -> verify.py G1-G6 PASS (1,460 raw files) -> SFT 1,422 -> 1,428
+   expansion (surah 114 = TRAIN split; resplit TRAIN_SURAHS +114 registered
+   — no session-38-class gap), flats 1,428/32/364/32 -> QA battery
+   re-baselined (1,460/1,428/53) ALL PASS + new surah-114 integrity block.
+   KB 8,296 -> 8,346 (+34 units, deltas reconcile exactly). ALL 114 SURAH
+   HEADS NOW PINNED ACROSS THE THREE PRINTS. DPO/probe deliberately
+   untouched (documented policy). Plugin v0.43.0 -> v0.44.0 (s114 asserts,
+   9/9) next.
 
    **Session 55 (2026-12-15) — Al-Falaq (113) joins the KB, 52 surahs / 1,454 verses / 8,296 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (5; all three

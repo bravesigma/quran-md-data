@@ -710,6 +710,26 @@ SPANS = {
     # span pp.392-395 with END_CUT at the Nas head; BOTH needles
     # count=1 in the pp.392-395 blob (probe output, 2026-12-15).
     113: [(20, 392, 395)],
+    # session 56 (2026-12-15): LAST-SURAH class. HEAD_CUT[114] = '(
+    # سورة الناس' — the Nas head sits MID-p.395 char 712 with the 113
+    # (Falaq) tail preceding (byte-identical to END_CUT[113] one line two
+    # roles — asserted before wiring); the Mizan print line extracted
+    # verbatim reads '( سورة الناس مدنية وهي ست آيات )' — the توضيح-form
+    # print titles Nas مدنية (the revelation-place dispute documented IN
+    # THE PRINT, matching Majma's توضيح on p.867; api.quran.com metadata
+    # says Meccan, agreeing with the head-line مكية forms of BOTH prints
+    # — all extracted byte-exactly and documented); the Mizan print counts
+    # 114 as 6 آيات — AGREES with the Tanzil substrate. 114 refs run
+    # p.396 (114:1) through p.397 (114:4/114:5); p.398 carries the closing
+    # waswas-hadith (the 114:4 theme — part of the pericope) and ends with
+    # the COLOPHON;
+    # END_CUT[114] = the COLOPHON formula (extracted 'تم الكتاب والحمد
+    # لله…' needle MID-p.398 @663 — the author's completion note, 23
+    # Ramadan 392 AH) -> span pp.395-398 with END_CUT at the colophon;
+    # NO NEXT_OPENER[114] (no surah 115 — the documented NO-19-entry
+    # precedent shows entries may be absent by design); BOTH needles
+    # count=1 in the pp.395-398 blob (probe output, 2026-12-15).
+    114: [(20, 395, 398)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -866,7 +886,7 @@ NEXT_OPENER = {
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3, 109: 6, 110: 3, 111: 5, 112: 4, 113: 5}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3, 109: 6, 110: 3, 111: 5, 112: 4, 113: 5, 114: 6}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -1162,7 +1182,15 @@ HEAD_CUT = {
     # so the 113 span STARTS there (keep-FROM); count=1 in the
     # pp.392-395 blob.
     113: "( سورة الفلق",
+    # session 56 (2026-12-15): the Nas head — byte-identical to
+    # END_CUT[113] one line two roles (113's end / 114's start), asserted
+    # before wiring; sits MID-p.395 char 712 with the 113 tail preceding
+    # so the 114 span STARTS there (keep-FROM); count=1 in the
+    # pp.395-398 blob. LAST-SURAH class: no NEXT_OPENER[114] (no surah
+    # 115); the END_CUT is the print's COLOPHON formula, not a next-head.
+    114: "( سورة الناس",
 }
+
 
 
 
@@ -1471,7 +1499,18 @@ END_CUT = {
     # NEXT_OPENER (114,1) belt-and-suspenders; count=1 in the pp.392-395
     # blob.
     113: "( سورة الناس",
+    # session 56 (2026-12-15): LAST-SURAH class — the END_CUT is the
+    # print's COLOPHON formula (EXTRACTED from the served page, never
+    # typed): the author's completion note 'تم الكتاب والحمد لله واتفق
+    # الفراغ من تأليفه في ليلة القدر المباركة الثالثة والعشرين من ليالي
+    # شهر رمضان من شهور سنة اثنتين وتسعين وثلاثمائة بعد الألف من الهجرة'
+    # sits MID-p.398 @char 663, after the closing waswas-hadith (the
+    # 114:4 theme — part of the pericope) -> span pp.395-398 keeps the
+    # Nas pericope and trims the colophon; count=1 in the pp.395-398
+    # blob.
+    114: "\u062a\u0645 \u0627\u0644\u0643\u062a\u0627\u0628 \u0648\u0627\u0644\u062d\u0645\u062f \u0644\u0644\u0647 \u0648\u0627\u062a\u0641\u0642 \u0627\u0644\u0641\u0631\u0627\u063a \u0645\u0646 \u062a\u0623\u0644\u064a\u0641\u0647 \u0641\u064a \u0644\u064a",
 }
+
 
 
 

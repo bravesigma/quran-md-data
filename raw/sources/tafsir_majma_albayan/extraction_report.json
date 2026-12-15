@@ -7745,6 +7745,52 @@
      "sha256": "86902acf7e395f03c80583450974bf64c3917a5f24d4313c23265db3a2b6e26b"
     }
    ]
+  },
+  "114": {
+   "verses": [
+    {
+     "ref": "114:1",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 56,
+     "sha256": "2175b4dd3c41cf1276cfff48f737889f5c6415784848400f37ef1a22e471394a"
+    },
+    {
+     "ref": "114:2",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 408,
+     "sha256": "4eade2af63a5686f5e45f5ca3f5b05a2928a9e59ead452cd2916628c8b92b554"
+    },
+    {
+     "ref": "114:3",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 818,
+     "sha256": "40a17f51b331321fef82dc5dee7be1b6f834e7bbdbb109a845c62fb93970c029"
+    },
+    {
+     "ref": "114:4",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 239,
+     "sha256": "e01af825e49118c13d4c448c2437de5a46116b4c04e3869ee10b3140eb814462"
+    },
+    {
+     "ref": "114:5",
+     "anchored": true,
+     "flag": null,
+     "segment_chars": 2270,
+     "sha256": "ac5f5c40da30c97c49a4909f124e80b518a38a006224bd88ffcb7ed2aa5cd01b"
+    },
+    {
+     "ref": "114:6",
+     "anchored": false,
+     "flag": "short/unmatchable ayah; segment merged with neighboring verse discussion (detection limit)",
+     "segment_chars": 4434,
+     "sha256": "aa211690e43b2bdbdcdf730778c558d1eb78d5a20fd128118a287b8025b3d44a"
+    }
+   ]
   }
  },
  "pages": {
@@ -10295,6 +10341,22 @@
   "10:866": {
    "sha256": "71ab6887805cca73789ad6a6f22bbe7f088975757e9bc0ac8ddb26beb83e2c9d",
    "bytes": 38001
+  },
+  "10:867": {
+   "sha256": "7cd2061b31bc0029b547238e84cd2f65bf293ee3739962132bbcf5e0e1c46783",
+   "bytes": 36968
+  },
+  "10:868": {
+   "sha256": "e9e20440554bb41267332c0a89d6ee395f1eecae3c322626200a707a41021be7",
+   "bytes": 37741
+  },
+  "10:869": {
+   "sha256": "e082fc3a31355c898438b88812ece64f8438153553ff77bfe8e025479ede9757",
+   "bytes": 38665
+  },
+  "10:870": {
+   "sha256": "f6cfe757dbbba2a5d9a399035013f7a17eed41723ff3c3d1c4b4c9f2c5309569",
+   "bytes": 36692
   }
  },
  "uncovered_verses": {}

@@ -693,7 +693,19 @@ SPANS = {
     # count 6 = Tanzil — agrees) opens p.867 -> span exclusive of it, no
     # cut; leak-checks clean.
     113: [(10, 864, 866)],
+    # session 56 (2026-12-15): LAST-SURAH class — الناس head '(114) سورة
+    # الناس مكية و آياتها ست' (print count 6 = Tanzil — agrees; the توضيح
+    # on p.867 says مدنية — the revelation-place dispute documented IN THE
+    # PRINT, matching the Mizan print title) opens p.867 TOP char 6; 114
+    # refs run pp.868-869 (surfaced 1/2/4 and 2/3/4/5 — max 5 = the FULL
+    # count); p.870 = prose discussion tail (zero refs, Nas-themed); the
+    # print's BACK-MATTER (duplicated TOC 'الجزء العاشر 427 (62) سورة
+    # الجمعة…', 9,468 chars each) starts p.871 -> span exclusive of it, NO
+    # cut (the structural back-matter boundary replaces the next-head
+    # bound — no surah 115 exists); leak-checks clean.
+    114: [(10, 867, 870)],
 }
+
 
 
 

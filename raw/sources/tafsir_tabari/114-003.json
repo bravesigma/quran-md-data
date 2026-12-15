@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "114:3": {
+    "id": 6233
+   }
+  },
+  "resource_id": 15,
+  "resource_name": "الطبري",
+  "language_id": 9,
+  "slug": "ar-tafsir-al-tabari",
+  "translated_name": {
+   "name": "Tafsir al-Tabari",
+   "language_name": "english"
+  },
+  "text": "<p>وقوله: <span class=\"arabic qpc-hafs green\">( إِلَهِ النَّاسِ )</span> يقول: معبود الناس، الذي له العبادة دون كل شيء سواه.</p>"
+ }
+}

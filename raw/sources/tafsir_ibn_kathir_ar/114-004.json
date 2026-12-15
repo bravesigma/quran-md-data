@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "114:4": {
+    "id": 6234
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">وقال سعيد بن جبير عن ابن عباس في قوله : <span class=\"arabic qpc-hafs\">( الوسواس الخناس )</span> قال : الشيطان جاثم على قلب ابن آدم ، فإذا سها وغفل وسوس ، فإذا ذكر الله خنس . وكذا قال مجاهد وقتادة .</p><p lang=\"ar\" class=\"ar \">وقال المعتمر بن سليمان ،<span class=\"blue\"> عن أبيه :</span> ذكر لي أن الشيطان ، أو الوسواس ينفث في قلب ابن آدم عند الحزن وعند الفرح ، فإذا ذكر الله خنس .</p><p>وقال العوفي عن ابن عباس في قوله : <span class=\"arabic qpc-hafs\">( الوسواس )</span> قال : هو الشيطان يأمر ، فإذا أطيع خنس .</p>"
+ }
+}

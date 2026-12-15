@@ -9288,6 +9288,63 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الفلق",
    "end_cut_at": "( سورة الناس"
+  },
+  "114": {
+   "verses": [
+    {
+     "ref": "114:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 1002,
+     "sha256": "900316402f37a8aba5542caafb9c623e36ad7547e8370925a7a3bf90821cd5dd"
+    },
+    {
+     "ref": "114:2",
+     "anchored": false,
+     "skipped": true,
+     "flag": "no >=2-word run of the ayah printable in-span; unit not produced (honest work gap, no locus)",
+     "anchor_candidates": 0,
+     "segment_chars": 0,
+     "sha256": null
+    },
+    {
+     "ref": "114:3",
+     "anchored": false,
+     "skipped": true,
+     "flag": "no >=2-word run of the ayah printable in-span; unit not produced (honest work gap, no locus)",
+     "anchor_candidates": 0,
+     "segment_chars": 0,
+     "sha256": null
+    },
+    {
+     "ref": "114:4",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 457,
+     "sha256": "ec926f3c1541212da3cd27f9ea4098c72ca5da22c481a734012315d1bec95ebd"
+    },
+    {
+     "ref": "114:5",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 336,
+     "sha256": "34daec6a3c50cae2923bb01cd8596475acc47f469f92d7baf77eb2c808444cc5"
+    },
+    {
+     "ref": "114:6",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 1,
+     "segment_chars": 1609,
+     "sha256": "d0f17f2a9d2b21dce004d4cd45a1fcfc42c1b527580bb91b6fbb00c802522dfa"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الناس",
+   "end_cut_at": "تم الكتاب والحمد لله واتفق الفراغ من تأليفه في لي"
   }
  },
  "pages": {

@@ -1,0 +1,18 @@
+{
+ "tafsir": {
+  "verses": {
+   "114:5": {
+    "id": 6235
+   }
+  },
+  "resource_id": 14,
+  "resource_name": "ابن كثير",
+  "language_id": 9,
+  "slug": "ar-tafsir-ibn-kathir",
+  "translated_name": {
+   "name": "Tafsir Ibn Kathir",
+   "language_name": "english"
+  },
+  "text": "<p lang=\"ar\" class=\"ar \">هل يختص هذا ببني آدم كما هو الظاهر أو يعم بني آدم والجن؟ فيه قولان ويكونون قد دخلوا في لفظ الناس تغليبا وقال ابن جرير وقد استعمل فيهم رجال من الجن فلا بدع في إطلاق الناس عليهم.</p>"
+ }
+}

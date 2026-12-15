@@ -986,7 +986,39 @@ QUMMI_SPAN_OVERRIDES = {
         # fetch).
         "head": "113 \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0641\u064e\u0644\u064e\u0642\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
     },
+    114: {
+        # session 56 (2026-12-15): LAST-SURAH class — no next-surah bound
+        # exists, the end bound is a CONTENT-GROUNDED structural boundary.
+        # THREE served-text facts shape the override (all extracted
+        # programmatically via scripts/probe_s114_last_surah.py — the
+        # GENERIC probes require an N bound; surah 114 has none; typed
+        # folded/bracketed forms count=0 in byte searches, the documented
+        # extract-never-type trap):
+        # (1) the Nas head is PAREN-MARKER'D ('(114) سُورَةُ النَّاسِ
+        # مَكِّيَّةٌ' — print count 6 = Tanzil surah-114, agrees) with the
+        # BRACKETED '[مَدَنِيَّةٌ]' apparatus (the revelation-place dispute
+        # documented IN THE PRINT — the surah-110 Nasr head sibling class)
+        # and sits at CHAR 0 of p.450 PAGE-TOP — a NATURAL start (the
+        # session-44 surah-103 class); the "head" key is carried as
+        # BELT-AND-SUSPENDERS (the head needle is p.450's own prefix,
+        # asserted post-wire);
+        # (2) the Nas pericope runs p.450 ONLY: the edition's own TOC
+        # pericope is (450, 1-6), zero 114 verse-text refs on pp.451-452,
+        # and ALL six ayah anchors live on p.450;
+        # (3) the CODA-BOUNDARY cut (extracted 54-char chain opening of
+        # p.451): p.451 opens the print's closing coda (the
+        # Quran-compilation hadith 'يا علي القرآن خلف فراشي في الصحف' — a
+        # whole-Quran theme, not Nas pericope content) and p.452 carries
+        # the COLOPHON ('قد وقع الفراغ من تصحيح هذا الكتاب المستطاب
+        # (تفسير علي ابن إبراهيم القمي…') — the cut trims both, blob keeps
+        # p.450 only; cut needle count=1 in the pp.450-452 blob;
+        # (4) leak-checks clean: zero 114 refs before the head (the head
+        # opens the page) and beyond the span on pp.451-452.
+        "head": "(114) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0646\u0651\u064e\u0627\u0633\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "cut": "\u0648\u064e \u0639\u064e\u0646\u0652\u0647\u064f \u0639\u064e\u0646\u0652 \u0623\u064e\u062d\u0652\u0645\u064e\u062f\u064e \u0628\u0652\u0646\u0650 \u0623\u064e\u0628\u0650\u064a \u0639\u064e\u0628\u0652\u062f\u0650 \u0627\u0644\u0644\u0651\u064e\u0647\u0650 \u0639\u064e\u0646\u0652",
+    },
 }
+
 
 
 
