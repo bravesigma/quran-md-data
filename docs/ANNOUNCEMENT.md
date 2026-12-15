@@ -1,4 +1,4 @@
-# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Ma'un expansion, 2026-12-15)
+# quran.md — honest project announcement (2026-12-05, refreshed through the Al-Kawthar expansion, 2026-12-15)
 
 ## What this project is
 
@@ -585,6 +585,48 @@ scale the other 100 the same way."
    1,338 -> 1,349 (+11, surah 100 = TRAIN split; resplit TRAIN_SURAHS +100
    registered), flats 1,349/32/364/32. DPO/probe deliberately untouched
    (documented policy). Plugin v0.29.0 → v0.30.0 (s100 asserts, 9/9) next.
+
+   **Session 50 (2026-12-15) — Al-Kawthar (108) joins the KB, 47 surahs / 1,431 verses / 8,161 units.**
+   Ayah count derived from the pinned Tanzil substrate FIRST (3; all three
+   print heads agree: Qummi PAREN-MARKER'D '(108) سُورَةُ الْكَوْثَرِ
+   مَكِّيَّةٌ آيَاتُهَا ثَلَاثٌ (3)' at CHAR 0 of p.445 PAGE-TOP — the
+   session-49 pinned evidence re-verified by the live probe walk; Majma
+   '(108) سورة الكوثر مكية و آياتها ثلاث' TOP p.835 char 6; Mizan
+   '( سورة الكوثر مكية وهي ثلاث آيات )' char 1457 of p.369 MID-PAGE),
+   scaffold 3/3 fold-verified zero mismatches, metadata Al-Kawthar/الكوثر
+   Meccan (api.quran.com), mushaf page 602. Spans probe-walked BEFORE fetch
+   via a FRESH pre-fetch gate (prefetch_gate_s108.py — rewritten this
+   session, 34/34 PASS, every needle re-derived from the served pages —
+   extracted, never typed): Qummi (445,445) COMPOSITE head+hi+cut override
+   (the Kauthar head at CHAR 0 = a NATURAL start, head key wired
+   belt-and-suspenders; the Kafirun head '(109) سُورَةُ الْكَافِرُونَ
+   مَكِّيَّةٌ' MID-p.445 char 752 -> hi=445 + cut keep-TO, TOC plan end 444
+   under-counts — the s91 spill class; both needles count=1 in the p.445
+   blob, leak-checks clean); Majma vol 10 pp.835-838 (head TOP p.835, refs
+   surfaced 1/3, Kafirun head opens p.839 — no cut, leak-check clean); Mizan
+   vol 20 pp.369-373 (HEAD_CUT[108] = '( سورة الكوثر' — the Kawthar head
+   sits MID-p.369 char 1457 with the 107 tail preceding, byte-identical to
+   END_CUT[107] one line two roles; END_CUT[108] = '( سورة الكافرون'
+   MID-PAGE on p.373 char 648 print count 6 = Tanzil surah-109 — extracted,
+   never typed; NEXT_OPENER (109,1), AYAH_COUNTS[108] = 3; both needles
+   count=1). Chain: Sunni fill 9 fetches (3×3 — ZERO new upstream 404s) ->
+   Sunni rebuild 4,271 -> 4,280 BEFORE the eshia fetches -> fetch 108 (Qummi
+   2 / Majma 2 / Mizan 3 anchored, Mizan cuts fired) -> cat2 merged recovery
+   RECOVERED 108:3 (recover_qummi_merged_s108.py) -> the documented fetch
+   re-segmentation GOTCHA handled (drift reverted via git checkout raw/, the
+   surah-108 report/plan entries re-merged from the captured
+   s108_recovery_entry_*.json artifacts — recover_s108_eshia.py + all THREE
+   eshia sources, expected 8-file modified set matched exactly) -> ingest
+   chain (Qummi 1,312 -> 1,315 [3/3 ZERO honest gaps — the EIGHTEENTH
+   full-Qummi surah], Majma 1,052 -> 1,055 [2 anchored + 1 merged = 3/3],
+   Mizan 1,024 -> 1,027 [3/3 ALL anchored], Ayyashi 46, Kenz 438 -> Imami
+   3,881) -> morphology 1,431 verse files -> coverage 1,431/47 -> verify.py
+   G1-G6 PASS (1,431 raw files) -> SFT 1,396 -> 1,399 expansion (surah 108 =
+   TRAIN split; resplit TRAIN_SURAHS +108 registered), flats 1,399/32/364/32
+   -> QA battery re-baselined (1,431/1,399/47) ALL PASS + new surah-108
+   integrity block. KB 8,143 -> 8,161 (+18 units, deltas reconcile exactly).
+   DPO/probe deliberately untouched (documented policy). Plugin v0.37.0 ->
+   v0.38.0 (s108 asserts, 9/9) next.
 
    **Session 49 (2026-12-15) — Al-Ma'un (107) joins the KB, 46 surahs / 1,428 verses / 8,143 units.**
    Ayah count derived from the pinned Tanzil substrate FIRST (7; all three print

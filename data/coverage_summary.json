@@ -417,6 +417,40 @@
     ]
    }
   },
+  "108": {
+   "ayahs": [
+    1,
+    2,
+    3
+   ],
+   "mushaf_pages": [
+    602
+   ],
+   "name_ar": "الكوثر",
+   "name_en": "Al-Kawthar",
+   "units_per_work": {
+    "tafsir_al_ayyashi": 0,
+    "tafsir_al_mizan": 3,
+    "tafsir_al_qummi": 3,
+    "tafsir_ibn_kathir_ar": 3,
+    "tafsir_kenz_al_daqaiq": 0,
+    "tafsir_majma_albayan": 3,
+    "tafsir_qurtubi": 3,
+    "tafsir_tabari": 3
+   },
+   "verses_without_unit": {
+    "tafsir_al_ayyashi": [
+     1,
+     2,
+     3
+    ],
+    "tafsir_kenz_al_daqaiq": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
   "14": {
    "ayahs": [
     41
@@ -6045,5 +6079,5 @@
    }
   }
  },
- "verse_count": 1428
+ "verse_count": 1431
 }

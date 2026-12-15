@@ -640,7 +640,17 @@ SPANS = {
     # exclusive of the 108-head page, no cut needed; zero 107 refs beyond
     # the span (pp.835+ leak-check clean).
     107: [(10, 832, 834)],
+    # 108 added 2026-12-15 (session 50): probe walk via the GENERIC
+    # probe (scripts/probe_majma_generic.py, majma 835 839) — Kawthar head
+    # '(108) سورة الكوثر مكية و آياتها ثلاث' opens p.835 TOP char 6
+    # (session-49 probe evidence re-verified; print count 3 = Tanzil
+    # surah-108). 108 refs run pp.835-838 (surfaced 1/3); the Kafirun head
+    # '(109) سورة الكافرون' opens p.839 — span pp.835-838, exclusive of the
+    # 109-head page, no cut needed; zero 108 refs beyond the span (pp.839+
+    # leak-check clean).
+    108: [(10, 835, 838)],
 }
+
 
 
 

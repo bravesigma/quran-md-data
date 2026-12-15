@@ -625,6 +625,22 @@ SPANS = {
     # belt-and-suspenders. BOTH needles count=1 in the pp.367-369 blob
     # (probe output, 2026-12-15).
     107: [(20, 367, 369)],
+    # Surah 108 (kawthar, 3 ayat): head "( سورة الكوثر مكية وهي ثلاث آيات )"
+    # verified at char 1457 of vol 20 p.369 MID-PAGE (session-49 evidence,
+    # probe_mizan_generic.py located it via END_CUT[107]; print count 3 =
+    # Tanzil substrate; probe_mizan_generic.py re-verified 2026-12-15 for
+    # surah 108) — the needle is byte-identical to END_CUT[107]: one line
+    # two roles (107's end / 108's start), asserted before wiring. Because
+    # the head sits MID-PAGE with the 107 tail preceding it on p.369,
+    # HEAD_CUT[108] IS wired (keep-FROM). 108 refs run p.370 (108:1/108:3)
+    # through p.373 (108:1/108:3); the Kafirun head "( سورة الكافرون مكية
+    # وهي ست آيات )" sits at char 648 of p.373 MID-PAGE
+    # (probe_mizan_generic.py, 2026-12-15, print count 6 = Tanzil surah-109
+    # — extracted, never typed) — span pp.369-373 with END_CUT at the
+    # Kafirun head (mid-page tail of the 108 pericope before it is kept);
+    # NEXT_OPENER (109,1) belt-and-suspenders. BOTH needles count=1 in the
+    # pp.369-373 blob (probe output, 2026-12-15).
+    108: [(20, 369, 373)],
     # Surah 55 (ar-Rahman, 78 ayahs): head "( سورة الرحمن مكية ، أو مدنية وهي
     # ثمان وسبعون آية )" verified at char 744 of vol 19 p.92 (2026-12-05 — the
     # print itself hedges مكية ، أو مدنية; the head portion of p.92 is still
@@ -771,11 +787,12 @@ NEXT_OPENER = {
     105: (106, 1),
     106: (107, 1),
     107: (108, 1),
+    108: (109, 1),
     # NO 19: (20,1) entry — degenerate opener, see SPANS[19] comment.
 }
 AYAH_COUNTS = {1: 7, 14: 52, 36: 83, 60: 13, 67: 30, 71: 28, 72: 28, 55: 78,
                6: 165, 9: 129, 19: 98, 2: 286, 76: 31, 77: 50, 78: 40, 79: 46,
-               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7}
+               80: 42, 81: 29, 82: 19, 83: 36, 84: 25, 85: 22, 86: 17, 87: 19, 88: 26, 89: 30, 90: 20, 91: 15, 92: 21, 93: 11, 94: 8, 95: 8, 96: 19, 97: 5, 98: 8, 99: 8, 100: 11, 101: 11, 102: 8, 103: 3, 104: 9, 105: 5, 106: 4, 107: 7, 108: 3}
 
 # Opt-in deterministic blob cuts (pure string finds, applied per-surah BEFORE
 # anchor scanning; never guessed — each needle is verified on the served page
@@ -1019,6 +1036,17 @@ HEAD_CUT = {
     # pre-fetch gate); zero 107 refs before the head on p.367 (leak-check
     # clean).
     107: "( سورة الماعون",
+    # session 50 (2026-12-15): extracted from the served p.369 text (char
+    # 1457, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_mizan_generic.py) — the full head is
+    # "( سورة الكوثر مكية وهي ثلاث آيات )" (print count 3 = Tanzil
+    # substrate count for surah 108, extracted, never typed); the p.369
+    # occurrence is the ONLY one in the pp.369-373 blob. Byte-identical to
+    # END_CUT[107] — one line two roles (107's end / 108's start), asserted
+    # before wiring. Count=1 verified before fetch (loud check in the
+    # pre-fetch gate); zero 108 refs before the head on p.369 (leak-check
+    # clean).
+    108: "( سورة الكوثر",
 }
 
 
@@ -1275,6 +1303,15 @@ END_CUT = {
     # (loud check in the pre-fetch gate); zero 107 refs after the cut on
     # p.369 (leak-check clean).
     107: "( سورة الكوثر",
+    # session 50 (2026-12-15): extracted from the served p.373 text (char
+    # 648, MID-PAGE boundary, probe script
+    # /home/z/my-project/scripts/probe_mizan_generic.py) — the full head is
+    # "( سورة الكافرون مكية وهي ست آيات )" (print count 6 = Tanzil substrate
+    # count for surah 109 — extracted, never typed); the p.373 occurrence is
+    # the ONLY one in the pp.369-373 blob. Count=1 verified before fetch
+    # (loud check in the pre-fetch gate); zero 108 refs after the cut on
+    # p.373 (leak-check clean).
+    108: "( سورة الكافرون",
 }
 
 

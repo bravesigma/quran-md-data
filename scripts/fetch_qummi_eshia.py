@@ -806,7 +806,37 @@ QUMMI_SPAN_OVERRIDES = {
         "head": "(107) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0645\u064e\u0627\u0639\u064f\u0648\u0646\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
         "hi": 444,
     },
+    108: {
+        # session 50 (2026-12-15): TOC plan = (445, 444) — the plan end
+        # under-counts by 1 (the s91 spill class): the Kawthar pericope and
+        # the Kafirun head share p.445. TWO served-text facts shape the
+        # override (all extracted programmatically from the served pages via
+        # the GENERIC probe scripts/probe_qummi_generic.py — typed folded
+        # forms count=0 in head searches, the documented extract-never-type
+        # trap):
+        # (1) the Kawthar head is PAREN-MARKER'D ('(108) سُورَةُ الْكَوْثَرِ
+        # مَكِّيَّةٌ' — print count 3 = Tanzil surah-108) and sits at CHAR 0
+        # of p.445 PAGE-TOP — a NATURAL start (the session-44 surah-103
+        # class): the span begins at the page top with the TOC plan start
+        # 445 agreeing; the paren-marker apparatus form continues from the
+        # pp.441-444 stretch; the "head" key is carried as BELT-AND-
+        # SUSPENDERS (the composite head+hi+cut form — the head needle is
+        # p.445's own prefix, asserted post-wire);
+        # (2) the Kafirun head is ALSO paren-marker'd ('(109) سُورَةُ
+        # الْكَافِرُونَ مَكِّيَّةٌ' — print count 6 = Tanzil surah-109) and
+        # sits MID-p.445 at orig char 752 with the 108 tail preceding — the
+        # session-20/78 cut class -> "hi": 445 + "cut" keep-TO at the
+        # Kafirun needle (BYTE-EXACT from the probe, count=1 in the p.445
+        # blob);
+        # (3) leak-checks clean: zero 108 refs before the head (the span
+        # opens the page), after the cut needle on p.445, and on p.446
+        # (loud check before fetch).
+        "head": "(108) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0643\u064e\u0648\u0652\u062b\u064e\u0631\u0650 \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+        "hi": 445,
+        "cut": "(109) \u0633\u064f\u0648\u0631\u064e\u0629\u064f \u0627\u0644\u0652\u0643\u064e\u0627\u0641\u0650\u0631\u064f\u0648\u0646\u064e \u0645\u064e\u0643\u0651\u0650\u064a\u0651\u064e\u0629\u064c",
+    },
 }
+
 
 
 

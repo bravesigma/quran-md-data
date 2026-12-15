@@ -9035,6 +9035,37 @@
    "next_surah_cut": null,
    "head_cut_at": "( سورة الماعون",
    "end_cut_at": "( سورة الكوثر"
+  },
+  "108": {
+   "verses": [
+    {
+     "ref": "108:1",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 5,
+     "segment_chars": 782,
+     "sha256": "bd3e6d7d1f57638aba02256d4ae3663cd85c942ceb19412c2354202563dd315d"
+    },
+    {
+     "ref": "108:2",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 3,
+     "segment_chars": 524,
+     "sha256": "7ff230299a0b2a9e241d8136a984e4d0ce47d41f088d85ed65aa9ade5eb5955f"
+    },
+    {
+     "ref": "108:3",
+     "anchored": true,
+     "flag": null,
+     "anchor_candidates": 6,
+     "segment_chars": 5162,
+     "sha256": "8850bbdeed6bf49210767959723cf677f5cfccc4600e8a163646d6481b4f705e"
+    }
+   ],
+   "next_surah_cut": null,
+   "head_cut_at": "( سورة الكوثر",
+   "end_cut_at": "( سورة الكافرون"
   }
  },
  "pages": {
@@ -14645,6 +14676,22 @@
   "20:369": {
    "sha256": "26e72f2b8ccf96dbf15304a49e59e6dc5647139f6bbe139db8da19c359d474cf",
    "bytes": 39208
+  },
+  "20:370": {
+   "sha256": "681e1a4753c3918b94bf4e21fd18ac43c1ebb6f93e82e8ce606c70cf299c8e06",
+   "bytes": 39271
+  },
+  "20:371": {
+   "sha256": "f0493a7a9f7cfa93bfa57bc65dc2b9b7565de81936eea3470a685015b42278d3",
+   "bytes": 39252
+  },
+  "20:372": {
+   "sha256": "e1bf1e06e20a161d075bfb665017e052cb6c85592c5a003a2a72c78dfd8af8ac",
+   "bytes": 39402
+  },
+  "20:373": {
+   "sha256": "0b0e7d3725132c0208145bc22c9ae92e460d9738d5030e2e11cc60921d0899b0",
+   "bytes": 38917
   }
  },
  "uncovered_verses": {}
